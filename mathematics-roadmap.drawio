@@ -1,6 +1,6 @@
-<mxfile host="Electron" modified="2024-06-17T13:14:25.767Z" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.5.3 Chrome/124.0.6367.207 Electron/30.0.6 Safari/537.36" etag="hajiQb9jVSigGS4sBuIq" version="24.5.3" type="device">
+<mxfile host="Electron" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/25.0.2 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36" version="25.0.2">
   <diagram id="uAUSS5AuCfC497PnXvrO" name="Page-1">
-    <mxGraphModel dx="4341" dy="1682" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="4491" dy="1774" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -819,6 +819,9 @@
         <mxCell id="XHwMdBdWKg2Phqc04OuS-102" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="XHwMdBdWKg2Phqc04OuS-84" target="XHwMdBdWKg2Phqc04OuS-94" edge="1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="GhOrqRIWr9mbEWzN8t90-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="XHwMdBdWKg2Phqc04OuS-84" target="GhOrqRIWr9mbEWzN8t90-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-84" value="Introduction to Mathematical Statistics" style="swimlane;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
           <mxGeometry x="110" y="2040" width="540" height="280" as="geometry" />
         </mxCell>
@@ -844,6 +847,9 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-122" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="XHwMdBdWKg2Phqc04OuS-94" target="XHwMdBdWKg2Phqc04OuS-116" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="GhOrqRIWr9mbEWzN8t90-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="XHwMdBdWKg2Phqc04OuS-94" target="GhOrqRIWr9mbEWzN8t90-1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-94" value="Advanced Probability Theory" style="swimlane;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
@@ -1103,6 +1109,39 @@
         </mxCell>
         <mxCell id="xL-RMtT2ga-J8ltklIkg-6" value="Partial Differential Equations&lt;br&gt;&lt;b&gt;Mark A. Pinsky&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="xL-RMtT2ga-J8ltklIkg-1" vertex="1">
           <mxGeometry x="20" y="270" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GhOrqRIWr9mbEWzN8t90-1" value="Stochastic Calculus" style="swimlane;startSize=23;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="678.25" y="2830" width="493.5" height="260" as="geometry" />
+        </mxCell>
+        <mxCell id="GhOrqRIWr9mbEWzN8t90-2" value="Applied Stochastic Differential Equations&lt;br&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;b&gt;Simo Särkkä,&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;b&gt;Arno Solin&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="GhOrqRIWr9mbEWzN8t90-1">
+          <mxGeometry x="13.5" y="108" width="226.5" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GhOrqRIWr9mbEWzN8t90-8" value="A First Course in Stochastic Calculus&lt;br&gt;&lt;div&gt;&lt;b&gt;Louis-Pierre Arguin&lt;/b&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="GhOrqRIWr9mbEWzN8t90-1">
+          <mxGeometry x="13.5" y="37.5" width="226.5" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GhOrqRIWr9mbEWzN8t90-10" value="&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;An Informal Introduction to Stochastic Calculus with Applications&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Ovidiu Calin&lt;/b&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="GhOrqRIWr9mbEWzN8t90-1">
+          <mxGeometry x="14.5" y="180" width="224.75" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GhOrqRIWr9mbEWzN8t90-11" value="&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;Introduction To Stochastic Calculus With Applications&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Fima C. Klebaner&lt;/b&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="GhOrqRIWr9mbEWzN8t90-1">
+          <mxGeometry x="253.5" y="37.5" width="224.75" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GhOrqRIWr9mbEWzN8t90-13" value="&lt;div&gt;Stochastic Calculus&lt;/div&gt;&lt;div&gt;&lt;b&gt;Mircea Grigoriu&lt;/b&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="GhOrqRIWr9mbEWzN8t90-1">
+          <mxGeometry x="253.5" y="108" width="224.75" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GhOrqRIWr9mbEWzN8t90-14" value="&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;Stochastic Calculus: An Introduction Through Theory and Excercises&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Paolo Baldi&lt;/b&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="GhOrqRIWr9mbEWzN8t90-1">
+          <mxGeometry x="253.5" y="180" width="224.75" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GhOrqRIWr9mbEWzN8t90-16" value="Time Series Analysis" style="swimlane;startSize=23;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="2450" width="493.5" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="GhOrqRIWr9mbEWzN8t90-17" value="&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;Introduction to Time Series Analysis and Forecasting&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Douglas C. Montgomery, Cheryl L. Jennings, Murat Kulahci&lt;/b&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="GhOrqRIWr9mbEWzN8t90-16">
+          <mxGeometry x="48.5" y="108" width="396.5" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GhOrqRIWr9mbEWzN8t90-18" value="Introduction to Time Series and Forecasting&lt;br&gt;&lt;div&gt;&lt;b&gt;Peter J. Brockwell, Richard A. Davis&lt;/b&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="GhOrqRIWr9mbEWzN8t90-16">
+          <mxGeometry x="13.5" y="37.5" width="226.5" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="GhOrqRIWr9mbEWzN8t90-19" value="&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;Applied Time Series Analysis&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Terence C. Mills&lt;/b&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="GhOrqRIWr9mbEWzN8t90-16">
+          <mxGeometry x="250" y="37.5" width="224.75" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
