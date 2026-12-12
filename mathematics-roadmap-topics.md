@@ -197,7 +197,7 @@
   1. A. Tissier. R502 : Une étude qualitative d’équation différentielle. In  Revue de la Filière Mathématiques, number 120–4. 2010.
   1. R. C. Vaughan. The Hardy-Littlewood method. Cambridge University  Press, 1997.
   1. P. Wolper. Introduction à la calculabilité. Dunod, 2006.
-* Algèbre : le grand combat: Cours et exercices :
+* Berhuy - 2025 - Algèbre le grand combat :
   1. J.-M. Arnaudiès, J. Bertin, Groupes, algèbres et géométrie, Tome 1. Ellipses, 1993. 
   1. J.-M. Arnaudiès, J. Bertin, Groupes, algèbres et géométrie, Tome 2. Ellipses, 1995. 
   1. J.-M. Arnaudiès, H. Fraysse, Cours de mathématiques, tome 1:algèbre. Dunod Université, 1987. 
