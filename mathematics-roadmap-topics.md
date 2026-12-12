@@ -3,59 +3,59 @@
 ## French
 
 * Beck et al. - 2005 - Objectif agrégation mathématiques :
-  * M . ALESSANDRI Thèmes de géométrie : groupes en situation. Dunod, 1999
-  * W. APPEL. Mathématiques pour la physique et les physiciens ! H&K, 2002
-  * J . - M . ARNAUDIES et H. FRAYSSE. Cours de mathématiques, tome 1 : Algèbre. Dunod, 1987
-  * M. AUDIN . Géométrie de la licence à l'agrégation. Belin, 1998
-  * N. BOURBAKI . Éléments de mathématique. Hermann, 1970
-  * H . B RÉZIS. Analyse fonctionnelle, Théorie et applications. Dunod, 1998.
-  * J. CALAIS. Éléments de théorie des groupes. PUF, 1998
-  * H. CARI'AN. Théorie élémentaire des fonctions d'une variable complexe. Hermann, 196 1 .
-  * S . CHATTERJI . Cours d 'analyse S Équations différentielles ordinaires e t aux déri vées partielles. Presses polytechniques et universitaires romandes, 1998.
-  * G. CHOQUET. Cours d 'analyse, Tome 2, Topologie. Masson et cie , 1973.
-  * G . CHRISTOL, A . CoT, et C . - M . MARLE. Topologie. Ellipses, 1997.
-  * P. G. CIARLET. Introduction à l 'analyse numérique matricielle et à l 'optimisation. Dunod, 1999.
-  * F. COMBES. Algèbre et géométrie. Bréal, 1998.
-  * J. COMBES. Suites et séries. PUF, 1995.
-  * M. CROUZEIX et A. MIGNOT. Analyse numérique des équations différentielles. Masson, 1984.
-  * J . - P . DEMAILLY. Analyse numérique et équations différentielles. EDP Sciences, 1996.
-  * M. DEMAZURE. Cours d 'algèbre. Primalité, divisibilité, codes. Cassini, 1997.
-  * H . DYM et H. P . Mc KEAM. Fourier Series and Integrals. Academic press, 1972.
-  * J . - M . EXBRAYAT et M. ALESSANDRI . Thèmes d 'analyse. Dunod, 1997.
-  * S. FRANCINOU, H. GIANELLA, et S. N ICOLAS. Oraux X-ENS, Algèbre 1.
-  * Cassini, 200 1 .  F.R. GANTMACHER. Théorie des matrices. Dunod , 1966.
-  * C. GASQUET et P. WITOMSKI. Analyse de Fourier et Applications. Dunod, 2000.
-  * R. GoBLOT. Algèbre linéaire. Masson, 1995.
-  * X. GOURDON . Les Maths en tete, Algèbre. Ellipses, 1996.
-  * X . GOURDON. Les Maths en tete, Analyse. Ellipses, 1996.
-  * 1 . GozARD. Théorie de Galois. Ellipses, 1997.
-  * J. GRIFFONE. Algèbre linéaire. Cépaduês, 1995.
-  * D . GuIN. Algèbre, Tome 1. Groupes et anneaux. Belin, 1997.* Beck et al. - 2005 - Objectif agrégation mathématiques
-  * J . - B . HIRIART-URRUTY. Que sais-je ? L 'Optimisation. PUF, 1996.
-  * J . - B . HIRIART- URRUTY et C. LEMARÉCHAL. Pundamentals of Convex Analysis. Springer, 2001.
-  * J . - B . HIRIART-URRUTY e t C . LEMARÉCHAL. Convex Analysis and Minimization A lgorithms /. Springer, 1996.
-  * F. HIRSCH et G. LACOMBE. Éléments d 'analyse fonctionnelle. Masson, 1997.
-  * R. MNEIMNÉ. Éléments de géométrie. Cassini, 1997.
-  * R. MNEIMNÉ et F. TESTARD. Introduction à la théorie des groupes de Lie clas siques. Hermann, 1997.
-  * J. MOISAN, A. VERNOTTE, et N. TosEL. Suites et séries de fonctions. Ellipses, 1992.
-  * J . -Y . ÜUVRARD. Probabilités 2. Cassini, 2000.
-  * J . - F . PABION. Éléments d 'analyse complexe. Ellipses, 1998.
-  * O. PAPIN! et J. WOLFMAN. Algèbre discrète et codes correcteurs. Springer, 1995.
-  * D. PERRIN. Cours d 'algèbre. Ellipses, 1996.
-  * G. P EYRÉ. L 'algèbre discrète de la tranformée de Fourier. Ellipses, 2003.
-  * F . PHAM. Géométrie et calcul différentiel sur les variétés. Inter-Éditions, 1992.
-  * A. QUARTERON!, R. SACCO, et F. SALER!. Méthodes numériques pour le calcul scientifique, Programmes en Matlab. Springer, 2000.
-  * E. RAMIS, C . D ESCHAMPS, et J . O ooux. Cours de Mathématiques 1, A lgèbre. Dunod, 1998.
-  * E. RAMIS, C. D ESCHAMPS, et J. Oooux. Cours de Mathématiques 2, A lgèbre et applications à la géométrie. Dunod, 1998.
-  * E. RAMIS, C. D ESCHAMPS , et J. Oooux. Cours de Mathématiques 3, Topologie et éléments d 'analyse. Dunod, 1998.
-  * E. RAMIS, C. D ESCHAMPS, et J. Oooux. Cours de Mathématiques 4, Séries et équations différentielles. Dunod , 1998.
-  * E. RAMIS, C. D ESCHAMPS, et J. Oooux. Cours de Mathématiques 5, Applications de l 'analyse à la géométrie. Dunod, 1998.
-  * F. ROUVIÈRE. Petit guide de calcul différentiel à l 'usage de la licence et de l 'agré gation. Cassini, 1999.
-  * W . RUDIN. Analyse réelle et complexe. Dunod, 1987.
-  * P. SAMUEL. Théorie des nombres. Hermann, 1967.
-  * J . - P . SERRE. Cours d 'arithmétique. PUF, 1970.
-  * M , WILLEM . Analyse harmonique réelle. Hermann, 1995.
-  * C. ZUILY et H. QuEFFÉLEC. Éléments d 'analyse pour l 'agrégation. Dunod, 1998.
+  1. M . ALESSANDRI Thèmes de géométrie : groupes en situation. Dunod, 1999
+  1. W. APPEL. Mathématiques pour la physique et les physiciens ! H&K, 2002
+  1. J . - M . ARNAUDIES et H. FRAYSSE. Cours de mathématiques, tome 1 : Algèbre. Dunod, 1987
+  1. M. AUDIN . Géométrie de la licence à l'agrégation. Belin, 1998
+  1. N. BOURBAKI . Éléments de mathématique. Hermann, 1970
+  1. H . B RÉZIS. Analyse fonctionnelle, Théorie et applications. Dunod, 1998.
+  1. J. CALAIS. Éléments de théorie des groupes. PUF, 1998
+  1. H. CARI'AN. Théorie élémentaire des fonctions d'une variable complexe. Hermann, 196 1 .
+  1. S . CHATTERJI . Cours d 'analyse S Équations différentielles ordinaires e t aux déri vées partielles. Presses polytechniques et universitaires romandes, 1998.
+  1. G. CHOQUET. Cours d 'analyse, Tome 2, Topologie. Masson et cie , 1973.
+  1. G . CHRISTOL, A . CoT, et C . - M . MARLE. Topologie. Ellipses, 1997.
+  1. P. G. CIARLET. Introduction à l 'analyse numérique matricielle et à l 'optimisation. Dunod, 1999.
+  1. F. COMBES. Algèbre et géométrie. Bréal, 1998.
+  1. J. COMBES. Suites et séries. PUF, 1995.
+  1. M. CROUZEIX et A. MIGNOT. Analyse numérique des équations différentielles. Masson, 1984.
+  1. J . - P . DEMAILLY. Analyse numérique et équations différentielles. EDP Sciences, 1996.
+  1. M. DEMAZURE. Cours d 'algèbre. Primalité, divisibilité, codes. Cassini, 1997.
+  1. H . DYM et H. P . Mc KEAM. Fourier Series and Integrals. Academic press, 1972.
+  1. J . - M . EXBRAYAT et M. ALESSANDRI . Thèmes d 'analyse. Dunod, 1997.
+  1. S. FRANCINOU, H. GIANELLA, et S. N ICOLAS. Oraux X-ENS, Algèbre 1.
+  1. Cassini, 200 1 .  F.R. GANTMACHER. Théorie des matrices. Dunod , 1966.
+  1. C. GASQUET et P. WITOMSKI. Analyse de Fourier et Applications. Dunod, 2000.
+  1. R. GoBLOT. Algèbre linéaire. Masson, 1995.
+  1. X. GOURDON . Les Maths en tete, Algèbre. Ellipses, 1996.
+  1. X . GOURDON. Les Maths en tete, Analyse. Ellipses, 1996.
+  1. 1 . GozARD. Théorie de Galois. Ellipses, 1997.
+  1. J. GRIFFONE. Algèbre linéaire. Cépaduês, 1995.
+  1. D . GuIN. Algèbre, Tome 1. Groupes et anneaux. Belin, 1997.
+  1. J . - B . HIRIART-URRUTY. Que sais-je ? L 'Optimisation. PUF, 1996.
+  1. J . - B . HIRIART- URRUTY et C. LEMARÉCHAL. Pundamentals of Convex Analysis. Springer, 2001.
+  1. J . - B . HIRIART-URRUTY e t C . LEMARÉCHAL. Convex Analysis and Minimization A lgorithms /. Springer, 1996.
+  1. F. HIRSCH et G. LACOMBE. Éléments d 'analyse fonctionnelle. Masson, 1997.
+  1. R. MNEIMNÉ. Éléments de géométrie. Cassini, 1997.
+  1. R. MNEIMNÉ et F. TESTARD. Introduction à la théorie des groupes de Lie clas siques. Hermann, 1997.
+  1. J. MOISAN, A. VERNOTTE, et N. TosEL. Suites et séries de fonctions. Ellipses, 1992.
+  1. J . -Y . ÜUVRARD. Probabilités 2. Cassini, 2000.
+  1. J . - F . PABION. Éléments d 'analyse complexe. Ellipses, 1998.
+  1. O. PAPIN! et J. WOLFMAN. Algèbre discrète et codes correcteurs. Springer, 1995.
+  1. D. PERRIN. Cours d 'algèbre. Ellipses, 1996.
+  1. G. P EYRÉ. L 'algèbre discrète de la tranformée de Fourier. Ellipses, 2003.
+  1. F . PHAM. Géométrie et calcul différentiel sur les variétés. Inter-Éditions, 1992.
+  1. A. QUARTERON!, R. SACCO, et F. SALER!. Méthodes numériques pour le calcul scientifique, Programmes en Matlab. Springer, 2000.
+  1. E. RAMIS, C . D ESCHAMPS, et J . O ooux. Cours de Mathématiques 1, A lgèbre. Dunod, 1998.
+  1. E. RAMIS, C. D ESCHAMPS, et J. Oooux. Cours de Mathématiques 2, A lgèbre et applications à la géométrie. Dunod, 1998.
+  1. E. RAMIS, C. D ESCHAMPS , et J. Oooux. Cours de Mathématiques 3, Topologie et éléments d 'analyse. Dunod, 1998.
+  1. E. RAMIS, C. D ESCHAMPS, et J. Oooux. Cours de Mathématiques 4, Séries et équations différentielles. Dunod , 1998.
+  1. E. RAMIS, C. D ESCHAMPS, et J. Oooux. Cours de Mathématiques 5, Applications de l 'analyse à la géométrie. Dunod, 1998.
+  1. F. ROUVIÈRE. Petit guide de calcul différentiel à l 'usage de la licence et de l 'agré gation. Cassini, 1999.
+  1. W . RUDIN. Analyse réelle et complexe. Dunod, 1987.
+  1. P. SAMUEL. Théorie des nombres. Hermann, 1967.
+  1. J . - P . SERRE. Cours d 'arithmétique. PUF, 1970.
+  1. M , WILLEM . Analyse harmonique réelle. Hermann, 1995.
+  1. C. ZUILY et H. QuEFFÉLEC. Éléments d 'analyse pour l 'agrégation. Dunod, 1998.
 * Isenmann et Pecatte - 2024 - L'oral à l'agrégation de mathématiques une sélection de développements :
   1. Martin AIGNER et Günter M. ZIEGLER : Raisonnements divins : Quelques démonstrations mathématiques particulièrement élégantes. Springer Paris, 2006. 
   2. Michel ALESSANDRI : Thèmes de géométrie : groupes en situation géométrique. In Agrégation de Mathématiques. Dunod, 1999. 
