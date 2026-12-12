@@ -2,6 +2,31 @@
 
 ## French
 
+* Rombaldi - 2018 - Exercices et problèmes corrigés pour l'agrégation de mathématiques :
+  1. M. Aupin. Géométries. De la licence à l’agrégation. Belin (1998).
+  1. P. Boyer, J.-J. Risler. Algèbre pour la licence 3. Dunod.
+  1. J.-F. Dantzer. Mathématiques pour l’agrégation. Analyse et probabilités. Vuibert (2016).
+  1. J. Delcourt. Théorie des groupes. Dunod (2001).
+  1. S. Francinou, H. Gianella, S. Nicolas. Oraux X-ENS. Analyse 1 et 2. Cassini.
+  1. S. Francinou, H. Gianella, S. Nicolas. Exercices de mathématiques. Oraux X-ENS. Algèbre 1 et 2. Cassini (2001).
+  1. S. Francinou, H. Gianella, S. Nicolas. Exercices de mathématiques. Oraux X-ENS. Algèbre 3. Cassini (2008).
+  1. X. Gourdon. Les Maths en tête. Algèbre. Ellipses (1994).
+  1. X. Gourdon. Les Maths en tête. Analyse. Ellipses (1994).
+  1. W. J. Kaczor, M. T. Nowak. Problems in Mathematical Analysis. Volumes I, II et III. American Mathematical Society (2001).
+  1. E. Leichtnam, X. Schauer. Exercices corrigés de mathématiques. Volume 4. Ellipses (1982).
+  1. E. Leichtnam. Exercices corrigés de mathématiques. Polytechnique et ENS. Analyse. Ellipses (2000).
+  1. P. Meunier. Agrégation interne de mathématiques. Exercices d’oral corrigés et commentés. PUF (1997).
+  1. D.-J. Mercier. Cours de géométrie. Préparation au CAPES et à l’agrégation. Publibook (2004).
+  1. J.-M. Monier. Géométrie. Cours et exercices corrigés. Dunod (1997).
+  1. D. Perrin. Cours d’algèbre. Ellipses (1996).
+  1. J.-P. Ramis, A. Warusfel. Mathématiques tout-en-un pour la licence. Niveau L2. Dunod (2007).
+  1. J.-P. Ramis, A. Warusfel. Mathématiques tout-en-un pour la licence. Niveau L3. Dunod (2015).
+  1. J.-E. Rombaldi. Thèmes pour l’agrégation de mathématiques. EDP Sciences (1999).
+  1. J.-E. Rombaldi. Éléments d’analyse réelle. EDP Sciences (2004).
+  1. J.-E. Rombaldi. Analyse matricielle. EDP Sciences (2000).
+  1. J.-E. Rombaldi. Mathématiques pour l’agrégation. Algèbre et géométrie. De Boeck (2017).
+  1. F. Rouvière. Calcul différentiel. Cassini (1999).
+  1. J. Trignan. La géométrie des nombres complexes. Bréal (1983).
 * Chambert-Loir et Fermigier - 1995 - Exercices de mathématiques pour l'agrégation, Analyse 2 :
   1. Carl M. Bender et Steven A. Orszag, Advanced Mathematical Methods for Scientists and Engineers, McGraw-Hill, 1978.
   1. Nicolas Bourbaki, Topologie générale, Hermann, 1971.
