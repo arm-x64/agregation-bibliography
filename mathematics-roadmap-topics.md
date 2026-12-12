@@ -2,6 +2,50 @@
 
 ## French
 
+* Bernis et Bernis - 2018 - Analyse pour l'agrégation de mathématiques 40 développements :
+  1. AMAR, E. et MATHERON, E. (2000). Analyse complexe. Cassini.
+  1. ARNOLD, V. (1974). Équations différentielles ordinaires. Éditions Mir.
+  1. BERGER, M. (1979). Géométrie, volume 4 : Formes quadratiques, quadriques et coniques. Cedic-Fernand Nathan.
+  1. BERGER, M. et GOSTIAUX, B. (1992). Géométrie différentielle : variétés, courbes et surfaces. Collection Mathématiques. Springer-Verlag.
+  1. BERNIS, L. et LE BAIL, J. (2008). « Étude à l'origine et à l'infini des solutions de l'équation de Bessel ». Revue de la filière Mathématiques, 119(1), 16–26.
+  1. BRETON, J.-C. (2014). Fondements des probabilités. Page personnelle de Jean-Christophe Breton, Université de Rennes 1.
+  1. BREZIS, H. (2005). Analyse fonctionnelle : théorie et applications. Dunod.
+  1. CADRE, B. et VIAL, C. (2012). Statistique mathématique : cours et exercices corrigés. Ellipses.
+  1. CANDELPERGHER, B. (2009). Calcul intégral. Cassini.
+  1. CARTAN, H. (1977). Cours de calcul différentiel. Hermann.
+  1. CIARLET, P.-G. (1982). Introduction à l'analyse numérique matricielle et à l'optimisation. Masson.
+  1. COMBES, J. (1982). Suites et séries. Presses Universitaires de France.
+  1. COURANT, R. et HILBERT, D. (1965). Methods of Mathematical Physics, volume 1. Cambridge University Press.
+  1. DEMAILLY, J.-P. (2012). Analyse numérique et équations différentielles. EDP Sciences.
+  1. EVANS, L. C. (2010). Partial Differential Equations. American Mathematical Society.
+  1. EXBRAYAT, J.-M. et POMMELLET, A. (2004). « Ensemble de Cantor ». Revue de la filière Mathématiques, 114(2), 44–49.
+  1. FOMINE, S. et KOLMOGOROV, A. (1977). Éléments de la théorie des fonctions et de l'analyse fonctionnelle. Ellipses.
+  1. FOURIER, J. (1822). Théorie analytique de la chaleur. Chez Firmin Didot, père et fils.
+  1. FRANCINOU, S. et GIANELLA, H. (2012a). Oraux X-ENS, Analyse 2. Cassini.
+  1. FRANCINOU, S. et GIANELLA, H. (2012b). Oraux X-ENS, Analyse 4. Cassini.
+  1. GASQUET, C. et WITOMSKI, P. (2000). Analyse de Fourier et applications : filtrage, calcul numérique, ondelettes. Dunod.
+  1. GONNORD, S. et TOSEL, N. (1998). Thèmes d'analyse pour l'agrégation : calcul différentiel. Ellipses.
+  1. GOURDON, X. (1994). Les maths en tête : Analyse. Ellipses.
+  1. GRIMMETT, G. et STIRZAKER, D. (2001). Probability and Random Processes. Oxford University Press.
+  1. GUCKENHEIMER, J. et HOLMES, P. (1982). Nonlinear Oscillations, Dynamical Systems, and Bifurcations of Vector Fields. Applied Mathematical Sciences, volume 42. Springer.
+  1. HIRSCH, F. et LACOMBE, G. (1997). Éléments d'analyse fonctionnelle : cours et exercices. Dunod.
+  1. LACOMBE, G. et MASSAT, P. (1999). Analyse fonctionnelle : exercices corrigés. Dunod.
+  1. MILNOR, J. (2016). Morse Theory. Annals of Mathematics Studies, volume 51. Princeton University Press.
+  1. MNEIMNÉ, R. et TESTARD, F. (1986). Introduction à la théorie des groupes de Lie classiques. Hermann.
+  1. MOISAN, J., TOSEL, N. et VERNOTTE, A. (1992). Suites et séries de fonctions. Ellipses.
+  1. OUVRARD, J.-Y. (2000). Probabilités, tome 2 : Maîtrise, Agrégation. Cassini.
+  1. OVAERT, J. et VERLEY, J. (1983). Analyse, volume 1 : avec commentaires et notes historiques. Cedic-Fernand Nathan.
+  1. PÉPIN, H. et TOSEL, N. (2004). « Approximation par des polynômes à coefficients entiers ». Revue de la filière Mathématiques, 114(1), 35–45.
+  1. QUARTERONI, A., SACCO, R. et SALERI, F. (2008). Méthodes numériques : algorithmes, analyse et applications. Springer Science & Business Media.
+  1. QUEFFÉLEC, H. et ZUILY, C. (2013). Analyse pour l'agrégation. Dunod.
+  1. QUEFFÉLEC, H. et QUEFFÉLEC, M. (2009). « Compacité et platitude ». Revue de la filière Mathématiques, 119(4).
+  1. ROUVIÈRE, F. (2009). Petit guide de calcul différentiel à l'usage de la licence et de l'agrégation. Cassini.
+  1. RUDIN, W. (1975). Analyse réelle et complexe. Masson et Cie.
+  1. RUDIN, W. (1995). Analyse fonctionnelle. Ediscience International.
+  1. STRUILLOU, P. (2012). Analyse de Fourier : théorie et applications pour l'ingénieur et le physicien. Ellipses.
+  1. TOLSTOV, G. P. (2012). Fourier Series. Dover Publications.
+  1. TOSEL, N. (2016). « Le lemme de Johnson-Lindenstrauss ». Revue de la filière Mathématiques, 126(1).
+  1. VASILEVSKI, N. (2008). Commutative Algebras of Toeplitz Operators on the Bergman Space. Operator Theory: Advances and Applications, volume 185. Birkhäuser
 * Dumas - 1999 - Modélisation à l'oral de l'agrégation calcul scientifique :
   1. H. Brezis, Analyse fonctionnelle, Mathématiques appliquées pour la maîtrise, Masson, 1983.
   1. R. Bulirsch, J. Stoer, Introduction to Numerical Analysis, Texts in Applied Mathematics, Springer, 1993.
