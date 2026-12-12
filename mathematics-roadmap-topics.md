@@ -2,6 +2,103 @@
 
 ## French
 
+* Nourdin - 2006 - Agrégation de mathématiques - Epreuve orale - 68 thèmes pour se preparer efficacement:
+  1. Jean-Marie Arnaudiès et José Bertin, Groupes, algèbre et géométrie, Ellipses, 1993.
+  2. Jean-Marie Arnaudiès et Henri Fraysse, Cours de mathématiques, Dunod, 1987.
+  3. Arnold et Guessarian, Mathématiques pour l'informatique, Masson.
+  4. Krishna B. Athreya et Peter E. Ney, Branching Processes, Springer-Verlag, 1972.
+  5. Jean-Marie Arnaudiès, Les cinq polyèdres réguliers de \(\mathbb{R}^3\) et leurs groupes, CDU, 1969.
+  6. André Avez, Calcul différentiel, Masson, 1983.
+  7. Dominique Azé, Éléments d'analyse convexe et variationnelle, Ellipses, 1997.
+  8. Nicolas Bonnault, Jean-François Burnol et Philippe Roche, Analyse : exercices corrigés posés à l'oral des concours, Dunod, 1987.
+  9. Nicolas Bonnault, Jean-François Burnol et Philippe Roche, Algèbre : exercices corrigés posés à l'oral des concours, Dunod, 1987.
+  10. Marcel Berger, Géométrie, Nathan, 1990, 2 volumes.
+  11. Marcel Berger et Bernard Gostiaux, Géométrie différentielle : variétés, courbes et surfaces, PUF, 1992.
+  12. Patrick Billingsley, Convergence of Probability Measures, Wiley, 1999.
+  13. Philippe Barbe et Michel Ledoux, Probabilités, Belin, 1998.
+  14. Nino Boccara, Fonctions analytiques, Ellipses, 1996.
+  15. Francis Borceux, Invitation à la géométrie, CIACO, 1985.
+  16. Nicolas Bourbaki, Fonctions d'une variable réelle, Hermann, 1961.
+  17. Alain Bouvier et Denis Richard, Groupes : observations, théorie, pratique, Hermann, 1974.
+  18. Leo Breiman, Probability, Addison-Wesley, 1968.
+  19. Haïm Brézis, Analyse fonctionnelle : théorie et applications, Dunod, 1983.
+  20. Josette Calais, Éléments de théorie des groupes, PUF, 1984.
+  21. Bernard Candelpergher, Fonctions d'une variable complexe, Colin, 1995.
+  22. Manfredo P. do Carmo, Differential Geometry of Curves and Surfaces, Prentice-Hall, 1976.
+  23. Jean-Claude Carréga, Théorie des corps : la règle et le compas, Hermann, 1989.
+  24. Henri Cartan, Théorie élémentaire des fonctions analytiques d'une ou plusieurs variables complexes, Hermann, 1985.
+  25. Marie Cottrel, Christian Duhamel, Valentine Genon-Catalot et Thierry Meyre, Exercices de probabilités, Cassini, 1999.
+  26. Jacques Chevallet, 243 exercices d'algèbre et de géométrie, Vuibert.
+  27. Philippe G. Ciarlet, Introduction à l'analyse numérique matricielle et à l'optimisation, Dunod, 1998.
+  28. Antoine Chambert-Loir, Stéphane Fermigier et Vincent Maillot, Exercices de mathématiques pour l'agrégation : analyse, Masson, 1995, 4 volumes.
+  29. Michel Crouzeix et Alain L. Mignot, Analyse numérique des équations différentielles, Masson, 1992.
+  30. Jean Combes, Suites et séries, PUF, 1982.
+  31. Didier Dacunha-Castelle et Marie Duflo, Probabilités et statistiques. Tome I : problèmes à temps fixes, Masson, 1994.
+  32. Michel Demazure, Cours d'algèbre : primalité, divisibilité, codes, Cassini, 1997.
+  33. Bruno Deschamps, Problèmes d'arithmétique des corps et de théorie de Galois, Hermann, 1998.
+  34. Jean Dieudonné, Calcul infinitésimal, Hermann, 1980.
+  35. Daniel Duverney, Théorie des nombres : cours et exercices corrigés, Dunod, 1998.
+  36. Jean-Pierre Escofier, Théorie de Galois, Masson, 1997.
+  37. Olivier Faucher, «Polynomial-Time Algorithm in p-Sylow Theory», Annals of Mathematics, vol. 144, no 3, p. 684-713, 1996.
+  38. William Feller, An Introduction to Probability Theory and Its Applications, John Wiley & Sons, 1968.
+  39. Jean-Pierre Ferrier, Mathématiques pour la licence : variable complexe, calcul différentiel et tensoriel, espaces normés et calcul intégral, analyse de Fourier, Masson, 1984.
+  40. Serge Francinou et Hervé Gianella, Exercices de mathématiques pour l'agrégation : algèbre I, Masson, 1994.
+  41. Jean Frenkel, Géométrie pour l'élève professeur, Hermann, 1973.
+  42. Jean Fresnel, Algèbre des matrices, Hermann, 1997.
+  43. Jean-Pierre Ferrier et Pierre Raboin, Dictionnaire d'exercices d'analyse : calcul intégral, Ellipses, 1997.
+  44. Jean-Pierre Ferrier et Pierre Raboin, Dictionnaire d'exercices d'analyse : topologie et calcul différentiel, Ellipses, 2000.
+  45. François Guénard et Gilbert Lelièvre, Compléments d'analyse, Ouvrage hors collection des Cahiers de Fontenay, ENS Fontenay, 1985.
+  46. Rémi Goblot, Algèbre linéaire, Masson, 1995.
+  47. Roger Godement, Cours d'algèbre, Hermann, 1994.
+  48. Xavier Gourdon, Les maths en tête : analyse, Ellipses, 1994.
+  49. Xavier Gourdon, Les maths en tête : algèbre, Ellipses, 1994.
+  50. Ivan Gozard, Théorie de Galois, Ellipses, 1997.
+  51. André Gramain, Géométrie élémentaire, Hermann, 1997.
+  52. Stéphane Gonnord et Nicolas Tosel, Topologie et analyse fonctionnelle : thèmes d'analyse pour l'agrégation, Ellipses, 1996.
+  53. Stéphane Gonnord et Nicolas Tosel, Calcul différentiel : thèmes d'analyse pour l'agrégation, Ellipses, 1998.
+  54. Bertrand Hauchecorne, Les contre-exemples en mathématiques, Ellipses, 1998.
+  55. Richard A. Holmgren, A First Course in Discrete Dynamical Systems, Springer, 1994.
+  56. John Hubbard et Beverly West (traduction et adaptation de Véronique Gautheron), Équations différentielles et systèmes dynamiques, Cassini, 1999.
+  57. Nathan Jacobson, Basic Algebra I, W. H. Freeman and Company, 1974.
+  58. Serge Lang, Analyse réelle, InterÉditions, 1977.
+  59. Éric Leichtnam, Exercices corrigés de mathématiques posés à l'oral des concours de Polytechnique et des ENS : tome analyse, Ellipses, 1999.
+  60. Jacqueline Lelong-Ferrand et Jean-Marie Arnaudiès, Cours de mathématiques, Dunod, 1971-1975, 4 volumes.
+  61. Jean-Pierre Marco, Analyse pour la licence : cours avec exercices corrigés, Masson, 1998.
+  62. Xavier Merlin, Méthodix Analyse, Ellipses, 1994.
+  63. Xavier Merlin, Méthodix Algèbre, Ellipses, 1994.
+  64. Laurent Mazliak, Pierre Priouret et Paolo Baldi, Martingales et chaînes de Markov, Hermann, 1998.
+  65. Rached Mneimné et Frédéric Testard, Introduction à la théorie des groupes de Lie classiques, Hermann, 1986.
+  66. Jacques Neveu, Introduction aux probabilités, École polytechnique, 1997.
+  67. Daniel Perrin, Cours d'algèbre, Ellipses, 1996.
+  68. Alain Pommellet, Cours d'analyse : agrégation de mathématiques, Ellipses, 1994.
+  69. Hervé Queffélec, Topologie : cours et exercices corrigés, Masson, 1998.
+  70. Jean-Émile et Jean-Michel Rakotoson, Analyse fonctionnelle appliquée aux équations aux dérivées partielles, PUF, 1999.
+  71. Edmond Ramis, Claude Deschamps et Jacques Odoux, Cours de mathématiques spéciales, Masson, 1981.
+  72. Daniel Revuz, Probabilités, Hermann, 1997.
+  73. Revue mathématique spéciale, mars 1988, Vuibert.
+  74. Revue mathématique spéciale, octobre 1993, Vuibert.
+  75. Revue mathématique spéciale, janvier 1997, Vuibert.
+  76. Revue mathématique spéciale, novembre 1997, Vuibert.
+  77. Revue mathématique spéciale, janvier 1998, Vuibert.
+  78. Revue mathématique spéciale, novembre et décembre 1999, Vuibert.
+  79. Frédéric Riesz et Béla Szőkefalvi-Nagy, Leçons d'analyse fonctionnelle, Gauthier-Villars, 1972.
+  80. Jean-Étienne Rombaldi, Thèmes pour l'agrégation de mathématiques, EDP Sciences, 1999.
+  81. François Rouvière, Petit guide de calcul différentiel à l'usage de la licence et de l'agrégation, Cassini, 1999.
+  82. Walter Rudin, Analyse réelle et complexe, Masson, 1987.
+  83. Alan Ruegg, Processus stochastiques, Presses polytechniques romandes, 1989.
+  84. Daniel Revuz et Marc Yor, Continuous Martingales and Brownian Motion, Springer-Verlag, 1991.
+  85. Pierre Samuel, Théorie algébrique des nombres, Hermann, 1971.
+  86. Patrice Tauvel, Cours d'algèbre : agrégation de mathématiques, Dunod, 1999.
+  87. Patrice Tauvel, Exercices de mathématiques pour l'agrégation : algèbre 2, Masson.
+  88. Patrice Tauvel, Mathématiques générales pour l'agrégation, Masson, 1992.
+  89. Patrice Tauvel, Géométrie pour l'agrégation interne, Masson, 1997.
+  90. Claude Tisseron, Notions de topologie : introduction aux espaces fonctionnels, Hermann, 1985.
+  91. Claude Tisseron, Géométries affine, euclidienne et projective, Hermann, 1983.
+  92. Jean Trignan, La géométrie des nombres complexes, Bréal, 1993.
+  93. Pierre Vogel, Mathématiques pour la licence : fonctions analytiques, cours et exercices avec solutions, Dunod, 1999.
+  94. Jacques Vauthier et Jean-Jacques Prat, Cours d'analyse mathématique de l'agrégation, Masson, 1994.
+  95. Hans Zassenhaus, The Theory of Groups, Chelsea Publishing Company, 1949.
+  96. Claude Zuily et Hervé Queffélec, Éléments d'analyse pour l'agrégation, Masson, 1995.
 * Rombaldi - 2018 - Exercices et problèmes corrigés pour l'agrégation de mathématiques :
   1. M. Aupin. Géométries. De la licence à l’agrégation. Belin (1998).
   1. P. Boyer, J.-J. Risler. Algèbre pour la licence 3. Dunod.
