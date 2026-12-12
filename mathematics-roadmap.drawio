@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/25.0.2 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36">
   <diagram id="uAUSS5AuCfC497PnXvrO" name="Page-1">
-    <mxGraphModel dx="4949" dy="2278" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="7821" dy="4593" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -219,8 +219,8 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="HZ-TQ83FuogPrPlQnaqr-84" edge="1" parent="1" source="ZpYR9GBJYjBJ57970Wno-72" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;curved=0;edgeStyle=orthogonalEdgeStyle;">
-          <mxGeometry relative="1" x="-0.01" as="geometry">
+        <mxCell id="HZ-TQ83FuogPrPlQnaqr-84" edge="1" parent="1" source="ZpYR9GBJYjBJ57970Wno-72" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;curved=0;edgeStyle=orthogonalEdgeStyle;" target="HZ-TQ83FuogPrPlQnaqr-79">
+          <mxGeometry relative="1" x="-0.0169" as="geometry">
             <Array as="points">
               <mxPoint x="1240" y="1745" />
               <mxPoint x="4386.2" y="1745" />
@@ -531,7 +531,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="HZ-TQ83FuogPrPlQnaqr-70" parent="1" style="swimlane;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Introduction to Number Theory" vertex="1">
-          <mxGeometry height="200" width="397" x="2674.5625" y="1767" as="geometry" />
+          <mxGeometry height="200" width="397" x="2690.0025" y="1767" as="geometry" />
         </mxCell>
         <mxCell id="HZ-TQ83FuogPrPlQnaqr-71" parent="HZ-TQ83FuogPrPlQnaqr-70" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Elementary Number Theory&lt;br&gt;&lt;b&gt;David Burton&lt;/b&gt;" vertex="1">
           <mxGeometry height="60" width="165" x="109" y="40" as="geometry" />
@@ -551,7 +551,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="HZ-TQ83FuogPrPlQnaqr-79" parent="1" style="swimlane;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Introduction to Combinatorics" vertex="1">
-          <mxGeometry height="210" width="420" x="4143.3125" y="1767" as="geometry" />
+          <mxGeometry height="210" width="420" x="4153.3125" y="1680" as="geometry" />
         </mxCell>
         <mxCell id="HZ-TQ83FuogPrPlQnaqr-80" parent="HZ-TQ83FuogPrPlQnaqr-79" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Combinatorial Reasoning: An Introduction to the Art of Counting&lt;br&gt;&lt;b&gt;Duane DeTemple, William Webb&lt;/b&gt;" vertex="1">
           <mxGeometry height="70" width="205" x="20" y="45" as="geometry" />
@@ -1039,7 +1039,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-78" parent="1" style="swimlane;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Introduction to Probability Theory" vertex="1">
-          <mxGeometry height="200" width="440" x="4133.3125" y="2021" as="geometry" />
+          <mxGeometry height="200" width="440" x="4173.3125" y="1970" as="geometry" />
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-79" parent="XHwMdBdWKg2Phqc04OuS-78" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="A First Course in Probability Theory&lt;br&gt;&lt;b&gt;Sheldon Ross&lt;/b&gt;" vertex="1">
           <mxGeometry height="60" width="188" x="225" y="40" as="geometry" />
