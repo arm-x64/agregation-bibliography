@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/25.0.2 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36">
   <diagram id="uAUSS5AuCfC497PnXvrO" name="Page-1">
-    <mxGraphModel dx="5264" dy="2517" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="4472" dy="1915" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -690,7 +690,7 @@
         <mxCell id="HZ-TQ83FuogPrPlQnaqr-114" parent="HZ-TQ83FuogPrPlQnaqr-110" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Algebra&lt;br&gt;&lt;b&gt;Michael Artin&lt;/b&gt;" vertex="1">
           <mxGeometry height="60" width="141" x="169" y="40" as="geometry" />
         </mxCell>
-        <mxCell id="HZ-TQ83FuogPrPlQnaqr-119" parent="1" style="swimlane;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Introduction to Numercial Analysis" vertex="1">
+        <mxCell id="HZ-TQ83FuogPrPlQnaqr-119" parent="1" style="swimlane;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Introduction to Numerical Analysis" vertex="1">
           <mxGeometry height="200" width="310" x="-2254.17" y="1208.5" as="geometry" />
         </mxCell>
         <mxCell id="HZ-TQ83FuogPrPlQnaqr-120" parent="HZ-TQ83FuogPrPlQnaqr-119" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Numerical Analysis Richard Burden, Jr. &lt;b&gt;Douglas Faires&lt;/b&gt;" vertex="1">
@@ -1457,8 +1457,11 @@
         <mxCell id="wSUD1_3KXSA2d0AoZhnN-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#60A917;strokeColor=#6c8ebf;" value="Lavigne - 2018 - 70 développements possibles pour l&#39;agrégation" vertex="1">
           <mxGeometry height="120" width="250" x="1608.67" y="3750" as="geometry" />
         </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-72" edge="1" parent="1" source="wSUD1_3KXSA2d0AoZhnN-17" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wSUD1_3KXSA2d0AoZhnN-26">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="wSUD1_3KXSA2d0AoZhnN-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#60A917;strokeColor=#6c8ebf;" value="Dantzer - 2021 - Mathématiques pour l&#39;agrégation analyse et probabilités" vertex="1">
-          <mxGeometry height="120" width="250" x="-2990" y="3010" as="geometry" />
+          <mxGeometry height="120" width="250" x="-2122.92" y="2980" as="geometry" />
         </mxCell>
         <mxCell id="wSUD1_3KXSA2d0AoZhnN-39" edge="1" parent="1" source="wSUD1_3KXSA2d0AoZhnN-19" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;startArrow=classic;startFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="XHwMdBdWKg2Phqc04OuS-5">
           <mxGeometry relative="1" as="geometry" />
