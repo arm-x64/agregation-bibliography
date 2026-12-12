@@ -2,6 +2,24 @@
 
 ## French
 
+* Fleury et al. - 2023 - Algèbre et calcul formel agrégation de mathématiques, option C :
+  1. Alain BOSTAN, Frédéric CHYZAK, Marc GIUSTI, Romain LEBRETON, Grégoire LECERF, Bruno SALVY et Éric SCHOST : Algorithmes efficaces en calcul formel. licence CC-BY-SA 4.0., 2017.  
+  1. Marcel BERGER : Géométrie. Cedic/Fernand Nathan, 1977. 
+  1. Vincent BECK, Jérôme MALICK et Gabriel PEYRÉ : Objectif Agrégation. H et K, 2005.  
+  1. Johannes BUCHMANN : Introduction à la cryptographie. Dunod,  2006. 
+  1. Josette CALAIS : Extensions de corps. Théorie de Galois. Ellipses,  2006. 
+  1. Josette CALAIS : Éléments de théorie des groupes, nouvelle édition.  PUF, 2014. 
+  1. Philippe G. CIARLET : Introduction à l’analyse numérique et à l’optimisation. Masson, 1994.  
+  1. Olivier COGIS et Claudine ROBERT : Théorie des graphes : au-delà  des ponts de Königsberg. Vuibert, 2003.  
+  1. Jean DELCOURT : Théorie des groupes, seconde édition. Dunod, 2007. 
+  1. Michel DEMAZURE : Cours d’algèbre : primalité, divisibilité, codes.  Cassini, 2009. 
+  1. Neal KOBLITZ : Algebraic aspects of cryptography. Springer, 1998. 
+  1. Serge LANG : Algèbre, troisième édition révisée. Dunod, 2004. 
+  1. Daniel PERRIN : Cours d’algèbre. Ellipses, 1996. 
+  1. Alfio QUARTERONI, Riccardo SACCO et Fausto SALERI : Méthodes  numériques pour le calcul scientifique. Springer, 2000.  
+  1. Lionel SCHWARTZ : Algèbre Licence troisième année. Dunod, 2003. 
+  1. Michelle SCHATZMAN : Analyse numérique, une approche mathématique. Dunod, 2004. 
+  1. Gilles ZEMOR : Cours de cryptographie. Cassini, 2000.
 * Beck et al. - 2005 - Objectif agrégation mathématiques :
   1. M . ALESSANDRI Thèmes de géométrie : groupes en situation. Dunod, 1999
   1. W. APPEL. Mathématiques pour la physique et les physiciens ! H&K, 2002
