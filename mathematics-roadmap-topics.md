@@ -2,6 +2,42 @@
 
 ## French
 
+* Dumas - 1999 - Modélisation à l'oral de l'agrégation calcul scientifique :
+  1. H. Brezis, Analyse fonctionnelle, Mathématiques appliquées pour la maîtrise, Masson, 1983.
+  1. R. Bulirsch, J. Stoer, Introduction to Numerical Analysis, Texts in Applied Mathematics, Springer, 1993.
+  1. P.-G. Ciarlet, Introduction à l'analyse numérique matricielle et à l'optimisation, Mathématiques appliquées pour la maîtrise, Masson, 1985.
+  1. A. Chambert-Loir, S. Fermigier, Exercices de mathématiques pour l'agrégation : analyse 2, Masson, 1995.
+  1. M. Crouzeix, A. Mignot, Analyse numérique des équations différentielles, Mathématiques appliquées pour la maîtrise, Masson, 1992.
+  1. R. Dautray, J.-L. Lions, Analyse mathématique et calcul numérique pour les sciences et les techniques, 9 tomes, Collection CEA, Masson, 1987.
+  1. J.-P. Demailly, Analyse numérique et équations différentielles, P.U.G., 1991.
+  1. A. Fortin, Analyse numérique pour ingénieurs, École Polytechnique de Montréal.
+  1. B. Godlewski, P.-A. Raviart, Numerical Approximation of Hyperbolic Systems of Conservation Laws, Applied Mathematical Sciences, vol. 118, Springer, 1998.
+  1. G. H. Golub, C. F. Van Loan, Matrix Computations, Johns Hopkins University Press, 1983.
+  1. P. Lascaux, R. Théodor, Analyse numérique matricielle appliquée à l'art de l'ingénieur : méthodes directes, Masson, 1993.
+  1. P. Lascaux, R. Théodor, Analyse numérique matricielle appliquée à l'art de l'ingénieur : méthodes itératives, Masson, 1993.
+  1. P. Lax, S. Burstein, A. Lax, Calculus with Applications and Computing, vol. 1, Springer, 1976.
+  1. B. Lucquin, O. Pironneau, Introduction au calcul scientifique, Mathématiques appliquées pour la maîtrise, Masson, 1996.
+  1. K. Madère, Développements à l'oral d'analyse, Ellipses, 1997.
+  1. P.-A. Raviart, J.-M. Thomas, Introduction à l'analyse numérique des équations aux dérivées partielles, Mathématiques appliquées pour la maîtrise, Masson, 1988.
+  1. M. Schatzman, Analyse numérique : cours et exercices pour la licence, Inter-Éditions, 1991.
+  1. P. Tauvel, Mathématiques générales pour l'agrégation, Masson, 1993.
+  1. B. Buchberger, G. E. Collins, R. Loos, Computer Algebra: Symbolic and Algebraic Computation, Springer, 1983.
+  1. J. M. Cooper, Introduction to Partial Differential Equations with MATLAB, Birkhäuser, 1998.
+  1. J. M. Cornil, P. Testud, Maple : introduction raisonnée à l'usage de l'étudiant, de l'ingénieur et du chercheur, Springer, 1995.
+  1. J. Davenport, Y. Siret, E. Tournier, Calcul formel : systèmes et algorithmes de manipulations algébriques, Masson, 1986.
+  1. J. M. Ferrard, Maths et Maple, Dunod, 1998.
+  1. W. Gander, J. Hřebíček, Solving Problems in Scientific Computing Using Maple and MATLAB, Springer-Verlag, 1993.
+  1. C. Gomez, B. Salvy, P. Zimmermann, Calcul formel : mode d'emploi, exemples en Maple, Masson, 1995.
+  1. A. Lévine, Aide-mémoire Maple, Ellipses, 1997.
+  1. V. Arnold, Méthodes mathématiques de la mécanique classique, Mir, 1976.
+  1. P. Bézier, Courbes et surfaces : mathématiques et CAO, Hermès, 1986.
+  1. J. M. Cushing, An Introduction to Structured Population Dynamics, CBMS-NSF Regional Conference Series in Applied Mathematics, SIAM, 1998.
+  1. Encyclopædia Universalis, CD-ROM ou volumes papier.
+  1. R. L. Graham, D. E. Knuth, O. Patashnik, Concrete Mathematics, Addison-Wesley, 1989.
+  1. H. Hashimoto, Exact Solution of Certain Migration-Predation Problem, Proceedings of the Japan Academy, 1974.
+  1. B. Lapeyre, E. Pardoux, R. Sentis, Méthodes de Monte Carlo et équation de transport, Mathématiques et Applications, Springer-Verlag, 1998.
+  1. J. D. Murray, Mathematical Biology, Biomathematics Texts, Springer-Verlag, 1993.
+* Dantzer - 2021 - Mathématiques pour l'agrégation analyse et probabilités.
 * Lavigne - 2018 - 70 développements possibles pour l'agrégation :
   1. G. Allaire. Analyse numérique et optimisation. École Polytechnique, 2005.
   2. N. Alon, J. H. Spencer, and P. Erdős. The Probabilistic Method. Wiley, 1992.
