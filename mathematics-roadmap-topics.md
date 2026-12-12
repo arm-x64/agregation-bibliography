@@ -2,6 +2,39 @@
 
 ## French
 
+* Chambert-Loir et Fermigier - 1995 - Exercices de mathématiques pour l'agrégation, Analyse 2 :
+  1. Carl M. Bender et Steven A. Orszag, Advanced Mathematical Methods for Scientists and Engineers, McGraw-Hill, 1978.
+  1. Nicolas Bourbaki, Topologie générale, Hermann, 1971.
+  1. E. W. Cheney, Introduction to Approximation Theory, McGraw-Hill, 1966.
+  1. Philippe G. Ciarlet, Introduction à l'analyse numérique matricielle et à l'optimisation, Masson, 1988.
+  1. Philip J. Davis, Interpolation and Approximation, Blaisdell, 1965.
+  1. Philip J. Davis et Philip Rabinowitz, Methods of Numerical Integration, Academic Press, 1975.
+  1. Jean-Pierre Demailly, Analyse numérique et équations différentielles, Presses universitaires de Grenoble, 1991.
+  1. Ronald A. DeVore et George G. Lorentz, Constructive Approximation, Grundlehren der mathematischen Wissenschaften, 303, Springer-Verlag, 1993.
+  1. Paul Dienes, Taylor Series: An Introduction to the Theory of Functions of a Complex Variable, Dover, 1957 (réimpression de l'édition de 1931).
+  1. Jean Dieudonné, Calcul infinitésimal, Hermann, 1968.
+  1. Jean Dieudonné, Fondements de l'analyse moderne, Gauthier-Villars, 1965.
+  1. William John Ellison et Michel Mendès France, Les nombres premiers, Hermann, 1975.
+  1. William Feller, An Introduction to Probability Theory and Its Applications, Wiley & Sons, 1967.
+  1. Richard A. Holmgren, A First Course in Discrete Dynamical Systems, Springer Universitext, 1994.
+  1. Lars Hörmander, The Analysis of Linear Partial Differential Operators I, Grundlehren der mathematischen Wissenschaften, 256, Springer-Verlag, 1990.
+  1. Lars Hörmander, Notions of Convexity, Progress in Mathematics, 127, Birkhäuser, 1994.
+  1. Aleksandar Ivić, The Riemann Zeta-Function, Wiley-Interscience, 1985.
+  1. Dunham Jackson, The Theory of Approximation, American Mathematical Society, 1930.
+  1. Andreï N. Kolmogorov et Sergueï V. Fomine, Éléments de la théorie des fonctions et de l'analyse fonctionnelle, Mir, 1974.
+  1. Claude Lemaréchal, Méthodes numériques d'optimisation, INRIA, 1989.
+  1. Hans-Otto Peitgen et Peter H. Richter, The Beauty of Fractals: Images of Complex Dynamical Systems, Springer-Verlag, 1986.
+  1. P. M. Prenter, Splines and Variational Methods, Wiley-Interscience, 1975.
+  1. Anthony Ralston et Philip Rabinowitz, A First Course in Numerical Analysis, McGraw-Hill, 1978 (deuxième édition).
+  1. Theodore J. Rivlin, The Chebyshev Polynomials, Wiley & Sons, 1974.
+  1. Walter Rudin, Analyse réelle et complexe, Masson, 1975.
+  1. J. Stoer et R. Bulirsch, Introduction to Numerical Analysis, Springer-Verlag, 1993 (deuxième édition).
+  1. Gábor Szegő, Orthogonal Polynomials, American Mathematical Society, 1966 (troisième édition).
+  1. E. C. Titchmarsh, The Theory of Functions, Oxford University Press, 1952.
+  1. Jacques Vauthier et Jean-Jacques Prat, Cours d'analyse mathématique de l'agrégation, Masson, 1994.
+  1. E. T. Whittaker et G. N. Watson, A Course of Modern Analysis, Cambridge University Press, 1920.
+  1. David M. Young et Robert Todd Gregory, A Survey of Numerical Mathematics, Dover, 1988 (en deux volumes).
+  1. Antoni Zygmund, Trigonometric Series, Cambridge University Press, 1959.
 * Tauvel - 1994 - Exercices de mathématiques pour l'agrégation Algebre 2.
 * Chambert-Loir et al. - 1997 - Exercices de mathématiques pour l'agrégation, Analyse :
   1. V. I. Arnold, Équations différentielles ordinaires, Éditions Mir, 1974.
