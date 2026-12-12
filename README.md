@@ -10,6 +10,8 @@ The resources is primarily intended for candidate of French Agregation. This doe
 
 ## Bibliography Graph Image
 
+The file `mathematics-roadmap.svg` contains the image of the roadmap.
+![roadmap](https://github.com/chamomile93/agregation-bibliography/blob/master/mathematics-roadmap.drawio.svg)
 
 ### How to use the Graph
 
