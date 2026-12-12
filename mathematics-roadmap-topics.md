@@ -2,6 +2,20 @@
 
 ## French
 
+* Francinou et Gianella - 1994 - Exercices de mathématiques pour l'agrégation, Algèbre 1 :
+  1. HARDY, G. H. et WRIGHT, E. M. (1979). An Introduction to the Theory of Numbers. 5e édition. Clarendon Press, Oxford.
+  1. HARTSHORNE, R. (1987). Algebraic Geometry. Springer-Verlag, New York.
+  1. JACOBSON, N. (1985). Basic Algebra I. 2e édition. W. H. Freeman, New York.
+  1. LANG, S. (1965). Algebra. Addison-Wesley, New York.
+  1. MALLIAVIN, M. (1985). Algèbre commutative. Masson, Paris.
+  1. MIGNOTTE, M. (1989). Mathématiques pour le calcul formel. Presses Universitaires de France (PUF), Paris.
+  1. PERRIN, D. (1990). Cours d'algèbre. Collection de l'ENSJF, Paris.
+  1. RUDIN, W. (1992). Analyse réelle et complexe. 3e édition. Masson, Paris.
+  1. SERRE, J.-P. (1970). Cours d'arithmétique. Presses Universitaires de France (PUF), Paris.
+  1. STEWART, I. (1973). Galois Theory. Chapman and Hall, Londres.
+  1. STEWART, I. et TALL, D. (1979). Algebraic Number Theory. Chapman and Hall, Londres.
+  1. TAUVEL, P. (1992). Mathématiques générales pour l'agrégation. Masson, Paris.
+  1. ZARISKI, O. et SAMUEL, P. (1960). Commutative Algebra. D. Van Nostrand Company, Londres.
 * Bernis et Bernis - 2018 - Analyse pour l'agrégation de mathématiques 40 développements :
   1. AMAR, E. et MATHERON, E. (2000). Analyse complexe. Cassini.
   1. ARNOLD, V. (1974). Équations différentielles ordinaires. Éditions Mir.
