@@ -546,7 +546,7 @@
   1. N. BOURBAKI . Éléments de mathématique. Hermann, 1970
   1. H . B RÉZIS. Analyse fonctionnelle, Théorie et applications. Dunod, 1998.
   1. J. CALAIS. Éléments de théorie des groupes. PUF, 1998
-  1. H. CARI'AN. Théorie élémentaire des fonctions d'une variable complexe. Hermann, 196 1 .
+  1. H. CARTAN. Théorie élémentaire des fonctions d'une variable complexe. Hermann, 196 1 .
   1. S . CHATTERJI . Cours d 'analyse S Équations différentielles ordinaires e t aux déri vées partielles. Presses polytechniques et universitaires romandes, 1998.
   1. G. CHOQUET. Cours d 'analyse, Tome 2, Topologie. Masson et cie , 1973.
   1. G . CHRISTOL, A . CoT, et C . - M . MARLE. Topologie. Ellipses, 1997.
