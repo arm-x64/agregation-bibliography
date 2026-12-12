@@ -1483,7 +1483,7 @@
         <mxCell id="wSUD1_3KXSA2d0AoZhnN-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#60A917;strokeColor=#6c8ebf;" value="Chambert-Loir et al. - 1997 - Exercices de mathématiques pour l&#39;agrégation, Analyse" vertex="1">
           <mxGeometry height="120" width="250" x="-481.4200000000001" y="3590" as="geometry" />
         </mxCell>
-        <mxCell id="wSUD1_3KXSA2d0AoZhnN-37" edge="1" parent="1" source="wSUD1_3KXSA2d0AoZhnN-22" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;startArrow=classic;startFill=1;" target="XHwMdBdWKg2Phqc04OuS-5">
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-37" edge="1" parent="1" source="wSUD1_3KXSA2d0AoZhnN-22" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;startArrow=classic;startFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="XHwMdBdWKg2Phqc04OuS-5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="wSUD1_3KXSA2d0AoZhnN-53" edge="1" parent="1" source="wSUD1_3KXSA2d0AoZhnN-22" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wSUD1_3KXSA2d0AoZhnN-25">
@@ -1571,10 +1571,13 @@
         <mxCell id="wSUD1_3KXSA2d0AoZhnN-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
           <mxGeometry height="120" width="250" x="-2984.99" y="3180" as="geometry" />
         </mxCell>
-        <mxCell id="wSUD1_3KXSA2d0AoZhnN-62" edge="1" parent="1" source="XHwMdBdWKg2Phqc04OuS-28" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="wSUD1_3KXSA2d0AoZhnN-6">
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-62" edge="1" parent="1" source="XHwMdBdWKg2Phqc04OuS-28" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wSUD1_3KXSA2d0AoZhnN-6">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="wSUD1_3KXSA2d0AoZhnN-73" edge="1" parent="1" source="TdLw2zF5TJnS2Xj7bHxv-9" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wSUD1_3KXSA2d0AoZhnN-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-75" edge="1" parent="1" source="XHwMdBdWKg2Phqc04OuS-28" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wSUD1_3KXSA2d0AoZhnN-22">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
