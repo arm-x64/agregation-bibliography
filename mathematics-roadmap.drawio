@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/25.0.2 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36">
   <diagram id="uAUSS5AuCfC497PnXvrO" name="Page-1">
-    <mxGraphModel dx="4116" dy="1665" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="4949" dy="2278" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -197,13 +197,15 @@
         <mxCell id="ZpYR9GBJYjBJ57970Wno-70" parent="ZpYR9GBJYjBJ57970Wno-66" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&lt;div&gt;How to Solve Mathematical Problems&lt;/div&gt;&lt;div&gt;&lt;b&gt;Wayne Wickelgren&lt;/b&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="230" x="40" y="120" as="geometry" />
         </mxCell>
-        <mxCell id="HZ-TQ83FuogPrPlQnaqr-28" edge="1" parent="1" source="ZpYR9GBJYjBJ57970Wno-95" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;curved=0;edgeStyle=orthogonalEdgeStyle;">
-          <mxGeometry relative="1" x="-0.0167" as="geometry">
+        <mxCell id="HZ-TQ83FuogPrPlQnaqr-28" edge="1" parent="1" source="ZpYR9GBJYjBJ57970Wno-95" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;curved=0;edgeStyle=orthogonalEdgeStyle;entryX=0.517;entryY=0.017;entryDx=0;entryDy=0;entryPerimeter=0;" target="HZ-TQ83FuogPrPlQnaqr-14">
+          <mxGeometry relative="1" x="-0.0182" as="geometry">
             <Array as="points">
               <mxPoint x="1207.1" y="1630" />
               <mxPoint x="1140" y="1630" />
               <mxPoint x="1140" y="1735" />
-              <mxPoint x="-670" y="1735" />
+              <mxPoint x="-540" y="1735" />
+              <mxPoint x="-540" y="1757" />
+              <mxPoint x="-659.8" y="1757" />
             </Array>
             <mxPoint x="1207.1000000000004" y="1596" as="sourcePoint" />
             <mxPoint x="-670.0000000000005" y="1757" as="targetPoint" />
