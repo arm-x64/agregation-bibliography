@@ -1,3 +1,151 @@
+# Agrégation Bibliography
+
+## French
+
+* Beck et al. - 2005 - Objectif agrégation mathématiques :
+  * M . ALESSANDRI Thèmes de géométrie : groupes en situation. Dunod, 1999
+  * W. APPEL. Mathématiques pour la physique et les physiciens ! H&K, 2002
+  * J . - M . ARNAUDIES et H. FRAYSSE. Cours de mathématiques, tome 1 : Algèbre. Dunod, 1987
+  * M. AUDIN . Géométrie de la licence à l'agrégation. Belin, 1998
+  * N. BOURBAKI . Éléments de mathématique. Hermann, 1970
+  * H . B RÉZIS. Analyse fonctionnelle, Théorie et applications. Dunod, 1998.
+  * J. CALAIS. Éléments de théorie des groupes. PUF, 1998
+  * H. CARI'AN. Théorie élémentaire des fonctions d'une variable complexe. Hermann, 196 1 .
+  * S . CHATTERJI . Cours d 'analyse S Équations différentielles ordinaires e t aux déri vées partielles. Presses polytechniques et universitaires romandes, 1998.
+  * G. CHOQUET. Cours d 'analyse, Tome 2, Topologie. Masson et cie , 1973.
+  * G . CHRISTOL, A . CoT, et C . - M . MARLE. Topologie. Ellipses, 1997.
+  * P. G. CIARLET. Introduction à l 'analyse numérique matricielle et à l 'optimisation. Dunod, 1999.
+  * F. COMBES. Algèbre et géométrie. Bréal, 1998.
+  * J. COMBES. Suites et séries. PUF, 1995.
+  * M. CROUZEIX et A. MIGNOT. Analyse numérique des équations différentielles. Masson, 1984.
+  * J . - P . DEMAILLY. Analyse numérique et équations différentielles. EDP Sciences, 1996.
+  * M. DEMAZURE. Cours d 'algèbre. Primalité, divisibilité, codes. Cassini, 1997.
+  * H . DYM et H. P . Mc KEAM. Fourier Series and Integrals. Academic press, 1972.
+  * J . - M . EXBRAYAT et M. ALESSANDRI . Thèmes d 'analyse. Dunod, 1997.
+  * S. FRANCINOU, H. GIANELLA, et S. N ICOLAS. Oraux X-ENS, Algèbre 1.
+  * Cassini, 200 1 .  F.R. GANTMACHER. Théorie des matrices. Dunod , 1966.
+  * C. GASQUET et P. WITOMSKI. Analyse de Fourier et Applications. Dunod, 2000.
+  * R. GoBLOT. Algèbre linéaire. Masson, 1995.
+  * X. GOURDON . Les Maths en tete, Algèbre. Ellipses, 1996.
+  * X . GOURDON. Les Maths en tete, Analyse. Ellipses, 1996.
+  * 1 . GozARD. Théorie de Galois. Ellipses, 1997.
+  * J. GRIFFONE. Algèbre linéaire. Cépaduês, 1995.
+  * D . GuIN. Algèbre, Tome 1. Groupes et anneaux. Belin, 1997.* Beck et al. - 2005 - Objectif agrégation mathématiques
+  * J . - B . HIRIART-URRUTY. Que sais-je ? L 'Optimisation. PUF, 1996.
+  * J . - B . HIRIART- URRUTY et C. LEMARÉCHAL. Pundamentals of Convex Analysis. Springer, 2001.
+  * J . - B . HIRIART-URRUTY e t C . LEMARÉCHAL. Convex Analysis and Minimization A lgorithms /. Springer, 1996.
+  * F. HIRSCH et G. LACOMBE. Éléments d 'analyse fonctionnelle. Masson, 1997.
+  * R. MNEIMNÉ. Éléments de géométrie. Cassini, 1997.
+  * R. MNEIMNÉ et F. TESTARD. Introduction à la théorie des groupes de Lie clas siques. Hermann, 1997.
+  * J. MOISAN, A. VERNOTTE, et N. TosEL. Suites et séries de fonctions. Ellipses, 1992.
+  * J . -Y . ÜUVRARD. Probabilités 2. Cassini, 2000.
+  * J . - F . PABION. Éléments d 'analyse complexe. Ellipses, 1998.
+  * O. PAPIN! et J. WOLFMAN. Algèbre discrète et codes correcteurs. Springer, 1995.
+  * D. PERRIN. Cours d 'algèbre. Ellipses, 1996.
+  * G. P EYRÉ. L 'algèbre discrète de la tranformée de Fourier. Ellipses, 2003.
+  * F . PHAM. Géométrie et calcul différentiel sur les variétés. Inter-Éditions, 1992.
+  * A. QUARTERON!, R. SACCO, et F. SALER!. Méthodes numériques pour le calcul scientifique, Programmes en Matlab. Springer, 2000.
+  * E. RAMIS, C . D ESCHAMPS, et J . O ooux. Cours de Mathématiques 1, A lgèbre. Dunod, 1998.
+  * E. RAMIS, C. D ESCHAMPS, et J. Oooux. Cours de Mathématiques 2, A lgèbre et applications à la géométrie. Dunod, 1998.
+  * E. RAMIS, C. D ESCHAMPS , et J. Oooux. Cours de Mathématiques 3, Topologie et éléments d 'analyse. Dunod, 1998.
+  * E. RAMIS, C. D ESCHAMPS, et J. Oooux. Cours de Mathématiques 4, Séries et équations différentielles. Dunod , 1998.
+  * E. RAMIS, C. D ESCHAMPS, et J. Oooux. Cours de Mathématiques 5, Applications de l 'analyse à la géométrie. Dunod, 1998.
+  * F. ROUVIÈRE. Petit guide de calcul différentiel à l 'usage de la licence et de l 'agré gation. Cassini, 1999.
+  * W . RUDIN. Analyse réelle et complexe. Dunod, 1987.
+  * P. SAMUEL. Théorie des nombres. Hermann, 1967.
+  * J . - P . SERRE. Cours d 'arithmétique. PUF, 1970.
+  * M , WILLEM . Analyse harmonique réelle. Hermann, 1995.
+  * C. ZUILY et H. QuEFFÉLEC. Éléments d 'analyse pour l 'agrégation. Dunod, 1998.
+* Isenmann et Pecatte - 2024 - L'oral à l'agrégation de mathématiques une sélection de développements :
+  1. Martin AIGNER et Günter M. ZIEGLER : Raisonnements divins : Quelques démonstrations mathématiques particulièrement élégantes. Springer Paris, 2006. 
+  2. Michel ALESSANDRI : Thèmes de géométrie : groupes en situation géométrique. In Agrégation de Mathématiques. Dunod, 1999. 
+  3. Grégoire ALLAIRE : Analyse numérique et optimisation. École Polytechnique, 2005. 
+  4. Jean-Marie A RNAUDIÈS et José BERTIN : Groupes, algèbres et géométrie. Tome 1. Ellipses, 1998. 
+  5. Michèle AUDIN : Géométrie. EDP Sciences, 2006. 
+  6. Vincent BECK, Jérôme MALLICK et Gabriel PEYRÉ : Objectif Agrégation. H & K Eds, 2005. 
+  7. Bernard BERCU et Djalil CHAFAÏ : Modélisation stochastique et simulation. Dunot, 2007. 
+  8. Rajendra B HATIAN et Peter R OSENTHAL : How and why to solve the operator equation AX − XB = Y . Bulletin of the London Mathematical Society, 29:1 21, 01 1997. 
+  9. Norman L. B IGGS : Discrete Mathematics. Oxford University Press, 2002. 
+  10. Romain BONDIL et Charles BOUBEL : Non-existence et non-unicité de la décomposition « semi-simple + nilpotent » sur un corps non parfait. In Revue de Mathématiques Spéciales, volume 117-2. Epistemon,   007. 
+  11. Peter BORWEIN : Computational Excursions in Analysis and Number Theory. Springer-Verlag New York, 2002. 
+  12. Alin B OSTAN, Frédéric CHYZAK, Marc G IUSTI, Romain LEBRETON, Grégoire L ECERF, Bruno S ALVY et Eric SCHOST : Algorithmes Efficaces en Calcul Formel. Frédéric Chyzak (auto-édit.), 2017. 
+  13. Maxime BOURRIGAN : Dobble et la géométrie finie. https://images. math.cnrs.fr/Dobble-et-la-geometrie-finie.html. 
+  14. Carl B. BOYER et Uta C. MERZBACH : A History of Mathematics. Wiley, 2011. 
+  15. Haim BREZIS : Analyse fonctionnelle - Théorie et applications. Dunod, 2005. 
+  16. Jean-François BURNOL : Fractions rationnelles et règles de Bioche. http: //jf.burnol.free.fr/agreg141211_bioche.pdf. 
+  17. Josette CALAIS : Théorie des groupes. Ellipses, 1998. 
+  18. Philippe CALDERO et Jérôme GERMONI : Histoires hédonistes de groupes et de géométries - Tome 1. Calvage et Mounet, 2013. 
+  19. Philippe CALDERO et Jérôme GERMONI : Histoires hédonistes de groupes et de géométries - Tome 2, Encores. Calvage et Mounet, 2015. 
+  20. Philippe C ALDERO et Marie P ERONNIER : Carnet de voyage en Algébrie. Calvage et Mounet, 2022. 
+  21. Jean-Claude CARRÉGA : Théorie des corps. In Formation des enseignants. Hermann, 2001. 
+  22. Man-Duen C HOI : Tricks or treats with the Hilbert matrix. The American Mathematical Monthly, 90(5):301–312, 1983. 
+  23. Denis CHOIMET : Décomposition de Bruhat. http://www. denischoimet.com/Textes_mathematiques_files/bruhat. pdf. 
+  24. Philippe CIARLET : Introduction à l’analyse numérique matricielle et à l’optimisation. Dunod, 2017. 
+  25. Pierre COLMEZ : Éléments d’analyse et d’algèbre (et de théorie des nombres). École Polytechnique, 2011. 
+  26. François COMBES : Algèbre et géométrie. Bréal, 1998. 
+  27. COTTRELL, GENON-CATALOT, DUHAMEL et MEYRE : Exercices de probabilités. Vuibert, 1999. 
+  28. Danielle COUTY, Jean ESTERLE et Rachid ZAROUF : Décomposition effective de Jordan-Chevalley et ses retombées en enseignement. Gazette des Mathématiciens, pages 29–49, 2011. 
+  29. Gérard DEBEAUMARCHÉ : Manuel de mathématiques MPSI-PCSI - Volume 1, Analyse et géométrie différentielle. Ellipses, 2004. 
+  30. Michel DEMAZURE : Cours d’algèbre. Cassini, 2009. 
+  31. Laurent DUMAS : Modélisation à l’oral de l’agrégation : calcul scientifique. CAPES / Agrégation. Ellipses, 1999. 
+  32. Daniel DUVERNEY : Théorie des nombres. Collection Sciences Sup. Dunod, 2007. 
+  33. Jean-Denis EIDEN : Géométrie analytique classique. Calvage et Mounet, 2009. 
+  34. Aviva Szpirglas et AL . : Mathématiques Algèbre L3 - Cours complet avec 400 tests et exercices corrigés. Pearson, 2009. 
+  35. Jacques FARAUT : Calcul intégral. EDP Sciences, 2006. 
+  36. Philippe FLAJOLET : Approximate counting : A detailed analysis. bit 25, 113134. BIT, 25:113–134, 03 1985. 
+  37. Philippe FLAJOLET et Robert S EDGEWICK : Analytic Combinatorics. Cambridge University Press, 2009. 
+  39. Serge FRANCINOU, Hervé GIANELLA et Serge NICOLAS : Exercices de Mathématiques des oraux X-ENS - Analyse 2. Cassini, 2009. 
+  38. Serge FRANCINOU, Hervé GIANELLA et Serge NICOLAS : Exercices de Mathématiques des oraux X-ENS - Algèbre 2. Cassini, 2009. 
+  40. Serge FRANCINOU, Hervé GIANELLA et Serge NICOLAS : Exercices de Mathématiques des oraux X-ENS - Analyse 4. Cassini, 2012. 
+  41. Serge FRANCINOU, Hervé GIANELLA et Serge NICOLAS : Exercices de Mathématiques des oraux X-ENS - Algèbre 3. Cassini, 2013. 
+  42. Serge FRANCINOU, Hervé GIANELLA et Serge NICOLAS : Exercices de Mathématiques des oraux X-ENS - Algèbre 1. Cassini, 2014. 
+  43. William F ULTON et Joe H ARRIS : Representation Theory : A First Course. Springer-Verlag New York, 2004. 
+  44. Olivier GARET et Aline K URTZMANN : De l’intégration aux probabilités. Ellipses, 2011. 
+  45. Rémi GOBLOT : Algèbre commutative. Dunod, 2001. 
+  46. Stéphane GONNORD et Nicolas TOSEL : Topologie et analyse fonctionnelle. Ellipses, 1996. 
+  47. Stéphane GONNORD et Nicolas TOSEL : Calcul différentiel. Ellipses, 1998. 
+  48. Xavier GOURDON : Les maths en tête. Analyse. Ellipses, 2008. 
+  49. Xavier GOURDON : Les maths en tête. Algèbre. Ellipses, 2009. 
+  50. Darij G RINBERG : A hyperfactorial divisibility. http://www.cip.ifi. lmu.de/~grinberg/hyperfactorialBRIEF.pdf. 
+  51. Branko GRÜNBAUM : Convex Polytopes. Springer-Verlag New York, 2003. 
+  52. David H ILBERT : Ein beitrag zur theorie des legendre’schen polynoms. Acta Math., 18:155–159, 1894. 
+  53. Shizuo KAKUTANI : Two fixed-point theorems concerning bicompact convex sets. Proceedings of the Imperial Academy, 14(7):242–245, 1938. 
+  54. L. KUIPERS et H. NIEDERREITER : Uniform Distribution of Sequences. Dover Publications Inc., 2006. 
+  55. Frances K URWAN : Complex algebraic curves. Cambridge University Press, 1992. 
+  56. Eric L EICHTNAM : Exercices corrigés de mathématiques posés à l’oral des concours de Polytechnique et des ENS - Analyse. Ellipses, 2000. 
+  57. S. MANDELBROJT : Les singularités des fonctions analytiques représentées par une série de Taylor. Gauthier-Villars, 1932. 
+  58. Roger M ANSUY et Rached MNEIMNÉ : Algèbre linéaire réduction des endomorphismes. De Boeck Supérieur, 2022. 
+  59. Rached MNEIMNÉ et Frédéric TESTARD : Introduction à la théorie des groupes de Lie classiques. Collection Méthodes. Hermann, 1986. 
+  60. Isaac NAMIOKA : Kakutani-type fixed point theorems : A survey. Journal of Fixed Point Theory and Applications, 9(1):1–23, 2011. 
+  61. Jean-Yves OUVRARD : Probabilités - 2. Cassini, 2004. 
+  62. Daniel PERRIN : Cours d’algèbre. CAPES-agrég mathématiques. Ellipses, 1996. 
+  63. Gabriel PEYRÉ : L’algèbre discrète de la transformée de Fourier. Ellipses, 2004. 
+  64. Victor V. PRASOLOV : Polynomials. In Algorithms and Computation in Mathematics, volume 11. Springer, 2004. 
+  65. Yu. V. P ROKHOROV : Asymptotic behavior of the binomial distribution. Uspekhi Mat. Nauk, 1953. 
+  66. Hervé Q UEFFELEC : Topologie - Cours et exercices corrigés. Dunod, 2016. 
+  67. Hervé QUEFFÉLEC et Claude ZUILY : Analyse pour l’agrégation. Dunod, 2013. 
+  68. Roshdi RASHED : Histoire de l’analyse diophantienne classique : D’Abu ̄ K ̄amil à Fermat. De Gruyter, 2013. 
+  69. Jean-Jacques RISLER et Pascal BOYER : Algèbre pour la Licence 3 : groupes, anneaux, corps. Dunod, 2006. 
+  70. Joseph ROTMAN : An Introduction to the Theory of Groups, volume 148. Springer-Verlag New York, 1995. 
+  71. François ROUVIÈRE : Petit guide de calcul différentiel. Cassini, 2015. 
+  72. Walter RUDIN : Analyse réelle et complexe. Dunod, 2009. 
+  73. Philippe SAUX-PICART : Cours de calcul formel - Algorithmes fondamentaux. Ellipses, 1999. 
+  74. Hans-Peter SCHRÖCKER : Uniqueness results for minimal enclosing ellipsoids. Computer Aided Geometric Design, 25(9):756–762, 2008. 
+  75. Jean-Claude S IDLER : Géométrie projective. Cours, exercices et problèmes corrigés. Dunod, 2000. 
+  76. Elias M. STEIN et Rami SHAKARCHI : Complex analysis. Princeton University Press, 2010. 
+  77. Patrice TAUVEL : Corps commutatifs et théorie de Galois. Calvage et Mounet, 2008. 
+  78. Claude TISSERON : Notions de topologie : introduction aux espaces fonctionnels. Hermann, 1985. 
+  79. Paul-S. TOULOUSE : Thèmes de probabilités et statistiques. Dunod, 1999. 
+  80. Felix ULMER : Théorie des groupes. Ellipses, 2012. 
+  81. Paul B. YALE : Automorphisms of the complex numbers. Math. Mag., 39:135141, 1966. 
+  82. Maxime ZAVIDOVIQUE : Un Max de Math. Calvage et Mounet, 2013. 
+  83. Günter M. ZIEGLER : Lectures on Polytopes. Springer, 1995. 
+  84. Claude ZUILY : Éléments de distributions et d’équations aux dérivées partielles. Dunod, 2002. 
+  85. Éric AMAR et Étienne MATHERON : Analyse complexe. Cassini, 2004.
+
+
+## English
+
 ### **Introduction to Philosophy (Optional but Recommended):**
 
 Think: A Compelling Introduction to Philosophy
