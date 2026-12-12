@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/25.0.2 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36">
   <diagram id="uAUSS5AuCfC497PnXvrO" name="Page-1">
-    <mxGraphModel dx="5194" dy="2517" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="6495" dy="3545" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1089,16 +1089,18 @@
         <mxCell id="XHwMdBdWKg2Phqc04OuS-92" parent="XHwMdBdWKg2Phqc04OuS-103" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="All of Nonparametric Statistics&lt;br&gt;&lt;b&gt;Larry Wasserman&lt;/b&gt;" vertex="1">
           <mxGeometry height="60" width="188" x="175" y="190" as="geometry" />
         </mxCell>
-        <mxCell id="XHwMdBdWKg2Phqc04OuS-115" edge="1" parent="1" source="XHwMdBdWKg2Phqc04OuS-109" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;curved=0;exitX=0.5;exitY=1;entryX=0.3333;entryY=0;" target="XHwMdBdWKg2Phqc04OuS-84">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="XHwMdBdWKg2Phqc04OuS-115" edge="1" parent="1" source="XHwMdBdWKg2Phqc04OuS-109" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;curved=0;">
+          <mxGeometry relative="1" x="0.043" as="geometry">
             <Array as="points">
-              <mxPoint x="-1305.5" y="2294.5" />
-              <mxPoint x="-952" y="2294.5" />
+              <mxPoint x="-312.8" y="950" />
+              <mxPoint x="-943.7" y="950" />
             </Array>
+            <mxPoint x="-546.9999999999994" y="774" as="sourcePoint" />
+            <mxPoint x="-943.67" y="2335.5" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-109" parent="1" style="swimlane;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Introduction to Statistics" vertex="1">
-          <mxGeometry height="260" width="305" x="-1458" y="2013.5" as="geometry" />
+          <mxGeometry height="260" width="305" x="-465.33000000000004" y="644" as="geometry" />
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-110" parent="XHwMdBdWKg2Phqc04OuS-109" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&lt;div&gt;OpenIntro Statistics&lt;/div&gt;&lt;div&gt;&lt;b&gt;David M. Diez, Christopher D. Barr, Mine Çetinkaya-Rundel&lt;/b&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="200" x="52.5" y="180" as="geometry" />
