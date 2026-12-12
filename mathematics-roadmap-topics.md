@@ -2,6 +2,63 @@
 
 ## French
 
+* Chambert-Loir et al. - 1997 - Exercices de mathématiques pour l'agrégation, Analyse (two books?) :
+  1. V. I. Arnold, Équations différentielles ordinaires, Éditions Mir, 1974.
+  1. V. I. Arnold, Chapitres supplémentaires de la théorie des équations différentielles ordinaires, Éditions Mir, 1980.
+  1. T. Bedford, M. Keane et C. Series, Ergodic Theory, Symbolic Dynamics and Hyperbolic Spaces, Oxford University Press, 1991.
+  1. R. F. Brown, A Topological Introduction to Nonlinear Analysis, Birkhäuser, 1993.
+  1. T. A. Burton, Stability and Periodic Solutions of Ordinary and Functional Differential Equations, Academic Press, 1985.
+  1. J.-P. Demailly, Analyse numérique et équations différentielles, Presses universitaires de Grenoble, 1991.
+  1. N. Grossman, The Sheer Joy of Celestial Mechanics, Birkhäuser, 1996.
+  1. J. K. Hale et H. Koçak, Dynamics and Bifurcations, Springer, 1991.
+  1. E. Hille, Lectures on Ordinary Differential Equations, Addison-Wesley, 1969.
+  1. J. H. Hubbard, Differential Equations: A Dynamical Systems Approach, Parts I and II, Springer, 1991–1995.
+  1. R. A. Holmgren, A First Course in Discrete Dynamical Systems, Springer, 1994.
+  1. J. W. Milnor, Topology from the Differentiable Viewpoint, University Press of Virginia, 1965.
+  1. V. V. Nemytskii et V. V. Stepanov, Qualitative Theory of Differential Equations, Princeton University Press, 1960.
+  1. K. Petersen, Ergodic Theory, Cambridge University Press, 1983.
+  1. L. Perko, Differential Equations and Dynamical Systems, Springer, 1991.
+  1. M. Spivak, A Comprehensive Introduction to Differential Geometry, 5 volumes, Publish or Perish, 1979.
+  1. S. Sternberg, Lectures on Differential Geometry, Prentice-Hall, 1964.
+  1. A. N. Tikhonov, A. B. Vasil'eva et A. G. Sveshnikov, Differential Equations, Springer Series in Soviet Mathematics, Springer, 1985. 
+  1. G. Whyburn et E. Duda, Dynamic Topology, Springer, 1979.
+  1. B. Aupetit, A Primer on Spectral Theory, Springer, Universitext, 1991.
+  1. N. Bourbaki, Topologie générale, Hermann, 1971.
+  1. H. Brézis, Analyse fonctionnelle, Masson, 1983.
+  1. J. Dieudonné, Calcul infinitésimal, Hermann, 1968.
+  1. J. Dieudonné, Fondements de l'analyse moderne, Gauthier-Villars, 1965.
+  1. J. Dugundji, Topology, Allyn and Bacon, 1966.
+  1. G. A. Edgar, Measure, Topology, and Fractal Geometry, Springer, Undergraduate Texts in Mathematics, 1990.
+  1. L. C. Evans et R. F. Gariepy, Measure Theory and Fine Properties of Functions, Studies in Advanced Mathematics, 1992.
+  1. F. Guénard et G. Lelièvre, Compléments d'analyse, ouvrage hors collection des Cahiers de Fontenay, ENS de Fontenay, 1985. 
+  1. P. R. Halmos, A Hilbert Space Problem Book, Springer, Graduate Texts in Mathematics, vol. 19, 1974.
+  1. L. Hörmander, The Analysis of Linear Partial Differential Operators, Springer, Grundlehren der mathematischen Wissenschaften, vol. 256, 1990.
+  1. A. A. Kirillov et A. D. Gvishiani, Théorèmes et problèmes d'analyse fonctionnelle, Éditions Mir, 1979.
+  1. A. N. Kolmogorov et S. V. Fomine, Éléments de la théorie des fonctions et de l'analyse fonctionnelle, Éditions Mir, 1974.
+  1. I. J. Maddox, Elements of Functional Analysis, Cambridge University Press, 1988.
+  1. W. Mlak, Hilbert Spaces and Operator Theory, Mathematics and Its Applications, Kluwer Academic Publishers, 1991.
+  1. G. K. Pedersen, Analysis Now, Springer, Graduate Texts in Mathematics, vol. 118, 1989.
+  1. M. Reed et B. Simon, Methods of Modern Mathematical Physics, Academic Press, 1972.
+  1. L. Schwartz, Analyse. Tome II : Topologie générale et analyse fonctionnelle, Hermann, 1970.
+  1. C. Swartz, An Introduction to Functional Analysis, Pure and Applied Mathematics, Marcel Dekker, 1992.
+  1. A. J. Weir, Lebesgue Integration and Measure, Cambridge University Press, 1973.
+  1. A. Iserles, A First Course in the Numerical Analysis of Differential Equations, Cambridge University Press, 1996.
+  1. A. Ralston et P. Rabinowitz, A First Course in Numerical Analysis, 2e édition, McGraw-Hill, 1978.
+  1. J. Stoer et R. Bulirsch, Introduction to Numerical Analysis, 2e édition, Springer, 1993.
+  1. D. M. Young et R. T. Gregory, A Survey of Numerical Mathematics, 2 volumes, Dover, 1988.
+  1. A. Baker, Lectures on Transcendence Theory, Cambridge University Press, 1975.
+  1. J. Dieudonné, Fondements de l'analyse moderne, Gauthier-Villars, 1965.
+  1. E. Ramis, C. Deschamps et J. Odoux, Cours de mathématiques spéciales, Masson, 1985.
+  1. G. Rauzy, Propriétés statistiques des suites arithmétiques, Presses universitaires de France, 1976.
+  1. W. Rudin, Analyse réelle et complexe, Masson, 1975.
+  1. W. Rudin, Analyse fonctionnelle, Ediscience International, 1995.
+  1. J.-P. Serre, Cours d'arithmétique, Presses universitaires de France, 1977.
+  1. E. T. Whittaker et G. N. Watson, A Course of Modern Analysis, Cambridge University Press, 1920.
+  1. A. Zygmund, Trigonometric Series, Cambridge University Press, 1959.
+  1. J. Vauthier et J.-J. Prat, Cours d'analyse mathématique de l'agrégation, Masson, 1994. 
+  1. C. Zuily et H. Queffélec, Éléments d'analyse pour l'agrégation, Masson, 1995. 
+  1. E. Moise, Geometric Topology in Dimensions 2 and 3, Springer, Graduate Texts in Mathematics, vol. 47, 1977.
+  1. L. A. Steen et J. A. Seebach Jr., Counterexamples in Topology, Springer-Verlag, 1970–1978.
 * Francinou et Gianella - 1994 - Exercices de mathématiques pour l'agrégation, Algèbre 1 :
   1. HARDY, G. H. et WRIGHT, E. M. (1979). An Introduction to the Theory of Numbers. 5e édition. Clarendon Press, Oxford.
   1. HARTSHORNE, R. (1987). Algebraic Geometry. Springer-Verlag, New York.
