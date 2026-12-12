@@ -1,13 +1,14 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/25.0.2 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36">
   <diagram id="uAUSS5AuCfC497PnXvrO" name="Page-1">
-    <mxGraphModel dx="3995" dy="1570" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="4892" dy="2278" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
         <mxCell id="ZpYR9GBJYjBJ57970Wno-6" edge="1" parent="1" source="ZpYR9GBJYjBJ57970Wno-7" style="shape=flexArrow;endArrow=classic;html=1;fontSize=30;fillColor=#e1d5e7;strokeColor=#9673a6;rounded=1;curved=0;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="ZpYR9GBJYjBJ57970Wno-8" value="">
-          <mxGeometry height="50" relative="1" width="50" as="geometry">
+          <mxGeometry height="50" relative="1" width="50" x="0.0001" as="geometry">
             <Array as="points">
-              <mxPoint x="190" y="344" />
+              <mxPoint x="294.7" y="390" />
+              <mxPoint x="190" y="390" />
               <mxPoint x="190" y="482" />
               <mxPoint x="-169.3" y="482" />
             </Array>
@@ -16,10 +17,12 @@
         <mxCell id="ZpYR9GBJYjBJ57970Wno-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fontSize=30;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Start" vertex="1">
           <mxGeometry height="60" width="120" x="234.67000000000007" y="284" as="geometry" />
         </mxCell>
-        <mxCell id="ZpYR9GBJYjBJ57970Wno-19" edge="1" parent="1" source="ZpYR9GBJYjBJ57970Wno-8" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;curved=0;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="ZpYR9GBJYjBJ57970Wno-16">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="ZpYR9GBJYjBJ57970Wno-19" edge="1" parent="1" source="ZpYR9GBJYjBJ57970Wno-8" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;curved=0;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;" target="ZpYR9GBJYjBJ57970Wno-16">
+          <mxGeometry relative="1" x="0.0269" as="geometry">
             <Array as="points">
-              <mxPoint x="-2381.67" y="205" />
+              <mxPoint x="-169.3" y="205" />
+              <mxPoint x="-2381.7" y="205" />
+              <mxPoint x="-2381.7" y="510" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -35,23 +38,26 @@
         <mxCell id="ZpYR9GBJYjBJ57970Wno-11" parent="ZpYR9GBJYjBJ57970Wno-8" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Thinking It Through: An Introduction to Contemporary Philosophy&lt;br&gt;&lt;b&gt;Kwame Appiah&lt;/b&gt;" vertex="1">
           <mxGeometry height="60" width="241" x="230" y="120" as="geometry" />
         </mxCell>
-        <mxCell id="ZpYR9GBJYjBJ57970Wno-27" edge="1" parent="1" source="ZpYR9GBJYjBJ57970Wno-16" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;curved=0;edgeStyle=orthogonalEdgeStyle;exitX=0.6667;exitY=1;entryX=0.3333;entryY=0;" target="ZpYR9GBJYjBJ57970Wno-20">
-          <mxGeometry relative="1" x="0.0674" as="geometry">
+        <mxCell id="ZpYR9GBJYjBJ57970Wno-27" edge="1" parent="1" source="ZpYR9GBJYjBJ57970Wno-16" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;curved=0;edgeStyle=orthogonalEdgeStyle;" target="ZpYR9GBJYjBJ57970Wno-20">
+          <mxGeometry relative="1" x="0.2232" as="geometry">
             <Array as="points">
-              <mxPoint x="-2318.33" y="365" />
-              <mxPoint x="334.6700000000001" y="365" />
+              <mxPoint x="-415.3" y="590" />
+              <mxPoint x="-37" y="590" />
+              <mxPoint x="-37" y="570" />
+              <mxPoint x="334.7" y="570" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="HZ-TQ83FuogPrPlQnaqr-62" edge="1" parent="1" source="ZpYR9GBJYjBJ57970Wno-16" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;curved=0;edgeStyle=orthogonalEdgeStyle;exitX=0.3333;exitY=1;entryX=0.5;entryY=0;" target="HZ-TQ83FuogPrPlQnaqr-56">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="HZ-TQ83FuogPrPlQnaqr-62" edge="1" parent="1" source="ZpYR9GBJYjBJ57970Wno-16" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;curved=0;edgeStyle=orthogonalEdgeStyle;" target="HZ-TQ83FuogPrPlQnaqr-56">
+          <mxGeometry relative="1" x="-0.0272" as="geometry">
             <Array as="points">
+              <mxPoint x="-478.7" y="365" />
               <mxPoint x="-2445" y="365" />
             </Array>
           </mxGeometry>
         </mxCell>
         <mxCell id="ZpYR9GBJYjBJ57970Wno-16" parent="1" style="swimlane;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Introduction to Logic" vertex="1">
-          <mxGeometry height="120" width="380" x="-2571.67" y="224" as="geometry" />
+          <mxGeometry height="120" width="380" x="-668.6700000000001" y="450" as="geometry" />
         </mxCell>
         <mxCell id="ZpYR9GBJYjBJ57970Wno-17" parent="ZpYR9GBJYjBJ57970Wno-16" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="The Power of Logic&lt;br&gt;&lt;b&gt;Frances Howard-Snyder, Daniel Howard-Snyder, Ryan Wasserman&lt;/b&gt;" vertex="1">
           <mxGeometry height="70" width="180" x="10" y="40" as="geometry" />
@@ -181,12 +187,11 @@
         <mxCell id="ZpYR9GBJYjBJ57970Wno-70" parent="ZpYR9GBJYjBJ57970Wno-66" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&lt;div&gt;How to Solve Mathematical Problems&lt;/div&gt;&lt;div&gt;&lt;b&gt;Wayne Wickelgren&lt;/b&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="230" x="40" y="120" as="geometry" />
         </mxCell>
-        <mxCell id="HZ-TQ83FuogPrPlQnaqr-28" edge="1" parent="1" source="ZpYR9GBJYjBJ57970Wno-95" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;curved=0;edgeStyle=orthogonalEdgeStyle;entryX=0.517;entryY=0.017;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.5;exitY=1;" target="HZ-TQ83FuogPrPlQnaqr-14">
-          <mxGeometry relative="1" x="-0.0182" as="geometry">
+        <mxCell id="HZ-TQ83FuogPrPlQnaqr-28" edge="1" parent="1" source="ZpYR9GBJYjBJ57970Wno-95" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;curved=0;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;" target="HZ-TQ83FuogPrPlQnaqr-14">
+          <mxGeometry relative="1" x="-0.0211" as="geometry">
             <Array as="points">
-              <mxPoint x="743.8299999999999" y="1473.86" />
-              <mxPoint x="743.8299999999999" y="1528" />
-              <mxPoint x="-1328.8" y="1528" />
+              <mxPoint x="743.8" y="1528" />
+              <mxPoint x="-1339.5" y="1528" />
             </Array>
             <mxPoint x="1207.1000000000004" y="1596" as="sourcePoint" />
             <mxPoint x="-670.0000000000005" y="1757" as="targetPoint" />
@@ -305,29 +310,27 @@
         <mxCell id="ZpYR9GBJYjBJ57970Wno-120" parent="ZpYR9GBJYjBJ57970Wno-117" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="A Beginners Guide to Python 3 Programming&lt;br&gt;&lt;b&gt;John Hunt&lt;/b&gt;" vertex="1">
           <mxGeometry height="60" width="150" x="160" y="38" as="geometry" />
         </mxCell>
-        <mxCell id="HZ-TQ83FuogPrPlQnaqr-53" edge="1" parent="1" source="HZ-TQ83FuogPrPlQnaqr-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;curved=0;exitX=0.5;exitY=1;entryX=0.3333;entryY=0;" target="HZ-TQ83FuogPrPlQnaqr-29">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="HZ-TQ83FuogPrPlQnaqr-53" edge="1" parent="1" source="HZ-TQ83FuogPrPlQnaqr-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;curved=0;" target="HZ-TQ83FuogPrPlQnaqr-29">
+          <mxGeometry relative="1" x="-0.0005" as="geometry">
             <Array as="points">
-              <mxPoint x="-2445" y="1760.25" />
               <mxPoint x="-2445" y="1982.5" />
               <mxPoint x="-1899" y="1982.5" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="HZ-TQ83FuogPrPlQnaqr-54" edge="1" parent="1" source="HZ-TQ83FuogPrPlQnaqr-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;curved=0;exitX=0.75;exitY=1;entryX=0.5008;entryY=0;" target="HZ-TQ83FuogPrPlQnaqr-14">
-          <mxGeometry relative="1" x="0.0075" as="geometry">
+        <mxCell id="HZ-TQ83FuogPrPlQnaqr-54" edge="1" parent="1" source="HZ-TQ83FuogPrPlQnaqr-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;curved=0;" target="HZ-TQ83FuogPrPlQnaqr-14">
+          <mxGeometry relative="1" x="0.0082" as="geometry">
             <Array as="points">
               <mxPoint x="-2282.5" y="1528" />
               <mxPoint x="-1339" y="1528" />
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="HZ-TQ83FuogPrPlQnaqr-55" edge="1" parent="1" source="HZ-TQ83FuogPrPlQnaqr-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;curved=0;exitX=0.25;exitY=1;entryX=0.25;entryY=0;" target="HZ-TQ83FuogPrPlQnaqr-37">
+        <mxCell id="HZ-TQ83FuogPrPlQnaqr-55" edge="1" parent="1" source="HZ-TQ83FuogPrPlQnaqr-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;curved=0;entryX=0.25;entryY=0;" target="HZ-TQ83FuogPrPlQnaqr-37">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="-2607.5" y="1528" />
               <mxPoint x="-2456" y="1528" />
-              <mxPoint x="-2456" y="2143.5" />
             </Array>
           </mxGeometry>
         </mxCell>
@@ -446,12 +449,10 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="HZ-TQ83FuogPrPlQnaqr-61" edge="1" parent="1" source="HZ-TQ83FuogPrPlQnaqr-56" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;curved=0;edgeStyle=orthogonalEdgeStyle;exitX=0.5;exitY=1;entryX=0.5;entryY=0;" target="HZ-TQ83FuogPrPlQnaqr-1">
+        <mxCell id="HZ-TQ83FuogPrPlQnaqr-61" edge="1" parent="1" source="HZ-TQ83FuogPrPlQnaqr-56" style="rounded=1;orthogonalLoop=1;jettySize=auto;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;curved=0;edgeStyle=orthogonalEdgeStyle;" target="HZ-TQ83FuogPrPlQnaqr-1">
           <mxGeometry relative="1" x="0.3146" as="geometry">
-            <Array as="points">
-              <mxPoint x="-2445" y="744" />
-              <mxPoint x="-2445" y="1046" />
-            </Array>
+            <Array as="points" />
+            <mxPoint x="-2410" y="410" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="HZ-TQ83FuogPrPlQnaqr-56" parent="1" style="swimlane;fillColor=#e1d5e7;strokeColor=#9673a6;startSize=23;" value="Introduction to the Philosophy of Language" vertex="1">
