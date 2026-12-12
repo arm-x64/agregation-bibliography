@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/25.0.2 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36">
   <diagram id="uAUSS5AuCfC497PnXvrO" name="Page-1">
-    <mxGraphModel dx="12923" dy="8623" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="7821" dy="4593" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -930,13 +930,6 @@
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-33" parent="XHwMdBdWKg2Phqc04OuS-24" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Introduction to Commutative Algebra&lt;br&gt;&lt;b&gt;M. F. Atiyah &amp;amp; I. G. MacDonald&lt;/b&gt;" vertex="1">
           <mxGeometry height="60" width="190" x="1014" y="33" as="geometry" />
-        </mxCell>
-        <mxCell id="wSUD1_3KXSA2d0AoZhnN-76" edge="1" parent="XHwMdBdWKg2Phqc04OuS-24" source="XHwMdBdWKg2Phqc04OuS-28" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
-          <mxGeometry relative="1" x="-0.0065" as="geometry">
-            <Array as="points" />
-            <mxPoint x="401.7400000000007" y="93" as="sourcePoint" />
-            <mxPoint x="-332.60999999999876" y="965" as="targetPoint" />
-          </mxGeometry>
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-54" parent="1" style="swimlane;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Universal Algebra" vertex="1">
           <mxGeometry height="250" width="340" x="2191.58" y="2812.5" as="geometry" />
