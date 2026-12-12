@@ -402,7 +402,7 @@
   40. C. Zuily. Problèmes de distributions. Hermann, 1978.
   41. C. Zuily. Éléments de distributions et d'équations aux dérivées partielles. Dunod, 2002.
   42. C. Zuily and H. Queffélec. Éléments d'analyse pour l'Agrégation. Dunod, 2012.
-* Leçons pour l’agrégation de mathématiques - Préparation à l’oral Dreveton, Maximilien & Lhabouz, Joachim :
+* Dreveton - 2019 - Lecons pour l'agregation de mathematiques - Preparation a l'oral.pdf :
   1. Michel ALESSANDRI : Thèmes de géométrie agrégation de mathématiques :  groupes en situation géométrique. Dunod, 1999. 
   1. Eric AMAR et Etienne MATHERON : Analyse complexe. Cassini, 2003. 
   1. André AVEZ: Calcul différentiel. Elsevier Masson, 1997. 
