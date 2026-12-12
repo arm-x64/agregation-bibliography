@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/25.0.2 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36">
   <diagram id="uAUSS5AuCfC497PnXvrO" name="Page-1">
-    <mxGraphModel dx="4903" dy="2149" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="5264" dy="2517" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1424,11 +1424,92 @@
         <mxCell id="hD8PaEHKVdJUjt3I9m73-41" parent="hD8PaEHKVdJUjt3I9m73-39" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" value="One way Dependency" vertex="1">
           <mxGeometry height="30" width="80" x="10" y="20" as="geometry" />
         </mxCell>
-        <mxCell id="hD8PaEHKVdJUjt3I9m73-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Isenmann et Pecatte - 2024 - L&#39;oral à l&#39;agrégation de mathématiques une sélection de développements.pdf" vertex="1">
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-41" edge="1" parent="1" source="hD8PaEHKVdJUjt3I9m73-45" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="XHwMdBdWKg2Phqc04OuS-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hD8PaEHKVdJUjt3I9m73-45" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Isenmann et Pecatte - 2024 - L&#39;oral à l&#39;agrégation de mathématiques une sélection de développements" vertex="1">
           <mxGeometry height="120" width="250" x="-3270" y="2503.75" as="geometry" />
         </mxCell>
-        <mxCell id="hD8PaEHKVdJUjt3I9m73-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Beck et al. - 2005 - Objectif agrégation mathématiques.pdf" vertex="1">
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-40" edge="1" parent="1" source="hD8PaEHKVdJUjt3I9m73-47" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="XHwMdBdWKg2Phqc04OuS-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hD8PaEHKVdJUjt3I9m73-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Beck et al. - 2005 - Objectif agrégation mathématiques" vertex="1">
           <mxGeometry height="120" width="250" x="-2990" y="2503.75" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="D. LESESVRE et al. - 2020 - 131 DÉVELOPPEMENTS pour l&#39;oral. AGRÉGATION EXTERNE MATHÉMATIQUES / INFORMATIQUE" vertex="1">
+          <mxGeometry height="120" width="250" x="-2990" y="2673" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;div&gt;Berhuy - 2025 - Algèbre le grand combat&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="250" x="-3270" y="2673" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;div&gt;Mazet - 1996 - Algèbre et géométrie pour le CAPES et l&#39;agrégation.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="250" x="-2990" y="2843" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Fleury et al. - 2023 - Algèbre et calcul formel agrégation de mathématiques, option C&amp;nbsp;" vertex="1">
+          <mxGeometry height="120" width="250" x="-3270" y="2843" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-32" edge="1" parent="1" source="wSUD1_3KXSA2d0AoZhnN-15" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="XHwMdBdWKg2Phqc04OuS-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-15" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Dreveton - 2019 - Lecons pour l&#39;agregation de mathematiques - Preparation a l&#39;oral.pdf" vertex="1">
+          <mxGeometry height="120" width="250" x="-2990" y="2990" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-29" edge="1" parent="1" source="wSUD1_3KXSA2d0AoZhnN-16" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="XHwMdBdWKg2Phqc04OuS-184">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Lavigne - 2018 - 70 développements possibles pour l&#39;agrégation" vertex="1">
+          <mxGeometry height="120" width="250" x="-3270" y="2990" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Dantzer - 2021 - Mathématiques pour l&#39;agrégation analyse et probabilités" vertex="1">
+          <mxGeometry height="120" width="250" x="-2990" y="3130" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-39" edge="1" parent="1" source="wSUD1_3KXSA2d0AoZhnN-19" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="XHwMdBdWKg2Phqc04OuS-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Bernis et Bernis - 2018 - Analyse pour l&#39;agrégation de mathématiques 40 développements" vertex="1">
+          <mxGeometry height="120" width="250" x="-2990" y="3277" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Dumas - 1999 - Modélisation à l&#39;oral de l&#39;agrégation calcul scientifique" vertex="1">
+          <mxGeometry height="120" width="250" x="-3270" y="3277" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-36" edge="1" parent="1" source="wSUD1_3KXSA2d0AoZhnN-21" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="XHwMdBdWKg2Phqc04OuS-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Chambert-Loir et al. - 1997 - Exercices de mathématiques pour l&#39;agrégation, Analyse" vertex="1">
+          <mxGeometry height="120" width="250" x="-2990" y="3430" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-37" edge="1" parent="1" source="wSUD1_3KXSA2d0AoZhnN-22" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="XHwMdBdWKg2Phqc04OuS-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Francinou et Gianella - 1994 - Exercices de mathématiques pour l&#39;agrégation, Algèbre 1" vertex="1">
+          <mxGeometry height="120" width="250" x="-3270" y="3430" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-35" edge="1" parent="1" source="wSUD1_3KXSA2d0AoZhnN-23" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="XHwMdBdWKg2Phqc04OuS-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Chambert-Loir et Fermigier - 1995 - Exercices de mathématiques pour l&#39;agrégation, Analyse 2" vertex="1">
+          <mxGeometry height="120" width="250" x="-2990" y="3590" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Tauvel - 1994 - Exercices de mathématiques pour l&#39;agrégation Algebre 2" vertex="1">
+          <mxGeometry height="120" width="250" x="-3270" y="3590" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-34" edge="1" parent="1" source="wSUD1_3KXSA2d0AoZhnN-25" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="XHwMdBdWKg2Phqc04OuS-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Nourdin - 2006 - Agrégation de mathématiques - Epreuve orale - 68 thèmes pour se preparer efficacement" vertex="1">
+          <mxGeometry height="120" width="250" x="-2990" y="3750" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Rombaldi - 2018 - Exercices et problèmes corrigés pour l&#39;agrégation de mathématiques" vertex="1">
+          <mxGeometry height="120" width="250" x="-3270" y="3750" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-33" edge="1" parent="1" source="wSUD1_3KXSA2d0AoZhnN-27" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="XHwMdBdWKg2Phqc04OuS-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Queffélec et Zuily - 2013 - Analyse pour l&#39;agrégation cours et exercices corrigés" vertex="1">
+          <mxGeometry height="120" width="250" x="-3270" y="3900" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="120" width="250" x="-2990" y="3900" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
