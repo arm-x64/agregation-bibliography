@@ -2,7 +2,7 @@
 
 ## French
 
-* Chambert-Loir et al. - 1997 - Exercices de mathématiques pour l'agrégation, Analyse (two books?) :
+* Chambert-Loir et al. - 1997 - Exercices de mathématiques pour l'agrégation, Analyse :
   1. V. I. Arnold, Équations différentielles ordinaires, Éditions Mir, 1974.
   1. V. I. Arnold, Chapitres supplémentaires de la théorie des équations différentielles ordinaires, Éditions Mir, 1980.
   1. T. Bedford, M. Keane et C. Series, Ergodic Theory, Symbolic Dynamics and Hyperbolic Spaces, Oxford University Press, 1991.
