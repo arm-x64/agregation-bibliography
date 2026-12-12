@@ -2,6 +2,53 @@
 
 ## French
 
+* Queffélec et Zuily - 2013 - Analyse pour l'agrégation cours et exercices corrigés :
+  1. N. K. Bary, A Treatise on Trigonometric Series, Pergamon Press, 1964.
+  1. P. Billingsley, Probability and Measure, 3rd edition, John Wiley & Sons, New York, 1995.
+  1. H. Cartan, Théorie élémentaire des fonctions analytiques d'une ou plusieurs variables complexes, Hermann, Paris, 1961.
+  1. L. Carleson, T. W. Gamelin, Complex Dynamics, Springer-Verlag, 1993.
+  1. D. Choimet, H. Queffélec, Analyse mathématique : grands théorèmes du vingtième siècle, Calvage & Mounet, 2009.
+  1. G. Choquet, Topologie, Masson, 2000.
+  1. K. L. Chung, A First Course in Probability Theory, Academic Press, New York, 1974.
+  1. L. Comtet, Analyse combinatoire, Presses universitaires de France (PUF), 1970.
+  1. P. J. Davis, Interpolation and Approximation, Blaisdell Publishing Company, New York, 1963.
+  1. J. Diestel, Sequences and Series in Banach Spaces, Springer-Verlag, 1984.
+  1. P. Doukhan, J.-C. Siffre, Cours d'analyse, Dunod, 2001.
+  1. P. Duren, On the Bloch-Nevanlinna conjecture, Colloquium Mathematicum, vol. 20, 1969, p. 295–297.
+  1. H. G. Eggleston, Convexity, Cambridge University Press, 1958.
+  1. W. Feller, An Introduction to Probability Theory and Its Applications, vol. I, 3rd edition, John Wiley & Sons, 1968.
+  1. W. Feller, An Introduction to Probability Theory and Its Applications, vols. I–II, John Wiley & Sons, 1968.
+  1. W. Feller, An Extension of the Law of the Iterated Logarithm, Journal of Mathematics and Mechanics, vol. 18, 1968, p. 343–355.
+  1. A. Gramain, Topologie des surfaces, Presses universitaires de France (PUF), 1971.
+  1. G. H. Hardy, E. M. Wright, An Introduction to the Theory of Numbers, Clarendon Press, Oxford, 5th edition, 1979.
+  1. V. Havin, B. Jöricke, The Uncertainty Principle in Harmonic Analysis, Springer-Verlag, 1994.
+  1. K. Hoffman, Banach Spaces of Analytic Functions, Prentice-Hall, 1962.
+  1. E. Hlawka, J. Schoißengeier, R. Taschner, Geometric and Analytic Number Theory, Springer-Verlag, 1991.
+  1. G. J. O. Jameson, Topology and Normed Spaces, Chapman and Hall, 1974.
+  1. J.-P. Kahane, Some Random Series of Functions, Cambridge University Press, 2nd edition, 1985.
+  1. Y. Katznelson, An Introduction to Harmonic Analysis, John Wiley & Sons, 1968.
+  1. S. G. Krantz, Complex Analysis: The Geometric Viewpoint, Carus Mathematical Monographs, 1990.
+  1. S. Lang, Complex Analysis, Graduate Texts in Mathematics, vol. 103, Springer-Verlag.
+  1. J. Lindenstrauss, L. Tzafriri, Classical Banach Spaces, Springer-Verlag, 1979.
+  1. D. Luçon, Équations différentielles linéaires, Revue de la filière Mathématiques, 1985.
+  1. E. Lukacs, Characteristic Functions, Griffin, London, 1970.
+  1. W. Magnus, S. Winkler, Hill's Equation, Interscience Publishers, 1966.
+  1. R. Narasimhan, Several Complex Variables, Chicago Lectures in Mathematics, University of Chicago Press, 1971.
+  1. J. Neveu, Bases mathématiques du calcul des probabilités, Masson, 1970.
+  1. D. J. Newman, Simple analytic proof of the prime number theorem, The American Mathematical Monthly, vol. 87, 1980, p. 693–696.
+  1. J.-Y. Ouvrard, Probabilités, tome 1, Cassini, 1998.
+  1. J.-Y. Ouvrard, Probabilités, tome 2, Cassini, 2001.
+  1. L. Perko, Differential Equations and Dynamical Systems, Springer-Verlag, 1991.
+  1. H. Queffélec, Topologie, Dunod, 2012.
+  1. A. Rényi, Calcul des probabilités, Dunod, 1966.
+  1. F. Riesz, B. Sz.-Nagy, Leçons d'analyse fonctionnelle, Gauthier-Villars, 1953.
+  1. W. Rudin, Real and Complex Analysis, 3rd edition, McGraw-Hill, 1987.
+  1. W. Rudin, Analyse réelle et complexe, Dunod, 2009.
+  1. W. Rudin, Functional Analysis, McGraw-Hill, 1991.
+  1. A. N. Shiryaev, Probability, 2nd edition, Springer-Verlag, 1996.
+  1. W. F. Stout, Almost Sure Convergence, Academic Press, New York, 1974.
+  1. D. W. Stroock, Probability Theory: An Analytic View, Cambridge University Press, 1994.
+  1. K. Zhu, Operator Theory in Function Spaces, 2nd edition, American Mathematical Society, Mathematical Surveys and Monographs, vol. 138, 2007.
 * Nourdin - 2006 - Agrégation de mathématiques - Epreuve orale - 68 thèmes pour se preparer efficacement:
   1. Jean-Marie Arnaudiès et José Bertin, Groupes, algèbre et géométrie, Ellipses, 1993.
   2. Jean-Marie Arnaudiès et Henri Fraysse, Cours de mathématiques, Dunod, 1987.
