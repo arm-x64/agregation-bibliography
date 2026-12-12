@@ -2,6 +2,7 @@
 
 ## French
 
+* Mazet - 1996 - Algèbre et géométrie pour le CAPES et l'agrégation.
 * Fleury et al. - 2023 - Algèbre et calcul formel agrégation de mathématiques, option C :
   1. Alain BOSTAN, Frédéric CHYZAK, Marc GIUSTI, Romain LEBRETON, Grégoire LECERF, Bruno SALVY et Éric SCHOST : Algorithmes efficaces en calcul formel. licence CC-BY-SA 4.0., 2017.  
   1. Marcel BERGER : Géométrie. Cedic/Fernand Nathan, 1977. 
