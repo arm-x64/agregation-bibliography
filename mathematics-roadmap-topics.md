@@ -2,6 +2,126 @@
 
 ## French
 
+* Leçons pour l’agrégation de mathématiques - Préparation à l’oral Dreveton, Maximilien & Lhabouz, Joachim :
+  1. Michel ALESSANDRI : Thèmes de géométrie agrégation de mathématiques :  groupes en situation géométrique. Dunod, 1999. 
+  1. Eric AMAR et Etienne MATHERON : Analyse complexe. Cassini, 2003. 
+  1. André AVEZ: Calcul différentiel. Elsevier Masson, 1997. 
+  1. André AVEZ : La leçon d’analyse à l’oral de l’agrégation. Masson, 1997. 
+  1. Julien BERNIS et Laurent BERNIS : Analyse pour l’agrégation de mathématiques, 40 développements. Ellipses, 2018. 
+  1. Michel BENAIM et Nicole EL KAROUI : Promenade aléatoire : Chaines de  Markov et simulations ; martingales et stratégies. Ecole Polytechnique, 2005. 
+  1. Marcel BERGER : Géométrie : Tome 1. Cassini, 2016. 
+  1. Jean de BIASI : Mathématiques pour le CAPES et l’Agrégation Interne. Ellipses,  2004. 
+  1. Patrick BILLINGSLEY : Probability and Measure. Wiley, 2012. 
+  1. Philippe BARBE et Michel LEDOUX : Probabilité. EDP Sciences, 2007. 
+  1. Francois BAYEN et Christian MARGARIA : Problèmes de mathématiques appliquées, tome 2 : Espaces de Hilbert et opérateurs. Ellipses, 1986. 
+  1. Vincent BECK, Jérôme MALICK et Gabriel PEYRE : Objectif Agrégation. H et  K, 2005. 
+  1. Jean-Michel BONY : Cours d’analyse - Théorie des distributions et analyse de  Fourier. Ellipses, 2001. 
+  1. Haim BREZIS : Analyse fonctionelle - Théorie et applications. Dunod, 2005 
+  1. Nicolaas G. de BRUIJN : Asymptotic Methods in Analysis. North-Holland Publishing Co., 1958. 
+  1. Joél BENOIST et Alain SALINIER : Exercices de calcul intégral, avec rappels  de cours. Dunod, 2001. 
+  1. Thomas H. CORMEN et AL. : Algorithmique - 3ème édition - Cours avec 957  exercices et 158 problèmes. Dunod, 2010. 
+  1. Marie COTTRELL et AL: Exercices de probabilités (4ème édition). Cassini,  2011. 
+  1. Bernard CANDELPERGHER : Calcul intégral. Cassini, 2009. 
+  1. Bernard CANDELPERGHER : Théorie des probabilités : Une introduction élémentaire. Calvage et Mounet, 2013. 
+  1. Jean-Claude CARREGA : Théorie des corps. Editions Hermann, 2001. 
+  1. Philippe CALDERO et Jérôme GERMONI: Histoires hédonistes de groupes et de  géométries, Tome premier. Calvage et Mounet, 2013. 
+  1. Philippe CALDERO et Jérôme GERMONI: Histoires hédonistes de groupes et de  géométries, Tome 2. Calvage et Mounet, 2015. 
+  1. Philippe CALDERO et Jérôme GERMONI : Nouvelles histoires hédonistes de  groupes et de géométries - Tome 1. Calvage et Mounet, 2017. 
+  1. Philippe G. CIARLET : Introduction à l’analyse numérique matricielle et à l’optimisation - cours et exercices corrigés. Dunod, 2007. 
+  1. Antoine CHAMBERT-LOIR : Algèbre corporelle. Ecole polytechnique, 2002. 
+  1. Antoine CHAMBERT-LOIR et Stéfane FERMIGIER : Analyse 2, exercices. Agrégation de mathématiques. Dunod, 1999. 
+  1. Michel CROUZEIX et Alain L. MIGNOT : Analyse numérique des équations  différentielles. Elsevier Masson, 1997. 
+  1. Michel COGNET : Algèbre bilinéaire. Bréal, 2002. 
+  1. Pierre COLMEZ : Éléments d’analyse et d’algébre (et de théorie des nombres).  Ecole Polytechnique, 2011. 
+  1. Francois COMBES : Algèbre et géométrie : Agrégation - CAPES- Licence Maitrise. Bréal, 1998. 
+  1. Keith CONRAD : The origin of representation theory. http: //www.math.  uconn.edu/~kconrad/articles/groupdet .pdf, 1998. 
+  1. Anne CORTELLA : Algèbre : Théorie des groupes. Vuibert, 2011. 
+  1. Olivier DEBARRE : Réduction des endomorphismes. https://www.math.  ens.fr/~debarre/ReducEndo.pdf, 2004. 
+  1. Michel DEMAZURE : Cours d’algébre. Cassini, 2009. 
+  1. Jean-Pierre DEMAILLY : Analyse numérique et équations différentielles. EDP  Sciences, 2016. 
+  1. Rick DURETT : Probability Theory and Examples. Cambridge Series in Statistical and Probabilistic Mathematics, 2013. 
+  1. Mohammed EL AMRANI: Analyse de Fourier dans les espaces fonctionnels,  niveau M1. Ellipses, 2008. 
+  1. Jean-Denis EIDEN : Géometrie analytique classique. Calvage et Mounet, 2009. 
+  1. William John ELLISON : Les nombres premiers. Hermann, 1975. 
+  1. Dominique FOATA et Aimé FUCHS : Calcul des probabilités. Dunod, 1998. 
+  1. Serge FRANCINOU, Hervé GIANELLA et Serge NICOLAS : Exercices de mathématiques. Oraux X-ENS. Algébre 2. Cassini, 2009. 
+  1. Serge FRANCINOU, Hervé GIANELLA et Serge NICOLAS : Exercices de mathématiques. Oraux X-ENS. Analyse 4. Cassini, 2012. 
+  1. Serge FRANCINOU, Hervé GIANELLA et Serge NICOLAS : Exercices de mathématiques. Oraux X-ENS. Algébre 3. Cassini, 2013. 
+  1. Serge FRANCINOU, Hervé GIANELLA et Serge NICOLAS : Exercices de mathématiques. Oraux X-ENS. Analyse 2. Cassini, 2013. 
+  1. Serge FRANCINOU, Hervé GIANELLA et Serge NICOLAS : Exercices de mathématiques. Oraux X-ENS. Algèbre 1. Cassini, 2014. 
+  1. Serge FRANCINOU, Hervé GIANELLA et Serge NICOLAS : Exercices de mathématiques. Oraux X-ENS. Analyse 1. Cassini, 2018. 
+  1. Georges FLORY : Exercices de topologie et d’analyse. Vuibert, 1990. 
+  1. Felix GANTMACHER: Theory of Matrices : volume 2. American Mathematical  Society, 2000. 
+  1. Paul B. GARETT : Abstract Algebra. Chapman and Hall/CRC, 2007. 
+  1. Olivier GARET et Aline KURTZMANN : De l’intégration aux probabilités. Ellipses, 2011. 
+  1. Roger GODEMENT: Analyse mathématique I : Convergence, fonctions élémentaires. Springer, 2001. 
+  1. Roger GODEMENT : Analyse mathématique II : Calcul différentiel et intégral,  séries de Fourier, fonctions holomorphes. Springer, 2003. 
+  1. Xavier GOURDON : Les maths en tête : Algèbre 2ème édition. Ellipses, 2009. 
+  1. Xavier GOURDON : Les maths en tête : Analyse 2ème édition. Ellipses, 2009. 
+  1. Ivan GOZARD : Théorie de Galois : Niveau L3-MI1. Ellipses, 2009. 
+  1. Carl GRAHAM: Chaines de Markov - Cours et exercices corrigés. Dunod, 2008. 
+  1. Joseph GRIFONE : Algèbre linéaire 5e Edition. Editions Cépadués, 2015. 
+  1. Bertrand HAUCHECORNE : Les Contre-Exemples en Mathématiques. Ellipses,  2007. 
+  1. Florence HUBERT et John HUBBARD: Calcul scientifique : Tome2 : Equations  différentielles et équations aux dérivées partielles. Vuibert, 2006. 
+  1. Jean-Baptiste HIRIART-URRUTY : Optimisation et analyse convexe. EDP  Sciences, 2009. 
+  1. John HUBBARD et Beverly WEST : Equations différentielles et sytèmes dynamiques. Vuibert, 2019. 
+  1. Jean JACOD et Philip PROTTER : Calcul intégral. Cassini, 2002. 
+  1. Jean-Pierre KAHANE et AL: L’Enseignement des sciences mathématiques. Odile  Jacob, 2002. 
+  1. Jacques LAFONTAINE: Introduction aux variétés différentielles. EDP Sciences,  2010. 
+  1. Nicolas LERNER : A Course on Integration Theory. Birkhauser, 2014. 
+  1. Emmanuel LESIGNE : Pile ou Face : Une introduction aux théorémes limites du  Calcul des Probabilités. Ellipses, 2001. 
+  1. Daniel LI : Cours d’Analyse Fonctionnelle avec 200 Exercices Corrigés. Ellipses, 2013. 
+  1. Rudolf LIDL et Harald NIEDERREITER : Introduction to finite fields and their  applications. Cambridge University Press, 1996. 
+  1. Brigitte LUCQUIN : Equations aux dérivées partielles et leurs approximations.  Ellipses, 2004. 
+  1. Jean-Pierre MARCO et AL : Mathématiques L3 : Analyse - Cours complet avec  600 tests et exercices corrigés. Pearson Education, 2009. 
+  1. Jean-Pierre MARCO et AL : Mathématiques LI : Cours complet avec 1000 tests  et exercices corrigés. Pearson Education, 2010. 
+  1. Jean-Pierre MARCO: Analyse pour la licence. Dunod, 2002. 
+  1. Roger MANSUY et Rached MNEIMNÉ : Algèbre linéaire : Réduction des endomorphismes. Vuibert, 2016. 
+  1. Rached MNEIMNÉ et Frédéric TESTARD : Introduction à la théorie des groupes  de Lie classiques. Editions Hermann, 1997. [Mé10] Sylvie MÉLÉARD : Aléatoire : Introduction à la théorie et au calcul des probabilités. Ecole Polytechnique, 2010. 
+  1. James R. NORRIS : Markov Chains (Cambridge Series in Statistical and Probabilistic Mathematics). Cambridge University Press, 1997. 
+  1. Ivan NOURDIN : Agrégation de mathématiques Epreuve orale : 68 themes pour  se préparer efficacement. Dunod, 2006. 
+  1. Constantin NICULESCU et Lars-Erik PERSSON : Convex Functions and their  Applications : A Contemporary Approach. Springer, 2016. 
+  1. Patrice NAUDIN et Claude QUITTE : Algorithmique algébrique avec exercices  corrigés. Dunod, 1992. 
+  1. Jean-Yves OUVRARD : Probabilités : Tome 1, Licence - CAPES. Cassini, 2008. 
+  1. Jean-Yves OUVRARD : Probabilités : Tome 2, Master - Agrégation. Cassini,  2009. 
+  1. Etienne PARDOUX : Processus de Markov et applications - Algorithmes, réseaux, génome et finance. Dunod, 2007. 
+  1. Daniel PERRIN : Cours d’algébre. Ellipses, 1998. 
+  1. Daniel PERRIN : Mathématiques d’école : Nombres, mesures et géométrie. Cassini, 2011. 
+  1. Gabriel PEYRÉ : L’algébre discréte de la transformée de Fourier. Ellipses, 2004. 
+  1. Timothée PECATTE et Lucas ISENMANN : Développements pour l’agrégation  de mathématiques. Ellipses, 2019. 
+  1. Alain POMMELET : Cours d’analyse : Agrégation de mathématiques. Ellipses,  1998. 
+  1. Martine QUEFFELLEC et Hervé QUEFFELLEC : Analyse complexe et applications. Calvage et Moune, 2017. 
+  1. Hervé QUEFFELEC et Claude ZUILY : Analyse pour l’agrégation - 4e éd. Dunod,  2013. 
+  1. Gérard RAUCH: Les groupes finis et leurs représentations. Ellipses, 2001. 
+  1. Edmond RAMIS, Claude DESCHAMPS et Jacques ODOUX : Le cours de mathématiques - Tome 2 - 3e éd - Algébre et applications a la géométrie. Dunod, 2017. 
+  1. Jean-Etienne ROMBALDI : Eléments d’analyse réelle : CAPES et agrégation de  mathématiques. EDP Sciences, 2004. 
+  1. François ROUVIÈRE: Petit guide du calcul différentiel à l’usage de la licence et  l’agrégation. Cassini, 2015. 
+  1. Walter RUDIN : Analyse réelle et complexe - 3ème édition. Dunod, 2009. 
+  1. Jean-Pierre RAMIS, André WARUSFEL et AL : Mathématiques tout-en-un pour  la Licence : Niveau 1. Dunod, 2013. 
+  1. Jean-Pierre RAMIS, André WARUSFEL et AL : Mathématiques Tout-en-un pour  la Licence 2 : Cours complet, exemples et exercices corrigés. Dunod, 2014. 
+  1. Jean-Pierre RAMIS, André WARUSFEL, François MOULIN et AL: Algébre et  géométrie. De Boeck, 2010. 
+  1. Aviva SZPIRGLAS et AL : Mathématiques L3 : Algébre - Cours complet avec  400 tests et exercices corrigés. Pearson Education, 2009. 
+  1. Pierre SAMUEL : Théorie Algébrique des nombres. Editions Hermann, 1997. 
+  1. Laurent SCHWARTZ: Analyse, Tome 1 : théorie des ensembles et topologie.  Editions Hermann, 1997. 
+  1. Laurent SCHWARTZ : Théorie des distributions. Editions Hermann, 1997. 
+  1. Laurent SCHWARTZ : Analyse, Tome 3 : calcul intégral. Editions Hermann,  1998. 
+  1. Jean-Pierre SERRE: Représentations linéaires des groupes finis. Editions Hermann, 1998. 
+  1. Denis SERRE: Matrices : Théorie et pratique. Dunod, 2001. 
+  1. Philippe SAUX PICART et Eric RANNOU : Cours de calcul formel. Ellipses,  2002. 
+  1. Patrice STRUILLOU : Analyse de Fourier : Théorie et applications pour l’ingénieur et le physicien - Cours et exercices corrigés. Ellipses, 2012. 
+  1. Patrice TAUVEL : Géométrie - 2ème édition - Cours. Dunod, 2005. 
+  1. Frédéric TESTARD : Analyse mathématique. La maîtrise de l’implicite. Calvage  et Mounet, 2012. 
+  1. Claude TISSERON : Notions de topologie. Introduction aux espaces fonctionnels  - Deuxiéme cycle. Editions Hermann, 1997. 
+  1. Claude TISSERON : Géométries affine, projective et euclidienne. Editions Hermann, 2001. 
+  1. Paul-S TOULOUSE : Thèmes de probabilités et statistique. Dunod, 1999. 
+  1. Felix ULMER : Théorie des Groupes. Ellipses, 2012. 
+  1. Richard S. VARGA : Ger$gorin and His Circles. Springer-Verlag Berlin Heidelberg, 2004. 
+  1. Romain VIDONNE: Groupe circulaire, rotations et quaternions - Capes et Agrégation de mathématiques. Ellipses, 2001. 
+  1. https://www.wikipedia.org. 
+  1. Michel WILLEM : Analyse harmonique réelle. Editions Hermann, 1995. 
+  1. Michel WILLEM : Analyse fonctionnelle élémentaire. Vuibert, 2003. 
+  1. Alain YGER : Mathématiques L3 appliquées : cours complet avec 500 tests et  exercices corrigés. Pearson Education, 2009. 
+  1. Maxime ZAVIDOVIQUE : Un max de Math : Problèmes pour agrégatifs et mathématiciens en herbe ou confirmés. Calvage et mounet, 2013.
 * Lavigne - 2018 - 70 développements possibles pour l'agrégation :
   1. G. Allaire. Analyse Numérique et Optimisation. Ecole Polytechnique, 2005.
   1. N. Alon, J. H. Spencer, and P. Erdos. The Probabilistic Method Wiley,1992.
