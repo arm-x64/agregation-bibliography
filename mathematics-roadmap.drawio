@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/25.0.2 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36">
   <diagram id="uAUSS5AuCfC497PnXvrO" name="Page-1">
-    <mxGraphModel dx="7821" dy="4593" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="5194" dy="2517" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -698,7 +698,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="HZ-TQ83FuogPrPlQnaqr-110" parent="1" style="swimlane;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Introduction to Abstract Algebra" vertex="1">
-          <mxGeometry height="124" width="667.5" x="2539.3125" y="2021" as="geometry" />
+          <mxGeometry height="124" width="667.5" x="2490.0025" y="2008" as="geometry" />
         </mxCell>
         <mxCell id="HZ-TQ83FuogPrPlQnaqr-111" parent="HZ-TQ83FuogPrPlQnaqr-110" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Contemporary Abstract Algebra&lt;br&gt;&lt;b&gt;Joseph A. Gallian&lt;/b&gt;" vertex="1">
           <mxGeometry height="60" width="140" x="347.5" y="43.5" as="geometry" />
@@ -912,7 +912,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-8" parent="1" style="swimlane;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Motivation for Category Theory" vertex="1">
-          <mxGeometry height="200" width="388" x="3548.5625" y="2189" as="geometry" />
+          <mxGeometry height="200" width="388" x="3592.0025" y="2259" as="geometry" />
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-9" parent="XHwMdBdWKg2Phqc04OuS-8" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;span&gt;Conceptual Mathematics&lt;br&gt;&lt;b&gt;F. William Lawvere, Stephen H. Schanuel&lt;/b&gt;&lt;/span&gt;" vertex="1">
           <mxGeometry height="60" width="160" x="110" y="40" as="geometry" />
@@ -1001,7 +1001,7 @@
           <mxGeometry height="60" width="180" x="145" y="180" as="geometry" />
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-64" parent="1" style="swimlane;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Introduction to Lattice Theory" vertex="1">
-          <mxGeometry height="120" width="340" x="3178.5625" y="2189" as="geometry" />
+          <mxGeometry height="120" width="340" x="3300.0025" y="2004.5" as="geometry" />
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-65" parent="XHwMdBdWKg2Phqc04OuS-64" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Introduction to Lattices and Order&lt;br&gt;&lt;b&gt;B.A. Davey&lt;/b&gt;" vertex="1">
           <mxGeometry height="60" width="180" x="145" y="40" as="geometry" />
@@ -1074,7 +1074,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-84" parent="1" style="swimlane;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Introduction to Mathematical Statistics" vertex="1">
-          <mxGeometry height="280" width="540" x="4305.5625" y="2265" as="geometry" />
+          <mxGeometry height="280" width="540" x="4432.5625" y="2199" as="geometry" />
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-85" parent="XHwMdBdWKg2Phqc04OuS-84" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="An Introduction to Mathematical Statistics and Its Applications&lt;br&gt;&lt;b&gt;Richard Larsen, Morris Marx&lt;/b&gt;" vertex="1">
           <mxGeometry height="60" width="238" x="280" y="38" as="geometry" />
@@ -1126,7 +1126,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-94" parent="1" style="swimlane;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Advanced Probability Theory" vertex="1">
-          <mxGeometry height="103" width="1165.5" x="4422.5625" y="2589" as="geometry" />
+          <mxGeometry height="103" width="1165.5" x="4620.0025" y="2623" as="geometry" />
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-95" parent="XHwMdBdWKg2Phqc04OuS-94" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="An Introduction to Probability and Statistics&lt;br&gt;&lt;b&gt;V. K. Rohatgi, A. K. Md. E. Saleh&lt;/b&gt;" vertex="1">
           <mxGeometry height="60" width="205.5" x="160" y="33" as="geometry" />
@@ -1147,7 +1147,7 @@
           <mxGeometry height="60" width="170" x="835.5" y="33" as="geometry" />
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-103" parent="1" style="swimlane;startSize=23;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Advanced Mathematical Statistics" vertex="1">
-          <mxGeometry height="270" width="385" x="4853.6875" y="2823" as="geometry" />
+          <mxGeometry height="270" width="385" x="4859.9975" y="2850.5" as="geometry" />
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-104" parent="XHwMdBdWKg2Phqc04OuS-103" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Statistical Inference&lt;br&gt;&lt;b&gt;George Casella, Roger L. Berger&lt;/b&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="24.5" y="40" as="geometry" />
@@ -1196,7 +1196,7 @@
           <mxGeometry height="60" width="130" x="160" y="40" as="geometry" />
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-116" parent="1" style="swimlane;fillColor=#e1d5e7;strokeColor=#9673a6;" value="Philosophy of Probability and Statistics" vertex="1">
-          <mxGeometry height="302.5" width="330" x="5268.6875" y="2823" as="geometry" />
+          <mxGeometry height="302.5" width="330" x="5455.4975" y="2750" as="geometry" />
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-117" parent="XHwMdBdWKg2Phqc04OuS-116" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;" value="&lt;div&gt;Interpreting Probability: Controversies and Developments in the early twentieth century&lt;/div&gt;&lt;div&gt;&lt;b&gt;David Howie&lt;/b&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="250" x="36.5" y="175" as="geometry" />
@@ -1220,7 +1220,7 @@
           <mxGeometry height="45" width="150" x="160" y="245" as="geometry" />
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-125" parent="1" style="swimlane;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Introduction to Game Theory" vertex="1">
-          <mxGeometry height="270" width="289" x="3986.5625" y="2265" as="geometry" />
+          <mxGeometry height="270" width="289" x="4011.0025" y="2309" as="geometry" />
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-126" parent="XHwMdBdWKg2Phqc04OuS-125" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;div&gt;Strategy&lt;/div&gt;&lt;div&gt;&lt;b&gt;Joel Watson&lt;/b&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="120" x="156" y="34.94117647058829" as="geometry" />
@@ -1325,7 +1325,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-178" parent="1" style="swimlane;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Algebraic Geometry Motivation" vertex="1">
-          <mxGeometry height="106" width="347" x="2801.5625" y="2189" as="geometry" />
+          <mxGeometry height="106" width="347" x="3114.3125" y="2206" as="geometry" />
         </mxCell>
         <mxCell id="XHwMdBdWKg2Phqc04OuS-183" parent="XHwMdBdWKg2Phqc04OuS-178" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Introduction to Algebraic Geometry&lt;br&gt;&lt;b&gt;Brendan Hassett&lt;/b&gt;" vertex="1">
           <mxGeometry height="60" width="140" x="197" y="34.5" as="geometry" />
@@ -1411,7 +1411,7 @@
           <mxGeometry height="60" width="260" x="20" y="270" as="geometry" />
         </mxCell>
         <mxCell id="GhOrqRIWr9mbEWzN8t90-1" parent="1" style="swimlane;startSize=23;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Stochastic Calculus" vertex="1">
-          <mxGeometry height="260" width="493.5" x="4330.1875" y="2823" as="geometry" />
+          <mxGeometry height="260" width="493.5" x="4299.9975" y="2813" as="geometry" />
         </mxCell>
         <mxCell id="GhOrqRIWr9mbEWzN8t90-2" parent="GhOrqRIWr9mbEWzN8t90-1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Applied Stochastic Differential Equations&lt;br&gt;&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;b&gt;Simo Särkkä,&amp;nbsp;&lt;/b&gt;&lt;/span&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;&lt;b&gt;Arno Solin&lt;/b&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="226.5" x="13.5" y="108" as="geometry" />
@@ -1432,7 +1432,7 @@
           <mxGeometry height="60" width="224.75" x="253.5" y="180" as="geometry" />
         </mxCell>
         <mxCell id="GhOrqRIWr9mbEWzN8t90-16" parent="1" style="swimlane;startSize=23;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Time Series Analysis" vertex="1">
-          <mxGeometry height="190" width="493.5" x="3899.0625" y="2589" as="geometry" />
+          <mxGeometry height="190" width="493.5" x="3740.0025" y="2681" as="geometry" />
         </mxCell>
         <mxCell id="GhOrqRIWr9mbEWzN8t90-17" parent="GhOrqRIWr9mbEWzN8t90-16" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;div&gt;&lt;span style=&quot;background-color: initial;&quot;&gt;Introduction to Time Series Analysis and Forecasting&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;Douglas C. Montgomery, Cheryl L. Jennings, Murat Kulahci&lt;/b&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="396.5" x="48.5" y="108" as="geometry" />
@@ -1545,7 +1545,7 @@
           <mxGeometry height="120" width="250" x="-1522" y="4374" as="geometry" />
         </mxCell>
         <mxCell id="wSUD1_3KXSA2d0AoZhnN-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#60A917;strokeColor=#6c8ebf;" value="&lt;div&gt;Berhuy - 2025 - Algèbre le grand combat&lt;/div&gt;" vertex="1">
-          <mxGeometry height="120" width="250" x="-2084" y="4576" as="geometry" />
+          <mxGeometry height="120" width="250" x="-2084" y="4660" as="geometry" />
         </mxCell>
         <mxCell id="wSUD1_3KXSA2d0AoZhnN-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#60A917;strokeColor=#6c8ebf;" value="&lt;div&gt;Mazet - 1996 - Algèbre et géométrie pour le CAPES et l&#39;agrégation.&lt;/div&gt;" vertex="1">
           <mxGeometry height="120" width="250" x="-1817.835" y="3588" as="geometry" />
@@ -1635,16 +1635,6 @@
               <mxPoint x="-1651.14" y="4333" />
               <mxPoint x="-2332.33" y="4333" />
             </Array>
-          </mxGeometry>
-        </mxCell>
-        <mxCell id="wSUD1_3KXSA2d0AoZhnN-54" edge="1" parent="1" source="wSUD1_3KXSA2d0AoZhnN-22" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="-2100" y="4610" />
-              <mxPoint x="-2670" y="4610" />
-            </Array>
-            <mxPoint x="-2100" y="4274" as="sourcePoint" />
-            <mxPoint x="-2670" y="4632" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="wSUD1_3KXSA2d0AoZhnN-55" edge="1" parent="1" source="wSUD1_3KXSA2d0AoZhnN-22" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5714;exitY=1;entryX=0.4;entryY=0;" target="wSUD1_3KXSA2d0AoZhnN-16">
@@ -1854,20 +1844,8 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="wSUD1_3KXSA2d0AoZhnN-84" edge="1" parent="1" source="HZ-TQ83FuogPrPlQnaqr-114" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wSUD1_3KXSA2d0AoZhnN-2">
-          <mxGeometry relative="1" as="geometry">
-            <Array as="points">
-              <mxPoint x="2619.8" y="1851.5" />
-              <mxPoint x="2738.4" y="1851.5" />
-              <mxPoint x="2738.4" y="1935.5" />
-              <mxPoint x="4261.9" y="1935.5" />
-              <mxPoint x="4261.9" y="2978.5" />
-              <mxPoint x="3346.4" y="2978.5" />
-              <mxPoint x="3346.4" y="3296.5" />
-              <mxPoint x="3200.4" y="3296.5" />
-              <mxPoint x="3200.4" y="3317.5" />
-              <mxPoint x="-2505" y="3317.5" />
-            </Array>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-84" edge="1" parent="1" source="HZ-TQ83FuogPrPlQnaqr-114" style="edgeStyle=orthogonalEdgeStyle;curved=0;rounded=1;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="wSUD1_3KXSA2d0AoZhnN-2">
+          <mxGeometry relative="1" x="-0.0963" as="geometry">
             <mxPoint x="590" y="3061.3888888888887" as="targetPoint" />
           </mxGeometry>
         </mxCell>
