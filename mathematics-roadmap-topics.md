@@ -142,7 +142,111 @@
   83. Günter M. ZIEGLER : Lectures on Polytopes. Springer, 1995. 
   84. Claude ZUILY : Éléments de distributions et d’équations aux dérivées partielles. Dunod, 2002. 
   85. Éric AMAR et Étienne MATHERON : Analyse complexe. Cassini, 2004.
-
+* D. LESESVRE et al. - 2020 - 131 DÉVELOPPEMENTS pour l'oral. AGRÉGATION EXTERNE MATHÉMATIQUES / INFORMATIQUE :
+  1. G. Allaire. Analyse numérique et optimisation. Presses de l’École  Polytechnique, 2012.
+  1. M. A. Armstrong. Groups and Symmetry. Springer, 1988.
+  1. V. Bansaye and al. Maths la Terminale S. Ellipses, 2016.
+  1. H. Barendregt. The Lambda Calculus. College Publications, 2012.
+  1. M. Berger. Geometry I. Springer, 1987.
+  1. H. Brézis. Analyse fonctionnelle. Dunod, 1987.
+  1. B. Candelpergher. Calcul Intégral. Cassini, 2009.
+  1. H. Cartan. Théorie élémentaire des fonctions analytiques d’une ou  plusieurs variables complexes. Hermann, 1997.
+  1. O. Carton. Langages formels, calculabilité et complexité. Vuibert,  2014.
+  1. V. Christianto. A new wave quantum relativistic equation from quaternionic representation of Maxwell-Dirac isomorphism as an alternative to Barut-Dirac equation. Electronic Journal of Theoretical Physics (EJTP), 3(12) :117–144, 2006.
+  1. T. Cormen, C. Leiserson, R. Rivest, and C. Stein. Introduction à  l’algorithmique. Dunod, 2010.
+  1. J.-M. Coron. Control and Nonlinearity. American Mathematical  Society, 2007.
+  1. D. Choimet and H. Queffélec. Analyse mathématique.Grands théorèmes  du vingtième siècle. Calvage & Mounet, 2009.
+  1. Jean-Pierre Demailly. Analyse numérique et équations différentielles.  EDP Sciences, 2006.
+  1. J. Dixon. The Permutation Groups. Springer, 1996.
+  1. R. Douc, E. Moulines, P. Priouret, and P. Soulier. Markov chains.  Springer, 01 2018.
+  1. J. Faraut. Analyse sur les groupes de Lie : une introduction. Calvage  & Mounet, 2018.
+  1. S. Francinou and H. Gianella. Exercices de mathématiques pour l’agrégation : Algèbre 1. Masson, 1997.
+  1. M. Garey and D. Johnson. Computers and Intractability : A Guide to  the Theory of Np-Completeness. Freeman, 1979.
+  1. R. E. Greene and G. Krantz. Function Theory of One Complex  Variable. American Mathematical Society, 2006.
+  1. O. Garet and A. Kurtzmann. De l’intégration aux probabilités (2ème  édition). Ellipses, 2019.
+  1. D. Gorenstein. Finite Simple Groups : An Introduction to Their  Classification. Plenum, 1982.
+  1. X. Gourdon. Les maths en tête. Analyse. Ellipses, 2020.
+  1. C. Hankin. Lambda Calculi, a guide for computer scientists. Clarendon  Press Oxford, 1994.
+  1. Y. Hellegouarch. Invitation aux mathématiques de Fermat-Wiles.  Dunod, 2001.
+  1. J. E. Humpreys. Introduction to Lie Algebras and Representation  Theory. Springer-Verlag, 1980.
+  1. H. Iwaniec. Topics in Classical Automorphic Forms. American Mathematical Society, 1997.
+  1. P. M. Jack. Physical space as a quaternion structure : Maxwell  equations. A brief note. arXiv : 0307038, 2003.
+  1. G. James and M. Liebeck. Representations and Characters of Groups.  Cambridge University Press, 2001.
+  1. J. Jacod and P. Protter. L’essentiel en théorie des probabilités. Cassini,  2003.
+  1. S. Katok. Fuchsian Groups. University of Chicago Press, 1992.
+  1. N. Koblitz. p-adic Numbers, p-adic Analysis and Zeta functions.  Springer, 1984.
+  1. W. Miller. The maximum order of an element of a finite symmetric  group. The American Mathematical Monthly, 94(6) :497–506, 1987.
+  1. R. Mneimné and F. Testard. Introduction à la théorie des groupes de  Lie classiques. Hermann, 1997.
+  1. M. R. Murty. Prime numbers and irreducible polynomials. American  Mathematical Monthly, 109(5) :452–458, 2002.
+  1. H. R. Nielson and F. Nielson. Semantics with applications. Springer,  2007.
+  1. C. H. Papadimitriou. Computational Complexity. Pearson, 1993.
+  1. D. Perrin, M. Cabanes, and M. Duchene. Cours d’algèbre, volume 30.  Ellipses Paris, 1996.
+  1. R. L. Pouso. Peano’s existence theorem revisited. 2012.
+  1.08] M. Paterson, Y. Peres, M. Thorup, P. Winkler, and U. Zwick. Maximum overhang. arxiv : 0707.0093, 2008.
+  1. H. Queffélec and C. Zuily. Analyse pour l’agrégation. Dunod, 2013.
+  1. RMS. Épreuves orales des concours d’entrée aux grandes écoles, No  110. RMS, 2001.
+  1. François Rouvière. Petit guide de calcul différentiel à l’usage de la  licence et de l’agrégation. Cassini, 2003.
+  1. P. Samuel. Théorie algébrique des nombres. Hermann, 1967.
+  1. J.-P. Serre. Représentations linéaires des groupes finis. Hermann,  1967.
+  1. A. Shamir. Ip = pspace. J. ACM, 39(4) :869–877, October 1992.
+  1. M. G. Sergei, V. K. Kira, and V. K. Vladislav. On a quaternionic  maxwell equation for the time-dependent electromagnetic field in a chiral medium. Journal of Physics A : Mathematical and General, 37(16) :4641–4647, apr 2004.
+  1. O. Schreier and B. L. van der Waerden. Die automorphismon der  projektiven gruppen. In Abhandlungen aus dem Mathematischen Seminar der Universität Hamburg, volume 6, pages 303–322. Springer, 1928.
+  1. P. Tauvel. Corps commutatifs et théorie de Galois. Calvage & Mounet,  2008.
+  1. G. Tenenbaum. Introduction à la théorie analytique et probabiliste des  nombres. coll. Échelles. Belin, 2008.
+  1. F. Testard. Analyse mathématique - la maîtrise de l’implicite. Calvage  & Mounet, 2012.
+  1. A. Tissier. R502 : Une étude qualitative d’équation différentielle. In  Revue de la Filière Mathématiques, number 120–4. 2010.
+  1. R. C. Vaughan. The Hardy-Littlewood method. Cambridge University  Press, 1997.
+  1. P. Wolper. Introduction à la calculabilité. Dunod, 2006.
+* Algèbre : le grand combat: Cours et exercices :
+  1. J.-M. Arnaudiès, J. Bertin, Groupes, algèbres et géométrie, Tome 1. Ellipses, 1993. 
+  1. J.-M. Arnaudiès, J. Bertin, Groupes, algèbres et géométrie, Tome 2. Ellipses, 1995. 
+  1. J.-M. Arnaudiès, H. Fraysse, Cours de mathématiques, tome 1:algèbre. Dunod Université, 1987. 
+  1. Y. Amice, Lesnombresp-adiques. PUF, 1975
+  1. E. Artin, Algèbre géométrique. Éditions Jacques Gabay, 1962. 
+  1. M. Artin, Algebra. Secon de dition. Pearson, 2010. 
+  1. V. Beck, J. Malick, G. Peyré, Objectif Agrégation.  Deuxième édition. Éditions H&K, 2005. 
+  1. J.-C. Carrega, Théorie des corps :La règle et le compas. Nouvelle édition. Coll. Formation des enseignants, Hermann, 2001. 
+  1. G. Berhuy, Modules : théorie, pratique ... et un peu d’arithmétique. Mathématiques en devenir 109, Calvage & Mounet , 2012. 
+  1. G. Berhuy, Jeux d'ampoules ( ou comment éviter lac rise de nerfs à un électricien dépressif à coup d’algèbre linéaire sur F2). Quadrature 79, 32-42, Janvier-Février-Mars 2011. 
+  1. G. Berhuy, Corps gauches et codes Wifi. Quadrature 85, 33-41, Janvier-Février-Mars 2015. 
+  1. G. Berhuy, F. Oggier, An introduction to central simple algebras and their applications to wireless communication. Mathematical Surveys and Monographs 191, AMS(2013) 
+  1. E. A. Bender, Characteristic polynomials of symmetric matrices. Pacific J. Math. 25 (1968), 433-431
+  1. E. A. Bender, The dimension of symmetric matrices with a given minimal polynomial. Linear Alg. and Appl. 3 (1970), 115-123
+  1. N. Bourbaki, Algèbre, chapitres 1 à 3. Springer, 2007. 
+  1. Thomas Chomette, Les colliers de G. Polyà. http://culturemath.ens.fr/maths/pdf/combi/polya.pdf
+  1. Thomas Chomette, Construction des polygones réguliers, http://eulturemath.ens.fr/maths/pdf/geometrie/polygones.pdf
+  1. Chambert-Loir, Algèbre corporelle. Éditions de l'ÉcolePolytechnique, 2005,
+  1. H. Cohen, À Course in Computational Number Theory. Graduate Texts in  Mathematics 138, Springer, 1993. 
+  1. P. Colmez, Éléments d'analyse et d’algèbre (et de théorie des nombres). Nouvelle édition. Éditions de l’École Polytechnique, Ellipses, 2012. 
+  1. Keith Conrad, Transitive Group Actions. Disponible à l'adresse  https ://math.uconn.edu/ kconrad/blurbs/grouptheory/transitive.pdf 
+  1. M. Coste, Algèbre linéaire sur les entiers. Disponible sur http ://agregmaths.univ-rennes1.fr/documentation/docs/alglinent.pdf 
+  1. M. Coste, Jeu de taquin et générateurs du groupe alterné. Disponible à  l’adresse : http ://agreg-maths.univ-rennesl.fr/documentation/docs /taquin.pdf 
+  1. A. Debreil, Groupes finis et treillis de leurs sous-groupes. Mathématiques en  devenir 114, (deuxième édition). Calvage & Mounet, 2025. 
+  1. E. Driver, P.A. Leonard, K.S. Williams, Irreducible Quartic Polynomials  with Factorizations Modulo p. American Mathematical Monthly, Vol. 112, No. 10 (2005), 876-890 
+  1. C. de Séguins Pazzis, Invitation aux formes quadratiques. Mathématiques en  devenir 104, Calvage et Mounet, 2010 
+  1. J.-P. Escofier, Galois theory. Graduate Texts in Mathematics 204, Springer,  2000. 
+  1. D.E. Fields, Zero divisors and nilpotent elements in power series rings. Proceedings of the AMS Vol. 27 No 3 (1971), 427-433. 
+  1. F. Gouvéa, p-adic numbers : an introduction. Second edition. Universitext,  Springer, 1997. 
+  1. G. Gras, M.-N. Gras, Algèbre fondamentale, arithmétique. Mathématiques à  l’université. Cours et exercices corrigés. Ellipses, 2004. 
+  1. J. Grifone, Algèbre linéaire. Cepadues éditions, 1990. 
+  1. F. Krakowski, Eigenwerte und Minimalpolynome symmetrischer Matrizen in  kommutativen Kôrpen. Comm. Math. Helv. 32 (1957), 224-240 
+  1. J.-L. Krivine, Théorie des ensembles. Cassini, 2007. 
+  1. S. Lang, Algebra. Revised third edition. Graduate Texts in Mathematics,  Springer, 2005. 
+  1. K. Lux, H. Pahlings, Representations of groups : a computational approach.  Cambridge studies in advanced mathematics 124, Cambridge university press, 2010. 
+  1. P. Ortiz, Exercices d’algèbre. Maths Agreg. Ellipses, 2004. 
+  1. D. Perrin, Cours d'algèbre. Maths Agreg. Ellipses, 1996. 
+  1. G. Rauch, Les groupes finis et leurs représentations. Mathématiques 2° cycle.  Cours et exercices corrigés. Ellipses, 2000. 
+  1. J.J. Rotman, An introduction to the theory of groups. Fourth ed  duate Texts in Mathematics 148, Springer, 1994.
+  1. G. Rousseau, On the quadratic reciprocity law. J. Austral. Math. Soc . (Series A) 5 1 (1991), 423 - 495 .  
+  1. P. Samuel, « On Unique Factorization Domains », Illinois Journal of Mathematics, vol. 5, 1961, p. 1–17.
+  1. L. Schwartz, Analyse I : Cours et exercices, Collection Enseignement des sciences, vol. 42, Hermann, Paris, 1995.
+  1. J.-P. Serre, Cours d’arithmétique, 4ᵉ édition, Presses Universitaires de France (PUF), 1994.
+  1. J.-P. Serre, Groupes finis, Cours au Collège de France, disponible en ligne : PDF – Collège de France
+  1. J.-P. Serre, Linear representations of finite groups. Graduate Texts in Mathematics 42, Springer, 1977. 
+  1. I. Stewart, Galois theory, Fourth edition. CRC Press, 2015. 
+  1. P. Tauvel, Corps commutatifs el théorie de Galois. Mathématiques en devenir 102, Calvage & Mounet, 2008. 
+  1. J.-P. Tignol, Galois theory of algebraic equations. World Scientific, 2001. 
+  1. F. Ulmer, Théorie des groupes. Ellipses, 2012.
 
 ## English
 
