@@ -2,6 +2,7 @@
 
 ## French
 
+* Tauvel - 1994 - Exercices de mathématiques pour l'agrégation Algebre 2.
 * Chambert-Loir et al. - 1997 - Exercices de mathématiques pour l'agrégation, Analyse :
   1. V. I. Arnold, Équations différentielles ordinaires, Éditions Mir, 1974.
   1. V. I. Arnold, Chapitres supplémentaires de la théorie des équations différentielles ordinaires, Éditions Mir, 1980.
