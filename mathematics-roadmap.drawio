@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/25.0.2 Chrome/128.0.6613.186 Electron/32.2.5 Safari/537.36">
   <diagram id="uAUSS5AuCfC497PnXvrO" name="Page-1">
-    <mxGraphModel dx="4472" dy="1915" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="4949" dy="2278" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1475,8 +1475,10 @@
         <mxCell id="wSUD1_3KXSA2d0AoZhnN-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#60A917;strokeColor=#6c8ebf;" value="Dumas - 1999 - Modélisation à l&#39;oral de l&#39;agrégation calcul scientifique" vertex="1">
           <mxGeometry height="120" width="250" x="-1224.17" y="3470" as="geometry" />
         </mxCell>
-        <mxCell id="wSUD1_3KXSA2d0AoZhnN-36" edge="1" parent="1" source="wSUD1_3KXSA2d0AoZhnN-21" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;startArrow=classic;startFill=1;" target="XHwMdBdWKg2Phqc04OuS-5">
-          <mxGeometry relative="1" as="geometry" />
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-36" edge="1" parent="1" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;endArrow=none;endFill=0;startArrow=classic;startFill=1;" target="XHwMdBdWKg2Phqc04OuS-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-370" y="3582.42" as="sourcePoint" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="wSUD1_3KXSA2d0AoZhnN-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#60A917;strokeColor=#6c8ebf;" value="Chambert-Loir et al. - 1997 - Exercices de mathématiques pour l&#39;agrégation, Analyse" vertex="1">
           <mxGeometry height="120" width="250" x="-481.4200000000001" y="3590" as="geometry" />
@@ -1570,6 +1572,9 @@
           <mxGeometry height="120" width="250" x="-2984.99" y="3180" as="geometry" />
         </mxCell>
         <mxCell id="wSUD1_3KXSA2d0AoZhnN-62" edge="1" parent="1" source="XHwMdBdWKg2Phqc04OuS-28" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="wSUD1_3KXSA2d0AoZhnN-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-73" edge="1" parent="1" source="TdLw2zF5TJnS2Xj7bHxv-9" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wSUD1_3KXSA2d0AoZhnN-21">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
