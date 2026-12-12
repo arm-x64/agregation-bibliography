@@ -2,6 +2,48 @@
 
 ## French
 
+* Lavigne - 2018 - 70 développements possibles pour l'agrégation :
+  1. G. Allaire. Analyse Numérique et Optimisation. Ecole Polytechnique, 2005.
+  1. N. Alon, J. H. Spencer, and P. Erdos. The Probabilistic Method Wiley,1992.
+  1. E. Amar and E. Matheron. Analyse Complexe. Cassini, 2004.
+  1. M. Audin. Géométrie. EDP Sciences, 2006.
+  1. V. Beck, J. Malick, and G. Peyré. Objectif Agrégation. H&K, 2005.
+  1. J. Bertin and J.-M. Arnaudiès. Groupes, Algèbres et Géométrie. Ellipses, 1993.
+  1. H. Brézis. Analyse Fonctionnelle. Dunod, 2005.
+  1. A. Chambert-Loir and S. Fermigier. Analyse 2 - Exercices. Dunod, 1999.
+  1. G. Ciarlet and J.-L. Lions. Introduction à l'Analyse Matricielle et à l'Optimisation. Dunod, 1998.
+  1. F.' Combes. Algèbre et Géométrie. Bréal, 1998. Springer, 2007.
+  1. J.-P. Dedieu. Points Fixes, Zéros et la Méthode de Newton. Springer, 2006.
+  1. P. Diaconis and R. Graham. Magical Mathematics : The Mathematical Ideas that animate great Magic Tricks. Princeton University Press, 2011.
+  1. J. Dieudonné. Calcul Infinitésimal. Hermann, 1997.
+  1. L. Dumas. Modélisation à l'oml de l'Agrégation - Calcul Scientifique. Ellipses, 1999.
+  1. J.-D. Eiden. Géométrie Analytique Classique. C&M, 2009.
+  1. L. C. Evans. Partial Differential Equations. AMS, 1998
+  1. J. Faraut. Analysis on Lie Groups : An Introduction. Belin, 2000. 
+  1. S. Francinou, H. Gianella, and S. Nicolas. Algébre 1 : Oraux X-ENS. Cassini, 2007. 
+  1. S. Francinou, H. Gianella, and S. Nicolas. Analyse 1 : Oraux X-ENS. Cassini, 2007. 
+  1. S. Francinou, H. Gianella, and S. Nicolas.’ Algèbre 2 : Oraux X-ENS. Cassini, 2009. 
+  1. S. Francinou, H. Gianella, and S. Nicolas. Analyse 2 : Oraux X-ENS. Cassini, 2009. 
+  1. S. Francinou, H. Gianella, and S. Nicolas. Algèbre 8 : Oraux X-ENS. Cassini, 2010. 
+  1. S. Francinou, H. Gianella, and S. Nicolas. Analyse 3 : Oraux X-ENS. Cassini, 2010. 
+  1. S. Francinou, H. Gianella, and S. Nicolas. Analyse 4 : Oraux X-ENS. Cassini, 2012. 
+  1. J. Fresnel. Méthodes Modernes en Géométrie. Hermann, 1997. 
+  1. R. Goblot. Algébre Commutative. Dunod, 2001. 
+  1. X. Gourdon. Algèbre - Mathématiques pour MP*. Ellipses, 2008. _ 
+  1. X. Gourdon. Analyse - Mathématiques pour MP*. Ellipses, 2008. | 
+  1. I. Gozard. Théorie de Galois - Niveau L3-M1. Ellipses, 2009. 
+  1. Y. Lacroix and L. Mazliak. Probabilités. Ellipses, 2006. 
+  1. R. Mneimné and F. Testard. Introduction à la Théorie des Groupes de Lie Classiqués. Hermann, 1986. 
+  1. D. Perrin. Cours d’Algébre. Ellipses, 1995. 
+  1. G. Peyré. L’algére discréte de la transformée de Fourier - Niveau M1. Ellipses, 2004. 
+  1. C.-E. Pfister. Théorie des Probabilités. PPUR, 2012. 
+  1. A. Pressley. Elementary Differential Geometry. Springer, 2010. 
+  1. F. Rouvière. Petit Guide de Calcul Différentiel. Cassini, 2015. - 
+  1. P. Saux-Picart. Cours de Calcul Formel : Algorithmes Fondamentauz. Ellipses, 1999. 
+  1. D. Serre. Matrices : Theory and Applications. Springer, 2002. 
+  1. C. Zuily. Problèmes de Distributions. Hermann, 1978.
+  1. C. Zuily. Eléments de Distributions et d’Equations aux Dérivées Partie Dunod, 2002. 
+  1. C. Zuily and H. Queffélec. Eléments d’Analyse pour l’Agrégation. 2012.
 * Mazet - 1996 - Algèbre et géométrie pour le CAPES et l'agrégation.
 * Fleury et al. - 2023 - Algèbre et calcul formel agrégation de mathématiques, option C :
   1. Alain BOSTAN, Frédéric CHYZAK, Marc GIUSTI, Romain LEBRETON, Grégoire LECERF, Bruno SALVY et Éric SCHOST : Algorithmes efficaces en calcul formel. licence CC-BY-SA 4.0., 2017.  
