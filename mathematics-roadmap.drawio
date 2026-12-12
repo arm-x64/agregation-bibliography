@@ -1499,6 +1499,9 @@
         <mxCell id="wSUD1_3KXSA2d0AoZhnN-58" edge="1" parent="1" source="wSUD1_3KXSA2d0AoZhnN-22" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="wSUD1_3KXSA2d0AoZhnN-15">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="wSUD1_3KXSA2d0AoZhnN-59" edge="1" parent="1" source="wSUD1_3KXSA2d0AoZhnN-22" style="edgeStyle=none;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="hD8PaEHKVdJUjt3I9m73-47">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="wSUD1_3KXSA2d0AoZhnN-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Francinou et Gianella - 1994 - Exercices de mathématiques pour l&#39;agrégation, Algèbre 1" vertex="1">
           <mxGeometry height="120" width="250" x="-1644.17" y="3000" as="geometry" />
         </mxCell>
