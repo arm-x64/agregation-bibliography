@@ -531,3 +531,22 @@ The project will be developed incrementally.
 - Study progress is a possible future extension.
 
 **The guiding principle:** keep the bibliographic catalogue, physical inventory, and prerequisite graph distinct, while connecting them through edition records. This will make the database easier to maintain and the eventual study-sequence analysis more reliable.
+
+## Business Rules
+
+| # | Rule |
+|---|---|
+| BR01 | Every entity has a generated identifier. |
+| BR02 | ISBN is optional and is not a primary key. |
+| BR03 | Different editions of a work are different EDITION records. |
+| BR04 | An edition can exist without an associated WORK. |
+| BR05 | Each physical copy belongs to exactly one edition. |
+| BR06 | Authors and subjects have many-to-many relationships with editions. |
+| BR07 | Dependencies connect specific editions. |
+| BR08 | Dependencies can be ESSENTIAL or RECOMMENDED. |
+| BR09 | Dependencies between editions of the same work are allowed. |
+| BR10 | An edition cannot depend on itself. |
+| BR11 | The same ordered pair of editions cannot have duplicate dependencies. |
+| BR12 | The dependency graph must be acyclic. |
+| BR13 | Dependencies are created and maintained manually. |
+| BR14 | A dependency's type can be modified without creating a new relationship. |
