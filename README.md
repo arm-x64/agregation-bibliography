@@ -1,26 +1,116 @@
-# mathematics-roadmap
+# Awesome French Agrégation Bibliography
 
-A Comprehensive Bibliography Graph for French Agregation (Mathematics, Physics, Computer Science, etc.) _(in progress)_
+An awesome agrégation bibliography and study-roadmap project for mathematics and related subjects.
 
-Keywords: `mathematics roadmap`, `mathematics`, `roadmap`, `mathematics study plan`, `mathematics references`, `references`, `mathematics books`, `books`, `agregation`, `french agregation`,  `physics`, `computer science`
+See more at [wiki.invariant.fun/](https://wiki.invariant.fun/doku.php?)
 
-## Audience
+The repository combines:
 
-The resources is primarily intended for candidate of French Agregation. This doesn't necessarily mean that learners from other countries won't benefit from it.
+- a visual bibliography graph;
+- a text version of the mathematics topics and references;
+- original CSV bibliographies;
+- a PostgreSQL data model for cataloguing editions and study dependencies.
 
-## Bibliography Graph Image
+The project is in progress. Some files provide the roadmap, while the database schema and validation tools are still being completed and populated.
 
-The file `mathematics-roadmap.svg` contains the image of the roadmap.
-![roadmap](https://github.com/chamomile93/agregation-bibliography/blob/master/mathematics-roadmap.drawio.svg)
+## Roadmap
 
-### How to use the Graph
+The bibliography graph represents reference books as nodes and prerequisites as arrows.
 
-* The graph consists of reference books, each represented as a labeled node of rectangles. The arrow connecting two book (say from A to B) represents a dependency (B depends on A).
-* Colors indicate the topics (i.e. "leçon", "développement", "oral").
-* Each topic has multiple books. This is since any two books in a single topic are either mostly similar but differ in a few aspects (e.g. how they explain some concepts or how the subjects are ordered) or they complement one another (so one book has subjects not discussed in the other). I recommend that the reader should look at the preface and/or introduction and the table of contents to see whether the book satisfies his/her needs and to be able to compare the differences between the books easily.
-* The file [mathematics-roadmap-topics.md](mathematics-roadmap-topics.md) contains all the topics of Mathematics for the French Agregation with the books in "text" format if it suits you better.
+![Mathematics roadmap](data/original/svg/mathematics-roadmap.drawio.svg)
 
-## Software
+In the graph, an arrow from A to B means that B is a prerequisite for A. Colours distinguish topic types such as *Optional*, *Mandatory*, and the Agrégation.
 
-The software used to create these diagrams is [draw.io](https://www.draw.io/).
-Just open the file `mathematics-roadmap.drawio` and you can start editing.
+When choosing between books for the same topic, compare the preface, introduction, table of contents, level of detail, and presentation order.
+
+## Original bibliography data
+
+The `data/original/csv/` directory contains source bibliographies preserved for later import and manual review:
+
+| File | Format | Approximate size |
+|---|---|---:|
+| `agreg_maths_books.csv` | Comma-separated | 444 data rows |
+| `agreg_skyhost_eu_bibliographie.csv` | Comma-separated | 30 data rows |
+| `bibliographie_agregation_2026.csv` | Semicolon-separated | 449 data rows |
+| `bibliography_agregation_online_2026.csv` | Semicolon-separated | 36 data rows |
+
+These are original source files, not a normalised database import. Titles, authors, publishers, editions, and ISBNs may contain OCR errors or duplicate records. Importing them must therefore include a staging step and manual deduplication rather than merging records automatically.
+
+See more at [wiki.invariant.fun/](https://wiki.invariant.fun/doku.php?id=mathematique)
+
+## PostgreSQL database
+
+The database design separates an intellectual work from a particular edition:
+
+- `work`: a title-independent intellectual work;
+- `edition`: a publication with metadata such as year, ISBN, publisher, and language;
+- `author` and `publisher`: bibliographic entities;
+- `physical_copy`: an owned or managed copy of an edition;
+- `subject`: a hierarchical topic, such as mathematics or one of its subfields;
+- `edition_author` and `edition_subject`: many-to-many associations;
+- `dependency`: a prerequisite relationship between editions.
+
+The dependency graph is directed and acyclic:
+
+```text
+dependent edition -> prerequisite edition
+```
+
+Dependencies may be `ESSENTIAL` or `RECOMMENDED`. A PostgreSQL trigger rejects changes that would introduce a cycle. ISBN values are stored as text and are not used as unique identifiers.
+
+The design and planned import workflow are documented in [database design](docs/database_design.md).
+
+### SQL scripts
+
+Run the scripts in numbered order in a PostgreSQL database:
+
+1. [Create works and editions](sql/01_create_work_and_edition.sql)
+2. [Create authors and publishers](sql/02_create_author_and_publisher.sql)
+3. [Create the subject hierarchy](sql/03_create_subject.sql)
+4. [Create physical copies](sql/04_create_physical_copy.sql)
+5. [Create edition dependencies](sql/05_create_dependencies.sql)
+6. [Prevent dependency cycles](sql/06_prevent_dependency_cycles.sql)
+7. [Validate database integrity](sql/07_validate_database.sql)
+
+The validation script is read-only and reports missing foreign-key validation, orphaned or incomplete records, possible duplicates, dependency cycles, subject hierarchy problems, and physical-copy issues. It also returns a database summary.
+
+### Example setup
+
+Create a database and execute the scripts from the repository root:
+
+```bash
+createdb agregation_bibliography
+
+for file in sql/*.sql; do
+  case "$file" in
+    sql/07_validate_database.sql) ;;
+    *) psql -d agregation_bibliography -f "$file" ;;
+  esac
+done
+
+psql -d agregation_bibliography -f sql/07_validate_database.sql
+```
+
+PostgreSQL must provide UUID generation for `gen_random_uuid()`. For older PostgreSQL installations, enable `pgcrypto` before running the schema scripts:
+
+```sql
+CREATE EXTENSION IF NOT EXISTS pgcrypto;
+```
+
+## Editing the graphical roadmap
+
+- [Editable Draw.io graph](data/original/drawio/mathematics-roadmap.drawio)
+- [Rendered SVG graph](data/original/svg/mathematics-roadmap.drawio.svg)
+- [Text bibliography](data/original/md/mathematics-roadmap-topics.md)
+
+Open [the editable Draw.io file](data/original/drawio/mathematics-roadmap.drawio) in [diagrams.net](https://app.diagrams.net/), edit the graph, and export the SVG. Keep the SVG and editable source under `data/original/` and update this README if their locations change.
+
+NB:
+* These were present in the first iteration of the code as a support, and should be considered neither complete nor consitent.
+* This will be removed at some point.
+
+## Next steps
+
+* CSV import,
+* Develop graph analysis queries,
+* An minimal viable program to select, view, modify nodes and edges into the database.
