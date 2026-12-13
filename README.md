@@ -2,6 +2,8 @@
 
 An awesome agrégation bibliography and study-roadmap project for mathematics and related subjects.
 
+See more at [wiki.invariant.fun/](https://wiki.invariant.fun/doku.php?)
+
 The repository combines:
 
 - a visual bibliography graph;
@@ -17,11 +19,7 @@ The bibliography graph represents reference books as nodes and prerequisites as 
 
 ![Mathematics roadmap](data/original/svg/mathematics-roadmap.drawio.svg)
 
-- [Editable Draw.io graph](data/original/drawio/mathematics-roadmap.drawio)
-- [Rendered SVG graph](data/original/svg/mathematics-roadmap.drawio.svg)
-- [Text bibliography](data/original/md/mathematics-roadmap-topics.md)
-
-In the graph, an arrow from A to B means that B is a prerequisite for A. Colours distinguish topic types such as *leçons*, *développements*, and the oral examination.
+In the graph, an arrow from A to B means that B is a prerequisite for A. Colours distinguish topic types such as *Optional*, *Mandatory*, and the Agrégation.
 
 When choosing between books for the same topic, compare the preface, introduction, table of contents, level of detail, and presentation order.
 
@@ -101,7 +99,15 @@ CREATE EXTENSION IF NOT EXISTS pgcrypto;
 
 ## Editing the graphical roadmap
 
+- [Editable Draw.io graph](data/original/drawio/mathematics-roadmap.drawio)
+- [Rendered SVG graph](data/original/svg/mathematics-roadmap.drawio.svg)
+- [Text bibliography](data/original/md/mathematics-roadmap-topics.md)
+
 Open [the editable Draw.io file](data/original/drawio/mathematics-roadmap.drawio) in [diagrams.net](https://app.diagrams.net/), edit the graph, and export the SVG. Keep the SVG and editable source under `data/original/` and update this README if their locations change.
+
+NB:
+* These were present in the first iteration of the code as a support, and should be considered neither complete nor consitent.
+* This will be removed at some point.
 
 ## Next steps
 
