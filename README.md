@@ -1,26 +1,26 @@
-# mathematics-roadmap
+# Awesome French Agrégation Bibliography
 
-A Comprehensive Bibliography Graph for French Agregation (Mathematics, Physics, Computer Science, etc.) _(in progress)_
+An awesome bibliography graph for the French agrégation (mathematics, physics and chemistry, computer science) _(in progress)_.
 
-Keywords: `mathematics roadmap`, `mathematics`, `roadmap`, `mathematics study plan`, `mathematics references`, `references`, `mathematics books`, `books`, `agregation`, `french agregation`,  `physics`, `computer science`
+Keywords: `mathematics roadmap`, `mathematics`, `roadmap`, `mathematics study plan`, `mathematics references`, `references`, `mathematics books`, `books`, `agrégation`, `French agrégation`, `physics`, `computer science`
 
 ## Audience
 
-The resources is primarily intended for candidate of French Agregation. This doesn't necessarily mean that learners from other countries won't benefit from it.
+These resources are primarily intended for candidates preparing for the French agrégation. This does not prevent learners from other countries from benefiting from them.
 
 ## Bibliography Graph Image
 
-The file `mathematics-roadmap.svg` contains the image of the roadmap.
-![roadmap](https://github.com/chamomile93/agregation-bibliography/blob/master/mathematics-roadmap.drawio.svg)
+The SVG file [mathematics-roadmap.drawio.svg](data/original/svg/mathematics-roadmap.drawio.svg) contains the rendered roadmap.
+
+![Roadmap](data/original/svg/mathematics-roadmap.drawio.svg)
 
 ### How to use the Graph
 
-* The graph consists of reference books, each represented as a labeled node of rectangles. The arrow connecting two book (say from A to B) represents a dependency (B depends on A).
-* Colors indicate the topics (i.e. "leçon", "développement", "oral").
-* Each topic has multiple books. This is since any two books in a single topic are either mostly similar but differ in a few aspects (e.g. how they explain some concepts or how the subjects are ordered) or they complement one another (so one book has subjects not discussed in the other). I recommend that the reader should look at the preface and/or introduction and the table of contents to see whether the book satisfies his/her needs and to be able to compare the differences between the books easily.
-* The file [mathematics-roadmap-topics.md](mathematics-roadmap-topics.md) contains all the topics of Mathematics for the French Agregation with the books in "text" format if it suits you better.
+* The current SVG consists of reference books, each represented by a labeled rectangular node. An arrow from book A to book B indicates a dependency: B depends on A.
+* Each topic has several books. Books within the same topic may explain concepts differently or organize their subjects differently, or they may complement one another by covering different material. It might be recommended reading the preface or introduction and the table of contents to determine which book best meets your needs and to compare the available books.
+* The file [mathematics-roadmap-topics.md](data/original/md/mathematics-roadmap-topics.md) lists the mathematics topics augmented with a first attempts to make a Bibliography for the French agrégation in a "text" format.
 
 ## Software
 
-The software used to create these diagrams is [draw.io](https://www.draw.io/).
-Just open the file `mathematics-roadmap.drawio` and you can start editing.
+The SVG diagram are created with [draw.io](https://app.diagrams.net/).
+Open [mathematics-roadmap.drawio](data/original/drawio/mathematics-roadmap.drawio) to edit the roadmap.
