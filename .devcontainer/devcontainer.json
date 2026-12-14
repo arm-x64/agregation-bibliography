@@ -1,10 +1,8 @@
 {
     "name": "PostgreSQL & pgAdmin",
-    "dockerComposeFile": "docker-compose.yml",
-    "service": "app",
     "workspaceFolder": "/workspace", 
     "build": {
-        "dockerfile": "Dockerfile"
+        "dockerfile": "../Dockerfile"
     },
     "forwardPorts": [5432, 5050],
     "features": {
