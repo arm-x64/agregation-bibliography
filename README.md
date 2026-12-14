@@ -19,7 +19,7 @@ The bibliography graph represents reference books as nodes and prerequisites as 
 
 ![Mathematics roadmap](data/original/svg/mathematics-roadmap.drawio.svg)
 
-In the graph, an arrow from A to B means that B is a prerequisite for A. Colours distinguish topic types such as *Optional*, *Mandatory*, and the Agrégation.
+In the graph, an arrow from A to B means that A is a prerequisite for B. In other words, you should study A before B. Colours distinguish topic types such as *Optional*, *Mandatory*, and the Agrégation.
 
 When choosing between books for the same topic, compare the preface, introduction, table of contents, level of detail, and presentation order.
 
