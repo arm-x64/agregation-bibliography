@@ -15,7 +15,12 @@
 --     guessed. No count at all gives copies = NULL (listed, count unknown);
 --   * otherwise a row whose normalised ISBN already belongs to a book is
 --     linked to that book, and any other row creates a new book. Books
---     are never merged on title alone.
+--     are never merged on title alone. A holdings row with multiple
+--     volumes and one ISBN is flagged for review rather than assigning
+--     the set-level ISBN to every volume.
+--   * publication years are accepted only as a four-digit year or a
+--     four-digit year range; other text is preserved in staging and
+--     produces a NULL publication_year.
 -- To skip a row, set its processing_status to 'IGNORED' beforehand.
 -- Rows needing review: diagnostics/review_import_mismatches.sql
 -- ============================================================
@@ -30,7 +35,9 @@ DECLARE
     i INTEGER;
     clean_isbn TEXT;
     clean_year INTEGER;
+    year_parts TEXT[];
     target_book_id BIGINT;
+    processed_rows INTEGER := 0;
 BEGIN
     FOR rec IN
         SELECT c.*
@@ -42,6 +49,11 @@ BEGIN
           )
         ORDER BY c.source_filename, c.source_row_number
     LOOP
+        processed_rows := processed_rows + 1;
+        IF processed_rows % 100 = 0 THEN
+            RAISE NOTICE 'Processed % pending import rows', processed_rows;
+        END IF;
+
         SELECT l.location_id INTO holdings_location_id
         FROM location l
         WHERE l.source_filename = rec.source_filename;
@@ -90,9 +102,23 @@ BEGIN
             ''
         );
 
-        clean_year := substring(rec.publication_year_raw FROM '\d{4}')::INTEGER;
-        IF clean_year = 0 THEN
-            clean_year := NULL;
+        IF holdings_location_id IS NOT NULL
+           AND volume_count > 1
+           AND clean_isbn IS NOT NULL THEN
+            UPDATE import_row
+            SET processing_status = 'REVIEW_REQUIRED',
+                processing_notes = 'One ISBN is ambiguous for multiple volumes'
+            WHERE import_row_id = rec.import_row_id;
+            CONTINUE;
+        END IF;
+
+        year_parts := regexp_match(
+            btrim(coalesce(rec.publication_year_raw, '')),
+            '^([0-9]{4})([[:space:]]*[-–—/][[:space:]]*[0-9]{4})?$'
+        );
+        clean_year := NULL;
+        IF year_parts IS NOT NULL THEN
+            clean_year := NULLIF(year_parts[1]::INTEGER, 0);
         END IF;
 
         FOR i IN 1..volume_count LOOP
@@ -101,7 +127,10 @@ BEGIN
             IF clean_isbn IS NOT NULL AND volume_count = 1 THEN
                 SELECT b.book_id INTO target_book_id
                 FROM book b
-                WHERE b.isbn = clean_isbn
+                WHERE NULLIF(
+                    upper(regexp_replace(coalesce(b.isbn, ''), '[^0-9Xx]', '', 'g')),
+                    ''
+                ) = clean_isbn
                 ORDER BY b.book_id
                 LIMIT 1;
             END IF;
@@ -143,6 +172,8 @@ BEGIN
         SET processing_status = 'IMPORTED'
         WHERE import_row_id = rec.import_row_id;
     END LOOP;
+
+    RAISE NOTICE 'Processed % pending import rows', processed_rows;
 END;
 $$;
 

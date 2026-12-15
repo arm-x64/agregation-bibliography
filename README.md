@@ -72,6 +72,8 @@ Run these in numbered order in a PostgreSQL database:
 9. [Create books and copies from imported rows](sql/09_load_books_from_import.sql), **after** loading the CSV files
 10. [Validate the database](sql/10_validate_database.sql), read-only
 
+This sequence numbers only the current top-level schema and loading scripts. Upgrade scripts, data corrections, and diagnostics live in their own subdirectories and have independent numbering.
+
 [sql/diagnostics/](sql/diagnostics) contains read-only queries to inspect the imported data, review rows that need attention, and find duplicates.
 
 ### Example setup
@@ -115,8 +117,10 @@ Database backups are committed in [backups/](backups) (the dump holds the data b
 
 ```powershell
 $env:PGPASSWORD = '<password>'
-.\scripts\powershell\backup_database.ps1      # writes backups/<database>_<timestamp>.sql
+./scripts/powershell/backup_database.ps1      # writes backups/<database>_<timestamp>.sql
 ```
+
+The PowerShell scripts work on Windows, macOS, and Linux with PowerShell 7+ and PostgreSQL client tools (`psql` and `pg_dump`) on `PATH`. They use the same `agregation_bibliography` database name as the setup commands above. The connection user defaults to libpq's normal behavior; set `PGUSER` or pass `-User` to choose another user.
 
 To restore, create an empty database and run `psql -d <db> -f backups/<file>.sql`.
 
@@ -126,7 +130,7 @@ To restore, create an empty database and run `psql -d <db> -f backups/<file>.sql
 
 ```powershell
 $env:PGPASSWORD = '<password>'
-.\scripts\powershell\test_schema.ps1
+./scripts/powershell/test_schema.ps1
 ```
 
 ## Editing the graphical roadmap

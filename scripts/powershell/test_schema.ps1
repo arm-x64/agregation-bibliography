@@ -8,7 +8,8 @@
        rejected, and that the analysis views return the expected study order.
     2. Availability: checks exam-day status and copy counts, that each exam only
        counts its own exam center, and that the loader creates one book per
-       volume and flags inconsistent rows.
+       volume, flags inconsistent rows and ambiguous multi-volume ISBNs,
+       normalizes ISBN matching, and parses only supported year formats.
     3. Cycle detection: disables the trigger, forces a cycle, and checks that
        sql/10_validate_database.sql reports it.
     4. Migration (unless -SkipMigration or the source is already up to date):
@@ -21,14 +22,15 @@
 
 .EXAMPLE
     $env:PGPASSWORD = '<password>'
-    .\scripts\powershell\test_schema.ps1  # add -SkipMigration to skip the migration test
+    ./scripts/powershell/test_schema.ps1  # add -SkipMigration to skip the migration test
 #>
 [CmdletBinding()]
 param(
     [string]$PgHost = 'localhost',
-    [string]$User = 'postgres',
-    [string]$SourceDatabase = 'agregation-bibliography',
-    [string]$PsqlDir,
+    [string]$User,
+    [string]$SourceDatabase = 'agregation_bibliography',
+    [string]$PsqlPath = 'psql',
+    [string]$PgDumpPath = 'pg_dump',
     [switch]$SkipMigration
 )
 
@@ -39,35 +41,25 @@ if (-not $env:PGPASSWORD) {
 # The SQL files contain accented characters.
 $env:PGCLIENTENCODING = 'UTF8'
 
-if (-not $PsqlDir) {
-    $found = Get-Command psql.exe -ErrorAction SilentlyContinue
-    if ($found) {
-        $PsqlDir = Split-Path $found.Source
-    }
-    else {
-        $PsqlDir = Get-ChildItem 'C:\Program Files\PostgreSQL\*\bin\psql.exe' -ErrorAction SilentlyContinue |
-            Sort-Object { [int]($_.Directory.Parent.Name) } -Descending |
-            Select-Object -First 1 -ExpandProperty DirectoryName
-    }
-}
-if (-not $PsqlDir) { throw 'psql.exe not found. Pass -PsqlDir.' }
-
-$psql = Join-Path $PsqlDir 'psql.exe'
-$pgDump = Join-Path $PsqlDir 'pg_dump.exe'
-$sqlDir = (Resolve-Path (Join-Path $PSScriptRoot '..\..\sql')).Path
+$psql = $PsqlPath
+$pgDump = $PgDumpPath
+$projectRoot = (Resolve-Path (Join-Path $PSScriptRoot '../..')).Path
+$sqlDir = Join-Path $projectRoot 'sql'
+$connectionArgs = @('-h', $PgHost)
+if ($User) { $connectionArgs = @('-U', $User) + $connectionArgs }
 
 $suffix = Get-Date -Format 'yyyyMMddHHmmss'
 $freshDb = "agreg_test_fresh_$suffix"
 $migrationDb = "agreg_test_migration_$suffix"
 $fixDb = "agreg_test_fix_$suffix"
 $completeDb = "agreg_test_complete_$suffix"
-$dumpFile = Join-Path $env:TEMP "agreg_dump_$suffix.sql"
+$dumpFile = Join-Path ([System.IO.Path]::GetTempPath()) "agreg_dump_$suffix.sql"
 
 # Runs SQL (from -Sql or -File) and returns the output. Throws on error.
 function Invoke-Sql {
     param([string]$Database, [string]$Sql, [string]$File)
 
-    $base = @('-U', $User, '-h', $PgHost, '-d', $Database, '-X', '-q', '-t', '-A', '-v', 'ON_ERROR_STOP=1')
+    $base = $connectionArgs + @('-d', $Database, '-X', '-q', '-t', '-A', '-v', 'ON_ERROR_STOP=1')
     if ($File) {
         $output = & $psql @base -f $File 2>&1
     }
@@ -83,7 +75,7 @@ function Invoke-Sql {
 function Assert-Rejected {
     param([string]$Database, [string]$Sql, [string]$Label)
 
-    $null = $Sql | & $psql -U $User -h $PgHost -d $Database -X -q -v ON_ERROR_STOP=1 2>&1
+    $null = $Sql | & $psql @connectionArgs -d $Database -X -q -v ON_ERROR_STOP=1 2>&1
     if ($LASTEXITCODE -eq 0) { throw "FAIL: '$Label' was accepted." }
     Write-Host "  ok, rejected: $Label"
 }
@@ -103,7 +95,7 @@ function New-ScratchDatabase([string]$Name) {
 
 function Remove-ScratchDatabase([string]$Name) {
     $null = "DROP DATABASE IF EXISTS `"$Name`" WITH (FORCE)" |
-        & $psql -U $User -h $PgHost -d postgres -X -q 2>&1
+        & $psql @connectionArgs -d postgres -X -q 2>&1
 }
 
 try {
@@ -192,6 +184,7 @@ VALUES (2, (SELECT location_id FROM location WHERE name = 'Computer science cent
     Assert-Equal $cs 'A:0,B:2,C:0' 'Computer science counts only its own center'
 
     Write-Host '== Loader on synthetic staging rows'
+    Invoke-Sql -Database $freshDb -Sql "INSERT INTO book(title, isbn) VALUES ('Existing formatted ISBN', '2-7298-3903-8');" | Out-Null
     Invoke-Sql -Database $freshDb -Sql @'
 WITH holdings AS (
     INSERT INTO import_batch(source_filename, batch_status)
@@ -203,19 +196,23 @@ WITH holdings AS (
 INSERT INTO import_row(batch_id, source_row_number, raw_data)
 SELECT holdings.batch_id, v.n,
        jsonb_build_object('Auteurs', 'Auth', 'Titre et tomes', v.t,
-                          'Nombre(s) d' || chr(8217) || 'exemplaires', v.c)
+                          'Nombre(s) d' || chr(8217) || 'exemplaires', v.c,
+                          'ISBN', v.i, 'Année', v.y)
 FROM holdings, (VALUES
-    (1, 'Set ' || chr(8212) || ' Tome 1 ' || chr(8212) || ' Tome 2', '3ex.; 1ex.'),
-    (2, 'Single', '2ex.'),
-    (3, 'Merged One Publisher Two', '2ex.; 1ex.'),
-    (4, 'No count', '')
-) AS v(n, t, c)
+    (1, 'Set ' || chr(8212) || ' Tome 1 ' || chr(8212) || ' Tome 2', '3ex.; 1ex.', NULL, NULL),
+    (2, 'Single', '2ex.', NULL, NULL),
+    (3, 'Merged One Publisher Two', '2ex.; 1ex.', NULL, NULL),
+    (4, 'No count', '', NULL, NULL),
+    (5, 'Set ISBN ' || chr(8212) || ' Tome 1 ' || chr(8212) || ' Tome 2', '3ex.; 1ex.', '2-7298-3903-8', NULL)
+) AS v(n, t, c, i, y)
 UNION ALL
-SELECT other.batch_id, v.n, jsonb_build_object('title', v.t, 'ISBN', v.i)
+SELECT other.batch_id, v.n, jsonb_build_object('title', v.t, 'ISBN', v.i, 'year', v.y)
 FROM other, (VALUES
-    (1, 'Other', '2-7298-3903-8'),
-    (2, 'Other again', '2729839038')
-) AS v(n, t, i);
+    (1, 'Other', '2-7298-3903-8', NULL),
+    (2, 'Other again', '2729839038', NULL),
+    (3, 'Ambiguous year', NULL, 'Revised edition 1999'),
+    (4, 'Year range', NULL, '2017–2018')
+) AS v(n, t, i, y);
 '@ | Out-Null
     Invoke-Sql -Database $freshDb -File (Join-Path $sqlDir '09_load_books_from_import.sql') | Out-Null
 
@@ -232,8 +229,14 @@ WHERE l.name = 'Exam center library' AND b.title IN ('Set', 'Single', 'No count'
     $merged = Invoke-Sql -Database $freshDb -Sql "SELECT processing_status || '/' || (SELECT COUNT(*) FROM book WHERE title LIKE 'Merged%') FROM import_row WHERE raw_data->>'Titre et tomes' = 'Merged One Publisher Two';"
     Assert-Equal $merged 'REVIEW_REQUIRED/0' 'mismatching volumes and counts flagged, no book guessed'
 
-    $isbn = Invoke-Sql -Database $freshDb -Sql "SELECT (SELECT COUNT(*) FROM book WHERE isbn = '2729839038') || '/' || (SELECT COUNT(*) FROM book_source s JOIN book b ON b.book_id = s.book_id WHERE b.isbn = '2729839038');"
-    Assert-Equal $isbn '1/2' 'same ISBN links two rows to one book'
+    $multiIsbn = Invoke-Sql -Database $freshDb -Sql "SELECT processing_status || '/' || (SELECT COUNT(*) FROM book WHERE title LIKE 'Set ISBN%') FROM import_row WHERE raw_data->>'Titre et tomes' LIKE 'Set ISBN%';"
+    Assert-Equal $multiIsbn 'REVIEW_REQUIRED/0' 'multi-volume ISBN flagged for manual review'
+
+    $isbn = Invoke-Sql -Database $freshDb -Sql "SELECT (SELECT COUNT(*) FROM book WHERE upper(regexp_replace(isbn, '[^0-9Xx]', '', 'g')) = '2729839038') || '/' || (SELECT COUNT(*) FROM book_source s JOIN book b ON b.book_id = s.book_id WHERE upper(regexp_replace(b.isbn, '[^0-9Xx]', '', 'g')) = '2729839038');"
+    Assert-Equal $isbn '1/2' 'formatted existing ISBN links both rows to one book'
+
+    $years = Invoke-Sql -Database $freshDb -Sql "SELECT coalesce((SELECT publication_year::text FROM book WHERE title = 'Ambiguous year'), 'NULL') || '/' || (SELECT publication_year::text FROM book WHERE title = 'Year range');"
+    Assert-Equal $years 'NULL/2017' 'ambiguous year text ignored, year range parsed'
 
     Write-Host '== Cycle detection in sql/10_validate_database.sql'
     Invoke-Sql -Database $freshDb -Sql @'
@@ -262,7 +265,7 @@ END;
 
     if (-not $SkipMigration) {
         Write-Host "== Migration test ($state) on a copy of '$SourceDatabase'"
-        & $pgDump -U $User -h $PgHost -f $dumpFile $SourceDatabase 2>&1 | Out-Null
+        & $pgDump @connectionArgs -f $dumpFile $SourceDatabase 2>&1 | Out-Null
         if ($LASTEXITCODE -ne 0) {
             Write-Warning "Could not dump '$SourceDatabase'; migration test skipped."
         }
@@ -272,10 +275,10 @@ END;
 
             if ($state -eq 'legacy') {
                 # 001 builds the current schema, including exams and addresses.
-                Invoke-Sql -Database $migrationDb -File (Join-Path $sqlDir 'migrations\001_simplify_to_book_model.sql') | Out-Null
+                Invoke-Sql -Database $migrationDb -File (Join-Path (Join-Path $sqlDir 'migrations') '001_simplify_to_book_model.sql') | Out-Null
             }
             else {
-                Invoke-Sql -Database $migrationDb -File (Join-Path $sqlDir 'migrations\003_add_exam.sql') | Out-Null
+                Invoke-Sql -Database $migrationDb -File (Join-Path (Join-Path $sqlDir 'migrations') '003_add_exam.sql') | Out-Null
             }
             Write-Host '  ok: migration applied'
 
@@ -302,13 +305,13 @@ SELECT (SELECT COUNT(*) FROM book) || ' books, '
         $flagged = [int](Invoke-Sql -Database $SourceDatabase -Sql "SELECT COUNT(*) FROM import_row WHERE processing_status = 'REVIEW_REQUIRED';")
         if ($flagged -gt 0) {
             Write-Host "== Test of sql/data/02_fix_flagged_import_rows.sql on a copy ($flagged rows flagged)"
-            & $pgDump -U $User -h $PgHost -f $dumpFile $SourceDatabase 2>&1 | Out-Null
+            & $pgDump @connectionArgs -f $dumpFile $SourceDatabase 2>&1 | Out-Null
             if ($LASTEXITCODE -ne 0) { throw "Could not dump '$SourceDatabase'." }
             New-ScratchDatabase $fixDb
             Invoke-Sql -Database $fixDb -File $dumpFile | Out-Null
 
             $before = [int](Invoke-Sql -Database $fixDb -Sql 'SELECT COUNT(*) FROM book;')
-            Invoke-Sql -Database $fixDb -File (Join-Path $sqlDir 'data\02_fix_flagged_import_rows.sql') | Out-Null
+            Invoke-Sql -Database $fixDb -File (Join-Path (Join-Path $sqlDir 'data') '02_fix_flagged_import_rows.sql') | Out-Null
 
             $left = Invoke-Sql -Database $fixDb -Sql "SELECT COUNT(*) FROM import_row WHERE processing_status = 'REVIEW_REQUIRED';"
             Assert-Equal $left 0 'no row left REVIEW_REQUIRED'
@@ -321,7 +324,7 @@ SELECT (SELECT COUNT(*) FROM book) || ' books, '
             $row406 = Invoke-Sql -Database $fixDb -Sql "SELECT SUM(a.copies) || '/' || COUNT(*) FROM book b JOIN book_availability a USING (book_id) JOIN book_source s USING (book_id) JOIN import_row r USING (import_row_id) WHERE b.book_id > $before AND r.source_row_number = 406;"
             Assert-Equal $row406 '24/17' 'row 406: 17 books and 24 copies, as in the OCR text'
 
-            Invoke-Sql -Database $fixDb -File (Join-Path $sqlDir 'data\02_fix_flagged_import_rows.sql') | Out-Null
+            Invoke-Sql -Database $fixDb -File (Join-Path (Join-Path $sqlDir 'data') '02_fix_flagged_import_rows.sql') | Out-Null
             $again = [int](Invoke-Sql -Database $fixDb -Sql 'SELECT COUNT(*) FROM book;') - $before
             Assert-Equal $again 59 'second run changes nothing'
         }
@@ -331,12 +334,12 @@ SELECT (SELECT COUNT(*) FROM book) || ' books, '
         $toComplete = [int](Invoke-Sql -Database $SourceDatabase -Sql "SELECT COUNT(*) FROM book WHERE notes LIKE 'Check the PDF%';")
         if ($toComplete -gt 0) {
             Write-Host "== Test of sql/data/03_complete_book_details_from_pdf.sql on a copy ($toComplete books to complete)"
-            & $pgDump -U $User -h $PgHost -f $dumpFile $SourceDatabase 2>&1 | Out-Null
+            & $pgDump @connectionArgs -f $dumpFile $SourceDatabase 2>&1 | Out-Null
             if ($LASTEXITCODE -ne 0) { throw "Could not dump '$SourceDatabase'." }
             New-ScratchDatabase $completeDb
             Invoke-Sql -Database $completeDb -File $dumpFile | Out-Null
 
-            Invoke-Sql -Database $completeDb -File (Join-Path $sqlDir 'data\03_complete_book_details_from_pdf.sql') | Out-Null
+            Invoke-Sql -Database $completeDb -File (Join-Path (Join-Path $sqlDir 'data') '03_complete_book_details_from_pdf.sql') | Out-Null
 
             $left = Invoke-Sql -Database $completeDb -Sql "SELECT COUNT(*) FROM book WHERE notes LIKE 'Check the PDF%';"
             Assert-Equal $left 0 'no book left to check in the PDF'
@@ -347,7 +350,7 @@ SELECT (SELECT COUNT(*) FROM book) || ' books, '
             $copies = Invoke-Sql -Database $completeDb -Sql "SELECT COUNT(*) FROM book_availability;"
             Assert-Equal $copies (Invoke-Sql -Database $SourceDatabase -Sql 'SELECT COUNT(*) FROM book_availability;') 'availability rows untouched'
 
-            Invoke-Sql -Database $completeDb -File (Join-Path $sqlDir 'data\03_complete_book_details_from_pdf.sql') | Out-Null
+            Invoke-Sql -Database $completeDb -File (Join-Path (Join-Path $sqlDir 'data') '03_complete_book_details_from_pdf.sql') | Out-Null
             $again = Invoke-Sql -Database $completeDb -Sql "SELECT COUNT(*) FROM book WHERE notes LIKE 'Author and publisher completed%';"
             Assert-Equal $again 14 'second run changes nothing'
         }

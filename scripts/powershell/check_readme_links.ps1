@@ -3,10 +3,10 @@
     Checks that every local link in README.md points to an existing file or folder.
 
 .EXAMPLE
-    .\scripts\powershell\check_readme_links.ps1
+    ./scripts/powershell/check_readme_links.ps1
 #>
 [CmdletBinding()]
-param([string]$Readme = (Join-Path $PSScriptRoot '..\..\README.md'))
+param([string]$Readme = (Join-Path (Join-Path $PSScriptRoot '../..') 'README.md'))
 
 $root = Split-Path (Resolve-Path $Readme).Path
 $text = Get-Content $Readme -Raw -Encoding UTF8

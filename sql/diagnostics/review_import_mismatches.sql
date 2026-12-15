@@ -1,6 +1,7 @@
 -- review_import_mismatches.sql
 -- Staged rows the loader could not turn into books automatically
--- (missing title, or a different number of volumes and copy counts).
+-- (missing title, a different number of volumes and copy counts, or one
+-- ISBN supplied for multiple volumes).
 -- The OCR transcription is shown to help fix each row by hand;
 -- see "Fixing a row by hand" in docs/database_design.md.
 

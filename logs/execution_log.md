@@ -265,3 +265,133 @@ all entries: `68a0db10d6ee2e5096fafbd939d79b5827ccf849` (all changes uncommitted
 - **Environment:** development (read-only, no database access).
 - **Result:** SUCCESS, exit 0, "All 17 local links resolve". The temporary outputs `tmp\pdf_search.txt` and `tmp\pdf_search2.txt` (gitignored, from the 11:34 PDF searches) were deleted; the searches can be re-run.
 - **Git commit (HEAD):** `e070964b3d2ea25ecfaafd0965c524e601471905` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:06 +00:00 — Isolated fresh-schema test
+
+- **Script:** `scripts/powershell/test_schema.ps1`; uses `sql/01_create_book.sql` through `sql/08_create_availability_views.sql`.
+- **Command:** `env PATH="<test-workspace>/postgresql/usr/lib/postgresql/16/bin:$PATH" LD_LIBRARY_PATH=<test-workspace>/postgresql/usr/lib/x86_64-linux-gnu PGPORT=25439 PGPASSWORD=<redacted> <session-state>/files/tools/powershell/pwsh -NoLogo -NoProfile -File scripts/powershell/test_schema.ps1 -PgHost <test-workspace> -User postgres -SkipMigration`
+- **Environment:** test, isolated PostgreSQL 16 cluster with private Unix socket and scratch database.
+- **Result:** FAILURE, exit 1. Schema installation and cycle checks passed; the study-order query failed because the PostgreSQL JIT library could not find `libLLVM-17.so.1`. The migration and later checks did not run.
+- **Git commit (HEAD):** `797fae5` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:07 +00:00 — Isolated fresh-schema test with JIT disabled
+
+- **Script:** `scripts/powershell/test_schema.ps1`; uses `sql/01`–`10`.
+- **Command:** `env PATH="<test-workspace>/postgresql/usr/lib/postgresql/16/bin:$PATH" LD_LIBRARY_PATH=<test-workspace>/postgresql/usr/lib/x86_64-linux-gnu PGPORT=25439 PGOPTIONS='-c jit=off' PGPASSWORD=<redacted> <session-state>/files/tools/powershell/pwsh -NoLogo -NoProfile -File scripts/powershell/test_schema.ps1 -PgHost <test-workspace> -User postgres -SkipMigration`
+- **Environment:** test, isolated PostgreSQL 16 cluster with private Unix socket and scratch database; migration test explicitly skipped.
+- **Result:** SUCCESS, exit 0. Fresh schema, cycle detection, availability, loader, ISBN and year handling, and validation checks passed.
+- **Git commit (HEAD):** `797fae5` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:08 +00:00 — README link check
+
+- **Script:** `scripts/powershell/check_readme_links.ps1`.
+- **Command:** `<session-state>/files/tools/powershell/pwsh -NoLogo -NoProfile -File scripts/powershell/check_readme_links.ps1`
+- **Environment:** test, read-only.
+- **Result:** SUCCESS, exit 0. All 17 local README links resolve.
+- **Git commit (HEAD):** `797fae5` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:09 +00:00 — Create legacy schema for migration test
+
+- **Scripts:** base-branch `sql/01_create_work_and_edition.sql`, `02_create_author_and_publisher.sql`, `03_create_subject.sql`, `04_create_physical_copy.sql`, `05_create_dependencies.sql`, `06_prevent_dependency_cycles.sql`, `08_create_import_staging.sql`, `10_create_import_field_mapping.sql`, `11_populate_import_field_mapping.sql`, and `13_create_import_edition_candidate_view.sql`, from a separate worktree of `fbffd1d`.
+- **Command:** `env LD_LIBRARY_PATH=<test-workspace>/postgresql/usr/lib/x86_64-linux-gnu PGHOST=<test-workspace> PGPORT=25439 PGUSER=postgres PGOPTIONS='-c jit=off' <test-workspace>/postgresql/usr/lib/postgresql/16/bin/psql -X -v ON_ERROR_STOP=1 -d agregation_bibliography -f <test-workspace>/sql/01_create_work_and_edition.sql -f <test-workspace>/sql/02_create_author_and_publisher.sql -f <test-workspace>/sql/03_create_subject.sql -f <test-workspace>/sql/04_create_physical_copy.sql -f <test-workspace>/sql/05_create_dependencies.sql -f <test-workspace>/sql/06_prevent_dependency_cycles.sql -f <test-workspace>/sql/08_create_import_staging.sql -f <test-workspace>/sql/10_create_import_field_mapping.sql -f <test-workspace>/sql/11_populate_import_field_mapping.sql -f <test-workspace>/sql/13_create_import_edition_candidate_view.sql`
+- **Environment:** test, isolated PostgreSQL 16 cluster and legacy database.
+- **Result:** SUCCESS, exit 0. Legacy tables, sample catalogue data, staging, field mappings and candidate view created.
+- **Git commit (HEAD):** `797fae5` (changes uncommitted); legacy scripts from `fbffd1d`.
+
+---
+
+## 2026-12-15 14:09 +00:00 — CSV import dependency check
+
+- **Script:** `scripts/python/import_csv.py`; input `data/csv/agreg_skyhost_eu_bibliographie.csv`.
+- **Command:** `env LD_LIBRARY_PATH=<test-workspace>/postgresql/usr/lib/x86_64-linux-gnu DATABASE_URL='host=<test-workspace> port=25439 dbname=agregation_bibliography user=postgres' python3 scripts/python/import_csv.py data/csv/agreg_skyhost_eu_bibliographie.csv`
+- **Environment:** test, isolated PostgreSQL 16 cluster.
+- **Result:** FAILURE, exit 1. Python dependency `psycopg` was missing; no rows were imported.
+- **Git commit (HEAD):** `797fae5` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:10 +00:00 — CSV import with locally installed driver
+
+- **Script:** `scripts/python/import_csv.py`; input `data/csv/agreg_skyhost_eu_bibliographie.csv`.
+- **Command:** `env PYTHONPATH=<session-state>/files/tools/python LD_LIBRARY_PATH=<test-workspace>/postgresql/usr/lib/x86_64-linux-gnu DATABASE_URL='host=<test-workspace> port=25439 dbname=agregation_bibliography user=postgres' python3 scripts/python/import_csv.py data/csv/agreg_skyhost_eu_bibliographie.csv`
+- **Environment:** test, isolated PostgreSQL 16 cluster.
+- **Result:** FAILURE, exit 1. The pure-Python driver could not locate its `libpq` wrapper; no rows were imported.
+- **Git commit (HEAD):** `797fae5` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:10 +00:00 — CSV import into legacy staging
+
+- **Script:** `scripts/python/import_csv.py`; input `data/csv/agreg_skyhost_eu_bibliographie.csv`.
+- **Command:** `env PYTHONPATH=<session-state>/files/tools/python LD_LIBRARY_PATH=<test-workspace>/postgresql/usr/lib/x86_64-linux-gnu DATABASE_URL='host=<test-workspace> port=25439 dbname=agregation_bibliography user=postgres' python3 scripts/python/import_csv.py data/csv/agreg_skyhost_eu_bibliographie.csv`
+- **Environment:** test, isolated PostgreSQL 16 cluster with local psycopg binary wrapper.
+- **Result:** SUCCESS, exit 0. Imported 30 staged rows in batch `9451ef90-7904-49c0-bff1-ae86473a3f7d`.
+- **Git commit (HEAD):** `797fae5` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:11 +00:00 — Full schema and legacy migration suite
+
+- **Script:** `scripts/powershell/test_schema.ps1`; uses `sql/01`–`10` and `sql/migrations/001_simplify_to_book_model.sql`.
+- **Command:** `env PATH="<test-workspace>/postgresql/usr/lib/postgresql/16/bin:$PATH" LD_LIBRARY_PATH=<test-workspace>/postgresql/usr/lib/x86_64-linux-gnu PGPORT=25439 PGOPTIONS='-c jit=off' PGPASSWORD=<redacted> <session-state>/files/tools/powershell/pwsh -NoLogo -NoProfile -File scripts/powershell/test_schema.ps1 -PgHost <test-workspace> -User postgres`
+- **Environment:** test, isolated PostgreSQL 16 cluster; migration ran on a dump of the isolated legacy database containing 30 staged rows.
+- **Result:** SUCCESS, exit 0. All fresh-schema and loader checks passed; migration `001` succeeded and produced 30 books from 30 staged rows with none pending.
+- **Git commit (HEAD):** `797fae5` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:11 +00:00 — Isolated backup script test
+
+- **Script:** `scripts/powershell/backup_database.ps1`.
+- **Command:** `env PATH="<test-workspace>/postgresql/usr/lib/postgresql/16/bin:$PATH" LD_LIBRARY_PATH=<test-workspace>/postgresql/usr/lib/x86_64-linux-gnu PGPORT=25439 PGOPTIONS='-c jit=off' PGPASSWORD=<redacted> <session-state>/files/tools/powershell/pwsh -NoLogo -NoProfile -File scripts/powershell/backup_database.ps1 -PgHost <test-workspace> -User postgres -OutputFile <test-workspace>/legacy_test_backup.sql`
+- **Environment:** test, isolated PostgreSQL 16 cluster.
+- **Result:** SUCCESS, exit 0. Wrote a 35,694-byte legacy database dump outside the repository.
+- **Git commit (HEAD):** `797fae5` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:12 +00:00 — Isolated migration wrapper test
+
+- **Script:** `scripts/powershell/apply_book_model.ps1`; runs `sql/migrations/001_simplify_to_book_model.sql`, `sql/09_load_books_from_import.sql` and `sql/10_validate_database.sql`.
+- **Command:** `env PATH="<test-workspace>/postgresql/usr/lib/postgresql/16/bin:$PATH" LD_LIBRARY_PATH=<test-workspace>/postgresql/usr/lib/x86_64-linux-gnu PGPORT=25439 PGOPTIONS='-c jit=off' PGPASSWORD=<redacted> <session-state>/files/tools/powershell/pwsh -NoLogo -NoProfile -File scripts/powershell/apply_book_model.ps1 -PgHost <test-workspace> -User postgres`
+- **Environment:** test, isolated PostgreSQL 16 cluster, isolated legacy database backed up immediately before execution.
+- **Result:** SUCCESS, exit 0. Migration, loader and validation ran; 30 staged rows produced 30 books and zero pending rows.
+- **Git commit (HEAD):** `797fae5` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:12 +00:00 — Isolated SQL wrapper test
+
+- **Script:** `scripts/powershell/run_sql.ps1`; runs `sql/diagnostics/review_import_mismatches.sql`.
+- **Command:** `env PATH="<test-workspace>/postgresql/usr/lib/postgresql/16/bin:$PATH" LD_LIBRARY_PATH=<test-workspace>/postgresql/usr/lib/x86_64-linux-gnu PGPORT=25439 PGOPTIONS='-c jit=off' PGPASSWORD=<redacted> <session-state>/files/tools/powershell/pwsh -NoLogo -NoProfile -File scripts/powershell/run_sql.ps1 sql/diagnostics/review_import_mismatches.sql -PgHost <test-workspace> -User postgres`
+- **Environment:** test, isolated PostgreSQL 16 cluster.
+- **Result:** SUCCESS, exit 0. The diagnostic ran and returned zero rows requiring review.
+- **Git commit (HEAD):** `797fae5` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:13 +00:00 — Create pre-exam schema for migration test
+
+- **Scripts:** `sql/01_create_book.sql` through `sql/08_create_availability_views.sql` from a separate worktree of `e070964`.
+- **Command:** `env LD_LIBRARY_PATH=<test-workspace>/postgresql/usr/lib/x86_64-linux-gnu PGHOST=<test-workspace> PGPORT=25439 PGUSER=postgres PGOPTIONS='-c jit=off' <test-workspace>/postgresql/usr/lib/postgresql/16/bin/psql -X -v ON_ERROR_STOP=1 -d agregation_before_exam -f <test-workspace>/sql/01_create_book.sql -f <test-workspace>/sql/02_create_dependency.sql -f <test-workspace>/sql/03_prevent_dependency_cycles.sql -f <test-workspace>/sql/04_create_location_and_availability.sql -f <test-workspace>/sql/05_create_import_staging.sql -f <test-workspace>/sql/06_create_import_book_candidate_view.sql -f <test-workspace>/sql/07_create_analysis_views.sql -f <test-workspace>/sql/08_create_availability_views.sql`
+- **Environment:** test, isolated PostgreSQL 16 cluster and pre-exam database.
+- **Result:** SUCCESS, exit 0. Historical book schema, staging tables, locations and views created.
+- **Git commit (HEAD):** `797fae5` (changes uncommitted); historical scripts from `e070964`.
+
+---
+
+## 2026-12-15 14:13 +00:00 — Full schema and pre-exam migration suite
+
+- **Script:** `scripts/powershell/test_schema.ps1`; uses `sql/01`–`10` and `sql/migrations/003_add_exam.sql`.
+- **Command:** `env PATH="<test-workspace>/postgresql/usr/lib/postgresql/16/bin:$PATH" LD_LIBRARY_PATH=<test-workspace>/postgresql/usr/lib/x86_64-linux-gnu PGPORT=25439 PGOPTIONS='-c jit=off' PGPASSWORD=<redacted> <session-state>/files/tools/powershell/pwsh -NoLogo -NoProfile -File scripts/powershell/test_schema.ps1 -PgHost <test-workspace> -User postgres -SourceDatabase agregation_before_exam`
+- **Environment:** test, isolated PostgreSQL 16 cluster; migration ran on a dump of an empty historical pre-exam database.
+- **Result:** SUCCESS, exit 0. Fresh-schema and loader checks passed; migration `003` attached the existing exam center to Mathematics and rejected a second center.
+- **Git commit (HEAD):** `797fae5` (changes uncommitted).

@@ -9,27 +9,30 @@
 
 .EXAMPLE
     $env:PGPASSWORD = '<password>'
-    .\scripts\powershell\backup_database.ps1
-    .\scripts\powershell\backup_database.ps1 -OutputFile .\backups\before_change.sql
+    ./scripts/powershell/backup_database.ps1
+    ./scripts/powershell/backup_database.ps1 -OutputFile ./backups/before_change.sql
 #>
 [CmdletBinding()]
 param(
     [string]$OutputFile,
-    [string]$Database = 'agregation-bibliography',
+    [string]$Database = 'agregation_bibliography',
     [string]$PgHost = 'localhost',
-    [string]$User = 'postgres',
-    [string]$PsqlDir = 'C:\Program Files\PostgreSQL\19\bin'
+    [string]$User,
+    [string]$PgDumpPath = 'pg_dump'
 )
 
 if (-not $env:PGPASSWORD) { throw 'Set $env:PGPASSWORD before running this script.' }
 
 if (-not $OutputFile) {
-    $backupDir = Join-Path $PSScriptRoot '..\..\backups'
+    $projectRoot = (Resolve-Path (Join-Path $PSScriptRoot '../..')).Path
+    $backupDir = Join-Path $projectRoot 'backups'
     New-Item -ItemType Directory -Force $backupDir | Out-Null
     $OutputFile = Join-Path (Resolve-Path $backupDir) ("{0}_{1:yyyyMMdd_HHmmss}.sql" -f $Database, (Get-Date))
 }
 
-& (Join-Path $PsqlDir 'pg_dump.exe') -U $User -h $PgHost $Database -f $OutputFile
+$connectionArgs = @('-h', $PgHost)
+if ($User) { $connectionArgs = @('-U', $User) + $connectionArgs }
+& $PgDumpPath @connectionArgs $Database -f $OutputFile
 if ($LASTEXITCODE -ne 0) { throw "pg_dump failed with exit code $LASTEXITCODE" }
 
 Write-Host "Backup written: $OutputFile ($((Get-Item $OutputFile).Length) bytes)"

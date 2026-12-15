@@ -142,10 +142,11 @@ Meaning of `copies`:
 1. **Load** each file into staging with `scripts/python/import_csv.py`. Any column layout works, because the row is stored as JSONB.
 2. **Map** columns in the view `import_book_candidate` ([06_create_import_book_candidate_view.sql](../sql/06_create_import_book_candidate_view.sql)). Each target field is a `COALESCE` over the column names used by the different files. To support a new CSV, add its column names there.
 3. **Create books** with [09_load_books_from_import.sql](../sql/09_load_books_from_import.sql). For each `PENDING` row it:
-   - cleans the ISBN (digits and `X` only) and extracts a 4-digit year;
-   - links the row to an existing book when the ISBN already belongs to one, otherwise creates a new book. Books are never merged on title alone;
-   - for a file linked to a location (a holdings list), splits a title such as `Series — Tome 1 — Tome 2` into one book per volume and records each volume's own copy count at that location. If the number of volumes and counts differ, or the title is missing, the row becomes `REVIEW_REQUIRED` and nothing is guessed. A row without any count gives `copies = NULL`.
-4. **Review** the rows that need attention with `sql/diagnostics/review_import_mismatches.sql`, and possible duplicates with `find_duplicate_book_candidates.sql` and `review_duplicate_book_details.sql`.
+   - cleans the ISBN (digits and `X` only) and matches it against existing ISBNs after the same normalization;
+   - accepts a publication year only when the field contains a four-digit year or a four-digit year range; other values remain in the raw staged row and produce a NULL `publication_year`;
+   - links a single-volume row to an existing book when its ISBN already belongs to one, otherwise creates a new book. Books are never merged on title alone;
+   - for a file linked to a location (a holdings list), splits a title such as `Series — Tome 1 — Tome 2` into one book per volume and records each volume's own copy count at that location. If the number of volumes and counts differ, the title is missing, or one ISBN is supplied for multiple volumes, the row becomes `REVIEW_REQUIRED` and nothing is guessed. A row without any count gives `copies = NULL`.
+4. **Review** rows that need attention with [review_import_mismatches.sql](../sql/diagnostics/review_import_mismatches.sql), and possible duplicates with [find_duplicate_book_candidates.sql](../sql/diagnostics/find_duplicate_book_candidates.sql) and [review_duplicate_book_details.sql](../sql/diagnostics/review_duplicate_book_details.sql).
 
 To add another library's holdings list, insert a `location` whose `source_filename` is that file, load the file, then run the loader again.
 
