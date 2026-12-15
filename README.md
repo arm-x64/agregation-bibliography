@@ -17,7 +17,7 @@ The project is in progress. Some files provide the roadmap, while the database s
 
 The bibliography graph represents reference books as nodes and prerequisites as arrows.
 
-![Mathematics roadmap](data/original/svg/mathematics-roadmap.drawio.svg)
+![Mathematics roadmap](data/svg/mathematics-roadmap.drawio.svg)
 
 In the graph, an arrow from A to B means that A is a prerequisite for B. In other words, you should study A before B. Colours distinguish topic types such as *Optional*, *Mandatory*, and the Agrégation.
 
@@ -25,7 +25,7 @@ When choosing between books for the same topic, compare the preface, introductio
 
 ## Original bibliography data
 
-The `data/original/csv/` directory contains source bibliographies preserved for later import and manual review:
+The `data/csv/` directory contains source bibliographies preserved for later import and manual review:
 
 | File | Format | Approximate size |
 |---|---|---:|
@@ -102,7 +102,7 @@ LIMIT 10;
 
 ### Upgrading an existing database
 
-A database created with the former `work`/`edition` schema can be upgraded in place. The staged CSV rows are kept; the old catalogue tables are dropped.
+A database created with the former `work`/`edition` schema can be upgraded in place. The staged CSV rows are kept; the old catalogue tables are dropped. Later changes are in `sql/migrations/` (`002_add_location_address.sql` adds an address and phone to locations); run them in numeric order.
 
 ```bash
 psql -d agregation_bibliography -v ON_ERROR_STOP=1 -f sql/migrations/001_simplify_to_book_model.sql
@@ -120,11 +120,11 @@ $env:PGPASSWORD = '<password>'
 
 ## Editing the graphical roadmap
 
-- [Editable Draw.io graph](data/original/drawio/mathematics-roadmap.drawio)
-- [Rendered SVG graph](data/original/svg/mathematics-roadmap.drawio.svg)
-- [Text bibliography](data/original/md/mathematics-roadmap-topics.md)
+- [Editable Draw.io graph](data/drawio/mathematics-roadmap.drawio)
+- [Rendered SVG graph](data/svg/mathematics-roadmap.drawio.svg)
+- [Text bibliography](data/md/mathematics-roadmap-topics.md)
 
-Open [the editable Draw.io file](data/original/drawio/mathematics-roadmap.drawio) in [diagrams.net](https://app.diagrams.net/), edit the graph, and export the SVG. Keep the SVG and editable source under `data/original/` and update this README if their locations change.
+Open [the editable Draw.io file](data/drawio/mathematics-roadmap.drawio) in [diagrams.net](https://app.diagrams.net/), edit the graph, and export the SVG. Keep the SVG and editable source under `data/drawio/` and `data/svg/` and update this README if their locations change.
 
 NB:
 * These were present in the first iteration of the code as a support, and should be considered neither complete nor consitent.

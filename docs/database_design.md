@@ -78,6 +78,8 @@ Rules:
 | name | TEXT | unique |
 | kind | TEXT | `EXAM_CENTER`, `LIBRARY`, `PERSONAL` or `ONLINE` |
 | source_filename | TEXT | unique, nullable. The CSV file listing this location's holdings. |
+| address | TEXT | postal address, several lines allowed |
+| phone | TEXT | |
 | notes | TEXT | |
 
 - `EXAM_CENTER`: the library available during the oral. A unique index allows only one. Drop the index `uq_location_one_exam_center` to compare several centers.

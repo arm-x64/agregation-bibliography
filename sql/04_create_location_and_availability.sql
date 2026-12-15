@@ -25,6 +25,10 @@ CREATE TABLE location (
     -- create availability rows. At most one location per file.
     source_filename TEXT,
 
+    -- Postal address (several lines allowed) and phone number.
+    address TEXT,
+    phone TEXT,
+
     notes TEXT,
 
     CONSTRAINT uq_location_name UNIQUE (name),

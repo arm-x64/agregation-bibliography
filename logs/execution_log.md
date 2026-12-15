@@ -67,3 +67,37 @@ all entries: `68a0db10d6ee2e5096fafbd939d79b5827ccf849` (all changes uncommitted
 - **Environment:** production (the real database).
 - **Result:** SUCCESS. Migration committed (exit 0). Loader: 937 rows `IMPORTED`, 22 `REVIEW_REQUIRED`. Validation: all problem checks empty; summary `1027|0|0|1027|959|22`; exam-day status AVAILABLE 504, COUNT_UNKNOWN 13, MUST_BUY 510.
 - **Remaining:** the 22 `REVIEW_REQUIRED` rows must be fixed by hand.
+
+---
+
+## 2026-12-15 10:54 +01:00 — Check README local links
+
+- **Purpose:** after fixing the README links to the moved `data/` folders (`data/csv`, `data/drawio`, `data/md`, `data/svg`), verify that every local link resolves. A first inline run of the same check (~10:53, not saved, same result) preceded this saved script.
+- **Script:** `scripts/powershell/check_readme_links.ps1`
+- **Command:** `.\scripts\powershell\check_readme_links.ps1`
+- **Related files:** `README.md`
+- **Environment:** development (read-only, no database access).
+- **Result:** SUCCESS, exit 0. "All 16 local links resolve."
+- **Git commit (HEAD):** `24ff7a38f7cdbbf9acb319ca28b383f220a27510` (README and the new script uncommitted).
+
+---
+
+## 2026-12-15 11:01 +01:00 — Store the exam center address (real database)
+
+- **Purpose:** add `address` and `phone` to `location` and record the address of the exam center (Lycée Kléber, Strasbourg).
+- **Scripts:** `sql/migrations/002_add_location_address.sql`, then `sql/data/01_set_exam_center_address.sql`, both saved and reviewed before execution, run through `scripts/powershell/run_sql.ps1`.
+- **Command:** `$env:PGPASSWORD='...'; .\scripts\powershell\run_sql.ps1 sql\migrations\002_add_location_address.sql, sql\data\01_set_exam_center_address.sql`
+- **Environment:** production (the real database `agregation-bibliography`). No backup taken: the change is additive (`ADD COLUMN IF NOT EXISTS`) plus one `UPDATE` of one row.
+- **Result:** SUCCESS, exit 0. `ALTER TABLE`; `UPDATE 1`; the exam-center row now has the four-line address and phone `03 88 14 31 00`.
+- **Git commit (HEAD):** `24ff7a38f7cdbbf9acb319ca28b383f220a27510` (changes uncommitted).
+
+---
+
+## 2026-12-15 11:02 +01:00 — `test_schema.ps1` after the address change
+
+- **Script:** `scripts/powershell/test_schema.ps1` (updated: new address check; migration test now skips itself when the source database is already migrated).
+- **Command:** `$env:PGPASSWORD='...'; .\scripts\powershell\test_schema.ps1`
+- **Related SQL:** `sql/01`–`10` on a fresh scratch database (including the new `address`/`phone` columns in `04`).
+- **Environment:** test (scratch database, dropped by the script; none left over). The real database was only read (one `to_regclass` query).
+- **Result:** SUCCESS, "All checks passed". WARNING: the migration test was skipped because `agregation-bibliography` is already migrated, so migration `001` is no longer exercised by this script.
+- **Git commit (HEAD):** `24ff7a38f7cdbbf9acb319ca28b383f220a27510` (changes uncommitted).

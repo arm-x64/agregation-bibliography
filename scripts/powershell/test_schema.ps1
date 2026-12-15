@@ -137,6 +137,9 @@ INSERT INTO dependency(book_id, prerequisite_id, kind) VALUES
     Assert-Equal $starting 'C:2,D:2,E:2' 'starting points'
 
     Write-Host '== Availability (books A..E are ids 1..5)'
+    Invoke-Sql -Database $freshDb -Sql "UPDATE location SET address = E'Lycée Kléber\n25, place de Bordeaux', phone = '03 88 14 31 00' WHERE kind = 'EXAM_CENTER';" | Out-Null
+    $addr = Invoke-Sql -Database $freshDb -Sql "SELECT phone FROM location WHERE kind = 'EXAM_CENTER' AND address LIKE 'Lycée Kléber%';"
+    Assert-Equal $addr '03 88 14 31 00' 'exam center address and phone stored'
     Assert-Rejected $freshDb "INSERT INTO location(name, kind) VALUES ('Second center', 'EXAM_CENTER');" 'second exam center'
     Assert-Rejected $freshDb "INSERT INTO book_availability(book_id, location_id, copies) VALUES (1, 1, -1);" 'negative copies'
 
@@ -217,6 +220,14 @@ INSERT INTO dependency(book_id, prerequisite_id) VALUES (3,1);
     if ($report -notmatch 'cycle trigger missing or disabled') { throw 'FAIL: disabled trigger not reported.' }
     if ($report -notmatch '(?m)^[123]\r?$') { throw 'FAIL: forced cycle not reported.' }
     Write-Host '  ok: forced cycle and disabled trigger reported'
+
+    if (-not $SkipMigration) {
+        $legacy = Invoke-Sql -Database $SourceDatabase -Sql "SELECT to_regclass('public.work') IS NOT NULL;"
+        if ($legacy -ne 't') {
+            Write-Warning "'$SourceDatabase' is already migrated to the book model; migration test skipped."
+            $SkipMigration = $true
+        }
+    }
 
     if (-not $SkipMigration) {
         Write-Host "== Migration test on a copy of '$SourceDatabase'"
