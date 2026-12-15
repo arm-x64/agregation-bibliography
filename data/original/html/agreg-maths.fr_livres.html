@@ -1,0 +1,1861 @@
+<!DOCTYPE html>
+<!-- saved from url=(0029)https://agreg-maths.fr/livres -->
+<html lang="fr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+
+    <title>Agreg-maths Rusty</title>
+
+    <link rel="stylesheet" href="./Agreg-maths Rusty_files/app.css">
+    <link rel="stylesheet" href="./Agreg-maths Rusty_files/common.css">
+    <link rel="stylesheet" href="./Agreg-maths Rusty_files/version_form.css">
+
+    <link rel="stylesheet" href="./Agreg-maths Rusty_files/all.min.css">
+
+    <link rel="stylesheet" href="./Agreg-maths Rusty_files/katex.min.css">
+    <script defer="" src="./Agreg-maths Rusty_files/katex.min.js.download"></script>
+    <script defer="" src="./Agreg-maths Rusty_files/auto-render.min.js.download"></script> 
+    <script defer="" src="./Agreg-maths Rusty_files/stars.js.download"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            renderMathInElement(document.body, {
+                delimiters: [
+                    { left: "$$", right: "$$", display: true }, 
+                    { left: "$", right: "$", display: false },  
+                    { left: "\\(", right: "\\)", display: false },
+                    { left: "\\[", right: "\\]", display: true } 
+                ]
+            });
+        });
+    </script>
+</head>
+
+<body>
+
+<header class="navbar">
+
+    <div class="nav-left">
+        <a href="https://agreg-maths.fr/">Agreg-maths</a>
+        
+        <a href="https://agreg-maths.fr/dvpts">Dvpts</a>
+        <a href="https://agreg-maths.fr/lecons">Leçons</a>
+        <a href="https://agreg-maths.fr/livres">Livres</a>
+        <a href="https://agreg-maths.fr/ressources/retours">Retours</a>
+         <a href="https://agreg-maths.fr/couplages/edit">Couplage</a> 
+    </div>
+
+    <div class="nav-right">
+            <a href="https://agreg-maths.fr/profile/edit">LesleyHuffman </a>
+            <a href="https://agreg-maths.fr/logout"> <i class="fa-solid fa-right-from-bracket"></i> </a>
+    </div>
+
+</header>
+
+<main class="container">
+    <div class="toolbar">
+    <a href="https://agreg-maths.fr/livres/new">+ Ajouter un livre</a>
+
+    <input type="text" id="books-search" placeholder="Rechercher...">
+</div>
+
+<table id="books-table">
+    <thead>
+        <tr>
+            <th data-sort="title">Titre ⬍</th>
+            <th data-sort="authors">Auteur(s) ⬍</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/445">Développements abordables et détaillés pour l'agrégation de Mathématiques</a></td>
+            <td>Léon Lévy</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/36">Théorie des corps</a></td>
+            <td>Carréga</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/1">Proofs from the book (Raisonnements divins en fr)</a></td>
+            <td>Aigner, Ziegler</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/2">Thèmes de Géométrie</a></td>
+            <td>Alessandri</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/3">Analyse numérique et optimisation : une introduction à la modélisation mathématique et à la simulation numérique</a></td>
+            <td>Allaire</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/4">Algèbre linéaire numérique</a></td>
+            <td>Allaire</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/5">Groups and representations</a></td>
+            <td>Alperin,Bell</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/6">Analyse Complexe</a></td>
+            <td>Amar, Mathéron</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/7">Élimination : le cas d'une variable</a></td>
+            <td>Apéry</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/8">Polyèdres réguliers</a></td>
+            <td>Arnaudies</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/9">Groupes, algèbres et géométrie, tome 1</a></td>
+            <td>Arnaudiès</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/10">Cours de mathématiques, tome 1 : Algèbre</a></td>
+            <td>Ramis, Deschamps, Odoux</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/11">Géométrie</a></td>
+            <td>Audin</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/12">Calcul différentiel</a></td>
+            <td>Avez</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/13">La leçon d'analyse à l'oral de l'agrégation</a></td>
+            <td>Avez</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/14">La leçon de géométrie à l'oral de l'agrégation</a></td>
+            <td>Avez</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/15">Theory of numbers</a></td>
+            <td>Baker</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/16">Martingales et chaines de Markov</a></td>
+            <td>Baldi</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/17">Probabilités</a></td>
+            <td>Barbe-Ledoux</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/18">Analyse complexe et équations différentielles</a></td>
+            <td>Barreira</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/19">Objectif Agrégation</a></td>
+            <td>Beck, Malick, Peyré</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/20">Promenade aléatoire</a></td>
+            <td>Benaim</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/21">Modélisation stochastique et simulation</a></td>
+            <td>Berc</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/22">Combinatoire</a></td>
+            <td>Berge</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/23">Geometry I and II</a></td>
+            <td>Berger</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/24">Algebraic graph theory</a></td>
+            <td>Biggs</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/25">Probality and measure</a></td>
+            <td>Billingsley</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/26">Percolation</a></td>
+            <td>Bollobas</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/27">Théorie des distributions</a></td>
+            <td>Bony</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/28">Analyse fonctionelle</a></td>
+            <td>Brézis</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/29">Analyse. Théorie de l'intégration</a></td>
+            <td>Briane, Pagès</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/30">Éléments de théorie des groupes</a></td>
+            <td>Calais</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/31">Elements de théorie des anneaux</a></td>
+            <td>Calais</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/32">Histoires hédonistes de groupes et géométries, Tome 1</a></td>
+            <td>Caldero, Germoni</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/33">Histoires hédonistes de groupes et géométries, Tome 2</a></td>
+            <td>Caldero, Germoni</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/34">Calcul intégral</a></td>
+            <td>Candelpergher</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/35">Differential Geometry of curves and surfaces</a></td>
+            <td>Carmo (Do)</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/37">Théorie des fonctions analytiques d'une ou plusieurs variables complexes</a></td>
+            <td>Cartan</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/38">Calcul différentiel</a></td>
+            <td>Cartan</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/39">Calcul mathématique avec Sage</a></td>
+            <td>Casamayou</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/40">Exercices pour l'agrégation - Analyse 1</a></td>
+            <td>Chambert-Loir</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/41">Exercices pour l'agrégation - Analyse 2</a></td>
+            <td>Chambert-Loir</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/42">Exercices pour l'agrégation - Analyse 3</a></td>
+            <td>Chambert-Loir</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/43">Introduction à l'analyse numérique matricielle et à l'optimisation</a></td>
+            <td>Ciarlet</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/44">Algèbre linéaire</a></td>
+            <td>Cognet</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/45">Number Thoery</a></td>
+            <td>Cohen</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/46">Algebraic number theory</a></td>
+            <td>Cohen</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/47">Measure Theory</a></td>
+            <td>Cohn</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/48">Elements d'analyse et d'algèbre</a></td>
+            <td>Colmez</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/49">Algèbre et géométrie</a></td>
+            <td>Combes</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/50">Analyse combinatoire Tome 1</a></td>
+            <td>Comtet</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/51">Analyse combinatoire Tome 2</a></td>
+            <td>Comtet</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/52">Ideals, varietes, and algorithms</a></td>
+            <td>Cox</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/53">Manuel de mathématiques VOL3 Analyse et géométrie différentiel</a></td>
+            <td>Debeaumarché</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/54">Introduction à la théorie des nombres</a></td>
+            <td>De Koninek, Mercier</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/55">Analyse numérique et équation différentielle</a></td>
+            <td>Demailly</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/56">Cours d'algèbre</a></td>
+            <td>Demazure</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/57">Convexité dans les espaces fonctionnels</a></td>
+            <td>Demerzel</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/58">Calcul infinitésimal</a></td>
+            <td>Dieudonné</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/59">Analyse numérique des EDP</a></td>
+            <td>DiMenza</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/60">Modélisation à l'oral de l'agrégation</a></td>
+            <td>Dumas</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/61">Probability : Theory and examples</a></td>
+            <td>Durret</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/62">Fourier Series and integrals</a></td>
+            <td>Dym Mc Kean</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/63">Géométrie analytique classique</a></td>
+            <td>Eiden</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/64">Asymptotic expansions</a></td>
+            <td>Erdelyi</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/65">Fractal Geometry</a></td>
+            <td>Falconer</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/66">Analyse sur les groupes de Lie</a></td>
+            <td>Faraut</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/67">Calcul Intégral</a></td>
+            <td>Faraut</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/68">Calcul des probabilités</a></td>
+            <td>Foata</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/69">Processus Stochastiques</a></td>
+            <td>Foata, Fuchs</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/70">Oraux X-ENS Algèbre 1</a></td>
+            <td>Francinou, Gianella, Nicolas</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/71">Oraux X-ENS Algèbre 2</a></td>
+            <td>Francinou, Gianella, Nicolas</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/72">Oraux X-ENS Algèbre 3</a></td>
+            <td>Francinou, Gianella, Nicolas</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/73">Oraux X-ENS Analyse 1</a></td>
+            <td>Francinou, Gianella, Nicolas</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/74">Oraux X-ENS Analyse 2</a></td>
+            <td>Francinou, Gianella, Nicolas</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/75">Oraux X-ENS Analyse 3</a></td>
+            <td>Francinou, Gianella, Nicolas</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/76">Oraux X-ENS Analyse 4</a></td>
+            <td>Francinou, Gianella, Nicolas</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/77">Exercices mathématiques</a></td>
+            <td>Francinou, Gianella</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/78">Algèbre et géométrie</a></td>
+            <td>Fresnel, Matignon</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/79">Representation theory</a></td>
+            <td>Fulton Harris</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/80">The theory of matrices</a></td>
+            <td>Gantmacher</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/81">De l'intégration aux probabilités</a></td>
+            <td>Garet, Kurtzman</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/82">Algèbre commutative</a></td>
+            <td>Goblot</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/83">Algèbre linéaire</a></td>
+            <td>Goblot</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/84">Thèmes de géométrie</a></td>
+            <td>Goblot</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/85">Calcul  différentiel</a></td>
+            <td>Gonnord, Tosel</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/86">Topologie et analyse fonctionnelle</a></td>
+            <td>Gonnord</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/87">Algèbre</a></td>
+            <td>Gourdon</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/88">Analyse</a></td>
+            <td>Gourdon</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/89">Equation différentielle</a></td>
+            <td>Gourmelen</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/90">Théorie de Galois</a></td>
+            <td>Gozart</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/91">Algèbre linéaire</a></td>
+            <td>Grifone</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/92">Percolation</a></td>
+            <td>Grimmett</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/93">Topologie générale et espaces normés</a></td>
+            <td>Hage Hassan</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/94">Les contre-exemples en mathématiques</a></td>
+            <td>Hauchecorne</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/95">Analyse numérique</a></td>
+            <td>Heron</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/96">Arithmetics</a></td>
+            <td>Hindry</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/97">Elements d'analyse fonctionnelle cours et exercises avec réponses</a></td>
+            <td>F. Hirsch, G. Lacombe</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/98">Coniques projectives, affines et métriques</a></td>
+            <td>Ingrao</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/99">A classical introduction to modern number theory</a></td>
+            <td>Ireland</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/100">Complex Algebraic Curves</a></td>
+            <td>Kirwan</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/101">Un bref aperçu de la géométrie différentielle</a></td>
+            <td>Kloeckner</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/102">Géométrie</a></td>
+            <td>Ladegaillerie</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/103">Introduction aux variétés différentielles</a></td>
+            <td>Lafontaine</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/104">Algèbre</a></td>
+            <td>Lang</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/105">Calcul différentiel et intégral</a></td>
+            <td>Laudenbach</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/106">Géométrie pour le CAPES et l'Agrégation</a></td>
+            <td>Laville</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/107">Oraux X-ENS Analyse</a></td>
+            <td>Leichtmann</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/108">Oraux X-ENS Algèbre</a></td>
+            <td>Leichtmann</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/109">Equations aux dérivées partielles et leurs approximations</a></td>
+            <td>Lucquin</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/110">Developpements d'analyse</a></td>
+            <td>Madere</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/111">Leçons d'algèbre</a></td>
+            <td>Madere</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/112">Leçons d'analyse</a></td>
+            <td>Madere</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/113">Mathématiques analyse L3</a></td>
+            <td>Marco</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/114">Calcul Formel</a></td>
+            <td>Mignotte</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/115">Groupes de Lie classiques</a></td>
+            <td>Mneimné, Testard</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/116">Reduction des endomorphismes</a></td>
+            <td>Mneimné</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/117">Elements de géométrie</a></td>
+            <td>Mneimné</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/118">Elementary methods in number theory</a></td>
+            <td>Nathanson</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/119">Integral matrices</a></td>
+            <td>Newmann</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/120">Markov chains</a></td>
+            <td>Norris</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/121">Agrégation de mathématiques épreuve orale</a></td>
+            <td>Nourdin</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/122">Exercices d'algèbre</a></td>
+            <td>Ortiz</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/123">Probabilités 1</a></td>
+            <td>Ouvrard</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/124">Probabilités 2</a></td>
+            <td>Ouvrard</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/125">Algèbre discrète et codes correcteurs</a></td>
+            <td>Papini</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/126">Complexité algorithmique</a></td>
+            <td>Perifel</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/127">Cours d'algèbre</a></td>
+            <td>Perrin</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/128">Géométrie algébrique</a></td>
+            <td>Perrin</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/129">Algèbre discrète de la transformée de Fourier</a></td>
+            <td>Peyré</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/130">Polynomials</a></td>
+            <td>Prasolov</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/131">Cours d'analyse</a></td>
+            <td>Pommelet</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/132">Methodes numériques pour le calcul scientifique</a></td>
+            <td>Quarteroni</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/133">Analyse pour l'agrégation</a></td>
+            <td>Queffelec, Zuily</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/134">Topologie</a></td>
+            <td>Queffelec</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/135">L3</a></td>
+            <td>Ramis</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/136">Algèbre et géométrie</a></td>
+            <td>Ramis</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/137">Algèbre</a></td>
+            <td>Ramis</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/138">Algèbre pour la licence 3</a></td>
+            <td>Risler</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/139">Statistique mathématique en action</a></td>
+            <td>Rivoirard, Stoltz</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/140">Convex Functions</a></td>
+            <td>Roberts</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/141">Elements d'analyse réelle</a></td>
+            <td>Rombaldi</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/142">Interpolation et approximation</a></td>
+            <td>Rombaldi</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/143">Analyse matricielle</a></td>
+            <td>Rombaldi</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/144">Equations différentielles</a></td>
+            <td>Roseau</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/145">Mathématiques et technologies</a></td>
+            <td>Rousseau</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/146">Petit guide de calcul différentiel</a></td>
+            <td>Rouvière</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/147">Real analysis</a></td>
+            <td>Royden</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/148">Analyse réelle et complexe</a></td>
+            <td>Rudin</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/149">Analyse fonctionnelle</a></td>
+            <td>Rduin</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/150">Principes d'analyse mathématiques</a></td>
+            <td>Rudin</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/151">Topologie, calcul différentiel et variable complexe</a></td>
+            <td>Saint Raymond</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/152">Calcul scientifique</a></td>
+            <td>Sainsaulier</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/153">Algorithmes fondamentaux</a></td>
+            <td>Saux Picart</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/154">Invitation aux formes quadratiques</a></td>
+            <td>Seguin</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/155">Cours d'arithmétique</a></td>
+            <td>Serre</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/156">Représentations linéaires des groupes finis</a></td>
+            <td>Serre</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/157">Matrices</a></td>
+            <td>Serre</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/158">Matrices (2ème édition anglaise)</a></td>
+            <td>Serre</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/159">Probability theory</a></td>
+            <td>Sissai</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/160">Recursively enumerabl sets and degrees</a></td>
+            <td>Soar</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/161">Fixed point theorems</a></td>
+            <td>Smart</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/162">Complex analysis</a></td>
+            <td>Stein, Shakarchi</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/163">Real</a></td>
+            <td>Stein</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/164">Functionnal analysis</a></td>
+            <td>Stein</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/165">Algèbre L3</a></td>
+            <td>Szpirglas</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/166">Algèbre</a></td>
+            <td>Tauvel</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/167">Géométrie</a></td>
+            <td>Tauvel</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/168">Corps commutatifs et théorie de Galois</a></td>
+            <td>Tauvel</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/169">Introduction à la théorie analytique et probabiliste des nombres</a></td>
+            <td>Tennenbaum</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/170">Analyse mathématique</a></td>
+            <td>Testard</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/171">Les maths pour l'agreg</a></td>
+            <td>Teytaud</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/172">Topologie. Espaces fonctionnels</a></td>
+            <td>Tisseron</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/173">Thèmes de probabilités et statistique</a></td>
+            <td>Toulouse</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/174">Analyse harmonique réelle</a></td>
+            <td>Willem</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/175">Un max de maths</a></td>
+            <td>Zavidovique</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/176">Cours de cryptographie</a></td>
+            <td>Zennor</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/177">Elements d'analyse pour l'agrégation</a></td>
+            <td>Zuily</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/178">Elements de distributions et d'équations aux dérivées partielles</a></td>
+            <td>Zuily</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/179">Problèmes de distributions</a></td>
+            <td>Zuily</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/180">Cours et exercices d'informatique</a></td>
+            <td>Albert</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/181">Compilers</a></td>
+            <td>Aho, Ullman, Lam, Sethi</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/182">Computational Complexity: A Modern Approach</a></td>
+            <td>Sanjeev Arora, Boaz Barak</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/183">Calculabilité et décidabilité</a></td>
+            <td>Autebert</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/184">Théorie des langages et des automates</a></td>
+            <td>Autebert</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/185">Term rewriting and All That</a></td>
+            <td>Franz Baader</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/186">String rewriting systems</a></td>
+            <td>Book</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/187">Langages formels, Calculabilité et Complexité</a></td>
+            <td>Carton</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/188">Logique pour l'informatique</a></td>
+            <td>Cernito</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/189">Logique mathématique Tome 1</a></td>
+            <td>René Cori, Daniel Lascar</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/190">Logique mathématique Tome 2</a></td>
+            <td>René Cori, Daniel Lascar</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/191">Introduction à l'algorithmique</a></td>
+            <td>Thomas H. Cormen, Charles E. Leiserson, Clifford Stein, Ronald Rivest</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/192">Text algorithms</a></td>
+            <td>Crochemore</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/193">Algorithms on string</a></td>
+            <td>Crochemore, Hancart et Lecroq</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/194">Algorithms</a></td>
+            <td>Dasgupta</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/195">Introduction à la logique</a></td>
+            <td>René David, Karim Nour, Christophe Raffalli (DNR)</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/196">Mathématiques de l'informatique</a></td>
+            <td>Dehornoy</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/197">Les démonstrations et les algorithmes</a></td>
+            <td>Gilles Dowek</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/198">Analytic Combinatorics</a></td>
+            <td>Flajolet</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/199">Le Langage des machines</a></td>
+            <td>Floyd, Beigel</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/200">Types de données et algorithmes</a></td>
+            <td> Christine Froidevaux, Marie-Claude Gaudel, Michèle Soria</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/201">Computers and intractability</a></td>
+            <td>Garey, Johnson</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/202">Modern Computer Algebra</a></td>
+            <td>von zur Gathen, Gerhard</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/203">Introduction to automata theory, languages and computation</a></td>
+            <td>Hopcroft, Ullman</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/204">Algorithm Design</a></td>
+            <td>Kleinberg</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/205">The art of computer programming</a></td>
+            <td>Knuth</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/206">Algorithmique parallèle</a></td>
+            <td>Legrand</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/207">The design and analysis of algorithms</a></td>
+            <td>Levitin</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/208">Algorithms from P to NP</a></td>
+            <td>Moret</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/209">Computational complexity</a></td>
+            <td>Papadimitriou</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/210">Optimisation combinatoire</a></td>
+            <td>Rasches</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/211">Calculabilité complexité et approximation</a></td>
+            <td>Rey</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/212">Discrete and combinatorial mathmatics</a></td>
+            <td>Rosen</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/213">Introduction to the theory of computation</a></td>
+            <td>Sipser</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/214">Fondements mathématiques de l'informatique</a></td>
+            <td>Stern</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/215">Les compilateurs</a></td>
+            <td>Reinhard Wilhelm, Dieter Maurer</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/216">Compiler design</a></td>
+            <td>Wilhelm</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/217">The formal semantics of programming langages</a></td>
+            <td>Winskel</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/218">Introduction à la calculabilité</a></td>
+            <td>Wolper</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/219">Topology</a></td>
+            <td>Dugundji</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/220">Algorithms and complexity</a></td>
+            <td>Wilf</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/221">Eléments d'algorithmique</a></td>
+            <td>Beauquier, Berstel et Chrétienne</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/222">Handbook of Automated Reasoning</a></td>
+            <td>Alan Robinson, Andrei Voronkov</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/223">Logique, réduction, résolution</a></td>
+            <td>Michel Demazure, René Lalement</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/224">An Introduction to the Analysis of Algorithms</a></td>
+            <td>Robert Sedgewick, Phillipe Flajolet</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/225">Flexible Pattern Matching in Strings</a></td>
+            <td>Gonzalo Navarro</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/226">Elements de théorie des automates</a></td>
+            <td>Sakarovitch</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/227">Introduction à l'informatique théorique: calculabilité &amp; complexité</a></td>
+            <td>Arto Salomaa</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/228">Logique et fondements de l'informatique</a></td>
+            <td>Rougemont, Lassaigne</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/229">The Design and Analysis of Algorithms</a></td>
+            <td>Kozen</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/230">Invitation to Fixed Parameter Algorithms</a></td>
+            <td>Niedermeier</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/231">New NP-hard and NP-complete polynomial and integer divisibility</a></td>
+            <td>Plaisted</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/232">Backtrack: An O(1) expected time algorithm for the graph coloring problem</a></td>
+            <td>Wilf</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/233">Algèbre Géométrique</a></td>
+            <td>Artin</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/234">Algèbre MPSI: cours et 700 exercices corrigés</a></td>
+            <td>Monier</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/235">Elimination. Le cas d'une variable.</a></td>
+            <td>Apery, Jouanolou</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/236">Algèbre et géométries</a></td>
+            <td>Boyer</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/237">Visual Complex Analysis</a></td>
+            <td>Needham</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/238">Topologie et analyse, 3ème année</a></td>
+            <td>Skandalis</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/239">Complex Analysis: an introduction to the theory of analytic functions</a></td>
+            <td>Ahlfors</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/240">Analyse  complexe</a></td>
+            <td>Dolbeault</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/241">Complex Proofs of Real Theorems</a></td>
+            <td>Lax, Zalcman</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/242">Quadratic and Hermitian Forms</a></td>
+            <td>Scharlau</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/243">Cours d'analyse</a></td>
+            <td>Jean-Michel Bony</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/244">Espaces de Hilbert et opérateurs</a></td>
+            <td>Bayen, Margaria</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/245">Composition operators and classical function theory</a></td>
+            <td>Shapiro</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/246">Les isomorphismes exceptionnels entre groupes finis.</a></td>
+            <td>Dieudonné</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/247">Suites et séries numériques, suites et séries de fonctions</a></td>
+            <td>El Amrani</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/248">Probabilités pour les non-probabilistes</a></td>
+            <td>Walter Appel</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/250">Suites et séries</a></td>
+            <td>Jean Combes</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/251">Analyse fonctionnelle - Théorie et applications</a></td>
+            <td>Brezis, Haim</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/252">Cours de mathématiques MP-MP*</a></td>
+            <td>Voedts, Jean</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/253">Cours d'algèbre</a></td>
+            <td>Elkik</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/254">Methodix Analyse</a></td>
+            <td>Merlin, Xavier</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/255">Cours de calcul formel. Corps finis, systèmes polynomiaux, applications</a></td>
+            <td>Philippe Saux Picart, Eric Rannou</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/256">Cours de mathématiques pures et appliquées. Volume 1 : Algèbre et géométrie</a></td>
+            <td>Jean-Pierre Ramis, André Warusfel</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/257">Statistique mathématique</a></td>
+            <td>Benoît Cadre, Céline Vial</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/258">Nombres et algèbre</a></td>
+            <td>Mérindol</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/259">Partial differential equations</a></td>
+            <td>Evans</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/260">Distributions, analyse de Fourier et transformation de Laplace</a></td>
+            <td>Lesfari</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/261">Optimisation et analyse convexe</a></td>
+            <td>Hiriart-Urruty</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/262">Invitation à l'algèbre</a></td>
+            <td>Alain Jeanneret et Daniel Lines</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/263">Corps Finis</a></td>
+            <td>Dany-Jack Mercier</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/264">Extension de Corps - Théorie de Galois</a></td>
+            <td>Josette Calais</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/265">Algèbre avec applications à l'algorithmique et à la cryptographie</a></td>
+            <td>P. Meunier</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/266">Cours de cryptographie</a></td>
+            <td>G. Zémor</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/267">Algèbre linéaire réduction des endomorphismes</a></td>
+            <td>R. Mansuy, R. Mneimné</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/268">Modules sur les anneaux commutatifs: Cours et exercices</a></td>
+            <td>Claude Quitté, Gema-Maria Díaz-Toca et Henri Lombardi</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/269">Théorie algébrique des nombres</a></td>
+            <td>Pierre Samuel</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/270">Modules: théorie, pratique... et un peu d'arithmétique !</a></td>
+            <td>Grégory Berhuy</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/271">Algèbre corporelle</a></td>
+            <td>Antoine Chambert-Loir</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/272">Fondamentaux d'Algèbre et d'Arithmétique</a></td>
+            <td>Dany-Jack Mercier</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/273">Exercices de probabilités</a></td>
+            <td>M. Cottrell, V. Genon-Catalot, C.Duhamel et T. Meyre</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/274">Cours d'analyse fonctionnelle</a></td>
+            <td>Daniel Li</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/275">Lambda Calculus With Types</a></td>
+            <td>H. Barendregt</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/276">Initiation aux probabilités et aux chaînes de Markov</a></td>
+            <td>Pierre Brémaud</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/277">Théorie des Groupes</a></td>
+            <td>Félix Ulmer</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/278">Cours de géométrie</a></td>
+            <td>Dany-Jack Mercier</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/279">Cours de Topologie</a></td>
+            <td>Gustave Choquet</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/280">Topologie générale et analyse fonctionnelle</a></td>
+            <td>Laurent Schwartz</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/281">Algèbre à l'agrégation</a></td>
+            <td>Lucie Jacquet-Malo</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/282">Analyse pour l'agrégation de mathématiques, 40 développements</a></td>
+            <td>Julien Bernis et Laurent Bernis</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/283">Foundations for Programming Languages</a></td>
+            <td>John C. Mitchell</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/284">Semantics with Applications: An Appetizer</a></td>
+            <td>H. R. Nielson, F. Nielson</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/285">Algèbre et géomètrie pour le CAPES et l'Agrégation</a></td>
+            <td>Pierre Mazet</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/286">Analyse Numérique</a></td>
+            <td>Francis Filbet</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/287">Mathématiques pour l'agrégation: Algèbre et géométrie</a></td>
+            <td>Jean Etienne Rombaldi</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/288">Théorie des nombres</a></td>
+            <td>Daniel Duverney</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/289">Calcul différentiel (ellipses)</a></td>
+            <td>Gilles Christol, Annes Cot, Charles-Michel Marle</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/290">Analyse complexe pour la Licence 3</a></td>
+            <td>Tauvel</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/291">Théorie des probabilités</a></td>
+            <td>Bernard Candelpergher</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/292">Nouvelles histoires hédonistes de groupes et géométries</a></td>
+            <td>P. Caldero, J. Germoni</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/293">Arithmétique</a></td>
+            <td>François Liret</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/294">Théorie de Galois</a></td>
+            <td>Gozard</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/295">70 développements possibles pour l'agrégation de mathématiques</a></td>
+            <td>Florian Lavigne</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/296">Analyse complexe et applications</a></td>
+            <td>Martine Queffélec, Hervé Queffélec</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/297">Agrégation interne: Algèbre générale, algèbre linéaire et un peu de géométrie</a></td>
+            <td>Georges Skandalis</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/298">Algèbre : le grand combat: Cours et exercices</a></td>
+            <td>Grégory Berhuy</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/299">Les groupes finis et leurs représentations</a></td>
+            <td>Gérard Rauch</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/300">Mathématiques pour le CAPES et l'Agrégation Interne</a></td>
+            <td>Jean de Biaisi</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/301">Lectures on the Curry-Howard Isomorphism</a></td>
+            <td>M. H. Sørensen, P. Urzyczyn</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/302">A Guide to Algorithm Design: Paradigms, Methods, and Complexity Analysis</a></td>
+            <td>Anne Benoît, Yves Robert, Frédéric Vivien</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/303">The Lambda Calculus. Its Syntax and Semantics</a></td>
+            <td>Henk Barendregt</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/304">Classical Recursion Theory</a></td>
+            <td>Piergiorgio Odifreddi</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/305">Cours de mathématiques spéciales tome 2 : algèbre et applications à la géométrie</a></td>
+            <td>Ramis, Deschamps, Odoux</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/306">Analyse Complex</a></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/307">Les fonctions spéciales vues par les problèmes, 517.5</a></td>
+            <td>Groux, Soulat</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/308">Algèbre et calcul formel</a></td>
+            <td>Loïc Foissy, Alain Ninet</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/309">Number Theory</a></td>
+            <td>George E. Andrews</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/310">Ramsey theory on the integers</a></td>
+            <td>B. Landman, A. Robertson</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/311">L'essentiel en théorie des probabilités</a></td>
+            <td>Jean Jacod, Philip Protter</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/312">Analyse pour le CAPES et l'Agrégation Interne</a></td>
+            <td>Guy Auliac et Jean-Yves Caby</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/313">Équations différentielles</a></td>
+            <td>Florent Berthelin</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/314">Nouvelles histoires hédonistes de groupes et géométrie, tome 2</a></td>
+            <td>Philippe Caldero et Jérôme Germoni</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/315">La géométrie des nombres complexes</a></td>
+            <td>J.Trignan</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/316">Carnet de voyage en Algébrie</a></td>
+            <td>Philippe Caldero, Marie Peronnier</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/317">Eléments d'analyse complexe</a></td>
+            <td>Jean-François Pabion</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/318">Dualité en algèbre linéaire</a></td>
+            <td>Dany-Jack Mercier</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/319">Topologie</a></td>
+            <td>Claude Albert</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/320">Méthodes numériques : Algorithmes, analyse et applications</a></td>
+            <td>Quarteroni, Sacco, Saleri</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/321">Analyse numérique, Une approche mathématique</a></td>
+            <td>Michelle Schatzman</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/322">Géométrie élémentaire</a></td>
+            <td>Bernard Truffault</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/323">Cours de mathématiques, topologie et éléments d'analyse Tome 3</a></td>
+            <td>Ramis, Deschamps, Odoux</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/324">Fondamentaux de géométrie pour les concours</a></td>
+            <td>Dany-Jack Mercier</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/325">Géométrie Projective</a></td>
+            <td>Pierre Samuel</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/326">Exercices et problèmes corrigés pour l'agrégation de mathématiques</a></td>
+            <td>Rombaldi</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/327">Jean Marc Garnier</a></td>
+            <td>Calcul infinitésimal</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/328">Mathématiques pour l'agrégation : Analyse et Probabilités</a></td>
+            <td>Jean-François Dantzer </td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/329">Théorie des groupes (bis)</a></td>
+            <td>Delcourt</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/330">Cours de Mathématiques - 1 Algèbre</a></td>
+            <td>Arnaudiès - Fraysse</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/331">A combinatorial introduction to topology</a></td>
+            <td>Michael Henle</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/332">Analyse (capes externe, agreg interne)</a></td>
+            <td>Dufetel</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/333">Probabilités et statistiques pour l'épreuvre de modélisation à l'agrégation de mathématiques</a></td>
+            <td>Chabanol, Ruch</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/334">Recueil de modèles aléatoires</a></td>
+            <td>Chafaï, Malrieu</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/335">L'oral à l'agrégation de mathématiques - Une sélection de développements</a></td>
+            <td>Isenmann, Pecatte</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/336">Le livre Orange de l'Agrégation</a></td>
+            <td>Bruno NITROSSO</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/337">Theory of formal languages with applications</a></td>
+            <td>Simovici, Tenney</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/338">Algèbre fondamentale - Arithmétique</a></td>
+            <td>Georges Gras, Marie-Nicole Gras</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/339">Partial differential equations.</a></td>
+            <td>Rauch</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/340">Probabilités et processus stochastiques</a></td>
+            <td>Olivier Garet</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/341">131 Développements pour l’oral</a></td>
+            <td>D. Lesesvre, P. Montagnon, P. Le Barbenchon, T. Pierron</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/342">Exercices de mathématiques</a></td>
+            <td>Dugardin, Rezzouk</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/343">Manuel de Mathématiques volume 4</a></td>
+            <td>Debeaumarché</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/344">Cours de mathématiques spéciales, Tome 4 - Séries et équations différentielles</a></td>
+            <td>Ramis, Deschamps et Odoux </td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/345">Exercices corrigés de théorie analytique et probabiliste des nombres</a></td>
+            <td>G. Tenenbaum, J. Wu</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/346">Dérivation, Intégration</a></td>
+            <td>Wagschal</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/347">Topologie et analyse fonctionelle</a></td>
+            <td>Wagschal</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/348">Analyse mathématique</a></td>
+            <td>Choimet, Queffelec</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/349">Petit compagnon des nombres et de leurs applications</a></td>
+            <td>Boyer</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/350">Catastrophe et bifurcations</a></td>
+            <td>Demazure</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/351">Toute l'algèbre de la licence</a></td>
+            <td>Jean-Pierre Escofier</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/352">Anneaux, corps, résultants</a></td>
+            <td>Ulmer, Félix</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/353">Leçons pour l’agrégation de mathématiques - Préparation à l’oral</a></td>
+            <td>Dreveton, Maximilien &amp; Lhabouz, Joachim</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/354">Algèbre linéaire numérique.</a></td>
+            <td>Allaire, Grégoire &amp; Kaber, Sidi Mahmoud</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/355">Théorie de Galois : Niveau L3-M1</a></td>
+            <td>Ivan Gozard</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/356">Control and Nonlinearity</a></td>
+            <td>Jean-Michel Coron</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/357">Fourier Analysis</a></td>
+            <td>Stein, Shakarchi</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/358">Intégration et applications</a></td>
+            <td>Daniel Li</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/359">Algorithms for Computer Algebra</a></td>
+            <td>Geddes, Czapor, Labahn</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/360">Introduction to Lie Algebras and Representation Theory</a></td>
+            <td>Humphreys</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/361">Algèbre et probabilités</a></td>
+            <td>Gourdon</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/362">Cours de mathématiques, Tome 4 : Algèbre bilinéaire et géométrie</a></td>
+            <td>Arnaudiès, Fraysse</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/363">Calcul différentiel et calcul intégral</a></td>
+            <td>Chaperon</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/364">Cours de mathématiques, Tome 2 : Analyse</a></td>
+            <td>Arnaudiès, Fraysse</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/365">Cours de mathématiques, Tome 3 : Compléments d'analyse</a></td>
+            <td>Arnaudiès, Fraysse</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/366">Special functions, Introduction to Classical Functions of Mathematical Physics</a></td>
+            <td>Temme</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/367">RMS 128-3 (2017-2018)</a></td>
+            <td>RMS</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/368">Analyse numérique matricielle</a></td>
+            <td>Luca Amodei, Jean-Pierre Dedieu</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/369">Algèbre, vol. 2. Groupes</a></td>
+            <td>Aviva Szpirglas</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/370">Petit guide de calcul différentiel [Doublon]</a></td>
+            <td>François Rouvière</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/371">Carnet de voyage en Analystan</a></td>
+            <td>Caldero</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/372">Thèmes pour l'agrégation de mathématiques - Eléments de cours, développements et exercices corrigés</a></td>
+            <td>Houkari</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/373">Algèbre 3</a></td>
+            <td>Pearson</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/374">Cours de mathématiques spéciales. Tome 2 : topologie, analyse réelle</a></td>
+            <td>Gostiaux</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/375">Mathématiques Tout-en-un pour la Licence 2</a></td>
+            <td>Jean-Pierre Ramis, André Warusfel</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/376">Mathématiques L1</a></td>
+            <td>Pearson</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/377">Mathématiques spéciales - Algèbre</a></td>
+            <td>Jean Franchini, Jean-Claude Jacquens</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/378">Analyse fonctionnelle</a></td>
+            <td>Gilles Lacombes, Pascal Massat </td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/379">Analyse numérique: exercices et problèmes corrigés</a></td>
+            <td>Bernard Héron, Colette Picard, Françoise Issard-Roch</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/380">Algebraic Number Theory</a></td>
+            <td>Richard Mollin</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/381">Préparation à l'agregation : développements d'analyse</a></td>
+            <td>Karine Madère </td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/382">Équations différentielles et systèmes dynamiques</a></td>
+            <td>Hubbard, West</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/383">Chaînes de Markov : cours, exercices et corrigés détaillés</a></td>
+            <td>Carl Graham</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/384">Analyse hilbertienne</a></td>
+            <td>Schwartz</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/385">Analyse_mathématique</a></td>
+            <td>Schwartz</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/386">A Course in Computational Algebraic Number Theory</a></td>
+            <td>H. Cohen</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/387">Discrete and Combinatorial Mathematics: An Applied Introduction</a></td>
+            <td>Ralph P. Grimaldi</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/388">Algorithmique algébrique</a></td>
+            <td>P. Naudin, C. Quitté</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/389">Cours de mathématiques, Tome 3, Géométrie et cinématique</a></td>
+            <td>Lelong-Ferrand, Arnaudiès</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/390">Analyse numérique matricielle appliquée à l'art de l'ingénieur, tome 1 : Méthodes directes</a></td>
+            <td>Patrick Lascaux, Raymond Théodor</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/391">Analyse numérique matricielle appliquée à l'art de l'ingénieur, tome 2 : Méthodes itératives</a></td>
+            <td>Patrick Lascaux, Raymond Théodor</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/392">Introduction à l'analyse complexe</a></td>
+            <td>Noureddine El Jahouari</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/393">Théorie de Galois : Cours et Exercices</a></td>
+            <td>Jean-Pierre Escofier</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/394">Espaces vectoriels euclidiens</a></td>
+            <td>Eiden</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/395">Volume 6</a></td>
+            <td>Francinou, Gianella, Nicolas</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/396">Théorie de Galois (Escoffier)</a></td>
+            <td>Escoffier</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/397">Oraux X ENS 3 (nouvelle édition)</a></td>
+            <td>Francinou, Gianella, Nicolas</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/398">Classical topics in complex function theory</a></td>
+            <td>Remmert</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/399">Anneaux</a></td>
+            <td>Jean Fresnel</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/400">ORAUX X-ENS 6 (nouvelle édition)</a></td>
+            <td>Francinou, Gianella, Nicolas</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/401">Convexité dans les espaces fonctionnels</a></td>
+            <td>DEMANGEL DEMANGEL</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/402">Chemins d'Analyse</a></td>
+            <td>David Chiron</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/403">Tout-en-un MP/MP* MPI/MPI*</a></td>
+            <td>Claude Deschamps, François Moulin, et al.</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/404">Algèbre linéaire : Échappée décisive dans un territoire splendide</a></td>
+            <td>Tauvel</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/405">Calcul différentiel - une approche progressive et pratique enrichie de 215 exercices corrigés</a></td>
+            <td>El Amrani</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/406">Calcul scientifique : équations différentielles et équations aux dérivées partielles volume 2</a></td>
+            <td>Hubert et Hubbard</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/407">Calcul différentiel et équations différentielles</a></td>
+            <td>Sylvie Benzoni-Gavage</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/408">Probabilités : les 62 exercices incontournables pour intégrer - MP/MP*</a></td>
+            <td>Adrien Schneider</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/409">Analyse pour l'agrégation de mathématiques, 40 développements, 2de édition</a></td>
+            <td>Julien Bernis, Laurent Bernis</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/410">Tout-en-un MPSI</a></td>
+            <td>Claude Deschamps</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/411">Tout-en-un MP/MP*</a></td>
+            <td>Claude Deschamps</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/412">Mathématiques pour l'agrégation, Analyse et probabilités</a></td>
+            <td>Jean-Étienne Rombaldi</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/413">Mathématiques, Tout-en-un pour la licence 2</a></td>
+            <td> Jean-Pierre Rami</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/414">Exercices de mathématiques pour l'agrégation, algèbre 1</a></td>
+            <td>Serge Francinou</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/415">Maths MPSI : Tout-en-un</a></td>
+            <td>Roger Mansuy</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/416">The Theory of Functions</a></td>
+            <td>E. C. Titchmarsh</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/417">Algèbre Linéaire : Réduction des endomorphismes</a></td>
+            <td>Mansuy et Meimné</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/418">Cours de mathématiques tome 1 : Algèbre</a></td>
+            <td>Lelong-Ferrand et Arnaudiès</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/419">Cours de mathématiques tome 2 : Analyse</a></td>
+            <td>Lelong-Ferrand et Arnaudiès</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/420">Marches aléatoires</a></td>
+            <td>Delmas</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/421">Exercices corrigés des probabilités</a></td>
+            <td>Ansel</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/422">Intégration: intégrale de Lebesgue et introduction à l'analyse fonctionnelle</a></td>
+            <td>Thierry Goudon</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/423">Géométrie, licence 3</a></td>
+            <td>Aebischer</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/424">Mesure, intégration, probabilités</a></td>
+            <td>Thierry Gallouët et Raphaèle Herbin</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/425">Cours de mathématiques tome 4 : Équations différentielles, Intégrales multiples</a></td>
+            <td>Lelong-Ferrand et Arnaudiès</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/426">Oraux X-ENS 1 (Nouvelle édition)</a></td>
+            <td>Francinou, Gianella, Nicolas</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/427">Oraux X-ENS 2 (Nouvelle édition)</a></td>
+            <td>Francinou, Gianella, Nicolas</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/428">Introduction à la théorie des nombres</a></td>
+            <td>Hardy et Wright</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/429">Mathématiques pour l'agrégation externe Probabilités</a></td>
+            <td>Walter Appel</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/430">Calcul différentiel et équations différentielles/ exercices corrigés</a></td>
+            <td>Dominique Azé, Guillaume Constans et Jean-Batiste Hiriart-Urruty</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/431">Mathématiques Tout-en-un pour la Licence 1</a></td>
+            <td>Jean-Pierre Ramis et André Warusfel</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/432">Mathématiques Tout-en-un pour la Licence 3</a></td>
+            <td>Jean-Pierre Ramis et André Warusfel</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/433">ORAUX X-ENS 7 (nouvelle édition)</a></td>
+            <td>Francinou, Gianella, Nicolas</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/434">Analyse de Fourier dans les espaces fonctionnels - Niveau M1</a></td>
+            <td>El Amrani</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/435">Introduction to Approximation Theory.</a></td>
+            <td>Elliott Ward Cheney</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/436">Calcul scientifique, équations algébriques, traitement du signal et géométrie effective</a></td>
+            <td>F. Hubert et J. Hubbard</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/437">Mathématiques pour l'agrégation externe. Analyse.</a></td>
+            <td>Jean-Étienne Rombaldi</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/438">Mathematical Tapas, Volume 2</a></td>
+            <td>Hiriart-Urruty</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/439">Mathématiques L2</a></td>
+            <td>Marco</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/440">Rapport 2018</a></td>
+            <td>Jury Agreg</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/441">A Short Course on Spectral Theory</a></td>
+            <td>William Arveson</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/442">Harmonic Function Theory</a></td>
+            <td>Sheldon Axler, Paul Bourdon, Wade Ramey</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/443">De l'Analyse fonctionnelle à la Théorie spectrale</a></td>
+            <td>Athanasios Batakis, Michel Zinsmeister</td>
+        </tr>
+        <tr>
+            <td><a href="https://agreg-maths.fr/livres/444">Équations différentielles ordianaires avec applications</a></td>
+            <td>Bassem S.Attili, Rima Cheayton</td>
+        </tr>
+    </tbody>
+</table>
+
+<script type="module">
+    import { makeTableSortable }
+        from "/static/js/sortable-table.js";
+
+    makeTableSortable({
+        tableId: "books-table",
+        searchId: "books-search"
+    });
+</script>
+</main>
+
+
+
+<protonpass-root-0af2 data-protonpass-role="root" data-protonpass-theme="os"><template shadowrootmode="closed"></template></protonpass-root-0af2></body></html>

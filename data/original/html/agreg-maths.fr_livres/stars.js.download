@@ -1,0 +1,25 @@
+function replaceStarsWithUnicode() {
+  const tables = document.querySelectorAll('table');
+
+  tables.forEach(table => {
+    const rows = table.querySelectorAll('tr');
+    rows.forEach(row => {
+      const starsCell = row.querySelector('td:first-child span.stars');
+      if (starsCell) {
+        const quality = parseInt(starsCell.textContent.trim(), 10);
+        if (!isNaN(quality)) {
+          const stars = '★'.repeat(quality);
+          const newSpan = document.createElement('span');
+          newSpan.className = 'stars';
+          newSpan.textContent = stars;
+          const newTd = document.createElement('td');
+          newTd.appendChild(newSpan);
+          row.replaceChild(newTd, starsCell.parentNode);
+        }
+      }
+    });
+  });
+}
+
+// Call the function when the DOM is loaded
+document.addEventListener('DOMContentLoaded', replaceStarsWithUnicode);

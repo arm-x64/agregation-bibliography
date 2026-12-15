@@ -1,0 +1,213 @@
+
+##### Discrete mathematics
+--- page 158, line 2
+   Agrégation externe de mathématiques Session 2026
+>> BIGGS N. L. Discrete mathematics – 1 ex. – Oxford
+   Science
+   Publications
+   BILLINGSLEY P. Probability and measure – 2 ex. – Wiley
+
+##### Mathématique L1
+--- page 159, line 6
+   BROUZET J.C.
+   ELSNER B.
+   KACZMAREK L.
+>> Mathématique L1 – 1 ex. – Pearson
+   Education
+   BOURBAKI N. Éléments de Mathématique
+   — Topologie générale, chapitres V à X – 2
+
+##### Mathématiques L1
+(no match)
+
+##### Éléments de théorie des groupes
+--- page 160, line 2
+   Agrégation externe de mathématiques Session 2026
+>> CALAIS J. Éléments de théorie des groupes – 1 ex. – PUF
+   CALDERO P. Carnet de voyage en Analystan – 2 ex. – Calvage &
+   Mounet
+   CALDERO P.
+
+##### Théorie des groupes
+--- page 116, line 34
+   2013.
+   3.3 Épreuve orale d’algèbre et géométrie
+   Comme y invite clairement l’intitulé de l’épreuve, les exemples et applications motivés par la géométrie
+>> sont particulièrement bienvenus. Les thèmes relevant de la théorie des groupes se prêtent tout parti-
+   culièrement à de telles illustrations. De plus, les connaissances spécifiques à chacune des trois options
+   A, B et C fournissent des exemples d’applications très appréciés par le jury.
+   Les notions de quotients sont importantes, il est impératif de savoir utiliser la projection canonique et
+--- page 117, line 2
+   Agrégation externe de mathématiques Session 2026
+>> notamment via la formule de Burnside. Les exemples peuvent être internes à la théorie des groupes
+   (action naturelle de Sn sur {1, ..., n}, action par translation ou par conjugaison, représentations de
+   groupes, etc.). Mais il est souhaitable d’emprunter aussi à d’autres domaines (action sur des anneaux,
+   des espaces de matrices ou des espaces de polynômes, groupes d’isométries, etc.). La géométrie fournit
+--- page 117, line 41
+   la caractérisation interne des produits directs. L’examen de la simplicité de certains groupes peut être
+   proposé.
+   Comme indiqué dans le sujet, il est demandé de présenter des exemples pertinents utilisés pour obtenir
+>> des résultats significatifs. De tels exemples sont nombreux en théorie des groupes mais il est souhaitable
+   d’en proposer dans d’autres domaines, comme en arithmétique, en géométrie et en algèbre linéaire.
+   Pour aller plus loin, les candidates et candidats peuvent poursuivre en illustrant ces notions en théorie
+   des représentations des groupes finis (classes de conjugaison et nombre de représentations irréductibles,
+--- page 118, line 12
+   Il est souhaitable de présenter des exemples de groupes finis particulièrement utiles comme les groupes
+   Z/nZ et Sn, en en maîtrisant les propriétés élémentaires (générateurs, classes de conjugaison, etc.) Il
+   est important de connaître les groupes d’ordre premier ainsi que les groupes d’ordre inférieur à 8.
+>> Des exemples de groupes finis issus de domaines autres que la théorie des groupes doivent figurer
+   en bonne place dans cette leçon. L’étude des groupes d’isométries laissant fixe un polygone (ou un
+   polyèdre) régulier peut être opportunément exploitée sous cet intitulé. Afin d’illustrer leur présentation,
+   les candidates et candidats peuvent aussi s’intéresser à des groupes d’automorphismes ou étudier les
+--- page 119, line 41
+   121 Nombres premiers. Applications.
+   Le sujet de cette leçon est très vaste. Elle doit donc être abordée en faisant des choix qui devront
+   être clairement motivés. On attend une étude purement interne à l’arithmétique des entiers, avec des
+>> applications dans différents domaines : théorie des corps finis, théorie des groupes, arithmétique des
+   polynômes, cryptographie, etc. On peut définir certaines fonctions importantes en arithmétique, les
+   relier aux nombres premiers et illustrer leurs utilisations. Il est recommandé de s’intéresser aux aspects
+   algorithmiques du sujet (tests de primalité). La réduction modulo p n’est pas hors-sujet et constitue un
+--- page 129, line 39
+   — l’analyse des formes quadratiques permet d’aborder des problèmes géométriques : étude des
+   coniques, quadriques, classification des quadriques de Rn, interprétation géométrique de la si-
+   gnature, application des méthodes de réduction, etc.
+>> — la théorie des groupes est un champ naturel pour cette leçon (mais qui n’est cependant pas in-
+   dispensable) : groupes de transformations (isométries, déplacements, similitudes, translations),
+   composition de transformations, mise en évidence d’invariants fondamentaux (angle, birapport,
+   excentricité d’une conique). Il est possible de se focaliser sur des groupes de transformations pré-
+--- page 160, line 2
+   Agrégation externe de mathématiques Session 2026
+>> CALAIS J. Éléments de théorie des groupes – 1 ex. – PUF
+   CALDERO P. Carnet de voyage en Analystan – 2 ex. – Calvage &
+   Mounet
+   CALDERO P.
+--- page 162, line 34
+   l’X
+   COMBES F Algèbre et géométrie – 1 ex. – Bréal
+   COMBROUZE A. Probabilités et statistiques – 1 ex. – PUF
+>> CORTELLA A. Théorie des groupes – 2 ex. – Vuibert
+   COTRELL M.
+   GENON-CATALOT V.
+   DUHAMEL C.
+--- page 164, line 2
+   Agrégation externe de mathématiques Session 2026
+>> DELCOURT J. Théorie des groupes – 2 ex. – Dunod
+   DELTHEIL R.
+   CAIRE D.
+   Géométrie et compléments – 2 ex. – Jacques
+--- page 177, line 11
+   Mounet
+   MNEIMNÉ R.
+   TESTARD F.
+>> Introduction à la théorie des groupes de Lie
+   classiques – 5 ex. –
+   Hermann
+   MOISAN J.
+--- page 186, line 5
+   TRUFFAULT B. Exercices de géométrie élémentaires – 1 ex. – IREM Pays de
+   la Loire
+   TRUSS J.-K.. Foundations of mathematical analysis – 1 ex. – Oxford
+>> ULMER F. Théorie des groupes – 3 ex. – Ellipses
+   ULMER F. anneaux, corps, résultant – 2 ex. – Ellipses
+   VALIRON G. Cours d’analyse mathématique
+   — I Théorie des fonctions – 2 ex. –
+
+##### Fourier series and integrals
+--- page 166, line 4
+   Agrégation externe de mathématiques Session 2026
+   DYM H.
+   McKEAN H.P.
+>> Fourier series and integrals – 1 ex. – Academic
+   Press
+   EBBINGHAUS H.
+   et al.
+
+##### Modern computer algebra
+--- page 169, line 4
+   Agrégation externe de mathématiques Session 2026
+   GATHEN (von zur) J.
+   GERHARD .J
+>> Modern computer algebra – 1 ex. – Cambridge
+   University
+   press
+   GENET J. Mesure et intégration. Théorie élémentaire.
+
+##### Cours de probabilités
+--- page 171, line 2
+   Agrégation externe de mathématiques Session 2026
+>> HAMMAD P. Cours de probabilités – 3 ex. – Cujas
+   HAMMAD P.
+   TARANCO A.
+   Exercices de probabilités – 2 ex. – Cujas
+
+##### Fourier analysis
+--- page 172, line 50
+   Éléments de la théorie des fonctions et de
+   l’analyse fonctionnelle – 1 ex. –
+   Ellipses
+>> KÖRNER T.W. Exercises in Fourier analysis – 1 ex. – Cambridge
+   © https://www.devenirenseignant.gouv.fr 172
+--- page 173, line 2
+   Agrégation externe de mathématiques Session 2026
+>> KÖRNER T.W. Fourier analysis – 2 ex. – Cambridge
+   KOSTRIKIN A. Introduction à l’algèbre – 1 ex. – MIR
+   KOURIS E. Une année de colle en maths en MPSI – 1 ex. – Calvage &
+   Mounet
+--- page 184, line 17
+   Brooks
+   STEIN E. Functional Analysis – 2 ex. – Princeton
+   STEIN E. Complex Analysis – 2 ex. – Princeton
+>> STEIN E. Fourier Analysis – 2 ex. – Princeton
+   STEIN E. Real Analysis – 2 ex. – Princeton
+   STEWART I. Galois theory – 2 ex. – Chapman and
+   Hall
+
+##### Mathématiques pour le calcul formel
+--- page 177, line 2
+   Agrégation externe de mathématiques Session 2026
+>> MIGNOTTE M. Mathématiques pour le calcul formel – 1 ex. – PUF
+   MILHAUD X. Statistique – 1 ex. – Belin
+   MNEIMNÉ R. Éléments de géométrie : action de groupes – 4
+   ex. –
+
+##### Algèbre, arithmétique et MAPLE
+--- page 179, line 2
+   Agrégation externe de mathématiques Session 2026
+>> PERRIN-RIOU B. Algèbre, arithmétique et MAPLE – 3 ex. – Cassini
+   PETROVŠEK M.
+   WILF H.S.
+   ZEILBERGER D.
+
+##### Analyse complexe et applications
+--- page 180, line 4
+   Agrégation externe de mathématiques Session 2026
+   QUEFFÉLEC H.
+   QUEFFELEC M..
+>> Analyse complexe et applications – 1 ex. – Calvage &
+   Mounet
+   QUEFFÉLEC H.
+   ZUILY C.
+
+##### Exercices de calcul différentiel
+--- page 181, line 2
+   Agrégation externe de mathématiques Session 2026
+>> RIDEAU F. Exercices de calcul différentiel – 2 ex. – Hermann
+   RIESZ F.
+   NAGY SZ. B.
+   Leçons d’analyse fonctionnelle – 2 ex. – Gauthier-
+
+##### Théorie algébrique des nombres
+--- page 183, line 2
+   Agrégation externe de mathématiques Session 2026
+>> SAMUEL P. Théorie algébrique des nombres – 3 ex. – Hermann
+   SARMANT M.C.
+   MERLIER T.
+   PILIBOSSIAN Ph.
+
+##### Generatingfunctionology
+--- page 187, line 2
+   Agrégation externe de mathématiques Session 2026
+>> WILF H. Generatingfunctionology – 1 ex. – Academic
+   Press
+   WILF H. Algorithms and complexity – 1 ex. – A.K. Peters
+   WILLEM M. Analyse fonctionnelle élémentaire – 3 ex. – Cassini
