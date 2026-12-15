@@ -9,6 +9,8 @@
 --
 -- Run:
 --   psql -d <db> -v ON_ERROR_STOP=1 -f sql/migrations/001_simplify_to_book_model.sql
+-- This builds the current schema (it includes 04, hence the exam table and the
+-- address columns), so 002 and 003 are not needed afterwards.
 -- Then run sql/09_load_books_from_import.sql and sql/10_validate_database.sql.
 -- ============================================================
 

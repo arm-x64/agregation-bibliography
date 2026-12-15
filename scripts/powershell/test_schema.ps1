@@ -6,13 +6,16 @@
     1. Fresh install: runs sql/01..08 on an empty database, then checks that
        cycles, self-dependencies, duplicates and cycle-creating updates are
        rejected, and that the analysis views return the expected study order.
-    2. Availability: checks exam-day status and copy counts, and that the loader
-       creates one book per volume and flags inconsistent rows.
+    2. Availability: checks exam-day status and copy counts, that each exam only
+       counts its own exam center, and that the loader creates one book per
+       volume and flags inconsistent rows.
     3. Cycle detection: disables the trigger, forces a cycle, and checks that
        sql/10_validate_database.sql reports it.
-    4. Migration (unless -SkipMigration): restores a pg_dump of SourceDatabase into
-       a scratch database, runs sql/migrations/001_simplify_to_book_model.sql and
-       sql/09_load_books_from_import.sql, and checks that no staged row is left PENDING.
+    4. Migration (unless -SkipMigration or the source is already up to date):
+       restores a pg_dump of SourceDatabase into a scratch database and runs
+       the migration that applies to its state (001 for the old work/edition
+       schema, 003 if it predates exams), then checks the exam center and runs
+       sql/09_load_books_from_import.sql.
 
     Scratch databases are dropped at the end, even on failure.
 
@@ -137,10 +140,12 @@ INSERT INTO dependency(book_id, prerequisite_id, kind) VALUES
     Assert-Equal $starting 'C:2,D:2,E:2' 'starting points'
 
     Write-Host '== Availability (books A..E are ids 1..5)'
-    Invoke-Sql -Database $freshDb -Sql "UPDATE location SET address = E'Lycée Kléber\n25, place de Bordeaux', phone = '03 88 14 31 00' WHERE kind = 'EXAM_CENTER';" | Out-Null
-    $addr = Invoke-Sql -Database $freshDb -Sql "SELECT phone FROM location WHERE kind = 'EXAM_CENTER' AND address LIKE 'Lycée Kléber%';"
+    Invoke-Sql -Database $freshDb -Sql "UPDATE location SET address = E'Lycée Kléber\n25, place de Bordeaux', phone = '03 88 14 31 00' WHERE name = 'Exam center library';" | Out-Null
+    $addr = Invoke-Sql -Database $freshDb -Sql "SELECT phone FROM location WHERE name = 'Exam center library' AND address LIKE 'Lycée Kléber%';"
     Assert-Equal $addr '03 88 14 31 00' 'exam center address and phone stored'
-    Assert-Rejected $freshDb "INSERT INTO location(name, kind) VALUES ('Second center', 'EXAM_CENTER');" 'second exam center'
+    Assert-Rejected $freshDb "INSERT INTO location(name, kind, exam_id) VALUES ('Second center', 'EXAM_CENTER', (SELECT exam_id FROM exam WHERE name = 'Mathematics'));" 'second exam center for the same exam'
+    Assert-Rejected $freshDb "INSERT INTO location(name, kind) VALUES ('Center without exam', 'EXAM_CENTER');" 'exam center without an exam'
+    Assert-Rejected $freshDb "INSERT INTO location(name, kind, exam_id) VALUES ('Library with exam', 'LIBRARY', (SELECT exam_id FROM exam WHERE name = 'Mathematics'));" 'non-center location attached to an exam'
     Assert-Rejected $freshDb "INSERT INTO book_availability(book_id, location_id, copies) VALUES (1, 1, -1);" 'negative copies'
 
     Invoke-Sql -Database $freshDb -Sql @'
@@ -150,22 +155,39 @@ INSERT INTO book_availability(book_id, location_id, copies, url) VALUES
     (1, (SELECT location_id FROM location WHERE name = 'Library X'), 1, NULL),
     (1, (SELECT location_id FROM location WHERE name = 'Library Y'), 2, NULL),
     -- B: one copy at the exam center, C: three copies
-    (2, (SELECT location_id FROM location WHERE kind = 'EXAM_CENTER'), 1, NULL),
-    (3, (SELECT location_id FROM location WHERE kind = 'EXAM_CENTER'), 3, NULL),
+    (2, (SELECT location_id FROM location WHERE name = 'Exam center library'), 1, NULL),
+    (3, (SELECT location_id FROM location WHERE name = 'Exam center library'), 3, NULL),
     -- D: online only
     (4, (SELECT location_id FROM location WHERE kind = 'ONLINE'), NULL, 'https://example.org/d.pdf'),
     -- E: listed at the exam center, count unknown
-    (5, (SELECT location_id FROM location WHERE kind = 'EXAM_CENTER'), NULL, NULL);
+    (5, (SELECT location_id FROM location WHERE name = 'Exam center library'), NULL, NULL);
 '@ | Out-Null
 
-    $access = Invoke-Sql -Database $freshDb -Sql "SELECT string_agg(title || ':' || exam_day_status || ':' || exam_day_copies, ',' ORDER BY book_id) FROM book_access WHERE book_id <= 5;"
+    $access = Invoke-Sql -Database $freshDb -Sql "SELECT string_agg(title || ':' || exam_day_status || ':' || exam_day_copies, ',' ORDER BY book_id) FROM book_access WHERE book_id <= 5 AND exam = 'Mathematics';"
     Assert-Equal $access 'A:MUST_BUY:0,B:AVAILABLE:1,C:AVAILABLE:3,D:MUST_BUY:0,E:COUNT_UNKNOWN:0' 'exam-day status and copies'
 
-    $others = Invoke-Sql -Database $freshDb -Sql "SELECT other_library_copies || '/' || other_libraries FROM book_access WHERE title = 'A';"
+    $others = Invoke-Sql -Database $freshDb -Sql "SELECT other_library_copies || '/' || other_libraries FROM book_access WHERE title = 'A' AND exam = 'Mathematics';"
     Assert-Equal $others '3/2' 'other library copies and number of libraries for A'
 
-    $online = Invoke-Sql -Database $freshDb -Sql "SELECT available_online FROM book_access WHERE title = 'D';"
+    $online = Invoke-Sql -Database $freshDb -Sql "SELECT available_online FROM book_access WHERE title = 'D' AND exam = 'Mathematics';"
     Assert-Equal $online 't' 'online access detected without counting as a copy'
+
+    Write-Host '== Second exam with its own center'
+    Invoke-Sql -Database $freshDb -Sql @'
+INSERT INTO exam(name) VALUES ('Computer science');
+INSERT INTO location(name, kind, exam_id)
+VALUES ('Computer science center library', 'EXAM_CENTER', (SELECT exam_id FROM exam WHERE name = 'Computer science'));
+-- B is held at the computer science center (2 copies); A is held by neither exam center.
+INSERT INTO book_availability(book_id, location_id, copies)
+VALUES (2, (SELECT location_id FROM location WHERE name = 'Computer science center library'), 2),
+       (1, (SELECT location_id FROM location WHERE name = 'Computer science center library'), 0);
+'@ | Out-Null
+
+    $maths = Invoke-Sql -Database $freshDb -Sql "SELECT string_agg(title || ':' || exam_day_copies, ',' ORDER BY book_id) FROM book_access WHERE book_id <= 3 AND exam = 'Mathematics';"
+    Assert-Equal $maths 'A:0,B:1,C:3' 'Mathematics ignores the other exam center'
+
+    $cs = Invoke-Sql -Database $freshDb -Sql "SELECT string_agg(title || ':' || exam_day_copies, ',' ORDER BY book_id) FROM book_access WHERE book_id <= 3 AND exam = 'Computer science';"
+    Assert-Equal $cs 'A:0,B:2,C:0' 'Computer science counts only its own center'
 
     Write-Host '== Loader on synthetic staging rows'
     Invoke-Sql -Database $freshDb -Sql @'
@@ -201,7 +223,7 @@ SELECT string_agg(b.title || '/' || coalesce(b.volume, '-') || '=' || coalesce(a
 FROM book b
 JOIN book_availability a ON a.book_id = b.book_id
 JOIN location l ON l.location_id = a.location_id
-WHERE l.kind = 'EXAM_CENTER' AND b.title IN ('Set', 'Single', 'No count');
+WHERE l.name = 'Exam center library' AND b.title IN ('Set', 'Single', 'No count');
 '@
     Assert-Equal $copies 'No count/-=?,Set/Tome 1=3,Set/Tome 2=1,Single/-=2' 'one book per volume with its own copies'
 
@@ -222,15 +244,22 @@ INSERT INTO dependency(book_id, prerequisite_id) VALUES (3,1);
     Write-Host '  ok: forced cycle and disabled trigger reported'
 
     if (-not $SkipMigration) {
-        $legacy = Invoke-Sql -Database $SourceDatabase -Sql "SELECT to_regclass('public.work') IS NOT NULL;"
-        if ($legacy -ne 't') {
-            Write-Warning "'$SourceDatabase' is already migrated to the book model; migration test skipped."
+        # Pick the migration that applies to the current state of the source database.
+        $state = Invoke-Sql -Database $SourceDatabase -Sql @'
+SELECT CASE
+    WHEN to_regclass('public.work') IS NOT NULL THEN 'legacy'
+    WHEN to_regclass('public.exam') IS NULL AND to_regclass('public.location') IS NOT NULL THEN 'before_exam'
+    ELSE 'current'
+END;
+'@
+        if ($state -eq 'current') {
+            Write-Warning "'$SourceDatabase' is already up to date; migration test skipped."
             $SkipMigration = $true
         }
     }
 
     if (-not $SkipMigration) {
-        Write-Host "== Migration test on a copy of '$SourceDatabase'"
+        Write-Host "== Migration test ($state) on a copy of '$SourceDatabase'"
         & $pgDump -U $User -h $PgHost -f $dumpFile $SourceDatabase 2>&1 | Out-Null
         if ($LASTEXITCODE -ne 0) {
             Write-Warning "Could not dump '$SourceDatabase'; migration test skipped."
@@ -238,8 +267,19 @@ INSERT INTO dependency(book_id, prerequisite_id) VALUES (3,1);
         else {
             New-ScratchDatabase $migrationDb
             Invoke-Sql -Database $migrationDb -File $dumpFile | Out-Null
-            Invoke-Sql -Database $migrationDb -File (Join-Path $sqlDir 'migrations\001_simplify_to_book_model.sql') | Out-Null
+
+            if ($state -eq 'legacy') {
+                # 001 builds the current schema, including exams and addresses.
+                Invoke-Sql -Database $migrationDb -File (Join-Path $sqlDir 'migrations\001_simplify_to_book_model.sql') | Out-Null
+            }
+            else {
+                Invoke-Sql -Database $migrationDb -File (Join-Path $sqlDir 'migrations\003_add_exam.sql') | Out-Null
+            }
             Write-Host '  ok: migration applied'
+
+            $center = Invoke-Sql -Database $migrationDb -Sql "SELECT e.name FROM location l JOIN exam e USING (exam_id) WHERE l.kind = 'EXAM_CENTER';"
+            Assert-Equal $center 'Mathematics' 'existing exam center attached to the Mathematics exam'
+            Assert-Rejected $migrationDb "INSERT INTO location(name, kind, exam_id) VALUES ('Second center', 'EXAM_CENTER', (SELECT exam_id FROM exam WHERE name = 'Mathematics'));" 'second center for Mathematics after migration'
 
             Invoke-Sql -Database $migrationDb -File (Join-Path $sqlDir '09_load_books_from_import.sql') | Out-Null
             $pending = Invoke-Sql -Database $migrationDb -Sql "SELECT COUNT(*) FROM import_row WHERE processing_status = 'PENDING';"
@@ -249,7 +289,8 @@ INSERT INTO dependency(book_id, prerequisite_id) VALUES (3,1);
 SELECT (SELECT COUNT(*) FROM book) || ' books, '
     || (SELECT COUNT(*) FROM book_availability) || ' availability rows, '
     || (SELECT COUNT(*) FROM import_row WHERE processing_status = 'REVIEW_REQUIRED') || ' rows to review, from '
-    || (SELECT COUNT(*) FROM import_row) || ' staged rows';
+    || (SELECT COUNT(*) FROM import_row) || ' staged rows; '
+    || (SELECT COUNT(*) FROM book_access) || ' rows in book_access';
 '@
             Write-Host "  $summary"
         }

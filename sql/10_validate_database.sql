@@ -90,8 +90,17 @@ SELECT
       WHERE processing_status IN ('PENDING', 'REVIEW_REQUIRED')) AS rows_to_handle;
 
 
--- 10. Exam-day availability
-SELECT exam_day_status, COUNT(*) AS books
+-- 10. Exam-day availability, per exam
+SELECT exam, exam_day_status, COUNT(*) AS books
 FROM book_access
-GROUP BY exam_day_status
-ORDER BY exam_day_status;
+GROUP BY exam, exam_day_status
+ORDER BY exam, exam_day_status;
+
+
+-- 11. Exams without an exam center
+SELECT e.name AS exam_without_center
+FROM exam e
+WHERE NOT EXISTS (
+    SELECT 1 FROM location l
+    WHERE l.kind = 'EXAM_CENTER' AND l.exam_id = e.exam_id
+);

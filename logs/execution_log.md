@@ -101,3 +101,68 @@ all entries: `68a0db10d6ee2e5096fafbd939d79b5827ccf849` (all changes uncommitted
 - **Environment:** test (scratch database, dropped by the script; none left over). The real database was only read (one `to_regclass` query).
 - **Result:** SUCCESS, "All checks passed". WARNING: the migration test was skipped because `agregation-bibliography` is already migrated, so migration `001` is no longer exercised by this script.
 - **Git commit (HEAD):** `24ff7a38f7cdbbf9acb319ca28b383f220a27510` (changes uncommitted).
+
+---
+
+## 2026-12-15 11:10 +01:00 — `test_schema.ps1` with exams (migration 003 on a copy)
+
+- **Script:** `scripts/powershell/test_schema.ps1` (updated: per-exam availability tests, second exam, migration test now chooses 001 or 003 from the state of the source database).
+- **Command:** `$env:PGPASSWORD='...'; .\scripts\powershell\test_schema.ps1`
+- **Related SQL:** `sql/01`–`10` (fresh scratch database), `sql/migrations/003_add_exam.sql` (on a restored dump of the real database).
+- **Environment:** test (scratch databases, dropped by the script; none left over). The real database was only read (`pg_dump` and one state query).
+- **Result:** SUCCESS, "All checks passed". Migration test ran in state `before_exam`: copy ended with 1027 books, 517 availability rows, 22 rows to review, 1027 rows in `book_access`.
+- **Git commit (HEAD):** `e070964b3d2ea25ecfaafd0965c524e601471905` (changes uncommitted).
+
+---
+
+## 2026-12-15 11:10 +01:00 — Backup of the real database before migration 003
+
+- **Script:** `scripts/powershell/backup_database.ps1`
+- **Command:** `$env:PGPASSWORD='...'; .\scripts\powershell\backup_database.ps1 -OutputFile <session-state>\files\agregation-bibliography_before_exam.sql` (file kept outside the repository)
+- **Environment:** production (read-only operation).
+- **Result:** SUCCESS, exit 0, 484403 bytes.
+
+---
+
+## 2026-12-15 11:10 +01:00 — Apply migration 003 (exams) to the real database
+
+- **Scripts:** `sql/migrations/003_add_exam.sql` (which includes `sql/08_create_availability_views.sql`), then `sql/10_validate_database.sql`; saved and reviewed before execution, run through `scripts/powershell/run_sql.ps1`.
+- **Command:** `$env:PGPASSWORD='...'; .\scripts\powershell\run_sql.ps1 sql\migrations\003_add_exam.sql, sql\10_validate_database.sql`
+- **Environment:** production (the real database `agregation-bibliography`); backup taken just before (entry above).
+- **Result:** SUCCESS, exit 0. Migration committed (`CREATE TABLE exam`, exam `Mathematics` created, existing exam center attached, index replaced, views recreated). Validation: every problem check empty; no exam without a center; Mathematics: AVAILABLE 504, COUNT_UNKNOWN 13, MUST_BUY 510 (unchanged); summary `1027|0|0|1027|959|22`.
+- **Git commit (HEAD):** `e070964b3d2ea25ecfaafd0965c524e601471905` (changes uncommitted).
+
+---
+
+## 2026-12-15 11:11 +01:00 — Final checks after the exam change
+
+- **Scripts:** `scripts/powershell/check_readme_links.ps1` and `scripts/powershell/test_schema.ps1`, after the documentation updates (README, design doc, comment in `001_simplify_to_book_model.sql`).
+- **Commands:** `.\scripts\powershell\check_readme_links.ps1`; `$env:PGPASSWORD='...'; .\scripts\powershell\test_schema.ps1`
+- **Environment:** test (scratch database, dropped; none left over); no database change on the real database.
+- **Result:** SUCCESS. 16 local README links resolve; "All checks passed". The migration test was skipped with a warning because the real database is now up to date.
+- **Git commit (HEAD):** `e070964b3d2ea25ecfaafd0965c524e601471905` (changes uncommitted).
+
+---
+
+## 2026-12-15 11:15 +01:00 — Store backups in the repository (`backups/`)
+
+- **Purpose:** keep database backups in the repo (user's decision) instead of the session folder; `.gitattributes` rule `backups/*.sql -text` stores them byte-for-byte (git has `core.autocrlf=true`).
+- **Scripts:** `scripts/powershell/copy_backups_to_repo.ps1` (new) and `scripts/powershell/backup_database.ps1` (updated: defaults to `backups/<database>_<timestamp>.sql`), saved before execution.
+- **Commands:**
+  - `.\scripts\powershell\copy_backups_to_repo.ps1` (the command was first echoed as a string by mistake; the script itself ran once)
+  - `$env:PGPASSWORD='...'; .\scripts\powershell\backup_database.ps1`
+- **Environment:** production for the backup (read-only `pg_dump`); the copy is local files only.
+- **Result:** SUCCESS, both exit 0.
+  - Copied with SHA-256 verification: `agregation-bibliography_before_book_model.sql` (341097 bytes), `agregation-bibliography_before_exam.sql` (484403 bytes). Originals left in the session folder.
+  - New backup of the current state: `backups/agregation-bibliography_20261215_111500.sql` (486221 bytes).
+  - Checked that the dumps contain no credentials (only matches: a book title containing "secrets").
+- **Git commit (HEAD):** `e070964b3d2ea25ecfaafd0965c524e601471905` (nothing committed yet).
+
+---
+
+## 2026-12-15 11:15 +01:00 — README link check after adding the Backups section
+
+- **Script:** `scripts/powershell/check_readme_links.ps1`; **command:** `.\scripts\powershell\check_readme_links.ps1`
+- **Environment:** development (read-only, no database access).
+- **Result:** SUCCESS, exit 0. "All 17 local links resolve."
+- **Git commit (HEAD):** `e070964b3d2ea25ecfaafd0965c524e601471905` (changes uncommitted).

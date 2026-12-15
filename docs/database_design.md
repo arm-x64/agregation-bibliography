@@ -23,8 +23,9 @@ IMPORT_ROW ──N:N── BOOK ──0..N── DEPENDENCY ──0..N── BOO
                     │
                   0..N
                     │
-             BOOK_AVAILABILITY ──N..1── LOCATION
-              (copies, url)         (exam center, library, mine, online)
+             BOOK_AVAILABILITY ──N..1── LOCATION ──0..1── EXAM
+              (copies, url)         (exam center, library,   (Mathematics,
+                                     mine, online)            Computer science…)
 ```
 
 | Relationship | Cardinality | Meaning |
@@ -32,6 +33,7 @@ IMPORT_ROW ──N:N── BOOK ──0..N── DEPENDENCY ──0..N── BOO
 | IMPORT_ROW — BOOK (via BOOK_SOURCE) | N to N | One source row can give several books (the volumes of a set), and several rows can describe the same book. |
 | BOOK — BOOK (via DEPENDENCY) | N to N | A book can have several prerequisites and be a prerequisite of several books. |
 | BOOK — LOCATION (via BOOK_AVAILABILITY) | N to N | A book can exist at several locations, with a number of copies at each. |
+| EXAM — LOCATION | 1 to 0..1 | An exam has exactly one exam-center location. Other locations (libraries, your books, online) belong to no exam. |
 
 Direction of a dependency: **`book_id` depends on `prerequisite_id`**. The prerequisite is studied first.
 
@@ -70,6 +72,14 @@ Rules:
 3. Foreign keys are `ON DELETE RESTRICT`, so a book that is part of the graph cannot be deleted by accident.
 4. **No cycles.** A trigger on INSERT and on UPDATE of either key follows the prerequisites of the new prerequisite and rejects the row if it reaches the dependent book. Both kinds count. A transaction-level advisory lock serialises graph changes, so concurrent sessions cannot each add half of a cycle.
 
+### EXAM
+
+| Column | Type | Notes |
+|---|---|---|
+| exam_id | BIGINT identity | PK |
+| name | TEXT | unique, e.g. `Mathematics`, `Physics-Chemistry`, `Computer science` |
+| notes | TEXT | |
+
 ### LOCATION
 
 | Column | Type | Notes |
@@ -77,17 +87,29 @@ Rules:
 | location_id | BIGINT identity | PK |
 | name | TEXT | unique |
 | kind | TEXT | `EXAM_CENTER`, `LIBRARY`, `PERSONAL` or `ONLINE` |
+| exam_id | BIGINT | FK → exam. Required for `EXAM_CENTER`, NULL for every other kind. |
 | source_filename | TEXT | unique, nullable. The CSV file listing this location's holdings. |
 | address | TEXT | postal address, several lines allowed |
 | phone | TEXT | |
 | notes | TEXT | |
 
-- `EXAM_CENTER`: the library available during the oral. A unique index allows only one. Drop the index `uq_location_one_exam_center` to compare several centers.
+- `EXAM_CENTER`: the library available during the oral of **one** exam. A unique index allows only one center per exam, and a check constraint ties `exam_id` to this kind. If two exams are held on the same site, create two `EXAM_CENTER` locations (each has its own holdings list and CSV).
 - `LIBRARY`: any other library (public, university…).
 - `PERSONAL`: books you own or plan to buy, which you can bring.
 - `ONLINE`: online access.
 
-[04_create_location_and_availability.sql](../sql/04_create_location_and_availability.sql) creates three starting locations: `Exam center library` (linked to `bibliographie_agregation_2026.csv`), `My books` and `Online`. Rename them or add libraries as you wish.
+[04_create_location_and_availability.sql](../sql/04_create_location_and_availability.sql) creates the exam `Mathematics` and three starting locations: `Exam center library` (attached to Mathematics, linked to `bibliographie_agregation_2026.csv`), `My books` and `Online`. Rename them or add libraries as you wish.
+
+To add another exam:
+
+```sql
+INSERT INTO exam (name) VALUES ('Computer science');
+
+INSERT INTO location (name, kind, exam_id, address, phone, source_filename)
+VALUES ('Computer science center library', 'EXAM_CENTER',
+        (SELECT exam_id FROM exam WHERE name = 'Computer science'),
+        '…', '…', 'computer_science_holdings.csv');
+```
 
 ### BOOK_AVAILABILITY
 
@@ -138,7 +160,7 @@ RETURNING book_id;                                   -- say 1100
 INSERT INTO book_source (book_id, import_row_id) VALUES (1100, '<import_row_id>');
 
 INSERT INTO book_availability (book_id, location_id, copies)
-VALUES (1100, (SELECT location_id FROM location WHERE kind = 'EXAM_CENTER'), 2);
+VALUES (1100, (SELECT location_id FROM location WHERE name = 'Exam center library'), 2);
 
 UPDATE import_row SET processing_status = 'REVIEWED' WHERE import_row_id = '<import_row_id>';
 ```
@@ -170,10 +192,10 @@ All are read-only. The graph views count both dependency kinds.
 | `book_graph_stats` | per book: depth, direct and total prerequisites, direct and total dependents |
 | `book_starting_points` | books with no prerequisites, ordered by how many books they unlock |
 | `book_study_order` | a valid order in which every book follows all its prerequisites |
-| `book_access` | per book: copies at the exam center, copies you own, `exam_day_copies`, copies and number of other libraries, online access, `exam_day_status` |
-| `book_study_candidates` | graph position and availability side by side |
+| `book_access` | **per book and per exam**: copies at that exam's center, copies you own, `exam_day_copies`, copies and number of other libraries, online access, `exam_day_status` |
+| `book_study_candidates` | graph position and availability side by side, per exam |
 
-`exam_day_copies` is the number of copies at the exam center plus the copies you own. `exam_day_status` is:
+`exam_day_copies` is the number of copies at the center **of that exam** plus the copies you own. Other exams' centers are ignored. `exam_day_status` is:
 
 | Status | Meaning |
 |---|---|
@@ -185,19 +207,21 @@ Other libraries and online access never make a book `AVAILABLE`. This matches th
 
 A book that is absent from the exam-center list counts as 0 copies there, so load the complete list before relying on `MUST_BUY`.
 
+Every query on these views needs an `exam` filter, since there is one row per book and exam.
+
 Typical queries:
 
 ```sql
 -- Foundations that unlock the most books, with their exam-day situation
 SELECT book_id, title, volume, total_dependents, exam_day_copies, exam_day_status
 FROM book_study_candidates
-WHERE total_prerequisites = 0 AND total_dependents > 0
+WHERE exam = 'Mathematics' AND total_prerequisites = 0 AND total_dependents > 0
 LIMIT 20;
 
 -- Books worth buying: they unlock a lot but are not available on exam day
 SELECT book_id, title, volume, total_dependents, other_library_copies, available_online
 FROM book_study_candidates
-WHERE exam_day_status = 'MUST_BUY' AND total_dependents > 0;
+WHERE exam = 'Mathematics' AND exam_day_status = 'MUST_BUY' AND total_dependents > 0;
 
 -- Everything needed before book 42
 SELECT b.title, b.volume
@@ -226,8 +250,8 @@ Online copies are unlimited, so they cannot be compared with a number of copies.
 | BR08 | Raw CSV rows are never modified or deleted by the mapping. |
 | BR09 | A book has at most one availability row per location. |
 | BR10 | Copies are never negative; online access is never counted as copies. |
-| BR11 | There is at most one exam-center location. |
-| BR12 | Exam-day copies are the exam-center copies plus the copies you own. |
+| BR11 | Each exam has exactly one exam-center location; other locations have no exam. |
+| BR12 | Exam-day copies of a book for an exam are the copies at that exam's center plus the copies you own. |
 
 ## 8. Possible extensions
 

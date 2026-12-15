@@ -10,8 +10,8 @@ SET address = 'Lycée Kléber'    || E'\n' ||
               '67082 Strasbourg Cedex' || E'\n' ||
               'France',
     phone = '03 88 14 31 00'
-WHERE kind = 'EXAM_CENTER';
+WHERE name = 'Exam center library';
 
-SELECT location_id, name, kind, address, phone
+SELECT location_id, name, kind, exam_id, address, phone
 FROM location
-WHERE kind = 'EXAM_CENTER';
+WHERE name = 'Exam center library';

@@ -44,7 +44,7 @@ The database has one central table, `book`, where **each edition (and each volum
 
 - `book`: title, volume, authors, publisher, edition label, year, ISBN (optional, not unique), subject;
 - `dependency`: `book_id` depends on `prerequisite_id`, either `ESSENTIAL` or `RECOMMENDED`;
-- `location` and `book_availability`: where each book exists (exam center, other libraries, your own books, online) and how many copies;
+- `exam`, `location` and `book_availability`: one exam center per exam (Mathematics today; others can be added), other libraries, your own books, online access, and how many copies of each book exist where;
 - `import_batch`, `import_row` and `book_source`: the raw CSV rows (as JSONB) and the books each row produced.
 
 The dependency graph is directed and acyclic:
@@ -96,18 +96,29 @@ Once dependencies are entered, see which foundations unlock the most books and w
 ```sql
 SELECT book_id, title, volume, total_dependents, exam_day_copies, exam_day_status
 FROM book_study_candidates
-WHERE total_prerequisites = 0 AND total_dependents > 0
+WHERE exam = 'Mathematics' AND total_prerequisites = 0 AND total_dependents > 0
 LIMIT 10;
 ```
 
 ### Upgrading an existing database
 
-A database created with the former `work`/`edition` schema can be upgraded in place. The staged CSV rows are kept; the old catalogue tables are dropped. Later changes are in `sql/migrations/` (`002_add_location_address.sql` adds an address and phone to locations); run them in numeric order.
+A database created with the former `work`/`edition` schema can be upgraded in place with `001`. The staged CSV rows are kept; the old catalogue tables are dropped. `001` builds the current schema, so it replaces `002` and `003`. A database already on the book model only needs the later migrations in `sql/migrations/`, in numeric order: `002_add_location_address.sql` (address and phone on locations) and `003_add_exam.sql` (one exam center per exam).
 
 ```bash
 psql -d agregation_bibliography -v ON_ERROR_STOP=1 -f sql/migrations/001_simplify_to_book_model.sql
 psql -d agregation_bibliography -f sql/09_load_books_from_import.sql
 ```
+
+### Backups
+
+Database backups are committed in [backups/](backups) (the dump holds the data but no password). Take one before any change to the real database:
+
+```powershell
+$env:PGPASSWORD = '<password>'
+.\scripts\powershell\backup_database.ps1      # writes backups/<database>_<timestamp>.sql
+```
+
+To restore, create an empty database and run `psql -d <db> -f backups/<file>.sql`.
 
 ### Testing the SQL
 
