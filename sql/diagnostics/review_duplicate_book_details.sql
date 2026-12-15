@@ -12,7 +12,8 @@ SELECT
     b.edition_label,
     b.publication_year,
     b.isbn,
-    (SELECT COUNT(*) FROM import_row r WHERE r.book_id = b.book_id)
+    (SELECT COUNT(*) FROM import_row r WHERE r.import_row_id IN (
+        SELECT s.import_row_id FROM book_source s WHERE s.book_id = b.book_id))
         AS source_rows,
     (SELECT COUNT(*) FROM dependency d
       WHERE d.book_id = b.book_id OR d.prerequisite_id = b.book_id)

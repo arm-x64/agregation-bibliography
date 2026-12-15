@@ -1,5 +1,5 @@
 -- ============================================================
--- 08_validate_database.sql
+-- 10_validate_database.sql
 -- Read-only checks. An empty result means the check passed.
 -- ============================================================
 
@@ -60,20 +60,38 @@ FROM book
 WHERE publication_year NOT BETWEEN 1400 AND EXTRACT(YEAR FROM CURRENT_DATE) + 1;
 
 
--- 7. Staged rows marked IMPORTED without a book
-SELECT import_row_id, batch_id, source_row_number
-FROM import_row
-WHERE processing_status = 'IMPORTED' AND book_id IS NULL;
+-- 7. Staged rows marked IMPORTED that produced no book
+SELECT r.import_row_id, r.batch_id, r.source_row_number
+FROM import_row r
+WHERE r.processing_status = 'IMPORTED'
+  AND NOT EXISTS (
+      SELECT 1 FROM book_source s WHERE s.import_row_id = r.import_row_id
+  );
 
 
--- 8. Summary
+-- 8. Online access recorded with a copy count (online is never counted)
+SELECT a.book_id, l.name, a.copies
+FROM book_availability a
+JOIN location l ON l.location_id = a.location_id
+WHERE l.kind = 'ONLINE' AND a.copies IS NOT NULL;
+
+
+-- 9. Summary
 SELECT
     (SELECT COUNT(*) FROM book) AS books,
     (SELECT COUNT(*) FROM dependency) AS dependencies,
     (SELECT COUNT(*) FROM dependency WHERE kind = 'ESSENTIAL') AS essential,
-    (SELECT COUNT(*) FROM import_row) AS staged_rows,
-    (SELECT COUNT(*) FROM import_row WHERE book_id IS NULL) AS unmapped_rows,
     (SELECT COUNT(*) FROM book
       WHERE NOT EXISTS (SELECT 1 FROM dependency d
                         WHERE d.book_id = book.book_id
-                           OR d.prerequisite_id = book.book_id)) AS isolated_books;
+                           OR d.prerequisite_id = book.book_id)) AS isolated_books,
+    (SELECT COUNT(*) FROM import_row) AS staged_rows,
+    (SELECT COUNT(*) FROM import_row
+      WHERE processing_status IN ('PENDING', 'REVIEW_REQUIRED')) AS rows_to_handle;
+
+
+-- 10. Exam-day availability
+SELECT exam_day_status, COUNT(*) AS books
+FROM book_access
+GROUP BY exam_day_status
+ORDER BY exam_day_status;

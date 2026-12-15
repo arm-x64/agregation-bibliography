@@ -1,7 +1,8 @@
 -- ============================================================
--- 04_create_import_staging.sql
--- CSV staging tables. Raw rows are kept untouched; import_row.book_id
--- records which book a row was mapped to (several rows may share one book).
+-- 05_create_import_staging.sql
+-- CSV staging tables. Raw rows are kept untouched. BOOK_SOURCE records
+-- which books a row produced: one row can yield several books (the
+-- volumes of a set) and several rows can describe the same book.
 -- ============================================================
 
 -- 1. IMPORT_BATCH
@@ -49,9 +50,6 @@ CREATE TABLE import_row (
 
     raw_data JSONB NOT NULL,
 
-    -- NULL until the row has been mapped to a book.
-    book_id BIGINT,
-
     processing_status VARCHAR(30) NOT NULL DEFAULT 'PENDING',
 
     processing_notes TEXT,
@@ -62,11 +60,6 @@ CREATE TABLE import_row (
         FOREIGN KEY (batch_id)
         REFERENCES import_batch(batch_id)
         ON DELETE RESTRICT,
-
-    CONSTRAINT fk_import_row_book
-        FOREIGN KEY (book_id)
-        REFERENCES book(book_id)
-        ON DELETE SET NULL,
 
     CONSTRAINT uq_import_row_source_position
         UNIQUE (batch_id, source_row_number),
@@ -93,12 +86,34 @@ CREATE TABLE import_row (
 CREATE INDEX idx_import_row_batch_id
     ON import_row(batch_id);
 
-CREATE INDEX idx_import_row_book_id
-    ON import_row(book_id);
-
 CREATE INDEX idx_import_row_processing_status
     ON import_row(processing_status);
 
 -- Useful for searching within original JSON data
 CREATE INDEX idx_import_row_raw_data
     ON import_row USING GIN(raw_data);
+
+
+-- 4. BOOK_SOURCE
+-- Provenance: which staged rows each book was created from.
+-- A row with no BOOK_SOURCE entry has not been mapped yet.
+
+CREATE TABLE book_source (
+    book_id BIGINT NOT NULL,
+    import_row_id UUID NOT NULL,
+
+    PRIMARY KEY (book_id, import_row_id),
+
+    CONSTRAINT fk_book_source_book
+        FOREIGN KEY (book_id)
+        REFERENCES book(book_id)
+        ON DELETE CASCADE,
+
+    CONSTRAINT fk_book_source_import_row
+        FOREIGN KEY (import_row_id)
+        REFERENCES import_row(import_row_id)
+        ON DELETE CASCADE
+);
+
+CREATE INDEX idx_book_source_import_row
+    ON book_source(import_row_id);

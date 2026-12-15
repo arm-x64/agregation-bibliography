@@ -2,31 +2,38 @@
 
 ## 1. Purpose
 
-Catalogue the books used for the French *agrégation*, record by hand which book depends on which, and analyse that graph to pick a few books to start studying.
+Catalogue the books used for the French *agrégation*, record by hand which book depends on which, note where each book physically exists and in how many copies, and use both to pick a few books to start studying.
 
-The database is PostgreSQL. The source data comes from CSV files with different schemas.
+The database is PostgreSQL. The source data comes from four CSV files with different columns.
 
 ## 2. Principles
 
-- **One row per edition.** Two editions of the same title are two different books. There is no separate "work" entity.
+- **One row per edition, and per volume.** Two editions of the same title are two different books, and so are the volumes of a multi-volume set (they cover different topics and have their own copy counts). There is no separate "work" entity.
 - **Generated keys only.** ISBN is an optional text column. It is not a key and is not unique, because the sources are incomplete and noisy.
 - **Dependencies are entered manually** and must form a directed acyclic graph (DAG).
+- **Availability is per book and per location.** What counts is what you can use on exam day.
 - **Raw CSV rows are preserved** in staging. Mapping to `book` happens afterwards and is traceable.
 - **Keep it flat.** Authors, publisher and subject are plain text columns. They can be split into their own tables later if analysis needs it.
 
 ## 3. Conceptual model (MCD)
 
 ```text
-IMPORT_ROW  N ──── 0..1  BOOK  1 ──── 0..N  DEPENDENCY  N ──── 1  BOOK
-(raw CSV row)            (edition)          (book → prerequisite)
+IMPORT_ROW ──N:N── BOOK ──0..N── DEPENDENCY ──0..N── BOOK
+ (raw CSV row)   (via BOOK_SOURCE)   (book → prerequisite)
+                    │
+                  0..N
+                    │
+             BOOK_AVAILABILITY ──N..1── LOCATION
+              (copies, url)         (exam center, library, mine, online)
 ```
 
 | Relationship | Cardinality | Meaning |
 |---|---|---|
-| IMPORT_ROW — BOOK | N to 0..1 | Several source rows can describe one book (the same book listed in several CSVs). A row has no book until it is mapped. |
+| IMPORT_ROW — BOOK (via BOOK_SOURCE) | N to N | One source row can give several books (the volumes of a set), and several rows can describe the same book. |
 | BOOK — BOOK (via DEPENDENCY) | N to N | A book can have several prerequisites and be a prerequisite of several books. |
+| BOOK — LOCATION (via BOOK_AVAILABILITY) | N to N | A book can exist at several locations, with a number of copies at each. |
 
-Direction: **`book_id` depends on `prerequisite_id`**. The prerequisite is studied first.
+Direction of a dependency: **`book_id` depends on `prerequisite_id`**. The prerequisite is studied first.
 
 ## 4. Logical model (MLD)
 
@@ -35,12 +42,12 @@ Direction: **`book_id` depends on `prerequisite_id`**. The prerequisite is studi
 | Column | Type | Notes |
 |---|---|---|
 | book_id | BIGINT identity | PK, generated |
-| title | TEXT | NOT NULL, not blank |
+| title | TEXT | NOT NULL, not blank. For a set, the title of the whole set. |
 | subtitle | TEXT | |
 | authors | TEXT | free text, e.g. `Daniel Perrin` |
 | publisher | TEXT | free text |
 | edition_label | TEXT | as written in the source, e.g. `2e édition` |
-| volume | TEXT | |
+| volume | TEXT | e.g. `Tome 2- Suites et séries numériques` |
 | publication_year | INTEGER | NULL or > 0 |
 | language | TEXT | |
 | isbn | TEXT | nullable, not unique, filled in later |
@@ -63,64 +70,145 @@ Rules:
 3. Foreign keys are `ON DELETE RESTRICT`, so a book that is part of the graph cannot be deleted by accident.
 4. **No cycles.** A trigger on INSERT and on UPDATE of either key follows the prerequisites of the new prerequisite and rejects the row if it reaches the dependent book. Both kinds count. A transaction-level advisory lock serialises graph changes, so concurrent sessions cannot each add half of a cycle.
 
-### IMPORT_BATCH and IMPORT_ROW (staging)
+### LOCATION
+
+| Column | Type | Notes |
+|---|---|---|
+| location_id | BIGINT identity | PK |
+| name | TEXT | unique |
+| kind | TEXT | `EXAM_CENTER`, `LIBRARY`, `PERSONAL` or `ONLINE` |
+| source_filename | TEXT | unique, nullable. The CSV file listing this location's holdings. |
+| notes | TEXT | |
+
+- `EXAM_CENTER`: the library available during the oral. A unique index allows only one. Drop the index `uq_location_one_exam_center` to compare several centers.
+- `LIBRARY`: any other library (public, university…).
+- `PERSONAL`: books you own or plan to buy, which you can bring.
+- `ONLINE`: online access.
+
+[04_create_location_and_availability.sql](../sql/04_create_location_and_availability.sql) creates three starting locations: `Exam center library` (linked to `bibliographie_agregation_2026.csv`), `My books` and `Online`. Rename them or add libraries as you wish.
+
+### BOOK_AVAILABILITY
+
+| Column | Type | Notes |
+|---|---|---|
+| book_id | BIGINT | PK part, FK → book |
+| location_id | BIGINT | PK part, FK → location |
+| copies | INTEGER | NULL or >= 0 |
+| url | TEXT | online copy or catalogue entry |
+| note | TEXT | |
+| checked_on | DATE | when you verified it |
+
+Meaning of `copies`:
+
+| Value | Meaning |
+|---|---|
+| `0` | checked, the location has no copy |
+| `n > 0` | `n` copies |
+| `NULL` | listed but count unknown, or not applicable (online) |
+| (no row) | not checked |
+
+### IMPORT_BATCH, IMPORT_ROW and BOOK_SOURCE (staging)
 
 `import_batch` has one row per imported file (name, checksum, date, status).
-`import_row` has one row per CSV line:
-
-| Column | Notes |
-|---|---|
-| import_row_id | PK, UUID |
-| batch_id | FK → import_batch |
-| source_row_number | position in the file |
-| raw_data | JSONB with the original columns and values, untouched |
-| book_id | nullable FK → book (`ON DELETE SET NULL`), set when the row is mapped |
-| processing_status | `PENDING`, `REVIEW_REQUIRED`, `REVIEWED`, `IMPORTED`, `IGNORED`, `ERROR` |
-| processing_notes | |
+`import_row` has one row per CSV line: the raw columns as JSONB (untouched), its position in the file, a `processing_status` (`PENDING`, `REVIEW_REQUIRED`, `REVIEWED`, `IMPORTED`, `IGNORED`, `ERROR`) and `processing_notes`.
+`book_source (book_id, import_row_id)` records which books each row produced. A row with no entry has not been turned into books.
 
 ## 5. Importing CSV files with different schemas
 
 1. **Load** each file into staging with `scripts/python/import_csv.py`. Any column layout works, because the row is stored as JSONB.
-2. **Map** columns in the view `import_book_candidate` ([05_create_import_book_candidate_view.sql](../sql/05_create_import_book_candidate_view.sql)). Each target field is a `COALESCE` over the column names used by the different files. To support a new CSV, add its column names there.
-3. **Create books** with [06_load_books_from_import.sql](../sql/06_load_books_from_import.sql). For each `PENDING` row it creates a book, cleans the ISBN (digits and `X` only) and extracts a 4-digit year. A row whose ISBN already belongs to a book is linked to that book instead. Rows without a title become `REVIEW_REQUIRED`. Books are never merged on title alone.
-4. **Review duplicates** with `sql/diagnostics/find_duplicate_book_candidates.sql` and `review_duplicate_book_details.sql`.
+2. **Map** columns in the view `import_book_candidate` ([06_create_import_book_candidate_view.sql](../sql/06_create_import_book_candidate_view.sql)). Each target field is a `COALESCE` over the column names used by the different files. To support a new CSV, add its column names there.
+3. **Create books** with [09_load_books_from_import.sql](../sql/09_load_books_from_import.sql). For each `PENDING` row it:
+   - cleans the ISBN (digits and `X` only) and extracts a 4-digit year;
+   - links the row to an existing book when the ISBN already belongs to one, otherwise creates a new book. Books are never merged on title alone;
+   - for a file linked to a location (a holdings list), splits a title such as `Series — Tome 1 — Tome 2` into one book per volume and records each volume's own copy count at that location. If the number of volumes and counts differ, or the title is missing, the row becomes `REVIEW_REQUIRED` and nothing is guessed. A row without any count gives `copies = NULL`.
+4. **Review** the rows that need attention with `sql/diagnostics/review_import_mismatches.sql`, and possible duplicates with `find_duplicate_book_candidates.sql` and `review_duplicate_book_details.sql`.
 
-Merging two books, keeping `K` and removing `D`, is done by hand:
+To add another library's holdings list, insert a `location` whose `source_filename` is that file, load the file, then run the loader again.
+
+### Fixing a row by hand
+
+`review_import_mismatches.sql` shows each flagged row with its OCR transcription. Create the books, link them to the row, add their copies, and mark the row as reviewed:
 
 ```sql
-UPDATE import_row SET book_id = K WHERE book_id = D;
-UPDATE dependency SET book_id = K WHERE book_id = D;           -- may need care if K already has the pair
+INSERT INTO book (title, authors, publisher) VALUES ('Calcul différentiel', 'AVEZ A.', 'Masson')
+RETURNING book_id;                                   -- say 1100
+
+INSERT INTO book_source (book_id, import_row_id) VALUES (1100, '<import_row_id>');
+
+INSERT INTO book_availability (book_id, location_id, copies)
+VALUES (1100, (SELECT location_id FROM location WHERE kind = 'EXAM_CENTER'), 2);
+
+UPDATE import_row SET processing_status = 'REVIEWED' WHERE import_row_id = '<import_row_id>';
+```
+
+Repeat for each book hidden in the row. Some rows contain two or three unrelated books merged by the original text extraction.
+
+### Merging two duplicate books
+
+Keep `K`, remove `D`:
+
+```sql
+UPDATE book_source SET book_id = K WHERE book_id = D;
+UPDATE book_availability SET book_id = K WHERE book_id = D;   -- delete conflicting rows first
+UPDATE dependency SET book_id = K WHERE book_id = D;           -- delete conflicting rows first
 UPDATE dependency SET prerequisite_id = K WHERE prerequisite_id = D;
 DELETE FROM book WHERE book_id = D;
 ```
 
-The two dependency updates are checked by the cycle trigger. If the book already has an edge to the same target, delete the duplicate edge first.
+A "conflicting" row is one where `K` already has the same pair (`book_source`, `dependency`) or the same location (`book_availability`). The dependency updates are checked by the cycle trigger.
 
 ## 6. Analysis views
 
-Defined in [07_create_analysis_views.sql](../sql/07_create_analysis_views.sql). All are read-only and count both dependency kinds.
+All are read-only. The graph views count both dependency kinds.
 
 | View | Content |
 |---|---|
 | `book_closure` | every (book, prerequisite) pair, direct or indirect |
 | `book_depth` | length of the longest prerequisite chain below each book (0 = foundation) |
 | `book_graph_stats` | per book: depth, direct and total prerequisites, direct and total dependents |
-| `book_starting_points` | books with no prerequisites, ordered by how many books they unlock (`total_dependents`) |
+| `book_starting_points` | books with no prerequisites, ordered by how many books they unlock |
 | `book_study_order` | a valid order in which every book follows all its prerequisites |
+| `book_access` | per book: copies at the exam center, copies you own, `exam_day_copies`, copies and number of other libraries, online access, `exam_day_status` |
+| `book_study_candidates` | graph position and availability side by side |
 
-`book_depth` loops forever if a **cycle** ever gets into the data, for example if you disable the trigger. Leave the trigger on defined in  `03_prevent_dependency_cycles.sql`.
+`exam_day_copies` is the number of copies at the exam center plus the copies you own. `exam_day_status` is:
+
+| Status | Meaning |
+|---|---|
+| `AVAILABLE` | at least one copy on exam day |
+| `COUNT_UNKNOWN` | listed at the exam center, count unknown |
+| `MUST_BUY` | no copy on exam day |
+
+Other libraries and online access never make a book `AVAILABLE`. This matches the logic "a book at libraries X, Y and Z but not at the exam center has to be bought", while a book with one copy at the exam center ranks above it, and one with three copies ranks above that.
+
+A book that is absent from the exam-center list counts as 0 copies there, so load the complete list before relying on `MUST_BUY`.
 
 Typical queries:
 
 ```sql
--- Where to start: foundations that unlock the most books
-SELECT book_id, title, total_dependents FROM book_starting_points LIMIT 10;
+-- Foundations that unlock the most books, with their exam-day situation
+SELECT book_id, title, volume, total_dependents, exam_day_copies, exam_day_status
+FROM book_study_candidates
+WHERE total_prerequisites = 0 AND total_dependents > 0
+LIMIT 20;
+
+-- Books worth buying: they unlock a lot but are not available on exam day
+SELECT book_id, title, volume, total_dependents, other_library_copies, available_online
+FROM book_study_candidates
+WHERE exam_day_status = 'MUST_BUY' AND total_dependents > 0;
 
 -- Everything needed before book 42
-SELECT b.title
+SELECT b.title, b.volume
 FROM book_closure c JOIN book b ON b.book_id = c.prerequisite_id
 WHERE c.book_id = 42;
 ```
+
+### Why online access is tracked separately
+
+Online copies are unlimited, so they cannot be compared with a number of copies. They matter at a different moment:
+
+- **Preparation:** an online copy lets you study the book without buying it. It is tracked as an `ONLINE` location with a `url`, and shown as `available_online`.
+- **Exam day:** unless the rules of the oral allow electronic access (check them), an online copy does not help. It is never added to `exam_day_copies`.
 
 ## 7. Business rules
 
@@ -128,12 +216,16 @@ WHERE c.book_id = 42;
 |---|---|
 | BR01 | Every book has a generated identifier. |
 | BR02 | ISBN is optional, not unique and not a key. |
-| BR03 | Each edition is its own book. |
+| BR03 | Each edition, and each volume of a set, is its own book. |
 | BR04 | A dependency links two distinct books, once per ordered pair. |
 | BR05 | A dependency is `ESSENTIAL` or `RECOMMENDED`. |
 | BR06 | The dependency graph is acyclic, whatever the kinds. |
 | BR07 | Dependencies are created and maintained manually. |
 | BR08 | Raw CSV rows are never modified or deleted by the mapping. |
+| BR09 | A book has at most one availability row per location. |
+| BR10 | Copies are never negative; online access is never counted as copies. |
+| BR11 | There is at most one exam-center location. |
+| BR12 | Exam-day copies are the exam-center copies plus the copies you own. |
 
 ## 8. Possible extensions
 
@@ -141,3 +233,4 @@ WHERE c.book_id = 42;
 - Separate `author`, `publisher` and `subject` tables once the data is clean enough to normalise.
 - A study-progress table (status, priority, dates), separate from the catalogue.
 - A partial unique index on `isbn WHERE isbn IS NOT NULL`, once duplicates are resolved.
+- A loan table (who has a copy, until when), if you start borrowing from libraries.

@@ -3,14 +3,16 @@
     Tests the SQL schema on throw-away databases. Your real database is only read.
 
 .DESCRIPTION
-    1. Fresh install: runs sql/01..05 and 07 on an empty database, then checks
-       that cycles, self-dependencies, duplicates and cycle-creating updates are
+    1. Fresh install: runs sql/01..08 on an empty database, then checks that
+       cycles, self-dependencies, duplicates and cycle-creating updates are
        rejected, and that the analysis views return the expected study order.
-    2. Cycle detection: disables the trigger, forces a cycle, and checks that
-       sql/08_validate_database.sql reports it.
-    3. Migration (unless -SkipMigration): restores a pg_dump of SourceDatabase into
+    2. Availability: checks exam-day status and copy counts, and that the loader
+       creates one book per volume and flags inconsistent rows.
+    3. Cycle detection: disables the trigger, forces a cycle, and checks that
+       sql/10_validate_database.sql reports it.
+    4. Migration (unless -SkipMigration): restores a pg_dump of SourceDatabase into
        a scratch database, runs sql/migrations/001_simplify_to_book_model.sql and
-       sql/06_load_books_from_import.sql, and checks that every staged row is mapped.
+       sql/09_load_books_from_import.sql, and checks that no staged row is left PENDING.
 
     Scratch databases are dropped at the end, even on failure.
 
@@ -30,6 +32,9 @@ param(
 if (-not $env:PGPASSWORD) {
     throw 'Set $env:PGPASSWORD before running this script.'
 }
+
+# The SQL files contain accented characters.
+$env:PGCLIENTENCODING = 'UTF8'
 
 if (-not $PsqlDir) {
     $found = Get-Command psql.exe -ErrorAction SilentlyContinue
@@ -100,8 +105,9 @@ try {
     Write-Host "== Fresh install on $freshDb"
     New-ScratchDatabase $freshDb
     foreach ($script in '01_create_book', '02_create_dependency', '03_prevent_dependency_cycles',
-                        '04_create_import_staging', '05_create_import_book_candidate_view',
-                        '07_create_analysis_views') {
+                        '04_create_location_and_availability', '05_create_import_staging',
+                        '06_create_import_book_candidate_view', '07_create_analysis_views',
+                        '08_create_availability_views') {
         Invoke-Sql -Database $freshDb -File (Join-Path $sqlDir "$script.sql") | Out-Null
     }
     Write-Host '  ok: scripts applied'
@@ -130,12 +136,84 @@ INSERT INTO dependency(book_id, prerequisite_id, kind) VALUES
     $starting = Invoke-Sql -Database $freshDb -Sql "SELECT string_agg(title || ':' || total_dependents, ',' ORDER BY title) FROM book_starting_points;"
     Assert-Equal $starting 'C:2,D:2,E:2' 'starting points'
 
-    Write-Host '== Cycle detection in sql/08_validate_database.sql'
+    Write-Host '== Availability (books A..E are ids 1..5)'
+    Assert-Rejected $freshDb "INSERT INTO location(name, kind) VALUES ('Second center', 'EXAM_CENTER');" 'second exam center'
+    Assert-Rejected $freshDb "INSERT INTO book_availability(book_id, location_id, copies) VALUES (1, 1, -1);" 'negative copies'
+
+    Invoke-Sql -Database $freshDb -Sql @'
+INSERT INTO location(name, kind) VALUES ('Library X', 'LIBRARY'), ('Library Y', 'LIBRARY');
+INSERT INTO book_availability(book_id, location_id, copies, url) VALUES
+    -- A: only in other libraries, so it must be bought
+    (1, (SELECT location_id FROM location WHERE name = 'Library X'), 1, NULL),
+    (1, (SELECT location_id FROM location WHERE name = 'Library Y'), 2, NULL),
+    -- B: one copy at the exam center, C: three copies
+    (2, (SELECT location_id FROM location WHERE kind = 'EXAM_CENTER'), 1, NULL),
+    (3, (SELECT location_id FROM location WHERE kind = 'EXAM_CENTER'), 3, NULL),
+    -- D: online only
+    (4, (SELECT location_id FROM location WHERE kind = 'ONLINE'), NULL, 'https://example.org/d.pdf'),
+    -- E: listed at the exam center, count unknown
+    (5, (SELECT location_id FROM location WHERE kind = 'EXAM_CENTER'), NULL, NULL);
+'@ | Out-Null
+
+    $access = Invoke-Sql -Database $freshDb -Sql "SELECT string_agg(title || ':' || exam_day_status || ':' || exam_day_copies, ',' ORDER BY book_id) FROM book_access WHERE book_id <= 5;"
+    Assert-Equal $access 'A:MUST_BUY:0,B:AVAILABLE:1,C:AVAILABLE:3,D:MUST_BUY:0,E:COUNT_UNKNOWN:0' 'exam-day status and copies'
+
+    $others = Invoke-Sql -Database $freshDb -Sql "SELECT other_library_copies || '/' || other_libraries FROM book_access WHERE title = 'A';"
+    Assert-Equal $others '3/2' 'other library copies and number of libraries for A'
+
+    $online = Invoke-Sql -Database $freshDb -Sql "SELECT available_online FROM book_access WHERE title = 'D';"
+    Assert-Equal $online 't' 'online access detected without counting as a copy'
+
+    Write-Host '== Loader on synthetic staging rows'
+    Invoke-Sql -Database $freshDb -Sql @'
+WITH holdings AS (
+    INSERT INTO import_batch(source_filename, batch_status)
+    VALUES ('bibliographie_agregation_2026.csv', 'IMPORTED') RETURNING batch_id
+), other AS (
+    INSERT INTO import_batch(source_filename, batch_status)
+    VALUES ('other.csv', 'IMPORTED') RETURNING batch_id
+)
+INSERT INTO import_row(batch_id, source_row_number, raw_data)
+SELECT holdings.batch_id, v.n,
+       jsonb_build_object('Auteurs', 'Auth', 'Titre et tomes', v.t,
+                          'Nombre(s) d' || chr(8217) || 'exemplaires', v.c)
+FROM holdings, (VALUES
+    (1, 'Set ' || chr(8212) || ' Tome 1 ' || chr(8212) || ' Tome 2', '3ex.; 1ex.'),
+    (2, 'Single', '2ex.'),
+    (3, 'Merged One Publisher Two', '2ex.; 1ex.'),
+    (4, 'No count', '')
+) AS v(n, t, c)
+UNION ALL
+SELECT other.batch_id, v.n, jsonb_build_object('title', v.t, 'ISBN', v.i)
+FROM other, (VALUES
+    (1, 'Other', '2-7298-3903-8'),
+    (2, 'Other again', '2729839038')
+) AS v(n, t, i);
+'@ | Out-Null
+    Invoke-Sql -Database $freshDb -File (Join-Path $sqlDir '09_load_books_from_import.sql') | Out-Null
+
+    $copies = Invoke-Sql -Database $freshDb -Sql @'
+SELECT string_agg(b.title || '/' || coalesce(b.volume, '-') || '=' || coalesce(a.copies::text, '?'),
+                  ',' ORDER BY b.title, b.volume)
+FROM book b
+JOIN book_availability a ON a.book_id = b.book_id
+JOIN location l ON l.location_id = a.location_id
+WHERE l.kind = 'EXAM_CENTER' AND b.title IN ('Set', 'Single', 'No count');
+'@
+    Assert-Equal $copies 'No count/-=?,Set/Tome 1=3,Set/Tome 2=1,Single/-=2' 'one book per volume with its own copies'
+
+    $merged = Invoke-Sql -Database $freshDb -Sql "SELECT processing_status || '/' || (SELECT COUNT(*) FROM book WHERE title LIKE 'Merged%') FROM import_row WHERE raw_data->>'Titre et tomes' = 'Merged One Publisher Two';"
+    Assert-Equal $merged 'REVIEW_REQUIRED/0' 'mismatching volumes and counts flagged, no book guessed'
+
+    $isbn = Invoke-Sql -Database $freshDb -Sql "SELECT (SELECT COUNT(*) FROM book WHERE isbn = '2729839038') || '/' || (SELECT COUNT(*) FROM book_source s JOIN book b ON b.book_id = s.book_id WHERE b.isbn = '2729839038');"
+    Assert-Equal $isbn '1/2' 'same ISBN links two rows to one book'
+
+    Write-Host '== Cycle detection in sql/10_validate_database.sql'
     Invoke-Sql -Database $freshDb -Sql @'
 ALTER TABLE dependency DISABLE TRIGGER trg_prevent_dependency_cycles;
 INSERT INTO dependency(book_id, prerequisite_id) VALUES (3,1);
 '@ | Out-Null
-    $report = Invoke-Sql -Database $freshDb -File (Join-Path $sqlDir '08_validate_database.sql')
+    $report = Invoke-Sql -Database $freshDb -File (Join-Path $sqlDir '10_validate_database.sql')
     if ($report -notmatch 'cycle trigger missing or disabled') { throw 'FAIL: disabled trigger not reported.' }
     if ($report -notmatch '(?m)^[123]\r?$') { throw 'FAIL: forced cycle not reported.' }
     Write-Host '  ok: forced cycle and disabled trigger reported'
@@ -152,11 +230,16 @@ INSERT INTO dependency(book_id, prerequisite_id) VALUES (3,1);
             Invoke-Sql -Database $migrationDb -File (Join-Path $sqlDir 'migrations\001_simplify_to_book_model.sql') | Out-Null
             Write-Host '  ok: migration applied'
 
-            Invoke-Sql -Database $migrationDb -File (Join-Path $sqlDir '06_load_books_from_import.sql') | Out-Null
-            $unmapped = Invoke-Sql -Database $migrationDb -Sql "SELECT COUNT(*) FROM import_row WHERE book_id IS NULL AND processing_status = 'PENDING';"
-            Assert-Equal $unmapped 0 'no pending staged row left unmapped'
+            Invoke-Sql -Database $migrationDb -File (Join-Path $sqlDir '09_load_books_from_import.sql') | Out-Null
+            $pending = Invoke-Sql -Database $migrationDb -Sql "SELECT COUNT(*) FROM import_row WHERE processing_status = 'PENDING';"
+            Assert-Equal $pending 0 'no staged row left PENDING'
 
-            $summary = Invoke-Sql -Database $migrationDb -Sql 'SELECT (SELECT COUNT(*) FROM book) || '' books from '' || (SELECT COUNT(*) FROM import_row) || '' staged rows'';'
+            $summary = Invoke-Sql -Database $migrationDb -Sql @'
+SELECT (SELECT COUNT(*) FROM book) || ' books, '
+    || (SELECT COUNT(*) FROM book_availability) || ' availability rows, '
+    || (SELECT COUNT(*) FROM import_row WHERE processing_status = 'REVIEW_REQUIRED') || ' rows to review, from '
+    || (SELECT COUNT(*) FROM import_row) || ' staged rows';
+'@
             Write-Host "  $summary"
         }
     }

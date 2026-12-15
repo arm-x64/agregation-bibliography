@@ -1,5 +1,5 @@
 -- ============================================================
--- 05_create_import_book_candidate_view.sql
+-- 06_create_import_book_candidate_view.sql
 -- Maps the columns of the four CSV schemas to one common shape.
 -- Raw data in import_row.raw_data is never modified.
 --
@@ -12,7 +12,6 @@ SELECT
     b.source_filename,
     r.import_row_id,
     r.source_row_number,
-    r.book_id,
     r.processing_status,
 
     COALESCE(
@@ -45,6 +44,13 @@ SELECT
     ) AS edition_raw,
 
     r.raw_data->>'subject' AS subject_raw,
+
+    -- One number per volume, e.g. '2ex.; 1ex.'
+    r.raw_data->>'Nombre(s) d’exemplaires' AS copy_count_raw,
+
+    r.raw_data->>'URL / Référence' AS source_reference_raw,
+
+    r.raw_data->>'Transcription OCR complète' AS ocr_transcription_raw,
 
     r.raw_data AS original_data
 
