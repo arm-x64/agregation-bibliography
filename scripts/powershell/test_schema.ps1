@@ -60,6 +60,7 @@ $suffix = Get-Date -Format 'yyyyMMddHHmmss'
 $freshDb = "agreg_test_fresh_$suffix"
 $migrationDb = "agreg_test_migration_$suffix"
 $fixDb = "agreg_test_fix_$suffix"
+$completeDb = "agreg_test_complete_$suffix"
 $dumpFile = Join-Path $env:TEMP "agreg_dump_$suffix.sql"
 
 # Runs SQL (from -Sql or -File) and returns the output. Throws on error.
@@ -326,11 +327,38 @@ SELECT (SELECT COUNT(*) FROM book) || ' books, '
         }
     }
 
+    if ($state -eq 'current') {
+        $toComplete = [int](Invoke-Sql -Database $SourceDatabase -Sql "SELECT COUNT(*) FROM book WHERE notes LIKE 'Check the PDF%';")
+        if ($toComplete -gt 0) {
+            Write-Host "== Test of sql/data/03_complete_book_details_from_pdf.sql on a copy ($toComplete books to complete)"
+            & $pgDump -U $User -h $PgHost -f $dumpFile $SourceDatabase 2>&1 | Out-Null
+            if ($LASTEXITCODE -ne 0) { throw "Could not dump '$SourceDatabase'." }
+            New-ScratchDatabase $completeDb
+            Invoke-Sql -Database $completeDb -File $dumpFile | Out-Null
+
+            Invoke-Sql -Database $completeDb -File (Join-Path $sqlDir 'data\03_complete_book_details_from_pdf.sql') | Out-Null
+
+            $left = Invoke-Sql -Database $completeDb -Sql "SELECT COUNT(*) FROM book WHERE notes LIKE 'Check the PDF%';"
+            Assert-Equal $left 0 'no book left to check in the PDF'
+            $done = Invoke-Sql -Database $completeDb -Sql "SELECT COUNT(*) FROM book WHERE notes LIKE 'Author and publisher completed%' AND authors IS NOT NULL AND publisher IS NOT NULL;"
+            Assert-Equal $done 14 '14 books completed with author and publisher'
+            $delcourt = Invoke-Sql -Database $completeDb -Sql "SELECT authors || '/' || publisher FROM book WHERE title = 'Théorie des groupes' AND notes LIKE 'Author and publisher completed%';"
+            Assert-Equal $delcourt 'DELCOURT J./Dunod' 'row 136 is DELCOURT, not another Théorie des groupes'
+            $copies = Invoke-Sql -Database $completeDb -Sql "SELECT COUNT(*) FROM book_availability;"
+            Assert-Equal $copies (Invoke-Sql -Database $SourceDatabase -Sql 'SELECT COUNT(*) FROM book_availability;') 'availability rows untouched'
+
+            Invoke-Sql -Database $completeDb -File (Join-Path $sqlDir 'data\03_complete_book_details_from_pdf.sql') | Out-Null
+            $again = Invoke-Sql -Database $completeDb -Sql "SELECT COUNT(*) FROM book WHERE notes LIKE 'Author and publisher completed%';"
+            Assert-Equal $again 14 'second run changes nothing'
+        }
+    }
+
     Write-Host 'All checks passed.'
 }
 finally {
     Remove-ScratchDatabase $freshDb
     Remove-ScratchDatabase $migrationDb
     Remove-ScratchDatabase $fixDb
+    Remove-ScratchDatabase $completeDb
     Remove-Item $dumpFile -ErrorAction SilentlyContinue
 }

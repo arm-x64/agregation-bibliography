@@ -16,7 +16,7 @@ Requirements:
    - Execution result (success or failure).
    - Any relevant output or errors.
 
-If a temporary script is absolutely necessary, save it in a designated temporary scripts directory before execution. Do not silently delete it afterwards.
+If a temporary script is absolutely necessary, save it in a designated temporary scripts directory before execution. Do not silently delete it afterwards. NEVER DELETE TEMPORARY FILES.
 
 **This requirement applies to all agents, all sessions, and all project tasks.**
 

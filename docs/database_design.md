@@ -167,10 +167,10 @@ UPDATE import_row SET processing_status = 'REVIEWED' WHERE import_row_id = '<imp
 
 Repeat for each book hidden in the row. Some rows contain two or three unrelated books merged by the original text extraction.
 
-The 22 rows flagged on the first load were fixed this way by [02_fix_flagged_import_rows.sql](../sql/data/02_fix_flagged_import_rows.sql), a reviewable list of every book with its copies (59 books). Authors and publishers that the OCR text does not give were left empty and the books noted `Check the PDF`; list them with:
+The 22 rows flagged on the first load were fixed this way by [02_fix_flagged_import_rows.sql](../sql/data/02_fix_flagged_import_rows.sql), a reviewable list of every book with its copies (59 books). Authors and publishers that the OCR text did not give were first left empty and the books noted `Check the PDF`; [03_complete_book_details_from_pdf.sql](../sql/data/03_complete_book_details_from_pdf.sql) then filled in the 14 of them from the original list (jury report 2026, `data/original/pdf/`), with the PDF page in each book's note. To look something up in a PDF:
 
-```sql
-SELECT book_id, title, authors, publisher FROM book WHERE notes LIKE 'Check the PDF%';
+```powershell
+uv run --with pypdf python scripts/python/search_pdf.py data\original\pdf\<file>.pdf "title or author" --context 3
 ```
 
 ### Merging two duplicate books

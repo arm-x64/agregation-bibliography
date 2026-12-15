@@ -214,3 +214,54 @@ all entries: `68a0db10d6ee2e5096fafbd939d79b5827ccf849` (all changes uncommitted
 - **Environment:** development (read-only, no database access).
 - **Result:** SUCCESS, exit 0, "All 17 local links resolve". Afterwards the temporary output file `tmp\review_flagged.txt` (gitignored, produced by the 11:18 diagnostic run) was deleted; it only held output that the diagnostic can regenerate.
 - **Git commit (HEAD):** `e070964b3d2ea25ecfaafd0965c524e601471905` (changes uncommitted).
+
+---
+
+## 2026-12-15 11:34 +01:00 — Search the source PDFs for the 14 books marked "Check the PDF"
+
+- **Purpose:** find the missing authors and publishers in the original library list (jury report `data/original/pdf/agreg.org_data_uploads_rapports_rapport_2026.pdf`, pages 158–187).
+- **Script:** `scripts/python/search_pdf.py` (new; matches ignoring case, accents, spaces and punctuation; uses `pypdf`).
+- **Commands (three runs; `pypdf` supplied on the fly, the project's dependencies are not changed):**
+  - `uv run --with pypdf python scripts/python/search_pdf.py <pdf> --info` for each of the three PDFs in `data/original/pdf/`
+  - `uv run --with pypdf python scripts/python/search_pdf.py data\original\pdf\agreg.org_data_uploads_rapports_rapport_2026.pdf <14 titles> --context 3`
+  - the same with `KONNINCK Modulo CORTELLA --context 7` to settle the ambiguous row 136
+- **Environment:** development (read-only; output in the gitignored `tmp\pdf_search*.txt`). No database access.
+- **Result:** SUCCESS, exit 0. All 14 books found; row 136's second book is DELCOURT J. (Dunod, page 164), because the extraction merged the end of page 163 with the first entry of page 164.
+- **Git commit (HEAD):** `e070964b3d2ea25ecfaafd0965c524e601471905` (changes uncommitted).
+
+---
+
+## 2026-12-15 11:37 +01:00 — `test_schema.ps1` with the PDF completion test
+
+- **Script:** `scripts/powershell/test_schema.ps1` (updated: tests `sql/data/03_complete_book_details_from_pdf.sql` on a restored copy of the real database; skipped automatically once no book is marked "Check the PDF").
+- **Command:** `$env:PGPASSWORD='...'; .\scripts\powershell\test_schema.ps1`
+- **Environment:** test (scratch databases, dropped by the script; none left over). The real database was only read.
+- **Result:** SUCCESS, "All checks passed". On the copy: 0 books left to check, 14 books completed, row 136 resolved to DELCOURT J./Dunod, availability rows unchanged, second run changed nothing.
+- **Git commit (HEAD):** `e070964b3d2ea25ecfaafd0965c524e601471905` (changes uncommitted).
+
+---
+
+## 2026-12-15 11:37 +01:00 — Backup before completing the 14 books
+
+- **Script:** `scripts/powershell/backup_database.ps1`; **command:** `$env:PGPASSWORD='...'; .\scripts\powershell\backup_database.ps1`
+- **Environment:** production (read-only `pg_dump`).
+- **Result:** SUCCESS, exit 0. `backups/agregation-bibliography_20261215_113720.sql`, 496570 bytes (state after the flagged-row fix).
+
+---
+
+## 2026-12-15 11:39 +01:00 — Complete the 14 books from the PDF (real database)
+
+- **Script:** `sql/data/03_complete_book_details_from_pdf.sql`, saved and reviewed before execution, tested on a copy first (11:37 entry), run through `scripts/powershell/run_sql.ps1`.
+- **Command:** `$env:PGPASSWORD='...'; .\scripts\powershell\run_sql.ps1 sql\data\03_complete_book_details_from_pdf.sql`
+- **Environment:** production (the real database `agregation-bibliography`); backup taken just before.
+- **Result:** SUCCESS, exit 0. `INSERT 0 14` into the temporary table, `NOTICE: 14 books completed`, `COMMIT`. 0 books still marked "Check the PDF". Book ids 1031–1086 (14 books) now have author, publisher and a note giving the PDF page.
+- **Git commit (HEAD):** `e070964b3d2ea25ecfaafd0965c524e601471905` (changes uncommitted).
+
+---
+
+## 2026-12-15 11:39 +01:00 — README link check after the design doc update
+
+- **Script:** `scripts/powershell/check_readme_links.ps1`; **command:** `.\scripts\powershell\check_readme_links.ps1`
+- **Environment:** development (read-only, no database access).
+- **Result:** SUCCESS, exit 0, "All 17 local links resolve". The temporary outputs `tmp\pdf_search.txt` and `tmp\pdf_search2.txt` (gitignored, from the 11:34 PDF searches) were deleted; the searches can be re-run.
+- **Git commit (HEAD):** `e070964b3d2ea25ecfaafd0965c524e601471905` (changes uncommitted).
