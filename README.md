@@ -57,6 +57,32 @@ A PostgreSQL trigger rejects changes that would introduce a cycle. Keys are gene
 
 The design, the CSV mapping workflow and the analysis views are documented in [database design](docs/database_design.md).
 
+### Codespaces and Docker
+
+Open the repository in a GitHub Codespace or a Dev Container to build the included single-container development image. It includes PostgreSQL 16, Python 3.14, uv and PowerShell. On the first start it creates `agregation_bibliography` and runs SQL scripts `01`–`08`; CSV data is not imported automatically. The database is stored in a per-dev-container Docker volume, so it survives container rebuilds while that volume exists. A Codespaces full rebuild or deletion can remove the volume; keep separate backups.
+
+The development container uses trust authentication and listens only on a Unix socket inside the container. It is for local development, not production; do not expose its database socket or change it to listen on a network without configuring authentication.
+
+From the container terminal, import a CSV and load its books:
+
+```bash
+uv run --locked python scripts/python/import_csv.py data/csv/agreg_skyhost_eu_bibliographie.csv
+psql -v ON_ERROR_STOP=1 -f sql/09_load_books_from_import.sql
+psql -v ON_ERROR_STOP=1 -f sql/10_validate_database.sql
+```
+
+For standalone Docker use, build the same image and provide a PostgreSQL password at runtime:
+
+```bash
+docker build -t agregation-bibliography .
+# Set POSTGRES_PASSWORD in your shell without committing it, then:
+docker run -d --name agregation-bibliography -e POSTGRES_PASSWORD \
+  -v agregation-bibliography-data:/var/lib/postgresql/data agregation-bibliography
+docker exec -it agregation-bibliography psql
+```
+
+Both modes initialize the schema only when the data volume is empty. Existing volumes retain their data and must be upgraded with the migrations below when appropriate. For the PowerShell test suite inside the container, set `PGPASSWORD` to a nonempty placeholder for its prerequisite check and use `-PgHost /var/run/postgresql -User postgres`.
+
 ### SQL scripts
 
 Run these in numbered order in a PostgreSQL database:

@@ -405,3 +405,162 @@ all entries: `68a0db10d6ee2e5096fafbd939d79b5827ccf849` (all changes uncommitted
 - **Environment:** test, read-only.
 - **Result:** SUCCESS, exit 0. All 16 local README links resolve.
 - **Git commit (HEAD):** `88d21f8` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:40 +00:00 — Build standalone development image
+
+- **Script:** `Dockerfile`; dependencies `pyproject.toml`, `uv.lock`, and `sql/01`–`08`.
+- **Command:** `docker build --progress=plain -t agregation-bibliography-session-test:local .`
+- **Environment:** test, isolated Docker image build.
+- **Result:** SUCCESS, exit 0. The image was built with PostgreSQL 16, PowerShell, uv, and the locked Python dependencies. Warning: the PostgreSQL APT repository could not be resolved; Debian package installation succeeded.
+- **Git commit (HEAD):** `0afba25` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:40 +00:00 — Container startup and schema readiness
+
+- **Scripts:** `sql/01`–`08` via PostgreSQL's image entrypoint; `.devcontainer/wait-for-database.sh`.
+- **Commands:** `docker run -d --name agregation-bibliography-container-test-<id> --network none -e POSTGRES_HOST_AUTH_METHOD=trust --mount source=agregation-bibliography-data-test-<id>,target=/var/lib/postgresql/data,type=volume agregation-bibliography-session-test:local`; `docker exec agregation-bibliography-container-test-<id> bash .devcontainer/wait-for-database.sh` (test resource identifiers redacted).
+- **Environment:** test, isolated container and dedicated Docker volume.
+- **Result:** SUCCESS, exit 0. PostgreSQL started and the bibliography schema readiness check passed.
+- **Git commit (HEAD):** `0afba25` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:41 +00:00 — SQL suite inside the development image
+
+- **Script:** `scripts/powershell/test_schema.ps1`; uses `sql/01`–`10`.
+- **Command:** `docker exec -e PGPASSWORD=<placeholder> agregation-bibliography-container-test-<id> pwsh -NoLogo -NoProfile -File scripts/powershell/test_schema.ps1 -PgHost /var/run/postgresql -User postgres -SkipMigration` (test resource identifier and unused password placeholder redacted).
+- **Environment:** test, isolated container; migration test explicitly skipped.
+- **Result:** SUCCESS, exit 0. Fresh-schema, graph, availability, loader and database-validation checks passed.
+- **Git commit (HEAD):** `0afba25` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:41 +00:00 — CSV import inside the development image
+
+- **Script:** `scripts/python/import_csv.py`; input `data/csv/agreg_skyhost_eu_bibliographie.csv`.
+- **Command:** `docker exec agregation-bibliography-container-test-<id> uv run --locked python scripts/python/import_csv.py data/csv/agreg_skyhost_eu_bibliographie.csv` (test resource identifier redacted).
+- **Environment:** test, isolated container without network access.
+- **Result:** SUCCESS, exit 0. Imported 30 staged rows.
+- **Git commit (HEAD):** `0afba25` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:42 +00:00 — Load books inside the development image
+
+- **Script:** `sql/09_load_books_from_import.sql`.
+- **Command:** `docker exec agregation-bibliography-container-test-<id> psql -v ON_ERROR_STOP=1 -f sql/09_load_books_from_import.sql` (test resource identifier redacted).
+- **Environment:** test, isolated container and dedicated volume.
+- **Result:** SUCCESS, exit 0. Processed 30 staged rows and marked all 30 imported.
+- **Git commit (HEAD):** `0afba25` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:42 +00:00 — Container restart and readiness
+
+- **Script:** `.devcontainer/wait-for-database.sh`.
+- **Command:** `docker restart agregation-bibliography-container-test-<id> && docker exec agregation-bibliography-container-test-<id> bash .devcontainer/wait-for-database.sh` (test resource identifier redacted).
+- **Environment:** test, isolated container and dedicated volume.
+- **Result:** SUCCESS, exit 0. The restarted database and schema became ready.
+- **Git commit (HEAD):** `0afba25` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:42 +00:00 — Validate persisted container data
+
+- **Script:** `sql/10_validate_database.sql`.
+- **Command:** `docker exec agregation-bibliography-container-test-<id> psql -v ON_ERROR_STOP=1 -f sql/10_validate_database.sql` (test resource identifier redacted).
+- **Environment:** test, isolated container after restart.
+- **Result:** SUCCESS, exit 0. The database retained 30 books and 30 staged rows, with none left to handle.
+- **Git commit (HEAD):** `0afba25` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:43 +00:00 — Build final development image
+
+- **Script:** `Dockerfile`; dependencies `pyproject.toml`, `uv.lock`, and `sql/01`–`08`.
+- **Command:** `docker build --quiet -t agregation-bibliography-session-test:local .`
+- **Environment:** test, isolated Docker image build.
+- **Result:** SUCCESS, exit 0. Built the image with Python 3.14 and the locked dependencies.
+- **Git commit (HEAD):** `0afba25` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:43 +00:00 — Rebuild with persisted volume and workspace mount
+
+- **Script:** `.devcontainer/wait-for-database.sh`.
+- **Commands:** `docker stop agregation-bibliography-container-test-<id>`; `docker run -d --name agregation-bibliography-container-test-v2-<id> --network none -e POSTGRES_HOST_AUTH_METHOD=trust --mount source=agregation-bibliography-data-test-<id>,target=/var/lib/postgresql/data,type=volume --mount type=bind,source=<checkout>,target=/workspaces/agregation-bibliography --workdir /workspaces/agregation-bibliography agregation-bibliography-session-test:local`; `docker exec agregation-bibliography-container-test-v2-<id> bash .devcontainer/wait-for-database.sh` (test resource identifiers and checkout path redacted).
+- **Environment:** test, isolated container, mounted workspace and existing dedicated volume.
+- **Result:** SUCCESS, exit 0. The final image restarted against the existing volume and the workspace readiness command passed.
+- **Git commit (HEAD):** `0afba25` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:43 +00:00 — Validate data after container recreation
+
+- **Script:** `sql/10_validate_database.sql`.
+- **Command:** `docker exec agregation-bibliography-container-test-v2-<id> psql -v ON_ERROR_STOP=1 -f sql/10_validate_database.sql` (test resource identifier redacted).
+- **Environment:** test, isolated container recreated with the existing dedicated volume.
+- **Result:** SUCCESS, exit 0. The recreated container retained 30 books and 30 staged rows, with none left to handle.
+- **Git commit (HEAD):** `0afba25` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:44 +00:00 — Standalone image startup
+
+- **Scripts:** `sql/01`–`08` via PostgreSQL's image entrypoint; `.devcontainer/wait-for-database.sh`.
+- **Commands:** `docker run -d --name agregation-bibliography-standalone-test-<id> --network none -e POSTGRES_PASSWORD=<placeholder> --mount source=agregation-bibliography-standalone-data-<id>,target=/var/lib/postgresql/data,type=volume agregation-bibliography-session-test:local`; `docker exec agregation-bibliography-standalone-test-<id> bash .devcontainer/wait-for-database.sh` (test resource identifiers and password placeholder redacted).
+- **Environment:** test, isolated standalone container and dedicated volume.
+- **Result:** SUCCESS, exit 0. PostgreSQL initialized a new database and the schema readiness check passed.
+- **Git commit (HEAD):** `0afba25` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:45 +00:00 — Python package-manager probe
+
+- **Command:** `docker exec agregation-bibliography-container-test-v2-<id> uv run --locked python -m pip --version` (test resource identifier redacted).
+- **Environment:** test, isolated development container.
+- **Result:** FAILURE, exit 1. The uv-managed virtual environment does not include pip; the repository uses uv for dependency management.
+- **Git commit (HEAD):** `0afba25` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:46 +00:00 — Dev Container CLI startup
+
+- **Scripts:** `Dockerfile`, `sql/01`–`08` via PostgreSQL's image entrypoint, and `.devcontainer/wait-for-database.sh` via `postStartCommand`.
+- **Command:** `<session-state>/files/tools/devcontainers/node_modules/.bin/devcontainer up --workspace-folder <checkout> --id-label copilot.test=agregation-devcontainer-<id> --log-level info` (session, checkout and test resource identifiers redacted).
+- **Environment:** test, isolated Dev Container and dedicated volume.
+- **Result:** SUCCESS, exit 0. The CLI built and launched the image, initialized the schema and completed `postStartCommand`. PostgreSQL warned that trust authentication was enabled; its server listened only on the container's Unix socket.
+- **Git commit (HEAD):** `0afba25` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:46 +00:00 — CSV import through Dev Container CLI
+
+- **Script:** `scripts/python/import_csv.py`; input `data/csv/agreg_skyhost_eu_bibliographie.csv`.
+- **Command:** `<session-state>/files/tools/devcontainers/node_modules/.bin/devcontainer exec --workspace-folder <checkout> --id-label copilot.test=agregation-devcontainer-<id> uv run --locked python scripts/python/import_csv.py data/csv/agreg_skyhost_eu_bibliographie.csv` (session, checkout and test resource identifiers redacted).
+- **Environment:** test, isolated Dev Container and dedicated volume.
+- **Result:** SUCCESS, exit 0. Imported 30 staged rows.
+- **Git commit (HEAD):** `0afba25` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:47 +00:00 — Load books through Dev Container CLI
+
+- **Script:** `sql/09_load_books_from_import.sql`.
+- **Command:** `<session-state>/files/tools/devcontainers/node_modules/.bin/devcontainer exec --workspace-folder <checkout> --id-label copilot.test=agregation-devcontainer-<id> psql -v ON_ERROR_STOP=1 -f sql/09_load_books_from_import.sql` (session, checkout and test resource identifiers redacted).
+- **Environment:** test, isolated Dev Container and dedicated volume.
+- **Result:** SUCCESS, exit 0. Processed 30 staged rows and marked all 30 imported.
+- **Git commit (HEAD):** `0afba25` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:47 +00:00 — SQL suite through Dev Container CLI
+
+- **Script:** `scripts/powershell/test_schema.ps1`; uses `sql/01`–`10`.
+- **Command:** `<session-state>/files/tools/devcontainers/node_modules/.bin/devcontainer exec --workspace-folder <checkout> --id-label copilot.test=agregation-devcontainer-<id> env PGPASSWORD=<placeholder> pwsh -NoLogo -NoProfile -File scripts/powershell/test_schema.ps1 -PgHost /var/run/postgresql -User postgres -SkipMigration` (session, checkout, test resource identifiers and unused password placeholder redacted).
+- **Environment:** test, isolated Dev Container; migration test explicitly skipped.
+- **Result:** SUCCESS, exit 0. Fresh-schema, graph, availability, loader and database-validation checks passed.
+- **Git commit (HEAD):** `0afba25` (changes uncommitted).
