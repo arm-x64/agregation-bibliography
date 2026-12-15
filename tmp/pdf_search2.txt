@@ -1,0 +1,112 @@
+
+##### KONNINCK
+--- page 163, line 52
+   DEGRAVE Précis de mathématiques. Probabilités,
+   statistiques 2e année – 1 ex. –
+   Bréal
+   DEHEUVELS P. L’intégrale – 4 ex. – PUF
+   DEHEUVELS R. Formes quadratiques et groupes classiques – 3
+   ex. –
+   PUF
+>> DE KONNINCK J.M.
+   MERCIER A.
+   Introduction à la théorie des nombres – 1 ex. – Modulo
+   © https://www.devenirenseignant.gouv.fr 163
+
+##### Modulo
+--- page 44, line 2
+   Agrégation externe de mathématiques Session 2026
+>> désignant par k la classe d’un entier k modulo n, comme
+   Jn = (δi+1,j)1⩽i,j⩽n =
+   
+   
+   0 1 0 ··· 0
+   ... ... ... ... ...
+   ... ... ... 0
+   0 ··· ··· 0 1
+--- page 119, line 32
+   (algorithme de Diffie-Hellman, cryptosystème de El Gamal).
+   120 Anneaux Z/nZ. Applications.
+   Il est attendu de construire rapidement Z/nZ, puis d’en décrire les éléments inversibles, les diviseurs
+   de zéro et les idéaux. Ensuite, le cas où l’entier n est un nombre premier doit être étudié. La fonction
+   indicatrice d’Euler ainsi que le théorème chinois et sa réciproque sont incontournables. Il est naturel
+   de s’intéresser à la résolution des systèmes de congruences.
+   Les applications sont très nombreuses. Les candidates et candidats peuvent, par exemple, choisir de
+>> s’intéresser à la résolution d’équations diophantiennes (par réduction modulo n bien choisi) ou bien
+   au cryptosystème RSA. Si des applications en sont proposées, l’étude des morphismes de groupes de
+   Z/nZ dans Z/mZ ou le morphisme de Frobenius peuvent figurer dans la leçon.
+   Pour aller plus loin, les candidates et candidats peuvent poursuivre en donnant une généralisation du
+   théorème chinois lorsque deux éléments ne sont pas premiers entre eux, s’intéresser au calcul effectif
+   des racines carrées dans Z/nZ, au logarithme discret, ou à la transformée de Fourier rapide.
+   121 Nombres premiers. Applications.
+   Le sujet de cette leçon est très vaste. Elle doit donc être abordée en faisant des choix qui devront
+--- page 119, line 44
+   des racines carrées dans Z/nZ, au logarithme discret, ou à la transformée de Fourier rapide.
+   121 Nombres premiers. Applications.
+   Le sujet de cette leçon est très vaste. Elle doit donc être abordée en faisant des choix qui devront
+   être clairement motivés. On attend une étude purement interne à l’arithmétique des entiers, avec des
+   applications dans différents domaines : théorie des corps finis, théorie des groupes, arithmétique des
+   polynômes, cryptographie, etc. On peut définir certaines fonctions importantes en arithmétique, les
+   relier aux nombres premiers et illustrer leurs utilisations. Il est recommandé de s’intéresser aux aspects
+>> algorithmiques du sujet (tests de primalité). La réduction modulo p n’est pas hors-sujet et constitue un
+   outil puissant pour résoudre des problèmes arithmétiques simples. La répartition des nombres premiers
+   © https://www.devenirenseignant.gouv.fr 119
+--- page 121, line 44
+   proposés et le cadre euclidien fournissant les algorithmes. Le champ d’étude de cette leçon ne peut se
+   limiter au cas de Z, mais la leçon peut opportunément s’illustrer d’exemples élémentaires d’anneaux
+   euclidiens, comme Z et K[X].
+   Une part substantielle de la leçon doit être consacrée à la présentation d’algorithmes : algorithme
+   d’Euclide, algorithme binaire, algorithme d’Euclide étendu. Il est possible d’en évaluer le nombre
+   d’étapes dans les pires cas et faire le lien avec les suites de Fibonacci.
+   Des applications élémentaires sont particulièrement bienvenues : calcul de relations de Bézout, ré-
+>> solutions d’équations diophantiennes linéaires, inversion modulo un entier ou un polynôme, calculs
+   d’inverses dans les corps de rupture, les corps finis. On peut aussi évoquer le théorème chinois effectif,
+   la résolution d’un système de congruences et faire le lien avec l’interpolation de Lagrange.
+   Pour aller plus loin, on peut évoquer le rôle de l’algorithme d’Euclide étendu dans de nombreux
+   algorithmes classiques en arithmétique (factorisation d’entiers, de polynômes, etc.). Décrire l’approche
+   matricielle de l’algorithme d’Euclide et l’action de SL2(Z) sur Z2 est tout à fait pertinent. On peut
+   aussi établir l’existence d’un supplémentaire d’une droite dans Z2, ou d’un hyperplan de Zn, examiner
+   © https://www.devenirenseignant.gouv.fr 121
+--- page 151, line 19
+   questionne à ce sujet. Parmi les choix proposés, le langage Python, ou à défaut Scilab, est certainement
+   le mieux adapté à l’esprit de l’épreuve d’option B. Une présentation LibreOffice ne pourra pas être
+   considérée comme une illustration informatique.
+   4.5 Option C : Algèbre et calcul formel
+   4.5.1 Généralités
+   Lalignedirectricedel’optionCestdansunpremiertempslarecherchedel’effectivité,puisdel’efficacité
+   (souvent en temps, parfois en espace) du calcul algébrique. Cela va des aspects les plus élémentaires
+>> (algèbre linéaire, groupes, calcul avec les entiers, les polynômes, les entiers modulo) aux aspects plus
+   avancés (élimination, géométrie effective, codes correcteurs d’erreurs). Si l’option dispose d’un pro-
+   gramme spécifique, les textes peuvent traiter de toute notion au programme, en particulier au pro-
+   gramme d’algèbre. De fait, il est tout à fait possible qu’un texte parle de réduction d’endomorphismes
+   ou de groupes, même si ces notions ne sont pas mentionnées dans le programme spécifique de l’option.
+   4.5.2 Recommandations spécifiques
+   Le programme de l’option est résolument orienté sur les problématiques du calcul algébrique effectif.
+   Lorsqu’un énoncé du texte affirme l’existence d’un objet (scalaire, vecteur, matrice, élément d’un
+--- page 163, line 54
+   Bréal
+   DEHEUVELS P. L’intégrale – 4 ex. – PUF
+   DEHEUVELS R. Formes quadratiques et groupes classiques – 3
+   ex. –
+   PUF
+   DE KONNINCK J.M.
+   MERCIER A.
+>> Introduction à la théorie des nombres – 1 ex. – Modulo
+   © https://www.devenirenseignant.gouv.fr 163
+
+##### CORTELLA
+--- page 162, line 34
+   Springer
+   COLLET P. Modeling binary data – 1 ex. – Chapman and
+   Hall
+   COLMEZ P. Éléments d’analyse et d’algèbre – 2 ex. – Éditions de
+   l’X
+   COMBES F Algèbre et géométrie – 1 ex. – Bréal
+   COMBROUZE A. Probabilités et statistiques – 1 ex. – PUF
+>> CORTELLA A. Théorie des groupes – 2 ex. – Vuibert
+   COTRELL M.
+   GENON-CATALOT V.
+   DUHAMEL C.
+   MEYRE T.
+   Exercices de probabilités – 2 ex. – Cassini
+   © https://www.devenirenseignant.gouv.fr 162

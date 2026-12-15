@@ -1,6 +1,5 @@
-tmp
-tmp/*
 pgdata
 pgdata/*
 *.log
 .vscode/*
+backups/
