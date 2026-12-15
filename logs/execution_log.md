@@ -166,3 +166,51 @@ all entries: `68a0db10d6ee2e5096fafbd939d79b5827ccf849` (all changes uncommitted
 - **Environment:** development (read-only, no database access).
 - **Result:** SUCCESS, exit 0. "All 17 local links resolve."
 - **Git commit (HEAD):** `e070964b3d2ea25ecfaafd0965c524e601471905` (changes uncommitted).
+
+---
+
+## 2026-12-15 11:18 +01:00 — Review the 22 flagged rows (read-only)
+
+- **Purpose:** read the 22 `REVIEW_REQUIRED` rows with their OCR text before writing the fix.
+- **Script:** `sql/diagnostics/review_import_mismatches.sql` (edited first to display in expanded mode, `\x on`), via `scripts/powershell/run_sql.ps1`.
+- **Command:** `$env:PGPASSWORD='...'; .\scripts\powershell\run_sql.ps1 sql\diagnostics\review_import_mismatches.sql` (run three times: a first run with the old table layout was unreadable, a second one printed to the console only, a third saved the output to the gitignored `tmp\review_flagged.txt`).
+- **Environment:** production (read-only `SELECT`).
+- **Result:** SUCCESS, exit 0, 22 rows (21 rows hold 2 merged books each; row 406 holds 17).
+- **Git commit (HEAD):** `e070964b3d2ea25ecfaafd0965c524e601471905` (changes uncommitted).
+
+---
+
+## 2026-12-15 11:21 +01:00 — `test_schema.ps1` with the flagged-row fix test
+
+- **Script:** `scripts/powershell/test_schema.ps1` (updated: tests `sql/data/02_fix_flagged_import_rows.sql` on a restored copy of the real database; skipped automatically once no row is flagged). A first draft expected 27 copies for row 406; the correct figure from the OCR is 24 (assertion corrected before the first run).
+- **Command:** `$env:PGPASSWORD='...'; .\scripts\powershell\test_schema.ps1`
+- **Environment:** test (scratch databases, dropped by the script; none left over). The real database was only read.
+- **Result:** SUCCESS, "All checks passed". On the copy: 0 rows left `REVIEW_REQUIRED`, 59 books created, each with copies at the exam center, from the 22 rows; row 406 gave 17 books / 24 copies; a second run changed nothing.
+- **Git commit (HEAD):** `e070964b3d2ea25ecfaafd0965c524e601471905` (changes uncommitted).
+
+---
+
+## 2026-12-15 11:21 +01:00 — Backup before fixing the flagged rows
+
+- **Script:** `scripts/powershell/backup_database.ps1`; **command:** `$env:PGPASSWORD='...'; .\scripts\powershell\backup_database.ps1`
+- **Environment:** production (read-only `pg_dump`).
+- **Result:** SUCCESS, exit 0. `backups/agregation-bibliography_20261215_112140.sql`, 486221 bytes (same size as the 11:15 backup, since the data had not changed; the two are redundant).
+
+---
+
+## 2026-12-15 11:22 +01:00 — Fix the 22 flagged rows (real database)
+
+- **Scripts:** `sql/data/02_fix_flagged_import_rows.sql`, then `sql/10_validate_database.sql`; saved and reviewed before execution, tested on a copy first (entry above), run through `scripts/powershell/run_sql.ps1`.
+- **Command:** `$env:PGPASSWORD='...'; .\scripts\powershell\run_sql.ps1 sql\data\02_fix_flagged_import_rows.sql, sql\10_validate_database.sql`
+- **Environment:** production (the real database `agregation-bibliography`); backup taken just before.
+- **Result:** SUCCESS, exit 0. `INSERT 0 59`, `COMMIT`. Rows: 937 `IMPORTED`, 22 `REVIEWED`, 0 flagged. 14 of the new books have a note "Check the PDF" (author and/or publisher missing in the OCR text). Validation: every problem check empty; summary `1086|0|0|1086|959|0`; Mathematics: AVAILABLE 563, COUNT_UNKNOWN 13, MUST_BUY 510.
+- **Git commit (HEAD):** `e070964b3d2ea25ecfaafd0965c524e601471905` (changes uncommitted).
+
+---
+
+## 2026-12-15 11:22 +01:00 — README link check after the design doc update
+
+- **Script:** `scripts/powershell/check_readme_links.ps1`; **command:** `.\scripts\powershell\check_readme_links.ps1`
+- **Environment:** development (read-only, no database access).
+- **Result:** SUCCESS, exit 0, "All 17 local links resolve". Afterwards the temporary output file `tmp\review_flagged.txt` (gitignored, produced by the 11:18 diagnostic run) was deleted; it only held output that the diagnostic can regenerate.
+- **Git commit (HEAD):** `e070964b3d2ea25ecfaafd0965c524e601471905` (changes uncommitted).

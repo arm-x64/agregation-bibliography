@@ -59,6 +59,7 @@ $sqlDir = (Resolve-Path (Join-Path $PSScriptRoot '..\..\sql')).Path
 $suffix = Get-Date -Format 'yyyyMMddHHmmss'
 $freshDb = "agreg_test_fresh_$suffix"
 $migrationDb = "agreg_test_migration_$suffix"
+$fixDb = "agreg_test_fix_$suffix"
 $dumpFile = Join-Path $env:TEMP "agreg_dump_$suffix.sql"
 
 # Runs SQL (from -Sql or -File) and returns the output. Throws on error.
@@ -296,10 +297,40 @@ SELECT (SELECT COUNT(*) FROM book) || ' books, '
         }
     }
 
+    if ($state -eq 'current') {
+        $flagged = [int](Invoke-Sql -Database $SourceDatabase -Sql "SELECT COUNT(*) FROM import_row WHERE processing_status = 'REVIEW_REQUIRED';")
+        if ($flagged -gt 0) {
+            Write-Host "== Test of sql/data/02_fix_flagged_import_rows.sql on a copy ($flagged rows flagged)"
+            & $pgDump -U $User -h $PgHost -f $dumpFile $SourceDatabase 2>&1 | Out-Null
+            if ($LASTEXITCODE -ne 0) { throw "Could not dump '$SourceDatabase'." }
+            New-ScratchDatabase $fixDb
+            Invoke-Sql -Database $fixDb -File $dumpFile | Out-Null
+
+            $before = [int](Invoke-Sql -Database $fixDb -Sql 'SELECT COUNT(*) FROM book;')
+            Invoke-Sql -Database $fixDb -File (Join-Path $sqlDir 'data\02_fix_flagged_import_rows.sql') | Out-Null
+
+            $left = Invoke-Sql -Database $fixDb -Sql "SELECT COUNT(*) FROM import_row WHERE processing_status = 'REVIEW_REQUIRED';"
+            Assert-Equal $left 0 'no row left REVIEW_REQUIRED'
+            $added = [int](Invoke-Sql -Database $fixDb -Sql 'SELECT COUNT(*) FROM book;') - $before
+            Assert-Equal $added 59 'books created (21 rows with 2 books, 1 row with 17)'
+            $linked = Invoke-Sql -Database $fixDb -Sql "SELECT COUNT(*) FROM book b JOIN book_availability a USING (book_id) JOIN location l USING (location_id) WHERE b.book_id > $before AND l.name = 'Exam center library' AND a.copies > 0;"
+            Assert-Equal $linked 59 'each new book has copies at the exam center'
+            $sources = Invoke-Sql -Database $fixDb -Sql "SELECT COUNT(DISTINCT s.import_row_id) FROM book_source s WHERE s.book_id > $before;"
+            Assert-Equal $sources 22 'new books come from the 22 rows'
+            $row406 = Invoke-Sql -Database $fixDb -Sql "SELECT SUM(a.copies) || '/' || COUNT(*) FROM book b JOIN book_availability a USING (book_id) JOIN book_source s USING (book_id) JOIN import_row r USING (import_row_id) WHERE b.book_id > $before AND r.source_row_number = 406;"
+            Assert-Equal $row406 '24/17' 'row 406: 17 books and 24 copies, as in the OCR text'
+
+            Invoke-Sql -Database $fixDb -File (Join-Path $sqlDir 'data\02_fix_flagged_import_rows.sql') | Out-Null
+            $again = [int](Invoke-Sql -Database $fixDb -Sql 'SELECT COUNT(*) FROM book;') - $before
+            Assert-Equal $again 59 'second run changes nothing'
+        }
+    }
+
     Write-Host 'All checks passed.'
 }
 finally {
     Remove-ScratchDatabase $freshDb
     Remove-ScratchDatabase $migrationDb
+    Remove-ScratchDatabase $fixDb
     Remove-Item $dumpFile -ErrorAction SilentlyContinue
 }

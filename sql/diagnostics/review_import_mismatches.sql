@@ -4,6 +4,8 @@
 -- The OCR transcription is shown to help fix each row by hand;
 -- see "Fixing a row by hand" in docs/database_design.md.
 
+\x on
+
 SELECT
     c.source_filename,
     c.source_row_number,

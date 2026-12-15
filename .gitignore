@@ -1,5 +1,3 @@
-tmp
-tmp/*
 pgdata
 pgdata/*
 *.log

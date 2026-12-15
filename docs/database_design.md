@@ -167,6 +167,12 @@ UPDATE import_row SET processing_status = 'REVIEWED' WHERE import_row_id = '<imp
 
 Repeat for each book hidden in the row. Some rows contain two or three unrelated books merged by the original text extraction.
 
+The 22 rows flagged on the first load were fixed this way by [02_fix_flagged_import_rows.sql](../sql/data/02_fix_flagged_import_rows.sql), a reviewable list of every book with its copies (59 books). Authors and publishers that the OCR text does not give were left empty and the books noted `Check the PDF`; list them with:
+
+```sql
+SELECT book_id, title, authors, publisher FROM book WHERE notes LIKE 'Check the PDF%';
+```
+
 ### Merging two duplicate books
 
 Keep `K`, remove `D`:
