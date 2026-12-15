@@ -4,8 +4,7 @@
 
 .DESCRIPTION
     Without -OutputFile, writes backups/<database>_<yyyyMMdd_HHmmss>.sql in the
-    repository. Backups are committed to git; .gitattributes stores them
-    byte-for-byte. The dump holds all the data but no password.
+    repository. Backups are ignored by Git and can contain sensitive data.
 
 .EXAMPLE
     $env:PGPASSWORD = '<password>'

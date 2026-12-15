@@ -113,7 +113,7 @@ psql -d agregation_bibliography -f sql/09_load_books_from_import.sql
 
 ### Backups
 
-Database backups are committed in [backups/](backups) (the dump holds the data but no password). Take one before any change to the real database:
+Database backups are stored locally in `backups/`, which is ignored by Git. Dumps contain database data and may be sensitive. Take a backup before any change to the real database:
 
 ```powershell
 $env:PGPASSWORD = '<password>'

@@ -395,3 +395,13 @@ all entries: `68a0db10d6ee2e5096fafbd939d79b5827ccf849` (all changes uncommitted
 - **Environment:** test, isolated PostgreSQL 16 cluster; migration ran on a dump of an empty historical pre-exam database.
 - **Result:** SUCCESS, exit 0. Fresh-schema and loader checks passed; migration `003` attached the existing exam center to Mathematics and rejected a second center.
 - **Git commit (HEAD):** `797fae5` (changes uncommitted).
+
+---
+
+## 2026-12-15 14:31 +00:00 — README links after backup removal
+
+- **Script:** `scripts/powershell/check_readme_links.ps1`.
+- **Command:** `env PATH="<session-state>/files/tools/powershell:$PATH" pwsh -NoLogo -NoProfile -File scripts/powershell/check_readme_links.ps1` (session path redacted).
+- **Environment:** test, read-only.
+- **Result:** SUCCESS, exit 0. All 16 local README links resolve.
+- **Git commit (HEAD):** `88d21f8` (changes uncommitted).

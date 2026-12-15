@@ -1,2 +1,0 @@
-# Database backups are stored exactly as written (no line-ending conversion).
-backups/*.sql -text
