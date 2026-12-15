@@ -4,7 +4,7 @@
 
 Catalogue the books used for the French *agrégation*, record by hand which book depends on which, and analyse that graph to pick a few books to start studying.
 
-The database is PostgreSQL. The source data comes from four CSV files with different columns.
+The database is PostgreSQL. The source data comes from CSV files with different schemas.
 
 ## 2. Principles
 
@@ -107,6 +107,8 @@ Defined in [07_create_analysis_views.sql](../sql/07_create_analysis_views.sql). 
 | `book_graph_stats` | per book: depth, direct and total prerequisites, direct and total dependents |
 | `book_starting_points` | books with no prerequisites, ordered by how many books they unlock (`total_dependents`) |
 | `book_study_order` | a valid order in which every book follows all its prerequisites |
+
+`book_depth` loops forever if a **cycle** ever gets into the data, for example if you disable the trigger. Leave the trigger on defined in  `03_prevent_dependency_cycles.sql`.
 
 Typical queries:
 
