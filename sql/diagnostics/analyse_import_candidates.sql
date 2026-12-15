@@ -1,4 +1,4 @@
--- 15_analyse_import_edition_candidates.sql
+-- analyse_import_candidates.sql
 -- Analyse completeness of the unified imported bibliography.
 
 SELECT
@@ -34,6 +34,6 @@ SELECT
         WHERE NULLIF(TRIM(subject_raw), '') IS NOT NULL
     ) AS records_with_subject
 
-FROM import_edition_candidate
+FROM import_book_candidate
 GROUP BY source_filename
 ORDER BY source_filename;

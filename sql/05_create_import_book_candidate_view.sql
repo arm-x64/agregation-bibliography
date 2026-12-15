@@ -1,12 +1,19 @@
--- 14_create_import_edition_candidate_view.sql
--- Present the four CSV formats through one common structure.
--- Original JSONB data remains unchanged.
+-- ============================================================
+-- 05_create_import_book_candidate_view.sql
+-- Maps the columns of the four CSV schemas to one common shape.
+-- Raw data in import_row.raw_data is never modified.
+--
+-- To support a new CSV schema, add its column names to the COALESCE
+-- lists below.
+-- ============================================================
 
-CREATE OR REPLACE VIEW import_edition_candidate AS
+CREATE OR REPLACE VIEW import_book_candidate AS
 SELECT
     b.source_filename,
     r.import_row_id,
     r.source_row_number,
+    r.book_id,
+    r.processing_status,
 
     COALESCE(
         r.raw_data->>'title',
@@ -38,15 +45,6 @@ SELECT
     ) AS edition_raw,
 
     r.raw_data->>'subject' AS subject_raw,
-
-    r.raw_data->>'Nombre(s) d’exemplaires'
-        AS copy_count_raw,
-
-    r.raw_data->>'URL / Référence'
-        AS source_reference_raw,
-
-    r.raw_data->>'Transcription OCR complète'
-        AS ocr_transcription_raw,
 
     r.raw_data AS original_data
 

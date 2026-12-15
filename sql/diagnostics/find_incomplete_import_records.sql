@@ -1,4 +1,4 @@
--- 16_find_incomplete_import_records.sql
+-- find_incomplete_import_records.sql
 -- Identify records requiring bibliographic enrichment.
 
 SELECT
@@ -10,7 +10,7 @@ SELECT
     publication_year_raw,
     isbn_raw,
     edition_raw
-FROM import_edition_candidate
+FROM import_book_candidate
 WHERE
     NULLIF(TRIM(author_raw), '') IS NULL
     OR NULLIF(TRIM(publisher_raw), '') IS NULL

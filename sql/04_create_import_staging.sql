@@ -1,6 +1,7 @@
 -- ============================================================
--- 09_create_import_staging.sql
--- Create CSV import staging tables
+-- 04_create_import_staging.sql
+-- CSV staging tables. Raw rows are kept untouched; import_row.book_id
+-- records which book a row was mapped to (several rows may share one book).
 -- ============================================================
 
 -- 1. IMPORT_BATCH
@@ -48,6 +49,9 @@ CREATE TABLE import_row (
 
     raw_data JSONB NOT NULL,
 
+    -- NULL until the row has been mapped to a book.
+    book_id BIGINT,
+
     processing_status VARCHAR(30) NOT NULL DEFAULT 'PENDING',
 
     processing_notes TEXT,
@@ -58,6 +62,11 @@ CREATE TABLE import_row (
         FOREIGN KEY (batch_id)
         REFERENCES import_batch(batch_id)
         ON DELETE RESTRICT,
+
+    CONSTRAINT fk_import_row_book
+        FOREIGN KEY (book_id)
+        REFERENCES book(book_id)
+        ON DELETE SET NULL,
 
     CONSTRAINT uq_import_row_source_position
         UNIQUE (batch_id, source_row_number),
@@ -83,6 +92,9 @@ CREATE TABLE import_row (
 
 CREATE INDEX idx_import_row_batch_id
     ON import_row(batch_id);
+
+CREATE INDEX idx_import_row_book_id
+    ON import_row(book_id);
 
 CREATE INDEX idx_import_row_processing_status
     ON import_row(processing_status);

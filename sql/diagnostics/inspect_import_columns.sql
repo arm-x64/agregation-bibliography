@@ -1,4 +1,4 @@
--- 10_inspect_import_columns.sql
+-- inspect_import_columns.sql
 -- List every distinct column name found in imported CSV records.
 
 SELECT
