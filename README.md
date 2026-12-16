@@ -4,6 +4,8 @@ An awesome agrégation bibliography and study-roadmap project for mathematics an
 
 See more at [wiki.invariant.fun/](https://wiki.invariant.fun/doku.php?)
 
+TL;DR : Some Artificial Intelligence (AI) is used to facilitate document processing while retaining human control over the graph's epistemic structure.
+
 The repository combines:
 
 - a visual bibliography graph;
@@ -23,18 +25,28 @@ In the graph, an arrow from A to B means that A is a prerequisite for B. In othe
 
 When choosing between books for the same topic, compare the preface, introduction, table of contents, level of detail, and presentation order.
 
+### Limitation
+
+The current roadmap is truncated at a bibliography and dependency depth of 2: prerequisites are displayed up to two levels away from the reference book being considered. This is a practical stopping criterion for the initial version, not a claim that deeper references or prerequisites do not exist. The depth limit may be extended as the bibliography or dependency graph are developed.
+
 ## Original bibliography data
 
-The `data/csv/` directory contains source bibliographies preserved for later import and manual review:
+The `data/original` directory contains original data used as source bibliographies preserved for later import and manual review. They are then processed to a Comma-Separated value format.
 
-| File | Format | Approximate size |
-|---|---|---:|
-| `agreg_maths_books.csv` | Comma-separated | 444 data rows |
-| `agreg_skyhost_eu_bibliographie.csv` | Comma-separated | 30 data rows |
-| `bibliographie_agregation_2026.csv` | Semicolon-separated | 449 data rows |
-| `bibliography_agregation_online_2026.csv` | Semicolon-separated | 36 data rows |
+### Methodology / Data collection and processing
 
-These are original source files, not a normalised database import. Titles, authors, publishers, editions, and ISBNs may contain OCR errors or duplicate records. Importing them must therefore include a staging step and manual deduplication rather than merging records automatically.
+TL;DR : Some Artificial Intelligence (AI) is used to facilitate document processing while retaining human control over the graph's epistemic structure.
+
+The approach has three distinct stages, which are worth making explicit :
+
+1. Corpus acquisition: collecting PDF and HTML documents containing bibliographic references.
+  * The initial corpus consists of bibliographic documents associated with the French Agrégation, collected from PDF and HTML sources. These documents constitute the primary material from which the bibliographic graph is progressively constructed. See more at [wiki.invariant.fun/](https://wiki.invariant.fun/doku.php?id=mathematique)
+2. Assisted linguistic processing (TAL/NLP): using ChatGPT and Microsoft Copilot to identify, extract, normalise and structure bibliographic information.
+  * This stage facilitates the conversion of heterogeneous documentary sources into structured bibliographic data. AI-generated extractions are treated as working material and remain subject to human verification.
+3. Human-validated graph construction: manually establishing, checking and encoding the dependencies between references.
+  * The relationships between bibliographic entries are subsequently established and encoded manually. This includes identifying citation relationships, references to primary and secondary sources, intellectual dependencies and relevant contextual connections. The resulting graph is therefore not an automatically generated network of AI-inferred associations, but a manually constructed and validated relational structure informed by AI-assisted document processing.
+4. Iterative graph expansion
+  * Starting from the official Agrégation bibliography, the graph is progressively expanded through the identification of references contained in the initially collected documents and in subsequently discovered sources. This iterative process aims to construct a reflexive-transitive closure of the initial bibliographic corpus, subject to explicit relevance and verification criteria.
 
 See more at [wiki.invariant.fun/](https://wiki.invariant.fun/doku.php?id=mathematique)
 
