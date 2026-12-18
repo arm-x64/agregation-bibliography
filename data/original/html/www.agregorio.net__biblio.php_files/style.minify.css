@@ -1,0 +1,60 @@
+@font-face{font-family:'Ubuntu';src:url('Ubuntu.ttf') format('truetype');}
+body{background-color:black;color:silver;font-family:'Ubuntu', "Arial Black", Arial, Verdana, sans-serif;}
+.souligne{text-decoration:underline;}
+.vert{color:green;}
+.blue{color:#48A69A;}
+#titre{margin-left:auto;margin-right:auto;color:maroon;font-size:2.5em;position:absolute;left:50%;margin-left:-320px;top:5px;}
+#kholles{margin-left:auto;margin-right:auto;width:300px;color:silver;font-size:1em;text-decoration:none;position:absolute;left:50%;margin-left:-320px;top:450px;}
+#kholles:hover{color:maroon;}
+#voyage{margin-left:auto;margin-right:auto;width:600px;color:maroon;font-size:1.5em;text-decoration:none;position:absolute;left:50%;margin-left:-320px;top:550px;}
+#voyage:hover{color:maroon;}
+#dunford{margin-left:auto;margin-right:auto;width:350px;color:silver;font-size:1em;text-decoration:none;position:absolute;left:50%;margin-left:50px;top:445px;}
+#dunford a{color:silver;font-size:1em;text-decoration:none;}
+#dunford a:hover{color:maroon;}
+#maj{margin-left:auto;margin-right:auto;color:gray;font-size:1em;position:fixed;left:15px;top:450px;}
+#maj a{color:#48A69A;text-decoration:none;}
+#maj a:hover, #maj a:focus, #maj a:active{color:maroon;text-decoration:none;}
+#moteur{text-align:justify;margin-left:auto;margin-right:auto;width:500px;list-style:none;position:fixed;left:50%;top:1500px;font-size:0.5em;color:#000000;margin-left:-250px;}
+#download{margin-left:auto;margin-right:auto;width:380px;border:2px maroon solid;border-radius:10px;text-align:center;color:silver;font-size:1em;position:absolute;left:50%;margin-left:-190px;top:150px;padding:10px;}
+span#captcha_{font-size:48px;}
+img#captcha{vertical-align:text-bottom;}
+input#captcha_{line-height:80px;font-size:24px;vertical-align:text-bottom;}
+#licence{margin-left:auto;margin-right:auto;width:380px;height:180px;border:2px maroon solid;border-radius:10px;text-align:center;color:silver;font-size:1em;position:absolute;left:50%;margin-left:-190px;top:150px;padding:10px;}
+#mail{margin-left:auto;margin-right:auto;position:absolute;left:50%;margin-left:-133px;top:370px;}
+#cc{text-align:left;}
+#menu{width:128px;list-style:none;margin:10px;padding:0;position:fixed;top:100px;left:5px;font-size:1.3em;}
+#menu li{margin-bottom:7px;}
+#menu li a{display:block;background:#48A69A;color:#000;line-height:1.3em;text-align:center;text-decoration:none;border:1px solid #48A69A;border-radius:5px;}
+#menu li a:hover, #menu li a:focus, #menu li a:active{background:#900;border:1px solid #900;border-radius:5px;line-height:1.3em;font-style:italic;}
+#logo{width:128px;list-style:none;margin:10px;padding:0;position:fixed;top:5px;left:5px;}
+#oral1{margin-left:auto;margin-right:auto;width:800px;list-style:none;position:absolute;left:50%;top:120px;margin-left:-340px;}
+#oral1 h2{text-align:center;}
+#oral1 li{list-style-type:none;margin-bottom:20px;}
+#oral1 a{color:silver;font-size:1em;text-decoration:none;}
+#oral1 a:hover{color:maroon;}
+#oral2{margin-left:auto;margin-right:auto;width:800px;list-style:none;position:absolute;left:50%;top:120px;margin-left:-340px;}
+#oral2 h2{text-align:center;}
+#oral2 li{list-style-type:none;margin-bottom:20px;}
+#oral2 a{color:silver;font-size:1em;text-decoration:none;}
+#oral2 a:hover{color:maroon;}
+#dev{margin-left:auto;margin-right:auto;width:720px;list-style:none;position:absolute;left:50%;top:120px;margin-left:-360px;}
+#dev h2{text-align:center;}
+#dev a{color:silver;font-size:1em;text-decoration:none;}
+#dev a:hover{color:maroon;}
+#algo{text-align:justify;margin-left:auto;margin-right:auto;width:720px;list-style:none;position:absolute;left:50%;top:120px;margin-left:-300px;}
+#algo a{color:silver;font-size:1em;text-decoration:none;}
+#algo a:hover{color:maroon;}
+#prepagreg{text-align:justify;margin-left:auto;margin-right:auto;width:720px;list-style:none;position:absolute;left:50%;top:120px;margin-left:-300px;}
+#biblio{text-align:justify;margin-left:auto;margin-right:auto;width:750px;list-style:none;position:absolute;left:50%;top:120px;margin-left:-300px;}
+#biblio h2{color:green;}
+#biblio li{margin-bottom:20px;}
+#college{text-align:justify;margin-left:auto;margin-right:auto;width:750px;list-style:none;position:absolute;left:50%;top:120px;margin-left:-300px;}
+#college a{color:#48A69A;text-decoration:none;}
+#college a:hover, #maj a:focus, #maj a:active{color:maroon;text-decoration:none;}
+#college li{margin-bottom:10px;}
+#ecs{margin-left:auto;margin-right:auto;width:800px;list-style:none;position:absolute;left:50%;top:120px;margin-left:-340px;}
+#titreecs{margin-left:auto;margin-right:auto;color:maroon;font-size:2.5em;position:absolute;left:50%;margin-left:-50px;top:5px;}
+#ecs h2{text-align:center;}
+#ecs li{list-style-type:none;margin-bottom:20px;}
+#ecs a{color:silver;font-size:1em;text-decoration:none;}
+#ecs a:hover{color:maroon;}

@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway&display=swap');
+
+body {
+  background:url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj48ZGVmcz48cGF0dGVybiBpZD0icGF0dGVybiIgd2lkdGg9IjgiIGhlaWdodD0iOCIgdmlld0JveD0iMCAwIDQwLDQwIiBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIiBwYXR0ZXJuVHJhbnNmb3JtPSJyb3RhdGUoMTIwKSI+PHJlY3QgaWQ9InBhdHRlcm4tYmFja2dyb3VuZCIgd2lkdGg9IjQwMCUiIGhlaWdodD0iNDAwJSIgZmlsbD0icmdiYSgyNTUsIDI1NSwgMjU1LDEpIj48L3JlY3Q+IDxwYXRoIGZpbGw9InJnYmEoMTc2LCAxNzYsIDE3NiwxKSIgZD0iTSAtMTAgMzAgaCA2MCB2NCBoLTYweiBNLTEwIC0xMCBoNjAgdjQgaC02MCI+PC9wYXRoPjxwYXRoIGZpbGw9InJnYmEoMjQsIDk5LCAxNzAsMCkiIGQ9Im0gLTEwIDE4IGggNjAgdjQgaC02MHogTS0xMCAtMjIgaDYwIHY0IGgtNjB6Ij48L3BhdGg+PC9wYXR0ZXJuPiAgPC9kZWZzPiA8cmVjdCBmaWxsPSJ1cmwoI3BhdHRlcm4pIiBoZWlnaHQ9IjEwMCUiIHdpZHRoPSIxMDAlIj48L3JlY3Q+PC9zdmc+");
+  font-family: 'Raleway', Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+  padding: 0;
+  margin:0;
+}
+
+
+#titre-header, .s-lib-header, .s-lib-side-borders, .s-lib-main{
+	background:none #FFF;
+}
+#titre-header{
+    padding: 10px 0;
+}
+
+/** pied de page commun à toutes les pages **/
+
+.footer-guide{
+    background-color: #3C3F44;
+    color: #FFFFFF;
+    padding: 25px 0 50px 0;
+}
+.footer-guide address{
+    font-size: 16px;
+}
+.footer-guide a, .footer-guide a i {
+    text-decoration: none;
+    color: #fff;
+}
+.footer-guide .fa{
+    padding-right: 10px;
+}
+ul.footer-rs{
+    padding: 10px 2px;
+}
+ul.footer-rs a:hover{
+    position: relative;
+    top: -2px;
+}
+.footer-guide .list-unstyled li{
+    margin-bottom:10px;
+}
+.footer-guide .list-unstyled li a{
+    font-size: 16px;
+    font-weight: 300;
+}
+
+/** personnalisation LibGuides **/
+
+/* Hide the Vendors dropdown */
+#col-vendors {
+    display: none;
+}
+
+#col-types {
+    display: none;
+}
+
+.s-lib-header, .s-lib-main, .s-lib-footer, .tabs, #s-lg-side-nav-content{
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+#s-lib-public-main #col1{
+margin-bottom: 30px;
+}
+
+.s-lib-public-body a.btn-info { 
+    margin-top : 10px; 
+    background-color: #FFFFFF; 
+    border: solid 1px #1E67B5;
+    color: #1E67B5;
+}
+.s-lib-public-body a.btn-info:hover { 
+    background-color: #1E67B5; 
+    color: #FFFFFF;
+}
+
+.s-lib-box .s-lib-box-title {
+    font-size: 16px;
+}
+
+.s-lib-profile-email .label{
+    font-size: 1em !important;
+}
+
+.s-lib-box-idx-guide-list .s-lg-gmeta .s-lib-color-lt-grey {
+    display: none;
+}
+
+.s-lg-link-list li {
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+.s-lg-link-list li img.margin-right-sm{
+	margin-right: 15px!important;
+}

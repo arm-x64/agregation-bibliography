@@ -1,0 +1,115 @@
+author,title,publisher,year,edition
+"Perrin, Daniel","Cours d’algèbre","ENSJF",1982,
+"Lang, Serge","Algebra","Springer",2002,"Revised 3rd ed."
+"Cox, David","Galois Theory","Wiley",2004,
+"Gourdon, Xavier","Les Maths en tête : Mathématiques pour M′, Algèbre","Ellipses",,
+"Combes, François","Algèbre et géométrie : agrégation...","Bréal",2003,
+"Jacobson, Nathan","Basic Algebra","W. H. Freeman & Co.",1989,"2nd ed., vol. I"
+"Jacobson, Nathan","Basic Algebra","W. H. Freeman & Co.",1989,"2nd ed., vol. II"
+"Reid, Miles","Undergraduate Commutative Algebra","Cambridge",1995,
+"Atiyah, Michael F. et Ian G. MacDonald","Introduction to Commutative Algebra","Addison-Wesley",1969,
+"Ireland, Kenneth et Michael Rosen","A Classical Introduction to Modern Number Theory","Springer",1990,"2nd ed."
+"Samuel, Pierre","Théorie algébrique des nombres","Hermann",,
+"Serre, Jean-Pierre","Cours d’arithmétique","PUF",,"4e éd."
+"Comtet, Louis","Analyse combinatoire","PUF",1970,"Tome 1"
+"Comtet, Louis","Analyse combinatoire","PUF",1970,"Tome 2"
+"Rotman, Joseph J.","An Introduction to the Theory of Groups","Springer",1995,"4th ed."
+"Mneimné, Rached et Frédéric Testard","Introduction à la théorie des groupes de Lie classiques","Hermann",,
+"Alperin, J. L. et R. B. Bell","Groups and Representations","Springer",1995,
+"Mneimné, Rached","Éléments de géométrie, actions de groupes","Vuibert",,
+"Serre, Jean-Pierre","Représentations linéaires des groupes finis","Hermann",,
+"Audin, Michèle","Géométrie","Belin",1998,
+"Audin, Michèle","Geometry","Springer",2002,"Universitext"
+"Berger, Marcel","Géométrie : vol. 1–5",,,
+"Alessandri, Michel","Agrégation de mathématiques : Thèmes de géométrie, Groupes en situation géométrique","Dunod",1999,
+"Artin, Emil","Algèbre géométrique",,,
+"Samuel, Pierre","Géométrie projective",,,
+"Coxeter, H. S. M.","Projective Geometry",,,
+"Gramain, André","Topologie des surfaces",,,
+"Milnor, John W.","Topology from the Differentiable Viewpoint","Princeton",1997,"Revised reprint"
+"Greenberg et Harper","Algebraic Topology: A First Course",,,
+"Dugundji, James","Topology",,,
+"Gonnord, Serge et Norbert Tosel","Calcul différentiel : Thèmes d’analyse pour l’agrégation",,,
+"Gourdon, Xavier","Les Maths en tête : Mathématiques pour M′, Analyse","Ellipses",,
+"Pommellet, André","Agrégation de mathématiques : Cours d’Analyse","Ellipses",1994,
+"Bourbaki, Nicolas","Fonctions d’une variable réelle",,,
+"Choquet, Gustave","Cours d’analyse : topologie",,,
+"Dieudonné, Jean","Calcul infinitésimal",,,
+"Avez, André","Calcul différentiel",,,
+"Rouvière, François","Petit guide de calcul différentiel, à l’usage de la licence et de l’agrégation","Cassini-Vuibert",2003,
+"Chambert-Loir, Antoine et Stéphane Fermigier","Exercices de mathématiques pour l’Agrégation, Analyse : volume 1",,,
+"Chambert-Loir, Antoine et Stéphane Fermigier","Exercices de mathématiques pour l’Agrégation, Analyse : volume 2",,,
+"Zuily, Claude et Hervé Queffélec","Éléments d’analyse pour l’agrégation",,,
+"Gonnord, Serge et Norbert Tosel","Topologie et analyse fonctionnelle : thèmes d’analyse pour l’agrégation",,,
+"Brézis, Haim","Analyse fonctionnelle",,,
+"Katznelson, Yitzhak","An Introduction to Harmonic Analysis",,,
+"Lang, Serge","Analysis II",,,
+"Rudin, Walter","Functional Analysis",,,
+"Hirsch, Francis et Gilles Lacombe","Éléments d’analyse fonctionnelle, cours et exercices",,,
+"Evans, Lawrence C.","Partial Differential Equations",,,
+"Gramain, André","Intégration",,,
+"Oxtoby, John C.","Measure and Category: A Survey of the Analogies Between Topological and Measure Spaces","Springer",1980,"2nd ed."
+"Rudin, Walter","Real and Complex Analysis",,,
+"Amar, Émile et Étienne Matheron","Analyse complexe",,,
+"Remmert, Reinhold","Topics in the Theory of Complex Functions",,,
+"Titchmarsh, Edward C.","The Theory of Functions",,,
+"Cartan, Henri","Théorie des fonctions analytiques",,,
+"Hirsch, Morris W. et Stephen Smale","Differential Equations, Dynamical Systems and Linear Algebra","Academic Press",1974,
+"Hubbard, John et Beverly West","Differential Equations: A Dynamical Systems Approach",,,
+"Holmgren, Richard A.","A First Course in Discrete Dynamical Systems",,,
+"Strogatz, Steven","Nonlinear Dynamics and Chaos",,,
+"Aigner, Martin et Günter M. Ziegler","Proofs from THE BOOK",,,"2nd ed."
+"Aigner, Martin et Günter M. Ziegler","Raisonnements divins",,,"Traduction française"
+"Hauchecorne, Bernard","Les Contre-exemples en mathématiques","Ellipses",1988,
+"von zur Gathen, Joachim et Jürgen Gerhard","Modern Computer Algebra","Cambridge",2003,"2nd ed."
+"Demazure, Michel","Cours d’algèbre : primalité, divisibilité, codes",,,
+"Perrin-Riou, Bernadette","Algèbre, arithmétique et Maple",,,
+"Yap, Chee-Keng","Fundamental Problems of Algorithmic Algebra","Oxford",2000,
+"Knuth, Donald E.","The Art of Computer Programming : Fundamental Algorithms","",,"Volume 1, 3rd ed."
+"Knuth, Donald E.","The Art of Computer Programming : Seminumerical Algorithms","",,"Volume 2, 3rd ed."
+"Knuth, Donald E.","The Art of Computer Programming : Generating All Tuples and Permutations","",,"Volume 4, fascicule 2"
+"Cohen, Henri","A Course in Computational Algebraic Number Theory","Springer",1993,
+"Cormen, Thomas H., Charles Leiserson et Ronald Rivest","Introduction to Algorithms","MIT Press",2001,"2nd ed."
+"Cormen, Thomas H., Charles Leiserson et Ronald Rivest","Introduction à l’algorithmique","Dunod",1994,"Traduction française, 1ère éd."
+"Papadimitriou, Christos H.","Computational Complexity","Addison-Wesley",1993,
+"Abelson, Harold et Gerald Jay Sussman","Structure and Interpretation of Computer Programs","MIT Press",1996,"2nd ed."
+"Abelson, Harold et Gerald Jay Sussman","Structure et interprétation des programmes informatiques","InterÉditions",1989,"Traduction française, 1ère éd."
+"Crouzeix, Michel et Alain-Louis Mignot","Analyse numérique des équations différentielles",,,
+"Serre, Denis","Les matrices",,,
+"Ciarlet, Philippe G.","Introduction à l’analyse numérique matricielle et à l’optimisation",,,
+"Raviart, Pierre-Arnaud et Jean-Marie Thomas","Introduction à l’analyse numérique des équations aux dérivées partielles",,,
+"Lucquin, Bruno et Olivier Pironneau","Introduction au calcul scientifique",,,
+"Demailly, Jean-Pierre","Analyse numérique et équations différentielles",,,
+"Schatzman, Michelle","Analyse numérique",,,
+"Stoer, Josef et Roland Bulirsch","Introduction to Numerical Analysis",,,
+"Schwartz, Laurent","Méthodes mathématiques pour les sciences physiques",,,
+"Murray, James","Mathematical Biology",,,
+"Braun, Martin","Differential Equations and Their Applications",,,
+"Barbe, Philippe et Michel Ledoux","Probabilité",,,
+"Billingsley, Patrick","Probability and Measure",,,
+"Billingsley, Patrick","Convergence of Probability Measures",,,
+"Foata, Dominique et Aimé Fuchs","Calcul des probabilités",,,
+"Grimmett, Geoffrey et David Welsh","Probability: An Introduction",,,
+"Mazliak, Laurent, Paul Priouret et Pierre Baldi","Martingales et chaînes de Markov",,,
+"Neveu, Jacques","Martingales à temps discret",,,
+"Ouvrard, Jean-Yves","Probabilité : tome 2",,,
+"Saporta, Gilbert","Théories et méthodes de la statistique",,,
+"Toulouse, Pierre S.","Thèmes de probabilités et statistique",,,
+"Athreya, Krishna et Peter Ney","Branching Processes",,,
+"Dacunha-Castelle, Didier et Marie Duflo","Probabilités et statistiques : problèmes à temps fixe",,,
+"Durrett, Rick","Probability: Theory and Examples",,,
+"Durrett, Rick","Brownian Motion and Martingales in Analysis",,,
+"Norris, James R.","Markov Chains",,,
+"Feller, William","An Introduction to Probability Theory and Its Applications : tome 1",,,
+"Feller, William","An Introduction to Probability Theory and Its Applications : tome 2",,,
+"Bickel, Peter et Kjell Doksum","Mathematical Statistics: Basic Ideas and Selected Topics",,,
+"Rubinstein, Reuven Y.","Simulation and the Monte Carlo Method",,,
+"van der Vaart, Aad","Asymptotic Statistics",,,
+"Billingsley, Patrick","Ergodic Theory and Information",,,
+"Cover, Thomas M. et Joy A. Thomas","Elements of Information Theory",,,
+"Lamberton, Damien et Bernard Lapeyre","Introduction au calcul stochastique appliqué à la finance",,,
+"Laviéville, Michel","Statistique et probabilités",,,
+"Ruget, Catherine","Mathématiques en situation issues de l’épreuve de modélisation de l’agrégation",,,
+"Schrafstetter, Éric","Probabilités et Statistiques avec Matlab et Maple",,,
+"Grimmett, Geoffrey et David Stirzaker","Probability and Random Processes",,,
+"Brémaud, Pierre","Markov Chains: Gibbs Fields, Monte Carlo Simulation, and Queues",,,

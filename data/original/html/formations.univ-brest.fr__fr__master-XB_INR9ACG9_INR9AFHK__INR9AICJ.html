@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="fr" lang="fr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /><meta http-equiv="X-UA-Compatible" content="IE=9" /><meta content="Ametys CMS Open source (http://www.ametys.org)" name="generator" /><link rel="shortcut icon" href="/skins/odf/resources/img/favicon.ico" /><meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1" /><meta name="viewport" content="width=device-width, initial-scale=1" /><title>Math&eacute;matiques &agrave; l&#039;&eacute;crit B - Catalogue des Formations</title><meta name="author" content="Ametys V3" /><meta name="copyright" content="Ametys V3" /><meta name="language" content="fr" /><meta name="revisit-after" content="15 days" /><meta content="Math&eacute;matiques &agrave; l&#039;&eacute;crit B" name="DC.title" /><meta content="attaibe#utilisateurs-ldap" name="DC.creator" /><meta content="abrossard#utilisateurs-ldap" name="DC.publisher" /><meta content="attaibe#utilisateurs-ldap" name="DC.contributor" /><meta content="2026-07-07" name="DC.date" /><meta content="Text" name="DC.type" /><meta content="text/html" name="DC.format" /><meta content="courseContent://ebed01f7-3090-4873-85f1-4b437a2fc959" name="DC.identifier" /><meta content="fr" name="DC.language" /><meta content="fr" name="DC.coverage" /><!----><link type="application/rss+xml" title="Flux RSS des actualit&eacute;s du site Catalogue des Formations" rel="alternate" href="/_plugins/web/odf/fr/filter/events/rss.xml" /><link type="application/rss+xml" title="Flux RSS des articles du site Catalogue des Formations" rel="alternate" href="/_plugins/web/odf/fr/filter/org.ametys.web.article.RSS/rss.xml" /><link href="/plugins/cms/dublincore/content.rdf?contentId=courseContent://ebed01f7-3090-4873-85f1-4b437a2fc959" rel="meta" /><link type="text/css" rel="stylesheet" href="/_plugins/web/resources-minimized/Mjk3MTk2MjU1.css" /><link type="text/css" rel="stylesheet" href="/_plugins/web/resources-minimized/LTE2MzUwNTY0NTg.css" media="screen" /><style type="text/css"><!--
+
+			/* begin MenuSeparator */
+			ul.art-hmenu>li
+			{
+				padding-right: 0px; 
+			}/* end MenuSeparator */
+			
+		
+--></style><link type="text/css" rel="stylesheet" href="/_plugins/web/resources-minimized/OTExNTU3NzU5.css" /><link type="text/css" rel="stylesheet" href="http://code.ionicframework.com/ionicons/2.0.1/css/ionicons.min.css" /><link type="text/css" rel="stylesheet" href="/_plugins/web/resources-minimized/MTMyODI1MzcxMg.css" /><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i,800,800i|Passion+One:400,700,900|Raleway:400,600,600i,700,700i" /><link type="text/css" rel="stylesheet" href="/_plugins/web/resources-minimized/LTc2NzQ5MTgxNA.css" media="print,handheld,screen" /><link type="text/css" rel="stylesheet" href="/_plugins/web/resources-minimized/ODkyNzMyMTI3.css" /><style type="text/css" media="handheld"><!--
+
+					.mobileHidden { display: none; }
+				
+--></style><style type="text/css" media="screen"><!--
+
+					.desktopHidden { display: none; }
+				
+--></style><link type="text/css" rel="stylesheet" href="/_plugins/web/resources-minimized/LTk2NzQ2Mjk3MQ.css" media="print,handheld,screen" /><script type="text/javascript" src="/_plugins/web/resources-minimized/LTgyNzY4MDk0NQ.js"></script><script type="text/javascript"><!--
+
+            $ = $j = jQuery.noConflict();
+        
+// --></script><script type="text/javascript" src="/_plugins/web/resources-minimized/LTEzMzY2MjQ0Mjg.js"></script><script type="text/javascript"><!--
+
+                $j(document).ready(function() {
+                    $j().piroBox_ext({
+                        piro_speed: 600,
+                        bg_alpha: 0.5,
+                        piro_scroll: true,
+                        prev_label: 'Précédent',
+                        next_label: 'Suivant',
+                        close_label: 'Fermer'
+                    });
+                });
+	        
+// --></script><script type="text/javascript" src="/_plugins/web/resources-minimized/NTI0NzgyMzY2.js"></script><script type="text/javascript"><!--
+
+            mejs.i18n.language('fr');
+        
+// --></script><script type="text/javascript"><!--
+
+            ametysUser = null;
+            
+            var _ametysUserCallbacks = [];
+            var _ametysUserRunning = false;
+            
+            var _fillUserInputs = function(id, field, callback)
+            {
+                if (this[field])
+                {
+                    var input = document.getElementById(id);
+                    if (!input.value)
+                    {
+                        input.value = this[field];
+                        if (typeof callback == "function")
+                        {
+                           callback(id, input, this[field]);
+                        }
+                    }
+                }
+            }
+            
+            
+            
+            function getAmetysUser(callback)
+            {
+                if (ametysUser && typeof(callback) == "function")
+                {
+                    callback(ametysUser);
+                }
+                else
+                {
+                    if (typeof(callback) == "function")
+                    {
+                        _ametysUserCallbacks.push(callback);
+                    }
+                    
+                    if (!_ametysUserRunning)
+                    {
+                        _ametysUserRunning = true;
+                        
+                        $j.ajax({
+                            url: "/_plugins/cms/current-user",
+                            dataType: "json",
+                            error: function(result, status, error) {
+                                console.log(error);
+                                ametysUser = null;
+                                _ametysUserRunning = false;
+                            },
+                            success: function(user) {
+                                ametysUser = user;
+                                
+                                if (ametysUser)
+                                {
+                                    ametysUser.fill = _fillUserInputs;
+                                }
+                                
+                                for (var i=0; i < _ametysUserCallbacks.length; i++)
+                                {
+                                    try 
+                                    {
+                                        _ametysUserCallbacks[i](ametysUser);
+                                    } 
+                                    catch(e) 
+                                    {
+                                        console.error("Failed to invoked callback function " + _ametysUserCallbacks[i].name + ":", e);
+                                    }
+                                }
+                                
+                                _ametysUserRunning = false;
+                            }
+                        });
+                    }
+                }
+            }
+        
+// --></script><script type="text/javascript"><!--
+
+           ametysCookieConsentListener = [];
+            
+           
+                function ametysCallCookieConsentListener(accept)
+                {
+                    for (var i = 0; i < ametysCookieConsentListener.length; i++)
+                    {
+                       ametysCookieConsentListener[i].apply(window, [accept]);
+                    }
+                }
+
+                
+                    var ametysCookieExpireDay = 390;
+                    
+                    function ametysRefuseCookieConsent()  
+                    {
+                        Cookies.set('ametysHasConsent', false, {expires: ametysCookieExpireDay, path: '' || '/'});
+                        
+                        ametysCallCookieConsentListener(false);
+                        ametysHideInformCookieConsent();
+                    }
+            
+                    function ametysAcceptCookieConsent()
+                    {
+                        Cookies.set('ametysHasConsent', true, {expires: ametysCookieExpireDay, path: '' || '/'});
+                        
+                        
+                        ametysHideInformCookieConsent();
+                    }
+            
+                    function ametysHideInformCookieConsent() 
+                    {
+                        $j("#cookie-banner").hide();
+                    }
+                    
+                
+// --></script><script type="text/javascript" src="/_plugins/web/resources-minimized/LTE0Mzc0OTk4Mg.js"></script><script type="text/javascript"><!--
+
+            AmetysFront.CONTEXT_PATH = '';
+            AmetysFront.ABSOLUTE_CONTEXT_PATH = 'https://formations.univ-brest.fr';
+            AmetysFront.URI_PREFIX = '';
+            AmetysFront.ABSOLUTE_URI_PREFIX = 'https://formations.univ-brest.fr';
+            AmetysFront.MAX_UPLOAD_SIZE = 10485760 - 1000; // 1000 for request overhead
+                
+            AmetysFront.setAppParameter('siteName', 'odf');
+            AmetysFront.setAppParameter('sitemapLanguage', 'fr');
+            AmetysFront.setAppParameter('locale', 'fr');
+        
+// --></script><script type="text/javascript" src="/_plugins/web/resources-minimized/MTM0NDUyNDY2Mg.js"></script><script type="text/javascript"><!--
+
+   					_artStyleUrlCached = "https://formations.univ-brest.fr/skins/odf/resources/";
+   					contextPath = "https://formations.univ-brest.fr"; 
+   				
+// --></script><script type="text/javascript" src="/_plugins/web/resources-minimized/LTEyOTgyOTAzMzE.js"></script><script type="text/javascript"><!--
+
+   					$j(function() {
+					    //find all form with class jqtransform and apply the plugin
+					    //$j(".ametys-cms-content form").jqTransform(); 
+					    //$j(".ametys-cms-service form").jqTransform(); 
+					});
+   				
+// --></script><script type="text/javascript" src="/_plugins/web/resources-minimized/ODAwODE3NzEw.js"></script><script type="text/javascript"><!--
+
+   					var switchMobileDesktopLinkLabel = "Version normale";
+					var switchMobileMobileLinkLabel = "Version mobile";
+   				
+// --></script><script type="text/javascript" src="/_plugins/web/resources-minimized/ODE0OTUxNA.js"></script><script type="text/javascript"><!--
+
+			$j().ready(function() { $j("#search-field-2757810269230576").placeholder(); });
+		
+// --></script><script type="text/javascript"><!--
+
+			$j(document).ready(function() {
+				$j("#tabs-courseContentebed01f7-3090-4873-85f1-4b437a2fc959").tabs();
+			});
+		
+// --></script></head><body class=""><header><div class="logo"><a target="_blank" id="logo" title="" href="http://www.univ-brest.fr"><img alt="Logo de l&#039;universit&eacute; de Bretagne Occidentale" src="/skins/odf/resources/img/logo-ubo.svg" /></a></div><div class="menu_burger"><a title="" href="#"><img alt="" src="/skins/odf/resources/img/burger.svg" /></a></div><div class="titre"><p>Catalogue des Formations</p></div><div class="reseaux_sociaux hidden-xs"><ul id="social"><li><a target="_blank" class="picto_twitter" title="Twitter" href="https://twitter.com/UBO_UnivBrest">a</a></li><li><a target="_blank" class="picto_facebook" title="Facebook" href="https://fr-fr.facebook.com/UBO.UnivBrest">b</a></li><li><a target="_blank" class="picto_youtube" title="YouTube" href="http://www.youtube.com">f</a></li></ul></div><nav class="main_menu"><a name="menu"></a><div class="nav"><ul class="art-hmenu"><li><a href="/fr/organisation-des-etudes.html"><span class="l"></span><span class="r"></span><span class="t">Organisation des &eacute;tudes</span></a></li><li><a href="/fr/droits-d-inscription.html"><span class="l"></span><span class="r"></span><span class="t">Droits d&#039;inscription</span></a></li><li><a href="/fr/alternance.html"><span class="l"></span><span class="r"></span><span class="t">Alternance</span></a></li><li><a href="/fr/mobilite-internationale.html"><span class="l"></span><span class="r"></span><span class="t">Mobilit&eacute; internationale</span></a></li><li><a href="/fr/insertion-professionnelle.html"><span class="l"></span><span class="r"></span><span class="t">Insertion professionnelle</span></a></li><li class="last"><a href="/fr/reprise-d-etudes-formation-continue.html"><span class="l"></span><span class="r"></span><span class="t">Reprise d&#039;&eacute;tudes / Formation continue</span></a></li></ul></div></nav></header><div class="main-content sts"><a name="content"></a><div class="container"><div class="col-xs-12 col-sm-12 nopadding-l no-relative"><section class="central-column"><div data-ametys-zone="default" id="ametys-cms-zone-default"><div data-ametys-zone-level="1" id="ametys-cms-zone-default-item-N1000E" class="first last"><div class="ametys-cms-content program view-main wrapper"><div class="row"><div class="col-xs-12 col-sm-9"><div class="row"><div class="col-xs-12"><div class="breadcrumb"><span class="breadcrumb-img"><a href="/fr/index.html"><img src="/skins/odf/resources/img/fil-ariane.svg" /></a></span><a name="breadcrumb"></a><ul><li class="first" itemscope="itemscope" itemtype="http://data-vocabulary.org/Breadcrumb"><a href="/fr/index.html" itemprop="url"><span itemprop="title">Accueil</span></a></li><li itemscope="itemscope" itemtype="http://data-vocabulary.org/Breadcrumb">  <a href="/fr/index/sciences-technologies-sante-STS.html" itemprop="url"><span itemprop="title">Sciences, Technologies, Sant&eacute;</span></a></li><li itemscope="itemscope" itemtype="http://data-vocabulary.org/Breadcrumb">  <a href="/fr/index/sciences-technologies-sante-STS/master-XB.html" itemprop="url"><span itemprop="title">Master</span></a></li><li itemscope="itemscope" itemtype="http://data-vocabulary.org/Breadcrumb">  <a href="/fr/index/sciences-technologies-sante-STS/master-XB/master-mathematiques-et-applications-INR9ACG9.html" itemprop="url"><span itemprop="title">Master Math&eacute;matiques et Applications</span></a></li><li itemscope="itemscope" itemtype="http://data-vocabulary.org/Breadcrumb">  <a href="/fr/index/sciences-technologies-sante-STS/master-XB/master-mathematiques-et-applications-INR9ACG9/parcours-mathematiques-avancees-pour-l-enseignement-secondaire-et-superieur-INR9AFHK.html" itemprop="url"><span itemprop="title">Parcours Math&eacute;matiques avanc&eacute;es pour l&#039;enseignement secondaire et sup&eacute;rieur</span></a></li><li class="current">  <span itemprop="title">Math&eacute;matiques &agrave; l&#039;&eacute;crit B</span></li></ul></div></div></div><div class="row"><div class="col-xs-12"><div class="top-article hidden-xs"><div class="bloc-partages"><p><i class="ion-ios-pricetags-outline"></i> Derni&egrave;re mise &agrave; jour le 2 mars 2026</p><a target="_blank" rel="nofollow" class="partage twitter" href="#" id="twitter_ametys_27581626508223">Tweeter <i class="ion-social-twitter"></i></a><script type="text/javascript"><!--
+
+							    		$j("#twitter_ametys_27581626508223").attr("href", "https://twitter.com/share?url=" + document.location.href + "&text=Mathématiques à l'écrit B");
+							    	
+// --></script><a target="_blank" rel="nofollow" href="#" class="partage facebook" id="facebook_ametys_27581626508223">Partager <i class="ion-social-facebook"></i></a><script type="text/javascript"><!--
+
+							    		$j("#facebook_ametys_27581626508223").attr("href", "https://www.facebook.com/sharer.php?u=" + document.location.href + "&t=Mathématiques à l'écrit B");
+							    	
+// --></script></div><a title="" target="_blank" href="/plugins/childcoursepdf/odf/_content/generate-childpdf/course-fr_rne_0290346u_c39007-fr-3-fr-fr-fr-fr.pdf?contentId=courseContent://ebed01f7-3090-4873-85f1-4b437a2fc959"><i class="icon-pdf"></i></a></div></div></div><section><div class="row"><div class="col-xs-12"><div class="bloc-banc-mobile"><div class="col-content"><h2>Math&eacute;matiques &agrave; l&#039;&eacute;crit B</h2><div class="richTextWrapper"><div class="richTextDiv"><h3>Pr&eacute;sentation</h3><p>Programme d&#039;analyse et probabilit&eacute;s de l&#039;Agr&eacute;gation externe de math&eacute;matiques.</p></div></div><h3>Pr&eacute;-requis n&eacute;cessaires</h3><p>Programme du Master 1 de Math&eacute;matiques</p><h3>Objectifs</h3><p>Pr&eacute;paration &agrave; la composition d&#039;analyse et probabilit&eacute;s (&eacute;preuve d&#039;admissibilit&eacute;) de l&#039;Agr&eacute;gation Externe de Math&eacute;matiques.</p><h3>Bibliographie</h3><p>Biblioth&egrave;que de l&#039;Agr&eacute;gation (voir dernier rapport du jury)</p><p>Quelques ouvrages :</p><p>E. Ramis, C. Deschamps, J. Odoux, cours de Math&eacute;matiques sp&eacute;ciales, tomes 3 et 4</p><p>Cl. Zuily, H Queff&eacute;lec, &eacute;l&eacute;ments d&#039;analyse pour l&#039;agr&eacute;gation</p><p>X. Gourdon, les maths en t&ecirc;te, analyse</p><p>J.P. Demailly, analyse num&eacute;rique et &eacute;quations diff&eacute;rentielles</p><p>H. Br&eacute;zis, Analyse fonctionnelle</p><p>W. Rudin, Principes d&#039;Analyse math&eacute;matique</p><p>W. Rudin, analyse r&eacute;elle et complexe&nbsp;</p></div></div></div></div></section></div><div class="col-xs-12 col-sm-3"><section class="sidebar"><div class="row"><div class="col-right"><div class="col-xs-12"><div class="bloc-banc-mobile"><div class="bloc inscription hidden-xs"><a href="http://www.univ-brest.fr/menu/formation/S_inscrire/"><i class="ion-android-exit"></i> Candidater</a></div><div class="bloc entreprises hidden-xs"><p class="title-infos-bloc"><i class="ion-flag"></i> Entreprises</p><a title="" href="http://ubo.jobteaser.com/fr/sp_job_offers/users/new"><i class="ion-log-in"></i> D&eacute;poser une offre de stage ou d&#039;alternance</a></div><div class="bloc more-info"><p class="visible-xs title-more-info">Infos pratiques</p><div class="info-bloc"><ul><li><i class="ion-cube"></i> 8  cr&eacute;dits<span>
+		    					(<i class="ion-forward"></i> syst&egrave;me europ&eacute;en de transfert et d&#039;accumulation de cr&eacute;dits)
+		    				</span></li></ul></div><div class="info-bloc"><p class="title-infos-bloc"><i class="ion-shuffle"></i> Volume horaire</p><div class="text-infos-bloc"><ul class="custom"><li>Cours Magistral : 33h</li><li>Travaux Dirig&eacute;s : 22h</li></ul></div></div></div></div></div></div></div></section></div><div class="col-end"></div></div></div></div></div></section></div></div></div><footer><div class="footer"><div class="reseaux_sociaux visible-xs"><p>Suivez-nous</p><ul id="social"><li><a target="_blank" class="picto_twitter" title="Twitter" href="https://twitter.com/UBO_UnivBrest">a</a></li><li><a target="_blank" class="picto_facebook" title="Facebook" href="https://fr-fr.facebook.com/UBO.UnivBrest">b</a></li><li><a target="_blank" class="picto_youtube" title="YouTube" href="http://www.youtube.com">f</a></li></ul></div><div class="footer-logo hidden-xs"><a id="logo" title="" href="/fr/index.html"><img alt="Logo de l&#039;universit&eacute; de Bretagne Occidentale" src="/skins/odf/resources/img/logo-ubo.svg" /></a></div><div class="footer-domain hidden-xs"><ul><li><a title="" href="/fr/trouver-une-formation.html?submit-form=recherche_formations&amp;metadata-domain=content://f33835b3-1f80-40a4-b9b0-7fd2850672a9"><span class="bgcolor all"></span>Arts, Lettres, Langues</a></li><li><a title="" href="/fr/trouver-une-formation.html?submit-form=recherche_formations&amp;metadata-domain=content://20f2b7b8-9255-49cf-b090-24f452831295"><span class="bgcolor deg"></span>Droit, Economie, Gestion</a></li><li><a title="" href="/fr/trouver-une-formation.html?submit-form=recherche_formations&amp;metadata-domain=content://00351553-5a6e-4406-918e-1de520398fde"><span class="bgcolor shs"></span>Sciences humaines et sociales</a></li><li><a title="" href="/fr/trouver-une-formation.html?submit-form=recherche_formations&amp;metadata-domain=content://9381acb4-e855-4821-872d-b0dff4e489b5"><span class="bgcolor sml"></span>Sciences de la mer et du littoral</a></li><li><a title="" href="/fr/trouver-une-formation.html?submit-form=recherche_formations&amp;metadata-domain=content://e543d22b-2e80-41ee-bb5d-8a0af5a996e3"><span class="bgcolor sts"></span>Sciences, Technologies, Sant&eacute;</a></li></ul></div><div class="footer-copyright"><p><br /><span><a href="/fr/credits.html">Cr&eacute;dits et mention l&eacute;gales</a></span></p></div></div></footer><script><!--
+
+		  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+		  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+		  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+		  })(window,document,'script','https://www.google-analytics.com/analytics.js','ga');
+		
+		  ga('create', 'UA-39780987-5', 'auto');
+		  ga('send', 'pageview');
+		
+// --></script><script type="text/javascript"><!--
+
+                        (function() { // anonymous function for scope purposes
+                            // Show the information banner to the top of the page
+                            function showBanner()
+                            {
+                                if (ametysCookieConsentListener.length > 0)
+                                {
+                                    
+    
+        var html = '<div class="cookiebanner-wrapper" id="cookie-banner">'
+        + '<div class="cookiebanner">'
+        + '<div class="cookiebanner-info">'
+        + "En poursuivant votre navigation sur ce site, vous acceptez l'utilisation de cookies à des fins de mesure d'audience (statistiques anonymes)."
+        + ' '
+        + '</div>'
+        + '<div class="cookiebanner-buttons">'
+        + '<a href="javascript:ametysAcceptCookieConsent()" class="cookiebanner-accept">'
+        + "Accepter"
+        + '</a>'
+        + ' '
+        + '<a href="javascript:ametysRefuseCookieConsent()" class="cookiebanner-refuse">'
+        + "Refuser"
+        + '</a>'
+            
+            
+        + '</div>'
+        + '</div>'
+        + '</div>';
+    
+                                    $j(document.body).prepend(html).addClass('cookiebanner-visible');
+                                }
+                            }
+                        
+                            // Get the Internet Explorer version, return -1 if not IE
+                            function getInternetExplorerVersion() {
+                                var rv = -1;
+                                if ($j.browser.msie)  
+                                {
+                                    rv = $j.browser.version;
+                                } 
+                                
+                                return rv;
+                            }
+                            
+                            // Check the navigator value DoNotTrack to know if the signal is activated and equal to 1
+                            function notToTrack() {
+                                if ( (navigator.doNotTrack && (navigator.doNotTrack=='yes' || navigator.doNotTrack=='1'))
+                                    || ( navigator.msDoNotTrack && navigator.msDoNotTrack == '1') ) {
+                                    var isIE = (getInternetExplorerVersion()!=-1)
+                                    if (!isIE){    
+                                         return true;
+                                    }
+                                    return false;
+                                }
+                            }
+                        
+                            // If the signal equals 0, consent is true
+                            function isToTrack() {
+                                if ( navigator.doNotTrack && (navigator.doNotTrack=='no' || navigator.doNotTrack==0 )) {
+                                    return true;
+                                }
+                            }
+                            
+                            function getMobileAppConsent()
+                            {
+                                var searchParams = new URLSearchParams(window.location.search);
+                                if (searchParams.has('Ametys-MobileApp-Tracking-Consent'))
+                                {
+                                    return searchParams.get('Ametys-MobileApp-Tracking-Consent') == 'true';
+                                }
+                                return null;
+                            }
+                            
+                            let mobileAppConsent = getMobileAppConsent(); // already autorised or refused from mobile app ?
+                            if (mobileAppConsent === true)
+                            {
+                                ametysAcceptCookieConsent();
+                            }
+                            else if (mobileAppConsent === false)
+                            {
+                                ametysRefuseCookieConsent();
+                            }
+                            else 
+                            {
+                                var consentCookie =  Cookies.get('ametysHasConsent');
+                                if (consentCookie == null) 
+                                {
+                                    // The user has no cookies, we show the banner. 
+                                    if (notToTrack()) 
+                                    { 
+                                        // Internet explorer DoNotTrack is not activated. Do not ask for consent and just opt him out
+                                        ametysCallCookieConsentListener(false);
+                                    } 
+                                    else if (isToTrack()) 
+                                    { 
+                                        // Internet explorer DoNotTrack is activated. Do not ask for consent and just opt him in
+                                        ametysCallCookieConsentListener(true);
+                                    } 
+                                    else 
+                                    {
+                                           
+                                              ametysCallCookieConsentListener(true);
+                                          
+                                    
+                                        // Otherwise ask the user
+                                        $j(window).on("load", showBanner);
+                                    }
+                                } 
+                                else 
+                                {
+                                    ametysCallCookieConsentListener(consentCookie == 'true');
+                                }
+                            }
+                        })();
+                   
+// --></script></body></html>

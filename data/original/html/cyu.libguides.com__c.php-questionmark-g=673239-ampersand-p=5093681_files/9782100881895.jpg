@@ -1,0 +1,335 @@
+<!DOCTYPE html><html lang="en_US">
+
+<head>
+    <meta charset="UTF-8" /><meta http-equiv="X-UA-Compatible" content="IE=edge" /><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" /><title>CAS - Central Authentication Service Login</title>
+    
+        <link rel="stylesheet" type="text/css" href="/cas/webjars/normalize.css/8.0.1/normalize-112272e51c80ffe5bd01becd2ce7d656.css" /><link rel="stylesheet" type="text/css" href="/cas/webjars/bootstrap/5.3.3/css/bootstrap-grid.min-ea688188986141f98fe7c673dd4c34f1.css" /><link rel="stylesheet" type="text/css" href="/cas/webjars/material-components-web/14.0.0/dist/material-components-web.min-9da9033e8d04504fe54b3dbb1298fd78.css" /><link rel="stylesheet" type="text/css" href="/cas/webjars/mdi__font/7.4.47/css/materialdesignicons.min-2c83c4bce691e18f82409f87b2bf84e4.css" /><link rel="stylesheet" type="text/css" href="/cas/webjars/datatables/2.1.8/css/dataTables.dataTables-dd4fd70bec3081bf43eaf1b44606825c.css" /><link rel="stylesheet" type="text/css" href="/cas/themes/cyu/css/cas.css" /><link rel="stylesheet" type="text/css" href="/cas/css/cas-255f973df0309dabff48fa13903cdb19.css" /><link rel="stylesheet" type="text/css" href="/cas/css/custom-26d232d166c356e110721405ac11fe3f.css" /><link rel="stylesheet" type="text/css" href="file:/etc/cas/themes/cyu/css/cas.css" /><link rel="shortcut icon" href="/cas/images/AdminLTELogo-8878a90847c64dd6eafe5a15eecbe8d6.png" /></head>
+
+<body class="login mdc-typography">
+    <script type="text/javascript" src="/cas/webjars/jquery/3.7.1/jquery.min-2c872dbe60f4ba70fb85356113d8b35e.js"></script>
+<script type="text/javascript" src="/cas/webjars/datatables/2.1.8/js/dataTables-70b9a6f161388f3ced03204fa161bea0.js"></script>
+<script type="text/javascript" src="/cas/webjars/clientjs/0.2.1/dist/client.min-5b6a46b3fb2ab9307d013def98fd7289.js"></script>
+
+<script type="text/javascript" src="/cas/webjars/es5-shim/4.5.9/es5-shim.min-136920ce3d575efb89300c3c277555fb.js"></script>
+    <script type="text/javascript" src="/cas/webjars/css-vars-ponyfill/2.4.9/dist/css-vars-ponyfill.min-d95555bf007fcdda849a37d9714463b7.js"></script>
+    <script type="text/javascript" src="/cas/webjars/material-components-web/14.0.0/dist/material-components-web.min-3c99031127092dd1984f2e3aa6aeed8b.js"></script>
+<script type="text/javascript" src="/cas/themes/cyu/js/cas.js"></script>
+<script type="text/javascript" src="/cas/js/cas-3aa926ae5789b234c25d4a8bad8eb47f.js"></script>
+<script type="text/javascript" src="/cas/js/material-647538ea8ad782d421067e9fe350b7d6.js"></script>
+<script type="text/javascript" src="/cas/js/custom-a60d6df3afa4c330cf9df18daaac230f.js"></script>
+<script type="text/javascript" src="file:/etc/cas/themes/cyu/js/cas.js"></script>
+<script>
+    if (typeof resourceLoadedSuccessfully === "function") {
+        resourceLoadedSuccessfully();
+    }
+    $(() => {
+        typeof cssVars === "function" && cssVars({onlyLegacy: true});
+    });
+    let trackGeoLocation = false;
+</script>
+
+<div>
+
+    <header id="app-bar" class="mdc-top-app-bar mdc-top-app-bar--fixed mdc-elevation--z4 shadow-sm">
+        <nav class="mdc-top-app-bar__row navbar navbar-dark bg-dark">
+            <div class="container-fluid container-fluid d-flex align-items-center justify-content-between">
+                <section class="mdc-top-app-bar__section mdc-top-app-bar__section--align-start">
+                    </section>
+                <section class="mdc-top-app-bar__section">
+                    <div class="cas-brand mx-auto">
+                        <h1 class="visually-hidden">CAS</h1>
+                        <a href="/cas/">
+                            <img id="cas-logo" class="cas-logo"
+                                 alt="CAS"
+                                 src="/cas/images/CY%20Cergy%20Paris%20Universite_Noir.png"
+                            /></a>
+                    </div>
+                </section>
+                <section class="mdc-top-app-bar__section mdc-top-app-bar__section--align-end">
+                    <button id="cas-notifications-menu"
+                            class="mdc-icon-button mdc-top-app-bar__action-item cas-notification-toggle btn btn-outline-light"
+                            aria-label="Bookmark this page"
+                            data-bs-toggle="modal"
+                            data-bs-target="#cas-notification-dialog">
+                        <span class="mdi mdi-bell-alert fa fa-bell" aria-hidden="true"></span>
+                        <span class="visually-hidden">notifications</span>
+                        <i id="notifications-count" class="notifications-count count">2</i>
+                    </button>
+
+                    </section>
+            </div>
+        </nav>
+    </header>
+
+    <div id="logindrawer">
+        </div>
+
+    <script>let countMessages = 0;</script>
+    <div
+            class="mdc-dialog cas-notification-dialog modal"
+            id="cas-notification-dialog" role="alertdialog"
+            aria-modal="true" aria-labelledby="notif-dialog-title"
+            aria-describedby="notif-dialog-content">
+        <div class="mdc-dialog__container modal-dialog">
+            <div class="mdc-dialog__surface modal-content">
+                <div class="mdc-dialog__content modal-body" id="notif-dialog-content">
+                    <div id="cookiesSupportedDiv" class="cas-notification-message mdc-typography--body1" style="display: none">
+                        <h3 class="mdc-typography--headline6 mdi mdi-alert-circle fas fa-exclamation-circle">Cookies Disabled</h3>
+                        <p class="text-wrap small">Your browser does not support cookies. The browser's ability to store or read cookies is essential for single sign-on to work. Please consult your browser settings and ensure cookie support is turned on.</p>
+                    </div>
+
+                </div>
+                <footer class="mdc-dialog__actions modal-footer">
+                    <button type="button" class="mdc-button mdc-button--raised mdc-dialog__button btn btn-primary"
+                            data-mdc-dialog-action="accept"
+                            data-mdc-dialog-button-default
+                            data-bs-dismiss="modal">
+                        <span class="mdc-button__label">OK</span>
+                    </button>
+                </footer>
+            </div>
+        </div>
+        <div class="mdc-dialog__scrim"></div>
+    </div>
+
+    <script type="text/javascript">
+        function supportsCookies() {
+            try {
+                document.cookie = 'testcookie=1';
+                let ret = document.cookie.indexOf('testcookie=') !== -1;
+                document.cookie = 'testcookie=1; expires=Thu, 01-Jan-1970 00:00:01 GMT';
+                return ret;
+            } catch (e) {
+                console.log(e);
+                return false;
+            }
+        }
+        document.addEventListener('DOMContentLoaded', () => {
+            if (!supportsCookies()) {
+                countMessages++;
+                window.jQuery('#cookiesSupportedDiv').show();
+            }
+
+            if (countMessages === 0) {
+                window.jQuery('#notifications-count').remove();
+                window.jQuery('#cas-notifications-menu').remove();
+                window.jQuery('#cyu-notifications-count').remove();
+                window.jQuery('#cyu-bell-btn').remove();
+            } else {
+                window.jQuery('#notifications-count').text(`${countMessages}`);
+                window.jQuery('#cyu-notifications-count').text(`${countMessages}`);
+            }
+        });
+    </script>
+</div>
+
+    <div class="mdc-drawer-scrim"></div>
+
+    <div class="mdc-drawer-app-content mdc-top-app-bar--fixed-adjust d-flex justify-content-center">
+        <main id="main-content" class="container-lg py-4">
+            <div id="content" class="cyu-login-wrapper">
+
+    <!-- ── Panneau gauche jaune ─────────────────────────────── --><aside class="cyu-sidebar">
+        <div class="cyu-sidebar__logo">
+            <a href="/cas/">
+                <img class="cyu-logo"
+                     src="/cas/images/CY%20Cergy%20Paris%20Universite_Noir.png"
+                     alt="CY Université"/></a>
+        </div>
+        <div class="cyu-sidebar__tagline">
+            <p class="cyu-tagline">
+                <strong>Bienvenue</strong>
+                sur le portail d'authentification
+            </p>
+        </div>
+    </aside>
+
+    <!-- ── Panneau droit blanc ──────────────────────────────── --><div class="cyu-main">
+
+        <!-- Cloche notifications --><button id="cyu-bell-btn" class="cyu-bell-btn"
+                aria-label="Notifications"
+                type="button">
+            <span class="mdi mdi-bell" aria-hidden="true"></span>
+            <i id="cyu-notifications-count" class="notifications-count count"></i>
+        </button>
+
+        <!-- Formulaire --><div class="cyu-form-area">
+            <section id="loginForm">
+                <div class="d-flex flex-column justify-content-between m-auto">
+
+        <div>
+            <div id="serviceui" class="banner banner-info mb-4 text-justify">
+        <div class="d-flex align-items-center pr-2">
+            <div id="servicedesc">
+                <p class="cyu-service-prefix">Vous êtes sur le point de vous connecter via l'outil :</p>
+                <strong><i class="mdi mdi-web" aria-hidden="true"></i>Ressources documentaires BU</strong>
+                <p>Portail d’accès aux ressources documentaies des bibliothèques universitaires.</p>
+                </div>
+        </div>
+    </div>
+        </div>
+
+        <div class="form-wrapper">
+
+            <form method="post" id="fm1" action="login" onsubmit="loginFormSubmission();">
+                <div id="login-form-controls">
+                    <h2>
+                        <span>Enter Username & Password</span>
+                    </h2>
+
+                    <section class="cas-field form-group my-3" id="usernameSection">
+                        <p class="cyu-field-label"><span class="accesskey">U</span>sername:</p>
+                        <label for="username"
+                               class="mdc-text-field mdc-text-field--outlined control-label w-100">
+                            <span class="mdc-notched-outline">
+                                <span class="mdc-notched-outline__leading"></span>
+                                <span class="mdc-notched-outline__notch">
+                                    <span class="mdc-floating-label"><span class="accesskey">U</span>sername:</span>
+                                </span>
+                                <span class="mdc-notched-outline__trailing"></span>
+                            </span>
+                            <input class="mdc-text-field__input form-control" id="username"
+                                   size="25"
+                                   type="text"
+                                   accesskey="u"
+                                   autocapitalize="none"
+                                   spellcheck="false"
+                                   autocomplete="username"
+                                   aria-describedby="usernameValidationMessage"
+                                   required name="username" value="" /></label>
+
+                        <div class="mdc-text-field-helper-line invalid-feedback">
+                            <div class="mdc-text-field-helper-text mdc-text-field-helper-text--validation-msg">
+                                <span id="usernameValidationMessage">Username is a required field.</span>
+                            </div>
+                        </div>
+
+                        <script type="text/javascript">
+                            /*<![CDATA[*/
+                            let username = "";
+                            let disabled = false;
+
+                            if (username != null && username !== '') {
+                                $('#username').val(username);
+                                if (disabled) {
+                                    $('#usernameSection').hide();
+                                }
+                            }
+                            /*]]>*/
+                        </script>
+                    </section>
+
+                    <section class="cas-field form-group my-3 mdc-input-group form-group" id="passwordSection">
+                        <p class="cyu-field-label"><span class="accesskey">P</span>assword:</p>
+                        <div class="mdc-input-group-field mdc-input-group-field-append">
+                            <label for="password"
+                                   class="mdc-text-field caps-check mdc-text-field--outlined control-label mdc-text-field--with-trailing-icon control-label w-100">
+                                    <span class="mdc-notched-outline">
+                                        <span class="mdc-notched-outline__leading"></span>
+                                        <span class="mdc-notched-outline__notch">
+                                            <span class="mdc-floating-label"><span class="accesskey">P</span>assword:</span>
+                                        </span>
+                                        <span class="mdc-notched-outline__trailing"></span>
+                                    </span>
+                                <input class="mdc-text-field__input form-control pwd"
+                                       type="password"
+                                       id="password"
+                                       size="25"
+                                       required
+                                       accesskey="p"
+                                       aria-describedby="passwordValidationMessage"
+                                       autocomplete="current-password" name="password" value=""/><button
+                                        class="reveal-password mdc-button mdc-button--unelevated mdc-input-group-append mdc-icon-button btn btn-primary"
+                                        tabindex="-1" type="button" title="Toggle password">
+                                    <i class="mdi mdi-eye reveal-password-icon fas fa-eye" aria-hidden="true"></i>
+<!--                                    <svg class="mdi mdi-eye reveal-password-icon" version="1.1" id="Calque_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"--><!--                                         viewBox="0 0 400 400" style="enable-background:new 0 0 400 400;" xml:space="preserve">--><!--                                                    <style type="text/css">--><!--                                                        .st0{fill:#FFFFFF;}--><!--                                                    </style>--><!--                                        <path class="st0" d="M204.5,283.1c47.5,0,86.1-37.2,86.1-83.1c0-45.9-38.6-83.1-86.1-83.1c-47.5,0-86.1,37.2-86.1,83.1--><!--                                                        C118.4,245.9,157,283.1,204.5,283.1"/>--><!--                                        <path class="st0" d="M204.5,105.5C93.1,106,29.6,200,29.6,200c83.6,99,175,93.7,175,93.7c104.5-0.3,166.3-93.7,166.3-93.7--><!--                                                        C297.6,100,204.5,105.5,204.5,105.5z M203.8,282.1c0,0-82.5,4.6-157.8-81.2c0,0,57.3-81.5,157.8-81.9c0,0,83.9-4.7,150,81.9--><!--                                                        C353.8,200.9,298.1,281.9,203.8,282.1z"/>--><!--                                    </svg>--></button>
+                            </label>
+                            <div class="mdc-text-field-helper-line invalid-feedback">
+                                <div class="mdc-text-field-helper-text mdc-text-field-helper-text--validation-msg">
+                                    <span id="passwordValidationMessage">Password is a required field.</span>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <div class="mdc-text-field-helper-line invalid-feedback caps-warn">
+                            <div class="mdc-text-field-helper-text mdc-text-field-helper-text--persistent mdc-text-field-helper-text--validation-msg text-danger">
+                                <span >CAPSLOCK key is turned on!</span>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="cas-field form-group my-3">
+                        </section>
+
+                    <section class="cas-field">
+                        <input type="hidden" name="execution" value="3182a0de-2690-40c1-8779-547901719c66_ZXlKaGJHY2lPaUpJVXpVeE1pSXNJblI1Y0NJNklrcFhWQ0lzSW10cFpDSTZJbU5tWXpOaE1qUXlMVE13T0dFdE5EQm1OeTA0TVdZeExXSXlNR05qWWpjeE9XSmpaaUo5LlM5Rld3cGtYSWNsUWMtQUhaVmhpdW00U0I5bnk0VXBZd0JIVkh2cE4zVkpBMjRKRkxNcHpQam9uTlp6bXJOM19ZRmw2akhhb1VxRzRVU1JzYkZVeUdNVXhuQVBJcERLSS14dUZwMlBoZ3NBdG5IZWcxbG9hSF9Bejc1LXQyb2p0RXR1ZzNrZXV1UkhsU2taaTNIaGExOGhlX2dHdU94VUx5eDExOFM2RlpIb19KdV96c296Q0dXSFV3OEtPaEs2WGhsN190TFFmZGE3bi0tcE52R2d2OGtKWjZHeU9Iek0yZXBDUDhpQ3RNSXlFZE5vd2lCZEZrTm5Nd1NVQ0pQQlpnVmdQWFA1dVZlYVVNdUM2WHR4T2dCZzNsUnFVM2NibE4wSjBneFdhV0JvX0Vsd1ljbXdreW1DWjNXaWdvbHNHbHlZc1Q4RnprczlzSmRwMjBqRzBldUYyM3dCVkhacXBmbEN2bnk5TVlwdjVWMV9qUGVzVE8tcmhwc09iZzVfbEJvanBXbFVETDRkaHVISnFuZlhIcFgxVDNWVm1xcTRBY1B0aHJpTmdMWUFzVHp3OGRramZaQ2ZPcmhfbDQwR1NxdHpBeHVoY1cxdklKTDdDRlc0NWR6azIyWl90cWJWbVVHNHVwbGJCY2dMZW5TUzdmeklVYlFyY1c2M3luMWplLWNDb1lXTkwydW9tcUpKNnlRdkFrOUdXbHI3aXBFMnBFdTdrc1EwYUROdmpaR0dwYU5ZS1RUcTJhSDFQVjJ0ZnM5cE9tTEtBbUVrMjJNak03dk9pT3NqWFVpZ2JleU15V0ZrZFp5Y051MzYxaXlNUS0yQkl0MXdQeVFUTzVOVGRuMFZjUV83MzhfT09hLTBJODJEcGxaZFFSWXVVRFlLVE52ZXVLM1pnQ1oxR3FOckJ0bGkwSHhKQ2QwVG5sUVRjMTJRVHJEMkJPNG9CMExCcUNIVTd6R1phSTM3aTdZbDktQ29zeTc1Nml1cnhSY20tRlBIeDJDbVJXYzlpZ3JUcFNsSmd4cy16cnc1WkpXbDh3UUhRTGZfVXZ6emJWbVFiZU91dlMwYkptcVRJSnVfVkhBUDd6WWV3RWhvOWxkU0RJM3A5NkNqcVV2aGhDZDdTMW9sc2h3YWZ4Ym5hV1U5elAyUlhXN0pKalJoNGx4WVBYZkNDbzBpc1hXQzMxR3ctRHB6Umh1bmlEZm41SXNYQUJad1VLd2dUSjhlRUp5a0Y3dWZPbHVpLXdieDBWY3ZGdVNqNHFlWUhoYzY5TEFRbF9hdG9BbFA2R25nWGpqVVhCZElvRnJEVHR6Y00wVGxhd3NXMUZXS3hFZmwxS3RxMVdoN2lYY3c5Vnc5cjhUeWtZLXBENmk2aGdOdVFxc1FUSjNUZnJ3TGt3SE9yWWFUTFB4LVNybHQzN0RDeW5paURISkVXQS1UeVFZM0lGRDJmc1gxaWNLeWFNQlpoLTdJYVdNby1scVUzeDhCa2VvREpwZWFnbGdOc252WXItVklydHlhUjE2RllhSGVKWkFHcS1nNjlyY2hxTGJPd2RxMHEwUXFIbE1Jb1puNnBjYXRuSUU3TDliVVpIcnFOOFIwYmp0dnlTdEdINGZkT1BKZHpIMS1TSThOM085ZThmRjhPcW9lcXRVc01maFRITG9iTlh6U1plemR5Q1VUNTFyRFZUTHZGdXh3S3VMejYxRUREd0ItNF9BS2paTk1iRE1fMWxuR2ljZm9HUy1SaURSSzFmTnFfTnlRT2dtNkt0TkhpS2xfNWJXS29RYU1aQ01GZHlyZjFwYjlDQk16SWg0Nk5BdFZRd3BQRXgxV1RDdUwxcEpVZFoxQ0ltY3h5alhhV01LWTBaN0lDY0VWTEU0VjhrQXRmZ1dnOVFxWlFDc3d3QlZwVEZXMFUwWnhVc3hucnVPZXlVUWRXSEg5NEJOaE1SQnFWUDRydi1fMkhjTnRFUlp6VmNaQmY2eFlxRjhaR185VlE1dW96RGdYRVp4ZVRScjAtbVJrdnYwOHhwajJfZXpxZG1kNHllaFRRVmItbS1CakoxMWJnTGZTUjExU2REZ19IYk5sNlhlTlpoLXNFalE2Uy1lU0VPOFBlVjltWHd5LXFaMG5vc3RPX0ZNbGJKazMwMGVqdFhXaGRUT0V1cUgxU0tLdTRXbTQzY0gtdzZFcFhGaFcwazkyR19iN1RYdURaOXJORTViLUFEZGFDcS1POVdGb0I4NVJuOWJVWGtZTmYzV1NXSG5McVpkdWJWZHUtd2w4Z2RabGpxd2F3S3czbElCRHJLa2ZGM0FCUDlOMDdaYVpBampEX0I5OEpDQWFsa3pqNzdjOGFxXzRtLUttZkhmSFlUMzhtUkkxZUdCR0R1ZVBOc0o4b0FHUnA5SGFPOVQ1NE9jd2UwWUNxZXJZLVhISGpxRkROa1cxYk4teTJ0NU1vbzlJWTJnT1ktWjVsMG9zek45Q3draW1aTVAwZlVpbXVRLXlVMW00VE9WQ25nQ0Jsa0NlcUREbml3LVZYelBHeDFqSWQwc2VETDZaN25tYzRpWGNmTnNDRjRTNUdoaXhQREVnN1hsbjdpZGJJYnZRUmczaldCNmVWNHZ6WTRUS0JKWXN4Y1FYUEJXeDZ0UW1mSTNsa0djMTczZ1RnU2xVUjk0R1NFNGVRS1lycG1LRnY1Y1VmNTRVQ3ItTGJiY0dsR2xPWDBlQVVzX2I5TFI4dmVBZkhMbVcyR1hLdVZBT2tzS0J1MnlWZWV6Xzc5UEtuMFM0dkFrUllEYVpGY2R4Q0I4bVhMN2w0aVRkeEFXb1V5MmgtWE1SUWZScUttZC1LS3VyT3Zpa1EzdmQzY0xRUlVLYjJweU54ckxleDFDQ1h3d1hhSmlVWjFtazJWZWdqOEZkNVJpaHE2bW9BMDl3UWZERGJWZ2dJVERXTU90eGphUkJOaVp1YWRDSXdoNkQyWDRUbWFXZUtGS3pob2pNV0duV04tNmc1MmF6T1QzcmYwOUlWQkJOOXd4U216cldkOGdqRGhrY2FCQVk5V0tEaDBIcG1aSXd4eFE4Yy13djZQX3dOTHlhWkpWVmFIdjlQbXRGaXR6V3U1dTljR1l1WGVETjZjZ0dKRXl4emZFcW41SURMRGZtUVdjTWZUUDJTTFJxTEQteUtNSzRVOVRlRE1XQTFMMjFGOVJ5TU1HUGFqZS1XcTFXaF8xWFNQb1l5cl91bEdLNmJJbTM0Vk13ZHFJZXdkaFMyZkFSLUR4MEljU0I2Z2h6cHM5Vkw4ek5CZVFtSmMtdlFZQ3JqcElsRmRzdVllZGlsdXZ5UVFpNmJucHBMdkVwQ0xuSjRRdzNNRWlrdHVDc1pTZ0tsUmZOTmhYMVl3emYtYlB3REg1Q2I4ZEFFOEc5WTNVM3VCY2pLM3hObW9mS3MwYlhPNWEwSkZVVWFKM1NhcGRzQWEybnNNcjlIdUlmTkx2MHU4MVg5WDN5ZUJPUHFRUFYwZ2tBRkY0bEZNUFlmRmdRS3BqN2RVMkVaZlljZ3pWM2tHN3hZMjhQdGk2b1lLMGhXNF9EQWU3RVJ6TENSN2tTVlg0RmhzN2IyYkpDSGZheFJOdVlKcTlrVmhrQ3pFOFlCd3BvRzFBNmFyRjF6YmJMT2c5VzM4emxZZXJyVk5GVDBjNVE4cjd2a09EMWozZ2JvQmxIdFhEVnY1VXRld2ZGWjdhV2g0VEVBTU9fQXdyaTMxMTFycm9OY1dDZkM1WnQtWVVrQmdJTkpLNlJyQ21yUnV3UUdCdGg5MnF6dkNMSS1PeU1fS2FmNG1URDM0VXVrUHRkWU12a1FVSENvY1ZzSlNhbE5ELVJWX0ppbk1mUkZfYlVXaV82QWU1TzlzTUI2N2p0bWN0SUZoNkZVOTRvWGViLXlZaWZCUjdZUk1FVWkzMXdLSF9yVzNUcHRWUTVZZU9xSjc2dlpQZWJFektsSEJQZmtTel9UR0FxTF9RdUY1SFFReHo4d0dJcnNISVZXNVdEYmlNT0k4WEo5RzVtRks5clNtUFJwUy1lVmlqTWR2R3NBOHpIQzlVdlVyOWNGWUJ1ZTd3MU9ubUdyQU5PU09XLXRBWjlieW8zMDdxaFdQREJfaTRmeVZwSTdjVUJCa2xTR0NGU0VkOVNhQS1TLTVTcHlEYlZzcEpLR3hBQ2FZVGtxTGtnVmJlWUI3Q0habnhwdGtQTmpZcHp5OGtsNVYtQ05QT2FNRW5CM2w0T0poTzI5T3Vka2JuQVRnb3ByaGV6QjhKN0xZVk9pYW9oMnlJZ3IxQXJtRHVUN285Vm9sM2hTZmVtSlFWV0N4d0hwdU9IcHg3VDhWUVI2OUxhQVlVemtEOUpiQ2VGbGVXdUtwYkpyWmFMN29wWHlFbV83X04wdlVvOHdWN1hWSmRQY1FTVFpmSjRTZl9maDB4QXo1M3VFeE4yamR4Y3VzdjdzYmhzakc0NDNNQ25tYllSeDlmZDBhQWNoUEgxTW1kTnp4OUNqNkxLSzZEcDY5dmQxTGhUaTZfMmtRaURRUzVOUC02RmVGUkpNYmVHNXk5dWtFRUtaWjZPbjJTRUhONjhLeDVzam5SXzNFaEw3My1yT3VZcUZQUGhEWGZYZWJGb0FEd0gyYzVXLXBXdWdCdUhHMEl1ZkpCQnRHUUl1YmNJeGdScF9fTFdDaE9hWXF3ekhrSFp4Q2ZIcXFGVHRCUS1XZU0yNG1XQjNmVFB2bkVLRWliSFRuX3NfLXZDLUFVempxTFlfOFNwV21LYTdjcTdsajhscThzeGJPWmFhZ3d4ZzFHSWJSdUoxX0V4NGpkYjVqRW5IRVd5SkVXbmFJMTdZSzRvS1cyTkJYYzc0VHU4cFU3QV8tcE1OdXVvT0hmZEk2ZlpIdVdQakFjSzhGeFdjLVlTaUVNbmZLSnFfTmJOTzBzTExQaDRfbThoSWtBXzJKMUNUUWdhX0plOTY3blhuTy12MXNNNk5GdkJaeHVXWXlOa2piNXlXOTkzM1RxMXEtUXl2SWd4SVBIMDVJUE05Y2tNZlNlOU1kbHIyUE9mOWRpY0gxaFJGUl9HSmFzQmVDMmg2WV9ndFpuMTdmNjlobWhzRGVja3RGTVEwRlVDb3gwcDdDdnl2Wkk1aFExdWFHZVFsTHZfc3NNWWpuZkZLRFlEMjNiLXFVRFhOYURLNTFuckh4RW1qU0VndFVBZEw1VXhfdFRMRmNHbUEySk0yOEdySzhrWWhiRGNDQWlwWHBnbDNjSmN4ejNMaWVtTkJ5LXY3OXhzZXB3djlCc2o2NUhjRmpKam1qZVE4Mzg4a0NwVkE3S0pRVjlQT1hUMktZWUdlVjhKNTl5OWxocHBYQVEya2dZQzFUVzgtYVNTY3QxempWaG5GcUZ6RXNsM2I4RE5mNEpOeHFRTEd1Sndpb0NhUTZuZUdPZ3YzMDM3b0xfeDUyZXFXcUpIb2NPZmNhdDJHeWIzN2lWc2VvNUxkd2c0RnJackNQU3VnRE1NeUNsUjZ3TzdySUF5WlBiZExFbnZ4Y0lSRVc2eW5QVkZ3ZkhpY2tSeXdKMk4wUnBXZ0g4Nnp4QWJwaFh3bHBCQVZBek9YSmlMdXh5SGNiSGRwR2IxYzZyM256M1dfUktQM1hReXlOZi1wUlBveUJDVmlua2FHbWJ5djljOU10Ml8tVkxJcmk0WUw3T3U0by1WenNBQUxPZGV2RnpacGZ2RnJBNTVQV0xwUTZzcEx5bUtOU05icHhibEU5SFZkOG8xZHRDMnhzYnR1VEprR283TVFRX1BlRUZwRFcwN1IyQXVwTW9iRE84U1dGQ3VMY1NlLV91T0R2N2Vpb3Y0cFYzMFkxdkdQSW1HQzl5UVEtX3lJS3dYQk5EMmtJcjlIUlJCZF9ReFVWVzFzeE5DeDhwa2lxcll4NGRzVnVLTndXeE16QS1XSEt2N2FDblRyeElCSVpWMXRrQldpR1VqM1ByNHV4R1JSOGp3VllUNHhSOEh2WUdJZmtRUFFUd3pVa1dmWlZSeGpEbEVzYnhNbTBDUFFGSGYyZWFXNVZVYzNDSWktY0hSTkwtUnJYc0Ryc2ZMX3RFd3hRQnhSOUlMeWVLYkVzTkF1TDBFc014QnNGOHNBRGpzN0h6Z2NIQ3FDR29iLTFLOXZtWE9jNFkyQzItYzg5eE05TVYwSzhvTWdDUnlWYkxoU0gyd0lxSlJZeWI3TmxLMEJfRnRhR3llM0xTN21FSlpIOTEyODJhNFVXTUQwWXd5WkhkekFhVldkakFQRTBRaFJIX1Q4ZXZWYUlZckFUN0J0QlQzYzBJOEthOFZGTDZ1blN0YXFNN2Y5MVpMVks4b2ZnZWFTMktfNGt6TVlTSjZ5TXh3Zkx5c3Bhcnl2Q1M0WlY1di0yb3luaWZvSjhJT3NfRU1USktxRjZra2lvRWpkakRhcm9ZQld3TXZia3RmQXJaUU5sc19mVzlxUk9Hc0dSNHhIVDU3NXhlRUZENmFSUEZsMlRqT3QwY0thXzRSdFNMeGhaRXdvRmRzUGVxdmNfRFdtTWtsVmktcjRkTE4tOGNQYXMzWElzYkRLd0tpRnBwVUZWcjRiS0wyb3BTYkQxRGRlbk81OVdQS2dCSFVKY3VNc0p1VUNiZWNiZXpvNVVoRHEzbURoVnpLZWhkWHFybVdDZFQtSElral81VWJGLUNCZVdtaVkxU2tzQXhzMlZ3R2lJODMyRDZvN284TlBEUTU1TFE4Y0RUcGtzdWZPSHNhVXJxcFVpTGw3TEVZZWFPNUItYWJjX3JjUGpMYzFjQ1MwYXhobEQweDBaXzZnbTVBYXo3aXF2OTNOUzgwSXE3MEpsQ3I0NThkVjBYOUVHcThXZmVuNnNXOGtxOWh0V3RXVWs2NUNNM1ctSW0xZTA0ZzFtQ05UWGhyR2RzbURLa3pZdVNUNkRBTjRYdXRuM0hiOHcyeW1DdzNyTU1HMi1IVUxxWkdwdTROVUFJSUt3elAwV0Z3SEVNWkU5UmN5YlV5ZG1xVDYxdW8zcHZIempHUUF3U2pMcGVuUXhLOHlLc0d1NUN3YU9VOFIzRzAxb2RfU1pJZFZ2YW1OU0VXOGh6YzdqUm1uNGxFQ21LZWNjcUNpemdlclp6RmhsQ1hGM29hTEk5amZpZ0pROVJXenVSUXBLSWIxVkpXSnZJcUtxUTlkaXNhbGVodlpWTjFqNVk1YTV0YkoydUd4Y3BtN1ZBLi1sV3daLW55TGJHSWdhSDlRRW1xTXdVTWJtUXdRS2lRaUl4eWlRT1lobDMxUEhuX2tZZy1DV1VDTHlYQXVlZTk5WHdBX1NpU2h6LWMtSGVOeWVXQ0FR"/><input type="hidden" name="_eventId" value="submit"/><input type="hidden" name="geolocation"/><input type="hidden" name="deviceFingerprint"/><script type="text/javascript">
+                            let client = new ClientJS();
+                            let fingerprint = client.getFingerprint();
+                            $('[name="deviceFingerprint"]').val(fingerprint);
+                        </script>
+                    </section>
+
+                    <button
+                class="mdc-button mdc-button--raised btn btn-primary btn-primary"
+                name="submitBtn"
+                id="submitBtn"
+                accesskey="l"
+                type="submit">
+            <i class="mdi mdi-login fas fa-shield-alt" aria-hidden="true"></i>
+            <span class="mdc-button__label">Login</span>
+        </button>
+
+        </div>
+            </form>
+
+            <hr class="my-4"/><div>
+                <div id="pmlinks" class="my-2">
+        <div class="mt-2">
+            <span class="mdi mdi-account" aria-hidden="true"></span>
+            <span class="is-link"><a href="https://monmotdepasse.cyu.fr/">Forgot your password? </a></span>
+        </div>
+    </div>
+                </div>
+
+            <script type="text/javascript">
+                /*<![CDATA[*/
+                var i = "One moment please..."
+                var j = "Login"
+                    /*]]>*/
+                    $(window).on('pageshow', function () {
+                        $(':submit').prop('disabled', false);
+                        $(':submit').attr('value', j);
+                    });
+                $(document).ready(function () {
+                    $("#fm1").submit(function () {
+                        $(":submit").attr("disabled", true);
+                        $(":submit").attr("value", i);
+                        return true;
+                    });
+                });
+            </script>
+        </div>
+
+        <div>
+            <div id="sidebar">
+            <div class="sidebar-content">
+                <p class="is-link">For security reasons, please <a href="logout">log out</a> and exit your web browser when you are done accessing services that require authentication!</p>
+            </div>
+        </div>
+        </div>
+    </div>
+            </section>
+
+            <span>
+                </span>
+        </div>
+
+    </div>
+</div>
+        </main>
+    </div>
+
+    </body>
+
+</html>
