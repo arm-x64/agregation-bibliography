@@ -1,0 +1,221 @@
+document.addEventListener('DOMContentLoaded', function () {
+	'use strict';
+
+	var scrollLabel = 'Faire defiler vers le contenu';
+	var cookieLabel = 'Gestion des cookies';
+	var scrollSelector = 'a.scroll-down-container';
+	var cookieSelector = '#tarteaucitronManager';
+	var relevantSelector = scrollSelector + ', ' + cookieSelector;
+
+	function normalizeText(value) {
+		return value ? value.replace(/\s+/g, ' ').trim() : '';
+	}
+
+	function ensureId(element, prefix) {
+		if (element.id) {
+			return element.id;
+		}
+
+		ensureId.counter += 1;
+		element.id = prefix + '-' + ensureId.counter;
+
+		return element.id;
+	}
+	ensureId.counter = 0;
+
+	function isHashOnlyHref(element) {
+		var href = normalizeText(element.getAttribute('href'));
+		return href === '' || href === '#';
+	}
+
+	function isMeaningfulTarget(element) {
+		if (!element || !element.tagName) {
+			return false;
+		}
+
+		if (element.hasAttribute('hidden') || element.getAttribute('aria-hidden') === 'true') {
+			return false;
+		}
+
+		if (
+			element.matches('main, [role="main"], .et_pb_section, .et_pb_row, section, article')
+		) {
+			return true;
+		}
+
+		return false;
+	}
+
+	function findNextTargetFrom(element) {
+		var main = document.getElementById('main-content') || document.querySelector('main, [role="main"]');
+		var current = element;
+
+		while (current) {
+			var sibling = current.nextElementSibling;
+
+			while (sibling) {
+				if (isMeaningfulTarget(sibling)) {
+					return sibling;
+				}
+
+				var nested = sibling.querySelector('main, [role="main"], .et_pb_section, .et_pb_row, section, article');
+				if (nested && isMeaningfulTarget(nested)) {
+					return nested;
+				}
+
+				sibling = sibling.nextElementSibling;
+			}
+
+			current = current.parentElement;
+		}
+
+		return main;
+	}
+
+	function getAccessibleName(element, fallbackLabel) {
+		var ariaLabel = normalizeText(element.getAttribute('aria-label'));
+		if (ariaLabel) {
+			return ariaLabel;
+		}
+
+		var ariaLabelledby = normalizeText(element.getAttribute('aria-labelledby'));
+		if (ariaLabelledby) {
+			var labelledbyText = ariaLabelledby.split(/\s+/).map(function (id) {
+				var labelElement = document.getElementById(id);
+				return labelElement ? normalizeText(labelElement.textContent) : '';
+			}).join(' ');
+
+			if (normalizeText(labelledbyText)) {
+				return normalizeText(labelledbyText);
+			}
+		}
+
+		var text = normalizeText(element.textContent);
+		if (text) {
+			return text;
+		}
+
+		var image = element.querySelector('img[alt]');
+		if (image) {
+			var alt = normalizeText(image.getAttribute('alt'));
+			if (alt) {
+				return alt;
+			}
+		}
+
+		return fallbackLabel;
+	}
+
+	function processScrollDownLink(link) {
+		if (!link || link.dataset.upcThirdPartyPatched === 'true') {
+			return;
+		}
+
+		// Divi genere deja ce controle. On corrige seulement son nom accessible
+		// et, si possible, sa cible vide.
+		link.dataset.upcThirdPartyPatched = 'true';
+
+		if (!normalizeText(link.getAttribute('aria-label'))) {
+			link.setAttribute('aria-label', scrollLabel);
+		}
+
+		var icon = link.querySelector('.et-pb-icon');
+		if (icon) {
+			icon.setAttribute('aria-hidden', 'true');
+		}
+
+		if (isHashOnlyHref(link)) {
+			var sourceContainer = link.closest('.et_pb_fullwidth_header, .et_pb_fullwidth_header_section, .et_pb_section');
+			var target = findNextTargetFrom(sourceContainer || link);
+
+			if (target) {
+				link.setAttribute('href', '#' + ensureId(target, 'upc-scroll-target'));
+			}
+		}
+	}
+
+	function processCookieManager(element) {
+		if (!element || element.dataset.upcThirdPartyPatched === 'true') {
+			return;
+		}
+
+		// Le gestionnaire de cookies injecte ce markup dynamiquement. On conserve
+		// donc le meme noeud et on corrige uniquement la semantique exposee.
+		element.dataset.upcThirdPartyPatched = 'true';
+
+		var accessibleName = getAccessibleName(element, cookieLabel);
+		if (!normalizeText(element.getAttribute('aria-label')) && !normalizeText(element.textContent)) {
+			element.setAttribute('aria-label', accessibleName);
+		}
+
+		if (!normalizeText(element.textContent)) {
+			var cookieIcon = element.querySelector('img, svg, .et-pb-icon');
+			if (cookieIcon) {
+				cookieIcon.setAttribute('aria-hidden', 'true');
+			}
+		}
+
+		if (element.tagName === 'A' && isHashOnlyHref(element)) {
+			element.dataset.upcOriginalHref = '#';
+			element.removeAttribute('href');
+			element.setAttribute('role', 'button');
+			element.setAttribute('tabindex', '0');
+		}
+
+		if (!element.hasAttribute('aria-haspopup')) {
+			element.setAttribute('aria-haspopup', 'dialog');
+		}
+
+		if (element.tagName !== 'BUTTON' && element.dataset.upcKeyboardBound !== 'true') {
+			element.dataset.upcKeyboardBound = 'true';
+			element.addEventListener('keydown', function (event) {
+				if (event.key === ' ' || event.key === 'Enter') {
+					event.preventDefault();
+					element.click();
+				}
+			});
+		}
+	}
+
+	function processNode(root) {
+		if (!root || root.nodeType !== Node.ELEMENT_NODE || !root.isConnected) {
+			return;
+		}
+
+		if (!root.matches(relevantSelector) && !root.querySelector(relevantSelector)) {
+			return;
+		}
+
+		if (root.matches(scrollSelector)) {
+			processScrollDownLink(root);
+		}
+
+		if (root.matches(cookieSelector)) {
+			processCookieManager(root);
+		}
+
+		root.querySelectorAll(scrollSelector).forEach(processScrollDownLink);
+		root.querySelectorAll(cookieSelector).forEach(processCookieManager);
+	}
+
+	processNode(document.documentElement);
+
+	var observer = new MutationObserver(function (mutations) {
+		mutations.forEach(function (mutation) {
+			mutation.addedNodes.forEach(function (node) {
+				if (node.nodeType !== Node.ELEMENT_NODE) {
+					return;
+				}
+
+				processNode(node);
+			});
+		});
+	});
+
+	if (document.body) {
+		observer.observe(document.body, {
+			childList: true,
+			subtree: true
+		});
+	}
+});
