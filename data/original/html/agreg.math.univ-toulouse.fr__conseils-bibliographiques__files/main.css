@@ -1,0 +1,208 @@
+body {
+  background: #fafafa;
+  color: #333333;
+  margin-top: 5rem;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #444444;
+}
+
+ul {
+  margin: 0;
+}
+
+.site-header .navbar-nav .nav-link {
+  color: #cbd5db;
+}
+
+.site-header .navbar-nav .nav-link:hover {
+  color: #ffffff;
+}
+
+.site-header .navbar-nav .nav-link.active {
+  font-weight: 500;
+}
+
+.content-section {
+  background: #ffffff;
+  padding: 10px 20px;
+  border: 1px solid #dddddd;
+  border-radius: 3px;
+  margin-bottom: 20px;
+}
+
+.article-title {
+  color: #444444;
+}
+
+a.article-title:hover {
+  color: #428bca;
+  text-decoration: none;
+}
+
+.article-content {
+  white-space: pre-line;
+}
+
+.article-img {
+  height: 65px;
+  width: 65px;
+  margin-right: 16px;
+}
+
+.article-metadata {
+  padding-bottom: 1px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid #e3e3e3
+}
+
+.article-metadata a:hover {
+  color: #333;
+  text-decoration: none;
+}
+
+.article-svg {
+  width: 25px;
+  height: 25px;
+  vertical-align: middle;
+}
+
+.account-img {
+  height: 125px;
+  width: 125px;
+  margin-right: 20px;
+  margin-bottom: 16px;
+}
+
+.account-heading {
+  font-size: 2.5rem;
+}
+
+/****************************
+
+MODIFS FB 
+
+****************************/
+
+.card td {
+    font-weight:400;
+    font-size:1rem;
+}
+
+.card-header {
+    background-color:rgba(0,0,0,.1);
+}
+
+.card {
+    border-color : rgba(0,0,0,.4);
+}
+
+     .fc-list-item a
+      { 
+        cursor:default;
+      }
+
+     .fc-list-item
+     {
+       font-weight : 400; !important
+     }
+     
+      a.fc-time-grid-event
+      { 
+        cursor:default;
+      }
+
+      .fc-time
+      {
+	  font-size:90% !important;
+      }
+      
+     .fc-event
+     {
+     font-size: 0.85rem;
+     font-weight : 400;
+     margin: 0.12rem; !important
+     }
+
+     /* .fc-event .badge */
+     /* { */
+     
+     /*   font-size: 85%; */
+     /* } */
+     
+     /* .card .badge */
+     /* { */
+     /* font-size: 85%; */
+     /* font-weight : 400 ; */
+     /* margin-right : 0.2rem; */
+     /* margin-bottom : 0.3rem; */
+     /* } */
+
+     .fc-center h2
+     {
+	 display: inline;
+	 padding:1rem;
+     }
+
+ 
+/****************************
+
+MINI TABLE DES MATIERES
+
+****************************/
+    
+     .anchor {
+	 display:block;
+	 padding-top:5rem;
+	 margin-top:-5rem;
+     }
+
+     nav[data-toggle=toc] {
+	 max-width:12%;
+     }
+     
+     nav[data-toggle=toc] .nav>li>a {
+	 font-size: 1.2em;
+	 bg-color:white;
+     }
+
+
+     h1 {
+	 color:DarkRed;
+     }
+     
+     h2 {
+	 color:DarkGreen;
+     }
+     
+     h3 {
+	 color:DarkBlue;
+     }
+
+     
+.fas.disabled,
+.fas[disabled],
+.disabled > .fas,
+[disabled] > .fas {
+  opacity: 0.2;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+a[href*=".pdf"] {
+    background:url(/static/icons/pdf-icon.png) no-repeat left center;
+    padding-left:25px;
+}
+
+a[href*=".py"] {
+    background:url(/static/icons/python-icon.png) no-repeat left center;
+    padding-left:25px;
+    background-size: 20px;
+}
+
+a[href*=".ipynb"] {
+    background:url(/static/icons/jupyter-icon.png) no-repeat left center;
+    padding-left:25px;
+    background-size: 20px;
+}

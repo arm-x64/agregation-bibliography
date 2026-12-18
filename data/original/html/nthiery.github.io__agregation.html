@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<!-- saved from url=(0037)https://nthiery.github.io/agregation/ -->
+<html lang="fr" data-content_root="./"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Bienvenue — Préparation à l'agrégation externe de Mathématiques d'Orsay et ENS Paris-Saclay, Option C: algèbre et calcul formel</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <span>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </span>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="./nthiery.github.io__agregation_files/theme.css" rel="stylesheet" media="">
+<link href="./nthiery.github.io__agregation_files/pydata-sphinx-theme.css" rel="stylesheet" media="">
+
+    <link rel="stylesheet" type="text/css" href="./nthiery.github.io__agregation_files/pygments.css" media="">
+    <link rel="stylesheet" type="text/css" href="./nthiery.github.io__agregation_files/sphinx-book-theme.css" media="">
+    <link rel="stylesheet" type="text/css" href="./nthiery.github.io__agregation_files/togglebutton.css" media="">
+    <link rel="stylesheet" type="text/css" href="./nthiery.github.io__agregation_files/copybutton.css" media="">
+    <link rel="stylesheet" type="text/css" href="./nthiery.github.io__agregation_files/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" media="">
+    <link rel="stylesheet" type="text/css" href="./nthiery.github.io__agregation_files/sphinx-thebe.css" media="">
+    <link rel="stylesheet" type="text/css" href="./nthiery.github.io__agregation_files/proof.css" media="">
+    <link rel="stylesheet" type="text/css" href="./nthiery.github.io__agregation_files/sphinx-design.min.css" media="">
+  
+  <!-- So that users can add custom icons -->
+  <script defer="" src="./nthiery.github.io__agregation_files/fontawesome.js.download"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="./nthiery.github.io__agregation_files/bootstrap.js.download">
+<link rel="preload" as="script" href="./nthiery.github.io__agregation_files/pydata-sphinx-theme.js.download">
+
+    <script src="./nthiery.github.io__agregation_files/documentation_options.js.download"></script>
+    <script src="./nthiery.github.io__agregation_files/doctools.js.download"></script>
+    <script src="./nthiery.github.io__agregation_files/sphinx_highlight.js.download"></script>
+    <script src="./nthiery.github.io__agregation_files/clipboard.min.js.download"></script>
+    <script src="./nthiery.github.io__agregation_files/copybutton.js.download"></script>
+    <script src="./nthiery.github.io__agregation_files/sphinx-book-theme.js.download"></script>
+    <script>let toggleHintShow = 'Cliquez pour afficher';</script>
+    <script>let toggleHintHide = 'Cliquez pour masquer';</script>
+    <script>let toggleOpenOnPrint = 'true';</script>
+    <script src="./nthiery.github.io__agregation_files/togglebutton.js.download"></script>
+    <script src="./nthiery.github.io__agregation_files/translations.js.download"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="./nthiery.github.io__agregation_files/design-tabs.js.download"></script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script async="async" src="./nthiery.github.io__agregation_files/sphinx-thebe.js.download"></script>
+    <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
+    <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
+    <script>window.MathJax = {"options": {"processHtmlClass": "tex2jax_process|mathjax_process|math|output_area"}}</script>
+    <script defer="defer" src="./nthiery.github.io__agregation_files/tex-mml-chtml.js.download"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'index';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="https://nthiery.github.io/agregation/genindex.html">
+    <link rel="search" title="Recherche" href="https://nthiery.github.io/agregation/search.html">
+    <link rel="next" title="Introduction" href="https://nthiery.github.io/agregation/Introduction/README.html">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="docsearch:language" content="fr">
+  <meta name="docsearch:version" content="">
+  
+    
+    <script src="./nthiery.github.io__agregation_files/searchtools.js.download"></script>
+    <script src="./nthiery.github.io__agregation_files/language_data.js.download"></script>
+    <script src="./nthiery.github.io__agregation_files/searchindex.js.download"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="https://nthiery.github.io/agregation/#main-content">Passer au contenu principal</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Haut de page</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center" action="https://nthiery.github.io/agregation/search.html" method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search" class="form-control" name="q" placeholder="Search this book..." aria-label="Search this book..." autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false">
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Alerte de version"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Navigation dans le site">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Recherche" aria-label="Recherche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Recherche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Recherche" aria-label="Recherche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Recherche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="Sur cette page">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+    
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="https://nthiery.github.io/agregation/#">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">Préparation à l'agrégation externe de Mathématiques d'Orsay et ENS Paris-Saclay, Option C: algèbre et calcul formel</p>
+  
+</a></div>
+        <div class="sidebar-primary-item">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Recherche" aria-label="Recherche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Recherche</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
+        <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
+    <div class="bd-toc-item navbar-nav active">
+        
+        <ul class="nav bd-sidenav bd-sidenav__home-link">
+            <li class="toctree-l1 current active">
+                <a class="reference internal" href="https://nthiery.github.io/agregation/#">
+                    Bienvenue
+                </a>
+            </li>
+        </ul>
+        <ul class="nav bd-sidenav">
+<li class="toctree-l1 has-children"><a class="reference internal" href="https://nthiery.github.io/agregation/Introduction/README.html">Introduction</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="https://nthiery.github.io/agregation/Introduction/Cours.html">Introduction</a></li>
+<li class="toctree-l2"><a class="reference internal" href="https://nthiery.github.io/agregation/Introduction/CoursCalculFormel.html">Calcul Formel: Qu’est-ce?</a></li>
+
+<li class="toctree-l2"><a class="reference internal" href="https://nthiery.github.io/agregation/Introduction/CoursSyst%C3%A8mesDeCalculMath%C3%A9matiques.html">Systèmes de calcul et SageMath</a></li>
+<li class="toctree-l2"><a class="reference internal" href="https://nthiery.github.io/agregation/Introduction/CoursMod%C3%A9lisation.html">Modélisation mathématique</a></li>
+<li class="toctree-l2"><a class="reference internal" href="https://nthiery.github.io/agregation/Introduction/DemoSymbolics.html">Démonstration: Calcul symbolique</a></li>
+<li class="toctree-l2"><a class="reference internal" href="https://nthiery.github.io/agregation/Introduction/TP.html">Travaux pratiques</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="https://nthiery.github.io/agregation/TrisEtComplexit%C3%A9/Cours.html">Tris et complexité</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="https://nthiery.github.io/agregation/TrisEtComplexit%C3%A9/TP.html">Travaux Pratiques</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1"><a class="reference internal" href="https://nthiery.github.io/agregation/Polynomes/TP_polynomes_enonce_2026.html">Rappels et anneaux de polynômes</a></li>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<li class="toctree-l1"><a class="reference internal" href="https://nthiery.github.io/agregation/Polynomes/TP_Euclide_enonce_2026.html">Euclide et compagnie</a></li>
+<li class="toctree-l1"><a class="reference internal" href="https://nthiery.github.io/agregation/Resultant/resultant_cours_TD_TP_1.html">Cours-TD-TP résultant – Première partie.</a></li>
+
+
+
+
+
+
+
+<li class="toctree-l1"><a class="reference internal" href="https://nthiery.github.io/agregation/Resultant/resultant_cours_TD_TP_2.html">Cours-TD-TP résultant – Deuxième partie.</a></li>
+
+
+
+
+<li class="toctree-l1"><a class="reference internal" href="https://nthiery.github.io/agregation/Crypto/TP_corps_finis_TD_TP.html">Rappels sur les corps finis</a></li>
+<li class="toctree-l1"><a class="reference internal" href="https://nthiery.github.io/agregation/Crypto/TP_crypto_enonce.html">Cryptographie et tests de primalité</a></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="https://nthiery.github.io/agregation/AlgebreLineaireFormesEchelon/Cours.html">Algèbre linéaire, formes normales et applications</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="https://nthiery.github.io/agregation/AlgebreLineaireFormesEchelon/AppletPivotDeGauss.html">Un exemple de mini applet: le pivot de Gauß</a></li>
+<li class="toctree-l2"><a class="reference internal" href="https://nthiery.github.io/agregation/AlgebreLineaireFormesEchelon/TP.html">Travaux Pratiques</a></li>
+<li class="toctree-l2"><a class="reference internal" href="https://nthiery.github.io/agregation/AlgebreLineaireFormesEchelon/TP-BibliothequeTsetlin.html">La bibliothèque de Tsetlin</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="https://nthiery.github.io/agregation/CodesCorrecteurs/README.html">Codes correcteurs</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="https://nthiery.github.io/agregation/CodesCorrecteurs/Cours.html">Codes correcteurs</a></li>
+<li class="toctree-l2"><a class="reference internal" href="https://nthiery.github.io/agregation/CodesCorrecteurs/TP.html">TP: Codage et décodage</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="https://nthiery.github.io/agregation/MultiplicationsRapides/README.html">Multiplications Rapides</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="https://nthiery.github.io/agregation/MultiplicationsRapides/Cours.html">Produits rapides</a></li>
+<li class="toctree-l2"><a class="reference internal" href="https://nthiery.github.io/agregation/MultiplicationsRapides/TP.html">Travaux Pratiques</a></li>
+<li class="toctree-l2"><a class="reference internal" href="https://nthiery.github.io/agregation/MultiplicationsRapides/Pr%C3%A9sentation.html">Présentation courte</a></li>
+</ul>
+</details></li>
+<li class="toctree-l1 has-children"><a class="reference internal" href="https://nthiery.github.io/agregation/GroupeSymetrique/Cours.html">Groupes symétriques et groupes de permutations</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l2"><a class="reference internal" href="https://nthiery.github.io/agregation/GroupeSymetrique/TP.html">TP</a></li>
+</ul>
+</details></li>
+</ul>
+
+    </div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement" class="flat" data-ea-publisher="readthedocs" data-ea-type="readthedocs-sidebar" data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+
+<div class="sbt-scroll-pixel-helper"></div>
+
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <span class="fa-solid fa-bars"></span>
+</button></div>
+      
+    </div>
+  
+  
+    <div class="header-article-items__end">
+      
+        <div class="header-article-item">
+
+<div class="article-header-buttons">
+
+
+
+
+
+<div class="dropdown dropdown-source-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Source repositories">
+    <i class="fab fa-github"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://github.com/nthiery/agregation" target="_blank" class="btn btn-sm btn-source-repository-button dropdown-item" title="Dépôt source" data-bs-placement="left" data-bs-toggle="tooltip">
+  
+
+<span class="btn__icon-container">
+  <i class="fab fa-github"></i>
+  </span>
+<span class="btn__text-container">Repository</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/nthiery/agregation/edit/main/index.md" target="_blank" class="btn btn-sm btn-source-edit-button dropdown-item" title="Suggest edit" data-bs-placement="left" data-bs-toggle="tooltip">
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-pencil-alt"></i>
+  </span>
+<span class="btn__text-container">Suggest edit</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li><a href="https://github.com/nthiery/agregation/issues/new?title=Issue%20on%20page%20%2Findex.html&amp;body=Your%20issue%20content%20here." target="_blank" class="btn btn-sm btn-source-issues-button dropdown-item" title="Ouvrez un problème" data-bs-placement="left" data-bs-toggle="tooltip">
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-lightbulb"></i>
+  </span>
+<span class="btn__text-container">Open issue</span>
+</a>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+
+
+<div class="dropdown dropdown-download-buttons">
+  <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Téléchargez cette page">
+    <i class="fas fa-download"></i>
+  </button>
+  <ul class="dropdown-menu">
+      
+      
+      
+      <li><a href="https://nthiery.github.io/agregation/_sources/index.md" target="_blank" class="btn btn-sm btn-download-source-button dropdown-item" title="Télécharger le fichier source" data-bs-placement="left" data-bs-toggle="tooltip">
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file"></i>
+  </span>
+<span class="btn__text-container">.md</span>
+</a>
+</li>
+      
+      
+      
+      
+      <li>
+<button onclick="window.print()" class="btn btn-sm btn-download-pdf-button dropdown-item" title="Imprimer au format PDF" data-bs-placement="left" data-bs-toggle="tooltip">
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-file-pdf"></i>
+  </span>
+<span class="btn__text-container">.pdf</span>
+</button>
+</li>
+      
+  </ul>
+</div>
+
+
+
+
+<button onclick="toggleFullScreen()" class="btn btn-sm btn-fullscreen-button pst-navbar-icon" title="Mode plein écran" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  
+
+<span class="btn__icon-container">
+  <i class="fas fa-expand"></i>
+  </span>
+
+</button>
+
+
+
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Thème" data-bs-title="Thème" data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Clair"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark" title="Sombre"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="Paramètres système"></i>
+</button>
+
+
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Recherche" aria-label="Recherche" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <i class="fa-solid fa-magnifying-glass fa-lg"></i>
+</button>
+<button class="sidebar-toggle secondary-toggle btn btn-sm pst-navbar-icon" title="Toggle secondary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+    <span class="fa-solid fa-list"></span>
+</button>
+</div></div>
+      
+    </div>
+  
+</div>
+</div>
+              
+              
+
+<div id="jb-print-docs-body" class="onlyprint">
+    <h1>Bienvenue</h1>
+    <!-- Table of contents -->
+    <div id="print-main-content">
+        <div id="jb-print-toc">
+            
+            <div>
+                <h2> Contenu </h2>
+            </div>
+            <nav aria-label="Page">
+                <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="https://nthiery.github.io/agregation/#intervenants">Intervenants</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="https://nthiery.github.io/agregation/#organisation-pratique">Organisation pratique</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="https://nthiery.github.io/agregation/#planning">Planning</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="https://nthiery.github.io/agregation/#quelques-references">Quelques références</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="https://nthiery.github.io/agregation/#option-c-de-l-agregation">Option C de l’agrégation</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="https://nthiery.github.io/agregation/#sagemath-sage">SageMath (Sage)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="https://nthiery.github.io/agregation/#informatique-et-programmation">Informatique et programmation</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="https://nthiery.github.io/agregation/#calcul-mathematique">Calcul mathématique</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="https://nthiery.github.io/agregation/#pour-les-enseignants">Pour les enseignants</a></li>
+</ul>
+            </nav>
+        </div>
+    </div>
+</div>
+
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section class="tex2jax_ignore mathjax_ignore" id="bienvenue">
+<h1>Bienvenue<a class="headerlink" href="https://nthiery.github.io/agregation/#bienvenue" title="Lien vers cette rubrique">#</a></h1>
+<section id="intervenants">
+<h2>Intervenants<a class="headerlink" href="https://nthiery.github.io/agregation/#intervenants" title="Lien vers cette rubrique">#</a></h2>
+<ul class="simple">
+<li><p>AB : Alexandre Bailleul (ENS)</p></li>
+<li><p>AV : <a class="reference external" href="http://anne.vaugon.vwx.fr/">Anne Vaugon</a> (Orsay)</p></li>
+<li><p>KT : Kevin Destagnol (Orsay)</p></li>
+<li><p>NT : <a class="reference external" href="http://nicolas.thiery.name/">Nicolas M. Thiéry</a> (Orsay)</p></li>
+<li><p>PLM : Pierre-Loïc Méliot (Orsay)</p></li>
+<li><p>YM : Yannis Monbru (ENS)</p></li>
+</ul>
+</section>
+<section id="organisation-pratique">
+<h2>Organisation pratique<a class="headerlink" href="https://nthiery.github.io/agregation/#organisation-pratique" title="Lien vers cette rubrique">#</a></h2>
+<p>Une semaine typique comporte:</p>
+<ul class="simple">
+<li><p>Un cours le mercredi matin de 9h à 12h</p></li>
+<li><p>Un TP le jeudi matin de 9h à 12h</p></li>
+</ul>
+<p>Tous les cours ont lieu dans le bâtiment 307 sur le campus d’Orsay.</p>
+<div class="tip admonition">
+<p class="admonition-title">Accès à SageMath en ligne</p>
+<ul class="simple">
+<li><p><a href="https://mydocker.universite-paris-saclay.fr/shell/join/gkctIyHvdZkofetGeMju" target="_blank">myDocker@Paris-Saclay</a></p></li>
+<li><p><a href="https://mydocker.universite-paris-saclay.fr/shell/join/gkctIyHvdZkofetGeMju/user-redirect/git-pull?repo=https%3A%2F%2Fgitlab.dsi.universite-paris-saclay.fr%2FM2MathAgregation%2FComputerLab%2F&amp;targetPath=Agregation%2FOptionC&amp;urlpath=lab%2Ftree%2FAgregation%2FOptionC%2Ftableau_de_bord.md%3Freset" target="_blank">tableau de bord du cours</a></p></li>
+</ul>
+</div>
+<div class="tip dropdown admonition">
+<p class="admonition-title">Pour travailler sur son ordinateur</p>
+<p>Les instructions ci-dessous supposent que vous avez SageMath installé sur votre
+ordinateur.</p>
+<ol class="arabic">
+<li><p>Lancez Sage avec son interface Jupyterlab</p></li>
+<li><p>Ouvrez un terminal dans cette interface</p></li>
+<li><p>Complétez votre installation de SageMath avec:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">pip</span> <span class="n">install</span> <span class="n">jupytext</span>
+<span class="n">uv</span> <span class="n">run</span> <span class="n">jupytext</span><span class="o">-</span><span class="n">config</span> <span class="nb">set</span><span class="o">-</span><span class="n">default</span><span class="o">-</span><span class="n">viewer</span> <span class="n">myst</span> <span class="n">markdown</span>
+</pre></div>
+</div>
+</li>
+<li><p>Téléchargez la base du matériel pédagogique avec:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">git</span> <span class="n">clone</span>
+<span class="n">https</span><span class="p">:</span><span class="o">//</span><span class="n">gitlab</span><span class="o">.</span><span class="n">dsi</span><span class="o">.</span><span class="n">universite</span><span class="o">-</span><span class="n">paris</span><span class="o">-</span><span class="n">saclay</span><span class="o">.</span><span class="n">fr</span><span class="o">/</span><span class="n">M2MathAgregation</span><span class="o">/</span><span class="n">ComputerLab</span><span class="o">.</span><span class="n">git</span> <span class="n">Agregation</span><span class="o">/</span><span class="n">OptionC</span>
+</pre></div>
+</div>
+</li>
+<li><p>Relancez Sage</p></li>
+<li><p>Ouvrez le tableau de bord du cours: <code class="docutils literal notranslate"><span class="pre">Agregation/OptionC/tableau_de_bord.md</span></code></p></li>
+<li><p>Téléchargez la séance du jour</p></li>
+</ol>
+<p>Les étapes 1 à 4 ne sont nécessaires que la première fois.</p>
+</div>
+</section>
+<section id="planning">
+<h2>Planning<a class="headerlink" href="https://nthiery.github.io/agregation/#planning" title="Lien vers cette rubrique">#</a></h2>
+<ul class="simple">
+<li><p>2026-09-01 Réunion de rentrée (Orsay)</p></li>
+<li><p>2026-09-17 [NT] <a class="reference internal" href="https://nthiery.github.io/agregation/Introduction/Cours.html"><span class="std std-doc">Introduction</span></a> – 0D10</p></li>
+<li><p>2026-09-23 [NT] <a class="reference internal" href="https://nthiery.github.io/agregation/Introduction/TP.html"><span class="std std-doc">Introduction TP</span></a> – 0D10</p></li>
+<li><p>2026-09-24 [NT] <a class="reference internal" href="https://nthiery.github.io/agregation/TrisEtComplexit%C3%A9/TP.html"><span class="std std-doc">Complexité</span></a> – 0D10</p></li>
+<li><p>2026-09-30 [AV] Étude de texte – 1A13</p></li>
+<li><p>2026-10-01 [AV] Étude de texte – 0D10</p></li>
+<li><p>2026-10-07 [AV] Cours – 1A13</p></li>
+<li><p>2026-10-08 [AV] TP – ANNULÉ</p></li>
+<li><p>2026-10-14 [AV] TP à distance</p></li>
+<li><p>2026-10-15 [AV] TP à distance</p></li>
+<li><p>2026-10-21 [AV] TP à distance</p></li>
+<li><p>2026-10-22 [AV] TP à distance</p></li>
+<li><p>vacances</p></li>
+<li><p>2026-11-04 [AV] TP à distance</p></li>
+<li><p>2026-11-05 Pas de cours</p></li>
+<li><p>2026-11-12 [AV] TP à distance</p></li>
+<li><p>2026-11-17 [AB] Passages sur texte (attention séance un mardi, attention séance de 8h30 à 11h30) – 0E10</p></li>
+<li><p>2026-11-18 [PLM - YM] Passages sur texte – 1A13 + 0E6</p></li>
+<li><p>2026-11-19 [AV] Cours ou TP – 0D10</p></li>
+<li><p>2026-11-25 [AV] Cours ou TP – 0D10</p></li>
+<li><p>2026-11-26  Pas de cours (concours blanc à Orsay)</p></li>
+<li><p>2026-12-02 [PLM - YM] Passages sur texte – 1A13 et 0E6</p></li>
+<li><p>2026-12-03 [AB] Passages sur texte 0D10</p></li>
+<li><p>2026-12-09 [KD - PLM -YM] Passages sur texte – 1A13 et 0E6 et 0E7</p></li>
+<li><p>2026-12-10 [KD - AV] Passages sur texte – 0D10 et 0E6</p></li>
+<li><p>2026-12-16 et 17 : Pas de cours (concours blanc à l’ENS)</p></li>
+</ul>
+<!-- -   2025-11-05 [ ] Passages sur texte -- 1A7
+-   2025-11-06 [ ] Passages sur texte -- 0E5
+-   2025-11-12 [AV] Cours -- 1A7
+-   2025-11-13 [AV] TP -- 0E5
+-   2025-11-19 [AV] Cours -- 1A7
+-   2025-11-20 [AV] TP -- 0E5
+-   2025-11-26 [-] Pas de cours (concours blanc à Orsay)
+-   2025-11-27 [-] Pas de cours (concours blanc à Orsay)
+-   2025-12-03 [AB-PLM ] Passages sur texte -- 0E6 et 1A7
+-   2025-12-04 [AB] Passages sur texte -- 0E5
+-   2025-12-10 [PLM ] Passages sur texte -- 1A7
+-   vacances
+
+-  2026-01-14 [NT] [Algèbre linéaire](AlgebreLineaireFormesEchelon/Cours.md) -- 0A3
+-   2026-01-15 attention : pas d'option C
+-   écrits blancs
+-   2026-01-28 [AB]  Passages sur texte -- 0A3
+-   2026-01-29 [AV-PM-YM] Passages sur texte -- 0E5 et 0E6
+-   2026-02-04 [AV-YM] Passages sur texte -- 0A3
+-   2026-02-05 [PM] Passages sur texte -- 0E5
+-   2026-02-11 [NT] [Algèbre linéaire](AlgebreLineaireFormesEchelon/TP.md) -- 0D10
+-   2026-02-12 [NT] [Codes correcteurs](CodesCorrecteurs/README.md) -- 0E5
+-   2026-02-18 [NT] [Codes correcteurs](CodesCorrecteurs/README.md) -- 0D10
+-   2026-02-19 [NT] [Codes correcteurs](CodesCorrecteurs/README.md) -- 0E5
+-   révisions puis écrits
+-   2026-03-11 [NT] [Produits rapides](MultiplicationsRapides/Cours.md) -- 0A4
+-   2026-03-12 [NT] [Produits rapides](MultiplicationsRapides/README.md) -- 0E5
+-   2026-03-18 [PLM] Passages sur texte -- 0E6
+-   2026-03-19 [PLM-PM] Passages sur texte -- 0E6 et 0E7
+-   2026-03-25 [PLM] Passages sur texte -- 0E6
+-   2026-03-26 [PLM] Passages sur texte -- 0E6
+-   2026-04-01 [PLM-YM] Passages sur texte -- 0E6 et 0E7
+-   2026-04-02 [PLM-YM] Passages sur texte -- 0E6 et 0E7
+-   pas d'option C
+-   2026-04-15 [PLM] Passages sur texte -- 0E6
+-   2026-04-16 [PLM] Passages sur texte -- 0E6
+-->
+</section>
+<section id="quelques-references">
+<h2>Quelques références<a class="headerlink" href="https://nthiery.github.io/agregation/#quelques-references" title="Lien vers cette rubrique">#</a></h2>
+<section id="option-c-de-l-agregation">
+<h3>Option C de l’agrégation<a class="headerlink" href="https://nthiery.github.io/agregation/#option-c-de-l-agregation" title="Lien vers cette rubrique">#</a></h3>
+<ul class="simple">
+<li><p><a class="reference external" href="http://agreg.org/">Site officiel du jury de l’agrégation de Mathématiques</a></p></li>
+<li><p><a class="reference external" href="http://www-fourier.ujf-grenoble.fr/~parisse/agreg.html">Utilisation du système de calcul formel libre XCAS pour l’agreg</a></p></li>
+<li><p>Sites de <a class="reference external" href="http://www.math.jussieu.fr/~han/agreg/OptionC">Frédéric Han</a> et
+<a class="reference external" href="https://www.imj-prg.fr/~pascal.molin/agreg/">Pascal Molin</a>, préparation
+agreg de Paris 7</p></li>
+<li><p>Site de <a class="reference external" href="http://www.math.u-bordeaux1.fr/~kbelabas/teach/Agreg/">Karim Belabas</a>,
+préparation agreg de Bordeaux</p></li>
+<li><p><a href="https://nthiery.github.io/agregation/Textes/">Quelques exemples de textes</a></p></li>
+</ul>
+</section>
+<section id="sagemath-sage">
+<h3>SageMath (Sage)<a class="headerlink" href="https://nthiery.github.io/agregation/#sagemath-sage" title="Lien vers cette rubrique">#</a></h3>
+<p><a class="reference external" href="https://www.sagemath.org/sagebook/"><img alt="_images/CalculMathematiqueAvecSage.jpg" class="align-right" src="./nthiery.github.io__agregation_files/CalculMathematiqueAvecSage.jpg" style="width: 20%;"></a></p>
+<ul class="simple">
+<li><p>Le site de Sage: <a class="reference external" href="http://www.sagemath.org/">sagemath.org</a>
+(<a class="reference external" href="http://www.sagemath.org/fr/">version française</a>)</p></li>
+<li><p><a class="reference external" href="http://sagenb.org/">Serveur de calcul Sage en ligne</a></p></li>
+<li><p>Le livre libre <a class="reference external" href="http://sagebook.gforge.inria.fr/">Calcul Mathématique avec Sage</a></p></li>
+<li><p>D’autres <a class="reference external" href="https://more-sagemath-tutorials.readthedocs.io/">tutoriels Sage</a></p></li>
+</ul>
+</section>
+<section id="informatique-et-programmation">
+<h3>Informatique et programmation<a class="headerlink" href="https://nthiery.github.io/agregation/#informatique-et-programmation" title="Lien vers cette rubrique">#</a></h3>
+<ul class="simple">
+<li><p><a class="reference external" href="http://www.editions-eyrolles.com/Livre/9782212135435/">Informatique et sciences du numérique</a>
+Manuel de spécialité ISN en terminale.</p></li>
+<li><p><a class="reference external" href="http://www.editions-eyrolles.com/Livre/9782212137002/informatique-pour-tous-en-classes-preparatoires-aux-grandes-ecoles">Informatique pour tous en classes préparatoires aux grandes écoles</a></p></li>
+<li><p><a class="reference external" href="http://www.dunod.com/sciences-techniques/sciences-fondamentales/mathematiques/programmation-en-python-pour-les-mathematiques">Programmation Python pour les mathématiques</a></p></li>
+<li><p><a class="reference external" href="http://www.siteduzero.com/informatique/tutoriels/apprenez-a-programmer-en-python">Tutoriel Python</a>
+sur le site du zéro</p></li>
+<li><p><a class="reference external" href="http://www.iut-orsay.u-psud.fr/fr/departements/mesures_physiques/mphy_pedagogie.html">Un cours Python</a>,
+Bob Cordeau</p></li>
+</ul>
+</section>
+<section id="calcul-mathematique">
+<h3>Calcul mathématique<a class="headerlink" href="https://nthiery.github.io/agregation/#calcul-mathematique" title="Lien vers cette rubrique">#</a></h3>
+<ul class="simple">
+<li><p><a class="reference external" href="http://www.dunod.com/sciences-techniques/sciences-fondamentales/mathematiques/master-et-doctorat-capes-agreg/guide-du-calcul-avec-les-logicie">Guide du calcul avec les logiciels libres</a></p></li>
+<li><p><a class="reference external" href="http://linear.ups.edu/">A First Course in Linear Algebra</a> de Rob
+Beezer, un livre libre illustré en Sage</p></li>
+<li><p><a class="reference external" href="https://hal.archives-ouvertes.fr/AECF/">Algorithmes en calcul formel et automatique</a>
+Cours 2-22 du Master Parisien de Recherche en Informatique
+Frédéric Chyzak, Marc Giusti, François Ollivier, Bruno Salvy, Éric
+Schost</p></li>
+<li><p><a class="reference external" href="https://cosec.bit.uni-bonn.de/science/mca/">Modern Computer Algebra</a>: J. von zur
+Gathen et J. Gerhard</p></li>
+<li><p>Mathématiques pour le calcul formel: Maurice Mignotte</p></li>
+<li><p><a class="reference external" href="http://www.loria.fr/~zimmerma/cfmd/">Calcul formel, mode d’emploi</a>: Philippe Dumas,
+Claude Gomez, Bruno Salvy, Paul Zimmermann</p></li>
+<li><p>Ideals, Varieties, and Algorithms: Cox Little O’Shea</p></li>
+<li><p>Mathématiques Concrètes, Fondations pour l’informatique: Ronald
+Graham, Donald E. Knuth, Oren Patashnik, traduction d’Alain Denise</p></li>
+<li><p>Calcul formel avec MuPAD: François Maltey</p></li>
+<li><p>Crypto / codes correcteurs: Cassigny</p></li>
+<li><p>Théorie des matrices: Gantmacher</p></li>
+<li><p>Linear Programming: Chvatal</p></li>
+<li><p>A Course in Computational Algebraic Number Theory: Henri Cohen</p></li>
+<li><p>Advanced Topics in Computational Number Theory: Henri Cohen</p></li>
+<li><p>Number Theory, vol 1: Henri Cohen</p></li>
+<li><p>Number Theory, vol 2: Henri Cohen</p></li>
+<li><p><a class="reference external" href="http://shoup.net/ntb/">A Computational Introduction to Number Theory and Algebra</a>: Victor Shoup</p></li>
+<li><p><a class="reference external" href="http://www.dunod.com/sciences-techniques/sciences-fondamentales/mathematiques/master-et-doctorat-capes-agreg/introduction-lanalyse-numerique-0">Introduction à l’analyse numérique matricielle et à l’optimisation</a>:
+Ciarlet</p></li>
+<li><p>Quadratic Forms: Cox</p></li>
+<li><p><a class="reference external" href="http://www.springer.com/mathematics/applications/book/978-3-540-43136-7">Modélisation mathématique: un autre regard (recueil de textes d’agrégation)</a>: A.
+Lichnevsky Ed.</p></li>
+<li><p>Linear Programming: Chvatal</p></li>
+<li><p>Theory of Linear and Integer Programming: Schrijver</p></li>
+</ul>
+</section>
+</section>
+<section id="pour-les-enseignants">
+<h2>Pour les enseignants<a class="headerlink" href="https://nthiery.github.io/agregation/#pour-les-enseignants" title="Lien vers cette rubrique">#</a></h2>
+<p>Les documents de cours sont écrits en LaTeX/ReST/Markdown/Jupyter et
+partagés sur un <a class="reference external" href="https://github.com/nthiery/agregation">dépôt privé</a>
+avec le système de gestion de version <a class="reference external" href="http://git-scm.com/">Git</a>.</p>
+</section>
+<div class="toctree-wrapper compound">
+</div>
+</section>
+
+    <script type="text/x-thebe-config">
+    {
+        requestKernel: true,
+        binderOptions: {
+            repo: "nthiery/agregation",
+            ref: "main",
+        },
+        codeMirrorConfig: {
+            theme: "abcdef",
+            mode: "python"
+        },
+        kernelOptions: {
+            name: "python3",
+            path: "./."
+        },
+        predefinedOutput: true
+    }
+    </script>
+    <script>kernelName = 'python3'</script>
+
+                </article>
+              
+
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="right-next" href="https://nthiery.github.io/agregation/Introduction/README.html" title="page suivante">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">suivant</p>
+        <p class="prev-next-title">Introduction</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item"><div id="pst-page-navigation-heading-2" class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> Contenu
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="https://nthiery.github.io/agregation/#intervenants">Intervenants</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="https://nthiery.github.io/agregation/#organisation-pratique">Organisation pratique</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="https://nthiery.github.io/agregation/#planning">Planning</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="https://nthiery.github.io/agregation/#quelques-references">Quelques références</a><ul class="nav section-nav flex-column">
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="https://nthiery.github.io/agregation/#option-c-de-l-agregation">Option C de l’agrégation</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="https://nthiery.github.io/agregation/#sagemath-sage">SageMath (Sage)</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="https://nthiery.github.io/agregation/#informatique-et-programmation">Informatique et programmation</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="https://nthiery.github.io/agregation/#calcul-mathematique">Calcul mathématique</a></li>
+</ul>
+</li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="https://nthiery.github.io/agregation/#pour-les-enseignants">Pour les enseignants</a></li>
+</ul>
+  </nav></div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+<div class="bd-footer-content__inner container">
+  
+  <div class="footer-item">
+    
+<p class="component-author">
+Par Anne Vaugon et Nicolas M. Thiéry
+</p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+
+  <p class="copyright">
+    
+      © Copyright 2020-2022 Licence libre Creative Commons CC-BY-SA.
+      <br>
+    
+  </p>
+
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+  <div class="footer-item">
+    
+  </div>
+  
+</div>
+          </footer>
+        
+
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer="" src="./nthiery.github.io__agregation_files/bootstrap.js.download"></script>
+<script defer="" src="./nthiery.github.io__agregation_files/pydata-sphinx-theme.js.download"></script>
+
+  <footer class="bd-footer">
+  </footer>
+  
+<protonpass-root-6c55 data-protonpass-role="root" data-protonpass-theme="os"><template shadowrootmode="closed"></template></protonpass-root-6c55></body></html>

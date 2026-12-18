@@ -1,0 +1,298 @@
+/*
+ * Style sheet for the CSS2 specification
+ * $Id: default.css,v 1.1 1998/05/19 08:01:55 bbos Exp $
+ * Stolen at the W3C
+ */
+
+html {
+    background-color: #EEEEFF;
+/*#E7C7F7;/*090909;*/
+/*    color: black;*/
+    background-image: url('moo.png');
+    background-repeat: repeat;
+    background-attachment: fixed;
+/*    background-color: transparent;*/
+}
+
+body {
+    color: black;
+    text-align: justify;
+    font-family: Code2000, times, serif;
+    background-color: #DDDDF7;/*#CFB0EE;#C1C1C1;*/
+/*    background-image: url('../images/wallpaper/11344-1.jpg');
+    background-repeat: repeat; no-repeat*/
+/*    background-attachment: fixed;*/
+    padding: 0.2em;
+    margin: 2em;
+    /* For the REC: background: #def url(recbg.jpg); */
+    border: 1px solid #CCCCE0;
+}
+
+/*body:after {
+    content: url(basdepage.xhtml);
+}*/
+
+.goth {
+    font-family: AnglicanText, gothic;
+}
+
+.beau {
+    font-family: Vivaldi, cursive;
+}
+
+.arial {
+    font-family: "Arial Unicode MS", arial;
+}
+
+.petit {
+    font-size: 75%;
+}
+
+.sur {
+    letter-spacing: -0.5em;
+}
+
+p {
+/*    color: black;*/
+    text-align: justify;
+    text-indent: 1em;
+/*    background: #C1C1C1;*/
+    margin: 0 0 0.2em 0;
+/*    margin-bottom: 0.2em;*/
+}
+
+.pasalinea {
+    text-indent: 0;
+}
+
+.saut {
+    margin-bottom: 0.5em;
+}
+
+.dsaut {
+    margin-bottom: 0.5em;
+    margin-top: 0.5em;
+}
+
+.theo {
+/*    background: #B0B0B0;*/
+/*    margin: 2em 2em;
+    border-left: 2em solid #C1C1C1;
+    padding: 0.5em;*/
+/*    margin: haut droite bas gauche*/
+    margin: 0.3em 20% 0.3em 2em;
+    padding: 0.2em;
+    text-indent: 0;
+    border: 2px solid #EEEEFF;
+/*    padding-left: 3em;*/
+    font-weight:bold;
+}
+
+.maison {
+/*    margin-left: 2em;*/
+    text-indent: 0;
+    margin-top: 1em;
+}
+
+.fond {
+    background-color: #EEEEFF;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    text-align: left;
+    margin-top: 0.5em;
+    margin-bottom: 0.5em;
+    text-decoration: underline;
+/*    font-weight: bold;*/
+}
+
+h1 {
+/*    border-style: solid double;*/
+    margin-bottom: 1em;
+    text-decoration: underline overline;
+    font-size: 135%;
+/*    text-align: center;*/
+}
+
+h2 {
+/*    text-decoration: underline;*/
+    clear: left;
+    margin-left: 1em;
+    font-size: 120%;
+    counter-increment: titre2;
+    counter-reset: titre3;
+/*    list-style-type: upper-roman;*//*Marche pas*/
+}
+
+h2::before {
+/*    content: counter(titre2) ". ";*/
+    content: counter(titre2,upper-roman) ". ";
+}
+
+h3 {
+/*    text-decoration: underline;*/
+    clear: left;
+    margin-left: 2em;
+    font-size: 110%;
+    counter-increment: titre3;
+    counter-reset: titre4;
+}
+
+h3::before {
+/*    content: counter(titre3) ". " ;*/
+    content: counter(titre3,decimal) ". ";
+}
+
+h4 {
+/*    text-decoration: underline;*/
+    clear: left;
+    margin-left: 3em;
+    font-size: 105%;
+    counter-increment: titre4;
+}
+
+h4::before {
+/*    content: counter(titre4) ". " ;*/
+    content: counter(titre4,lower-alpha) ". ";
+}
+
+h5 {
+/*    text-decoration: underline;*/
+    clear: left;
+    margin-left: 4em;
+    font-size: 100%;
+    counter-increment: titre5;
+}
+
+h5::before {
+/*    content: counter(titre5) ". " ;*/
+    content: counter(titre5,lower-roman) ". ";
+}
+
+pre {
+    font-family: serif;
+    margin: 0 1em 0 1em;
+    padding: 0.1em;
+/*    font-size: 90%;*/
+}
+
+code {
+    font-family: serif;
+    padding: 0.2em;
+    border: thin solid #EEEEFF;
+}
+
+/*
+address {
+    text-align: right;
+    font-style: italic;
+}
+
+var {
+    font-style: normal;
+}
+*/
+
+img {
+    border: 1px solid;
+}
+
+object {
+    border: 1px solid;
+}
+
+ul li {
+    list-style: circle;
+}
+
+/*ol {
+    list-style-type: decimal;
+}*/
+
+li {
+    list-style: circle outside none;
+}
+
+ul.rien {
+    list-style-type: none;
+}
+
+sup {
+    vertical-align: super;
+    font-size: 75%;
+}
+
+sub {
+    vertical-align: sub;
+    font-size: 75%;
+}
+
+em {
+    font-style: italic;
+}
+
+gras {
+  font-weight: bold;
+}
+
+math {
+    font-family: Code2000, times, serif;
+    font-size: 100%;
+    border-width: 0px;
+    padding: 0px;
+    margin: 0px;
+    font-style:normal;
+}
+
+/*mfrac {
+    font-weight: bold;
+}*/
+
+/*msub {
+    font-size: 75%;
+}*/
+
+mi {
+    font-style: normal;
+}
+
+mtext {
+    font-style: normal;
+}
+
+table {
+/*    background: #B0B0B0;*/
+    margin-left: 1em;
+    padding: 0;
+    border: none;/*thin solid black;*/
+}
+
+td {
+    text-align: center;
+    padding: 0.2em;
+    border: thin solid #EEEEFF;
+}
+
+th {
+    text-align: center;
+    font-weight: bold;
+}
+
+a {
+    color: blue;
+}
+
+a::link {color: #0505B0}     /* unvisited link */
+a::visited {color: #600060}  /* visited link */
+a::hover {color: #400040}   /* mouse over link */
+a::active {color: #600060}   /* selected link */
+
+dfn { /* permet des définitions à la volée */
+    font-style: normal;
+    color: #0505B0;
+/*    text-decoration: underline;*/
+}
+
+s {
+    opacity: 0.5;
+}

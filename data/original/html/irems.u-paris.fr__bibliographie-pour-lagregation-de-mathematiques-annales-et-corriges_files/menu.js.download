@@ -1,0 +1,444 @@
+document.addEventListener('DOMContentLoaded', function () {
+	var root = document.documentElement;
+
+	function normalizeText(value) {
+		return value ? value.replace(/\s+/g, ' ').trim() : '';
+	}
+
+	function enableKeyboardMode(event) {
+		if (
+			event.key === 'Tab' ||
+			event.key === 'ArrowUp' ||
+			event.key === 'ArrowDown' ||
+			event.key === 'ArrowLeft' ||
+			event.key === 'ArrowRight' ||
+			event.key === 'Escape'
+		) {
+			root.classList.add('upc-using-keyboard');
+		}
+	}
+
+	function disableKeyboardMode() {
+		root.classList.remove('upc-using-keyboard');
+	}
+
+	function ensureId(element, prefix) {
+		if (!element) {
+			return '';
+		}
+
+		if (element.id) {
+			return element.id;
+		}
+
+		ensureId.counter += 1;
+		element.id = prefix + '-' + ensureId.counter;
+
+		return element.id;
+	}
+	ensureId.counter = 0;
+
+	function isVisible(element) {
+		var style = null;
+		var rect = null;
+
+		if (!element || !element.isConnected) {
+			return false;
+		}
+
+		style = window.getComputedStyle(element);
+		if (
+			style.display === 'none' ||
+			style.visibility === 'hidden' ||
+			style.visibility === 'collapse'
+		) {
+			return false;
+		}
+
+		rect = element.getBoundingClientRect();
+		return rect.width > 0 && rect.height > 0;
+	}
+
+	function focusElement(element) {
+		if (!element) {
+			return;
+		}
+
+		try {
+			element.focus({ preventScroll: true });
+		} catch (error) {
+			element.focus();
+		}
+	}
+
+	function storeOriginalTabindex(element, attributeName) {
+		var original = null;
+
+		if (!element || element.hasAttribute(attributeName)) {
+			return;
+		}
+
+		original = element.getAttribute('tabindex');
+		element.setAttribute(attributeName, original === null ? '' : original);
+	}
+
+	function restoreOriginalTabindex(element, attributeName) {
+		var original = '';
+
+		if (!element || !element.hasAttribute(attributeName)) {
+			return;
+		}
+
+		original = element.getAttribute(attributeName);
+		if (original === '') {
+			element.removeAttribute('tabindex');
+			return;
+		}
+
+		element.setAttribute('tabindex', original);
+	}
+
+	document.addEventListener('keydown', enableKeyboardMode, true);
+	document.addEventListener('mousedown', disableKeyboardMode, true);
+	document.addEventListener('pointerdown', disableKeyboardMode, true);
+	document.addEventListener('touchstart', disableKeyboardMode, true);
+
+	function directChildByClass(parent, className) {
+		for (var i = 0; i < parent.children.length; i++) {
+			if (parent.children[i].classList && parent.children[i].classList.contains(className)) {
+				return parent.children[i];
+			}
+		}
+		return null;
+	}
+
+	function syncMobileMenuColorFromLinks() {
+		var mobileMenu = document.getElementById('mobile_menu');
+		var mobileNav = mobileMenu ? mobileMenu.closest('.mobile_nav') : null;
+		var link = null;
+		var color = '';
+
+		if (!mobileMenu) {
+			return;
+		}
+
+		link = mobileMenu.querySelector(':scope > li:not(.upc-fake-parent) > a') ||
+			mobileMenu.querySelector('a');
+
+		if (!link) {
+			return;
+		}
+
+		color = window.getComputedStyle(link).color;
+		mobileMenu.style.setProperty('--upc-mobile-menu-color', color);
+
+		if (mobileNav) {
+			mobileNav.style.setProperty('--upc-mobile-menu-color', color);
+		}
+	}
+
+	function applyThemeStylesToFakeMenuButtons() {
+		var buttons = document.querySelectorAll(
+			'#top-menu > li.upc-fake-parent > .upc-menu-toggle, ' +
+			'#et-secondary-nav > li.upc-fake-parent > .upc-menu-toggle, ' +
+			'#mobile_menu > li.upc-fake-parent > .upc-menu-toggle'
+		);
+
+		buttons.forEach(function (button) {
+			var parent = button.parentElement;
+			var probe = null;
+			var styles = null;
+
+			if (!parent) {
+				return;
+			}
+
+			probe = document.createElement('a');
+			probe.href = '#';
+			probe.textContent = normalizeText(button.textContent || '') || 'Probe';
+			probe.setAttribute('aria-hidden', 'true');
+			probe.tabIndex = -1;
+			probe.style.position = 'absolute';
+			probe.style.visibility = 'hidden';
+			probe.style.pointerEvents = 'none';
+			probe.style.left = '-9999px';
+			probe.style.top = '0';
+
+			parent.appendChild(probe);
+			styles = window.getComputedStyle(probe);
+
+			button.style.color = styles.color;
+			button.style.fontFamily = styles.fontFamily;
+			button.style.fontSize = styles.fontSize;
+			button.style.fontStyle = styles.fontStyle;
+			button.style.fontWeight = styles.fontWeight;
+			button.style.letterSpacing = styles.letterSpacing;
+			button.style.lineHeight = styles.lineHeight;
+			button.style.textTransform = styles.textTransform;
+			button.style.textDecoration = styles.textDecoration;
+
+			if (button.closest('#mobile_menu')) {
+				button.style.setProperty('--upc-mobile-menu-color', styles.color);
+			}
+
+			parent.removeChild(probe);
+		});
+	}
+
+	function initSearchKeyboardSupport() {
+		var searchTrigger = document.getElementById('et_top_search');
+		var searchIcon = document.getElementById('et_search_icon');
+		var searchInput = document.querySelector('#main-header .et-search-form input, #main-header .et_search_form_container input');
+		var searchClose = document.querySelector('#main-header span.et_close_search_field');
+		var searchContainer = searchInput
+			? searchInput.closest('.et_search_form_container')
+			: document.querySelector('#main-header .et_search_form_container');
+		var searchTarget = searchInput || searchContainer;
+		var searchClickTarget = searchIcon || searchTrigger;
+
+		function isSearchOpen() {
+			if (searchContainer) {
+				return (
+					searchContainer.classList.contains('et_pb_search_visible') &&
+					!searchContainer.classList.contains('et_pb_search_form_hidden')
+				);
+			}
+
+			return !!(searchInput && isVisible(searchInput));
+		}
+
+		function syncSearchState() {
+			var isOpen = isSearchOpen();
+
+			searchTrigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+
+			if (searchInput) {
+				if (isOpen && isVisible(searchInput)) {
+					restoreOriginalTabindex(searchInput, 'data-upc-search-input-tabindex');
+				} else {
+					storeOriginalTabindex(searchInput, 'data-upc-search-input-tabindex');
+					searchInput.setAttribute('tabindex', '-1');
+				}
+			}
+
+			if (!searchClose) {
+				return;
+			}
+
+			if (isOpen && isVisible(searchClose)) {
+				restoreOriginalTabindex(searchClose, 'data-upc-search-close-tabindex');
+				if (!searchClose.hasAttribute('tabindex')) {
+					searchClose.setAttribute('tabindex', '0');
+				}
+				return;
+			}
+
+			storeOriginalTabindex(searchClose, 'data-upc-search-close-tabindex');
+			searchClose.setAttribute('tabindex', '-1');
+		}
+
+		function focusSearchInput() {
+			var attempts = 0;
+
+			function tryFocus() {
+				if (isSearchOpen() && searchInput && isVisible(searchInput)) {
+					focusElement(searchInput);
+					return;
+				}
+
+				attempts += 1;
+				if (attempts < 12) {
+					window.setTimeout(tryFocus, 50);
+				}
+			}
+
+			window.setTimeout(tryFocus, 0);
+		}
+
+		if (!searchTrigger || !searchTarget || !searchClickTarget) {
+			return;
+		}
+
+		searchTrigger.setAttribute('role', 'button');
+		searchTrigger.setAttribute('tabindex', '0');
+		searchTrigger.setAttribute('aria-controls', ensureId(searchTarget, 'upc-search-target'));
+
+		if (!normalizeText(searchTrigger.getAttribute('aria-label'))) {
+			searchTrigger.setAttribute('aria-label', 'Ouvrir la recherche');
+		}
+
+		if (searchClose) {
+			searchClose.setAttribute('role', 'button');
+			storeOriginalTabindex(searchClose, 'data-upc-search-close-tabindex');
+
+			if (!normalizeText(searchClose.getAttribute('aria-label'))) {
+				searchClose.setAttribute('aria-label', 'Fermer la recherche');
+			}
+
+			searchClose.addEventListener('keydown', function (event) {
+				if (event.key !== 'Enter' && event.key !== ' ') {
+					return;
+				}
+
+				event.preventDefault();
+				searchClose.click();
+				window.setTimeout(function () {
+					syncSearchState();
+					focusElement(searchTrigger);
+				}, 0);
+			});
+		}
+
+		if (searchInput) {
+			storeOriginalTabindex(searchInput, 'data-upc-search-input-tabindex');
+		}
+
+		searchTrigger.addEventListener('keydown', function (event) {
+			if (event.key !== 'Enter' && event.key !== ' ') {
+				return;
+			}
+
+			event.preventDefault();
+			searchClickTarget.click();
+			focusSearchInput();
+			window.setTimeout(syncSearchState, 0);
+		});
+
+		searchTrigger.addEventListener('click', function () {
+			window.setTimeout(syncSearchState, 0);
+		});
+
+		if (searchContainer) {
+			new MutationObserver(syncSearchState).observe(searchContainer, {
+				attributes: true,
+				attributeFilter: ['class', 'style']
+			});
+		}
+
+		syncSearchState();
+	}
+
+	var fakeParents = document.querySelectorAll('li.upc-fake-parent');
+
+	initSearchKeyboardSupport();
+	syncMobileMenuColorFromLinks();
+	applyThemeStylesToFakeMenuButtons();
+
+	window.addEventListener('load', syncMobileMenuColorFromLinks);
+	window.addEventListener('load', applyThemeStylesToFakeMenuButtons);
+	window.addEventListener('resize', syncMobileMenuColorFromLinks);
+	window.addEventListener('resize', applyThemeStylesToFakeMenuButtons);
+
+	function setOpen(li, open) {
+		var trigger = directChildByClass(li, 'upc-menu-toggle');
+		var submenu = directChildByClass(li, 'sub-menu');
+
+		if (!trigger || !submenu) {
+			return;
+		}
+
+		li.classList.toggle('upc-submenu-open', open);
+		trigger.setAttribute('aria-expanded', open ? 'true' : 'false');
+	}
+
+	function closeAll(except) {
+		fakeParents.forEach(function (li) {
+			if (!except || li !== except) {
+				setOpen(li, false);
+			}
+		});
+	}
+
+	fakeParents.forEach(function (li, index) {
+		var trigger = directChildByClass(li, 'upc-menu-toggle');
+		var submenu = directChildByClass(li, 'sub-menu');
+
+		if (!trigger || !submenu) {
+			return;
+		}
+
+		if (!submenu.id) {
+			if (li.id) {
+				submenu.id = 'upc-submenu-' + li.id.replace(/[^a-zA-Z0-9_-]/g, '');
+			} else {
+				submenu.id = 'upc-submenu-' + (index + 1);
+			}
+		}
+
+		trigger.setAttribute('aria-controls', submenu.id);
+		trigger.hash = '#';
+
+		trigger.addEventListener('mousedown', function () {
+			disableKeyboardMode();
+		});
+
+		trigger.addEventListener('pointerdown', function () {
+			disableKeyboardMode();
+		});
+
+		trigger.addEventListener('touchstart', function () {
+			disableKeyboardMode();
+		}, { passive: true });
+
+		trigger.addEventListener('click', function () {
+			var openedFromKeyboard = root.classList.contains('upc-using-keyboard');
+			var isOpen = trigger.getAttribute('aria-expanded') === 'true';
+
+			closeAll(li);
+			setOpen(li, !isOpen);
+
+			if (!openedFromKeyboard) {
+				window.setTimeout(function () {
+					trigger.blur();
+				}, 0);
+			}
+		});
+
+		trigger.addEventListener('keydown', function (event) {
+			if (event.key === 'Enter' || event.key === ' ') {
+				event.preventDefault();
+				trigger.click();
+			}
+
+			if (event.key === 'ArrowDown') {
+				event.preventDefault();
+
+				if (trigger.getAttribute('aria-expanded') !== 'true') {
+					closeAll(li);
+					setOpen(li, true);
+				}
+
+				var firstFocusable = submenu.querySelector('a, button');
+				if (firstFocusable) {
+					firstFocusable.focus();
+				}
+			}
+
+			if (event.key === 'Escape') {
+				event.preventDefault();
+				setOpen(li, false);
+				trigger.focus();
+			}
+		});
+
+		submenu.addEventListener('keydown', function (event) {
+			if (event.key === 'Escape') {
+				event.preventDefault();
+				setOpen(li, false);
+				trigger.focus();
+			}
+		});
+	});
+
+	document.addEventListener('click', function (event) {
+		if (!event.target.closest('li.upc-fake-parent')) {
+			closeAll();
+		}
+	});
+
+	document.addEventListener('focusin', function (event) {
+		if (!event.target.closest('li.upc-fake-parent')) {
+			closeAll();
+		}
+	});
+});

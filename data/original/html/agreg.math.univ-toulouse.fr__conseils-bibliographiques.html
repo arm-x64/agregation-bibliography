@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<!-- saved from url=(0036)https://agreg.math.univ-toulouse.fr/ -->
+<html lang="fr"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <!-- Required meta tags -->
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=yes">
+
+    <!-- Bootstrap CSS -->
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+
+    <script src='https://unpkg.com/popper.js/dist/umd/popper.js'></script>
+    <script src='https://unpkg.com/tooltip.js/dist/umd/tooltip.js'></script>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+ <link href='https://use.fontawesome.com/releases/v5.0.6/css/all.css' rel='stylesheet'>
+    -->
+
+    <script src="./agreg.math.univ-toulouse.fr_conseils-bibliographiques_files/hyperscript.org@0.9.0"></script>
+    <script src="./agreg.math.univ-toulouse.fr_conseils-bibliographiques_files/htmx.org@1.7.0"></script>
+
+    <link href="./agreg.math.univ-toulouse.fr_conseils-bibliographiques_files/all.css" rel="stylesheet" media="">
+
+
+    <!-- Bootstrap core CSS -->
+    <link href="./agreg.math.univ-toulouse.fr_conseils-bibliographiques_files/bootstrap.min.css" rel="stylesheet" media="">
+
+
+  <!-- SCRIPTS -->
+  <!-- JQuery -->
+  <script type="text/javascript" src="./agreg.math.univ-toulouse.fr_conseils-bibliographiques_files/jquery.min.js.download"></script>
+
+  <!-- Bootstrap tooltips -->
+  <script type="text/javascript" src="./agreg.math.univ-toulouse.fr_conseils-bibliographiques_files/popper.min.js.download"></script>
+
+  <!-- Tooltip JS
+  <script src='https://unpkg.com/tooltip.js/dist/umd/tooltip.js'></script>
+  -->
+
+  <!-- Bootstrap core JavaScript -->
+  <script type="text/javascript" src="./agreg.math.univ-toulouse.fr_conseils-bibliographiques_files/bootstrap.min.js.download"></script>
+
+  <!-- Material Design Bootstrap and javascript-->
+  <!-- <link href="/static/MDB-Free/css/toto.css" rel="stylesheet"> -->
+  <link href="./agreg.math.univ-toulouse.fr_conseils-bibliographiques_files/mdb.css" rel="stylesheet" media="">
+
+  <script type="text/javascript" src="./agreg.math.univ-toulouse.fr_conseils-bibliographiques_files/mdb.js.download"> </script>
+  <script type="text/javascript" src="./agreg.math.univ-toulouse.fr_conseils-bibliographiques_files/MathJax.js.download"></script>
+
+  <script src="./agreg.math.univ-toulouse.fr_conseils-bibliographiques_files/jquery.floatThead.js.download"></script>
+
+  
+  <script>
+
+  function annee_switch() {
+    var selected_annee = '?change='+$(this).children('option:selected').attr('value');
+    var url = window.location.href;
+
+    var url_complete = '/users/change_annee/'+selected_annee+'&next='+encodeURIComponent(url)+'';
+
+    window.location.href = url_complete;
+  }
+
+  function ens_etu_switch() {
+    var selected_ens = '?change='+$(this).children('option:selected').attr('value');
+
+    var url = window.location.href;
+
+    var url_complete = '/users/change_ens_etu/'+selected_ens+'&next='+encodeURIComponent(url)+'';
+
+    window.location.href = url_complete;
+  }
+
+
+  $(document).ready(function(){
+  $("[data-toggle='popover']").popover({container: 'body'});
+  //$("[data-toggle='tooltip']").tooltip();
+
+  $('#switch_annee select').bind('change', annee_switch);
+
+  $('#switch_ens_etu select').bind('change', ens_etu_switch);
+
+
+
+});
+    </script>
+
+
+    <!-- <link rel="stylesheet" href="/static/bootstrap-toc/bootstrap-toc.css" /> -->
+
+
+    <!-- <script  type="text/javascript" src="/static/bootstrap-toc/bootstrap-toc.js"></script> -->
+
+    <link rel="stylesheet" type="text/css" href="./agreg.math.univ-toulouse.fr_conseils-bibliographiques_files/main.css" media="">
+
+
+
+
+    <title>
+      
+    Accueil |
+
+      Prépa Agreg -
+      
+      2026/2027
+      
+    </title>
+
+  </head>
+
+
+  <!-- <body   data-spy="scroll" data-target="#toc" data-offset='50'> -->
+  <body hx-headers="{&quot;X-CSRFToken&quot;: &quot;rc28NkIYvxh6XrICRqwBq8WGxTS72w0eD0l5O7jOCVSVQvtSG3cliR1IJ4j2AIFU&quot;}">
+
+    
+
+    <header class="site-header">
+
+      <nav class="navbar navbar-expand-md navbar-dark  bg-steel   fixed-top">
+        <div class="container-fluid">
+
+
+          <a class="navbar-brand mr-4" href="https://agreg.math.univ-toulouse.fr/">Prépa agreg
+	    
+	    2026/2027
+	    
+	  </a>
+
+	  
+
+	  <!-- On récupère les id enseignant ou etudiant correspondant à l'année en cours-->
+
+	  
+
+
+
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarToggle" aria-controls="navbarToggle" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarToggle">
+            <div class="navbar-nav mr-auto">
+
+
+
+	      
+
+	      <div class="dropdown">
+		<a class="nav-link dropdown-toggle" id="navbarDropdownMenuLink" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Planning</a>
+		<div class="dropdown-menu dropdown-primary" aria-labelledby="navbarDropdownMenuLink">
+		  <!-- <a class="dropdown-item" href="#">Action</a> -->
+
+		  <a class="dropdown-item" href="https://agreg.math.univ-toulouse.fr/planning/">En ligne</a>
+		  
+		</div>
+	      </div>
+
+
+	      
+
+	      
+
+	       
+
+	       
+
+	       
+
+            </div>
+
+
+            <!-- Navbar Right Side -->
+            <div class="navbar-nav">
+
+
+	      
+
+	      
+
+	      
+
+              <a class="nav-item nav-link" href="https://agreg.math.univ-toulouse.fr/users/login/">Connexion</a>
+
+
+	      
+
+            </div>
+          </div>
+
+	  
+
+        </div>
+      </nav>
+
+
+    </header>
+
+
+    <main role="main" class="container-fluid">
+      <div class="row">
+
+
+        <div class="col-xl-2 col-12 position-fixed-xl text-center">
+	    
+	    
+	</div>
+
+        <div class="col-xl-2 col-12 position-fixed-xl p-2">
+	  
+
+	    
+	</div>
+
+        <div class="col-xl-8 offset-xl-2 col-12">
+
+	  <div id="messages">
+	  
+	  </div>
+
+          
+    <h1>Rentrée 2026-2027</h1>
+
+<p>La réunion de rentrée pour l'année 2026-2027 aura lieu le<strong> <u>mercredi 26 aout 2026 à partir de 9h</u></strong> en salle B24 (batiment 1TP1). La présence est <u><strong>obligatoire</strong></u> pour tou.te.s les étudiant.e.s.</p>
+
+<p>Si vous avez des problèmes d'affichages de l'emploi du temps, essayez en changeant de navigateur internet.</p>
+
+<h1>&nbsp;</h1>
+
+<h1>Présentation</h1>
+
+<p>La&nbsp;préparation à l'agrégation externe de mathématiques de Toulouse est une formation proposée par le&nbsp;<a href="http://departement-math.univ-tlse3.fr/" target="_blank">Département de Mathématiques</a>&nbsp;de&nbsp;<a href="http://www.ups-tlse.fr/" target="_blank">l'Université de Toulouse </a>.</p>
+
+<p>Il s'agit d'une formation intensive de septembre à juin permettant d'aborder le concours avec les meilleures chances de succès. Cette formation de niveau M2 correspond à la seconde année du parcours EA (Enseignement Agrégation) du master <a href="https://departement-math.univ-tlse3.fr/master">mention mathématiques et application</a>.&nbsp; La première année de ce parcours est commune avec le parcours RI (Research and Innovation), c'est le <a href="https://departement-math.univ-tlse3.fr/m1-esr">M1ESR</a>.&nbsp; L'accès au M2 EA est également possible directement à tout titulaire d'un M1, sous réserve d'acceptation du dossier par les responsables de la prépa agreg. Pour des details concernant l'admission , consulter le lien ci dessous.</p>
+
+<p>&nbsp;</p>
+
+<p style="text-align:center"><strong><a href="https://agreg.math.univ-toulouse.fr/admission/">Informations sur l'admission et l'inscription à la formation</a></strong></p>
+
+<p style="text-align:center">&nbsp;</p>
+
+<p>Note: pour toute question relative au M1ESR, merci de contacter le responsable de cette <a href="https://departement-math.univ-tlse3.fr/m1-esr">formation</a>.</p>
+
+<hr>
+<h2>&nbsp;</h2>
+
+<h2>Organisation de la préparation</h2>
+
+<p><br>
+La préparation à l'agrégation externe de mathématiques de Toulouse vous propose une formation intensive qui vous permettra d'aborder le concours avec les meilleures chances de succès. La formation, qui permet également de valider un diplôme de M2 (Master 2), se décline suivant les enseignements suivants :</p>
+
+<ul>
+	<li>
+	<h3>Préparation aux&nbsp;écrits:</h3>
+
+	<ul>
+		<li>Des cours et travaux dirigés de «révisions» du programme de L3, par séquences de 2 ou 3 semaines : Algèbre Linéaire, Fonctions Holomorphes, Groupes, Calcul Différentiel, Géométrie affine et euclidienne, Topologie, Analyse Fonctionnelle, Anneaux et Corps, Equations Différentielles ...</li>
+		<li>Des sujets d'écrits blancs (une dizaine, soit un tous les 15 jours environ), qui sont ensuite corrigés et commentés.</li>
+		<li>Des sessions de TD centrées sur un sujet d'écrit («devoirs encadrés»).</li>
+	</ul>
+	</li>
+	<li>
+	<h3>Préparation aux oraux:</h3>
+
+	<ul>
+		<li>Des leçons préparées tout au long de l'année (soit plus de 60 leçons couvertes dans l'année).</li>
+		<li>Des colles permettant à chaque étudiant de tester ses choix de développements.</li>
+		<li>Nous proposons une préparation aux options A (proba/stats) et B (calcul scientifique), à raison d'une demi-journée par semaine tout au long de l'année.</li>
+	</ul>
+	</li>
+</ul>
+
+<p>&nbsp;</p>
+
+<hr>
+<h2>&nbsp;</h2>
+
+<h2>Résultats des années passées</h2>
+
+<ul>
+	<li>2025-2026: 5 admis issus de la préparation à l'agreg de Toulouse pour 11 admissibles (parmi 20 inscrits assidus)&nbsp;</li>
+	<li>2024-2025:&nbsp; 15 admis issus de la préparation à l'agreg de Toulouse pour 19 admissibles (et 3 non admissibles) 2 admis parmi les étudiants des années précédentes et non inscrits en 2024-2025</li>
+	<li>2023-2024:&nbsp; 14 admis issus de la préparation à l'agreg de Toulouse, pour 18 admissibles (et 2 non admissibles).</li>
+	<li>2022-2023 : 19 admis issus de la préparation à l'agreg de Toulouse, pour 26 admissibles (et 3 non admissibles parmi les étudiants assidus).</li>
+	<li>2021-2022 : 16 admis issus de la préparation à l'agreg de Toulouse, pour 22 admissibles. 2 admis parmi les étudiants de la prépa des années précédentes non inscrits en 2021-2022.</li>
+	<li>2020-2021 : 14 admis issus de la préparation à l'agreg de Toulouse, pour 22 admissibles (et 5 non-admissibles parmi les étudiants assidus). 3 admis parmi les étudiants de la prépa 2019-2020 non inscrits en 2020-2021.&nbsp;&nbsp;</li>
+	<li>2019-2020&nbsp;: 15 admis issus de la préparation à l'agreg de Toulouse. <em>(Il n'y a pas eu d'oral pour cette session à cause de la pandémie de COVID)</em></li>
+	<li>2018-2019 : 9 admis issus de la préparation à l'agreg de Toulouse, pour 18 admissibles (et 3 non-admissibles parmi les étudiants assidus).</li>
+	<li>2017-2018 : 12 admis issus de la préparation à l'agreg de Toulouse, pour 21 admissibles (et 1 non-admissible parmi les étudiants assidus).</li>
+	<li>2016-2017 : 11 admis issus de la préparation à l'agreg de Toulouse, pour 25 admissibles (et 5 non-admissibles parmi les étudiants assidus).&nbsp;</li>
+	<li>2015-2016 : 14 admis issus de la préparation à l'agreg de Toulouse, pour 17 admissibles (et 3 non-admissibles parmi les étudiants assidus).</li>
+	<li>2014-2015 : 10 admis issus de la préparation à l'agreg de Toulouse, pour 17 admissibles (et 5 non-admissibles parmi les étudiants assidus), + 2 admis candidats libres qui faisaient partie de la prépa l'année précédente.</li>
+	<li>2013-2014 : 12 admis issus de la préparation à l'agreg de Toulouse, pour 18 admissibles (et 5 non-admissibles parmi les étudiants assidus).</li>
+	<li>2012-2013 : 13 admis issus de la préparation à l'agreg de Toulouse, pour 14 admissibles (et 2 non-admissibles parmi les étudiants assidus).</li>
+	<li>2011-2012 : 9 admis issus de la préparation à l'agreg de Toulouse, pour 10 admissibles.</li>
+</ul>
+
+<p>&nbsp;</p>
+
+<hr>
+<p>&nbsp;</p>
+
+<div class="page">
+<h2>Poursuite d'études</h2>
+
+<ul>
+	<li>Il est tout à fait envisageable de poursuivre ses études de Mathématiques après l'obtention de l'agrégation, avec un M2 Recherche suivi d'une thèse. Si cette option vous intéresse, veillez à le mentionner dans la lettre de motivation accompagnant votre dossier de candidature. <strong>Attention cependant&nbsp;</strong>: pour les jeunes agrégés, il est a priori possible d'obtenir un report de stage pour effectuer un M2 Recherche mais la décision finale revient au ministère de l'éducation nationale dont nous ne contrôlons pas la politique. Si l’éducation nationale refuse le report de stage, le passage agreg vers M2 Recherche sera possible à condition d'être prêt à démissionner du concours (quite à la repasser plus tard si besoin).</li>
+</ul>
+</div>
+
+<hr>
+<p>&nbsp;</p>
+
+<div class="page" id="candid">
+<h2>Révisions et Conseils bibliographiques</h2>
+
+<p>&nbsp;</p>
+
+<ul>
+	<li>Si vous avez le temps durant l'été, il peut être judicieux d'anticiper un peu en révisant les bases du programmme. Nous vous proposons des feuilles d'exercice pour vous entraîner et identifer les points faibles qu'il vous faudra combler. Pas de panique si vous n'arrivez pas à tout faire : certains exercices sont plus un peu plus difficiles mais normalement la plupart sont accessibles à un bon niveau de licence.
+	<ul>
+		<li><a href="https://agreg.math.univ-toulouse.fr/media/uploads/2020/05/19/agreg_1920_z_nz.pdf">Révisions d'arithmétique</a></li>
+		<li><a href="https://agreg.math.univ-toulouse.fr/media/uploads/2020/05/19/agreg_1920_groupes.pdf">Révisions sur les groupes</a></li>
+		<li><a href="https://agreg.math.univ-toulouse.fr/media/uploads/2020/05/19/agreg_1920_anneaux_corps.pdf">Révisions d'algèbre générale</a></li>
+		<li><a href="https://agreg.math.univ-toulouse.fr/media/uploads/2020/05/19/agreg_1920_alglin.pdf">Révisions d'algèbre linéaire</a></li>
+		<li><a href="https://agreg.math.univ-toulouse.fr/media/uploads/2020/07/11/pretd_geoaffeucl.pdf">Révisions de géométrie affine et euclidienne</a></li>
+		<li><a href="https://agreg.math.univ-toulouse.fr/media/uploads/2020/05/19/agreg_1920_analyse_reelle.pdf">Révisions d'analyse réelle de base</a></li>
+		<li><a href="https://agreg.math.univ-toulouse.fr/media/uploads/2020/05/19/agreg_1920_integration.pdf">Révisions d'intégration</a></li>
+		<li><a href="https://agreg.math.univ-toulouse.fr/media/uploads/2020/05/19/agreg_1920_calcul_diff.pdf">Révisions de calcul différentiel</a></li>
+		<li><a href="https://agreg.math.univ-toulouse.fr/media/uploads/2020/05/19/agreg_1920_edo.pdf">Révisions d'équations différentielles</a></li>
+		<li><a href="https://agreg.math.univ-toulouse.fr/media/uploads/2020/05/19/agreg_1920_af_topo.pdf">Révisions d'analyse fonctionnelle et topologie</a></li>
+		<li><a href="https://agreg.math.univ-toulouse.fr/media/uploads/2020/05/19/agreg_1920_probas.pdf">Révisions de probabilités</a></li>
+	</ul>
+	</li>
+	<li>Comme livres de référence récents on peut citer les trois volumes «Mathématiques L3» chez Pearson Education, il y a un volume Algèbre (tigre en couverture), un volume Analyse (panthère noire...) et un volume Mathématiques Appliquées (renard). Ces livres correspondent bien au niveau demandé à l'agreg, cela dit le volume L2 dans la même collection pourra aussi être utile.</li>
+	<li>Plus anciens mais toujours utilisés les deux livres de X. Gourdon "Analyse" et "Algèbre", chez Ellipses. Ils correspondent peu ou prou au programme de CPGE d'il y a 15/20 ans, ce qui est parfaitement le niveau attendu à l'agrégation aujourd'hui.</li>
+	<li>Algèbre linéaire: Il est intéressant de lire en parallèle un cours «élémentaire» (par exemple chapitre I.1 «Algèbre linéaire et réduction des endomorphismes» et I.2 «Forme quadratique, algèbre bilinéaire» du volume L2 indiqué ci-dessus), et un cours «avancé» de niveau agreg, par exemple les chapitres I à VI du tome premier de Caldero et Germoni, ou les <a href="http://www.math.ens.fr/~debarre/ReducEndo.pdf">notes sur la réduction des endomorphismes d'Olivier Debarre</a>.</li>
+	<li>Probabilités : voir par exemple chapitres 11 du volume L3 Mathématiques Appliquées indiqué ci-dessus.</li>
+	<li>Calcul différentiel: Le "Petit guide du calcul différentiel à l'usage de la licence et de l'agrégation" de F. Rouvière est une excellente source...</li>
+	<li>Equations différentielles: "Analyse numérique et équations différentielles" de JP. Demailly, très clair et plein d'exemples. Il contient beaucoup plus de choses que ce qu'il est nécessaire de connaître.&nbsp;&nbsp;</li>
+</ul>
+</div>
+
+<p>&nbsp;</p>
+
+
+	  
+	  
+
+        </div>
+
+
+        <div class="offset-xl-10 col-xl-2 col-12 position-fixed-xl ">
+          
+
+    
+<div class="card">
+  <div class="card-header heavy-rain-gradient">
+    <h3 class="text-center">Contacts</h3>
+  </div>
+  <div class="card-body  p-0">
+    <ul class="list-group list-group-flush">
+      <li class="list-group-item">
+	<h5>Responsables pédagogiques</h5>
+	<p>  <a class="" href="mailto:agreg_pasdespam@math.univ-toulouse.fr">  <i class="far fa-envelope"></i></a> Fanny Delebecque, Joan Millès</p>
+      </li>
+      <li class="list-group-item">
+	<h5>Secrétariat</h5>
+	<p>  <a class="" href="mailto:alexia.duffaut@univ-tlse3.fr">  <i class="far fa-envelope"></i></a> Alexia Duffaut</p>
+      </li>
+    </ul>
+  </div>
+</div>
+
+
+
+	</div>
+
+
+
+      </div>
+
+    </main>
+
+
+  
+
+
+
+    
+    
+
+    
+
+  
+
+
+<protonpass-root-4baa data-protonpass-role="root" data-protonpass-theme="os"><template shadowrootmode="closed"></template></protonpass-root-4baa></body></html>

@@ -1,0 +1,1852 @@
+document.addEventListener('DOMContentLoaded', function () {
+	'use strict';
+
+	var sliderSelector = '.n2-ss-slider[id^="n2-ss-"]';
+	var slideSelector = '.n2-ss-slider-pipeline > .n2-ss-slide';
+	var slideRootSelector = '.n2-ss-slide';
+	var viewportSelector = '.n2-ss-slider-pane-single';
+	var previousArrowSelector = '.nextend-arrow-previous, .n2-ss-control-prev, [id$="-arrow-previous"]';
+	var nextArrowSelector = '.nextend-arrow-next, .n2-ss-control-next, [id$="-arrow-next"]';
+	var bulletSelector = '.nextend-bullet-bar > div, .n2-ss-control-bullet [role="button"], .n2-ss-control-bullet [tabindex]';
+	var scrollDownSelector = 'a.scroll-down-container, .et_pb_fullwidth_header_scroll a';
+	var structuralSelector = [
+		sliderSelector,
+		'.n2-ss-slider-1',
+		'.n2-ss-slider-2',
+		'.n2-ss-slider-3',
+		'.n2-ss-slider-pane',
+		viewportSelector,
+		'.n2-ss-slider-pipeline',
+		'.n2-ss-slide-group',
+		slideRootSelector
+	].join(', ');
+	var focusableSelector = [
+		'a[href]',
+		'button',
+		'input:not([type="hidden"])',
+		'select',
+		'textarea',
+		'[role="button"]',
+		'[tabindex]'
+	].join(', ');
+	var originalTabindexAttr = 'data-upc-smartslider-original-tabindex';
+	var managedTabStopAttr = 'data-upc-smartslider-managed-tabstop';
+	var rotationControlAttr = 'data-upc-smartslider-rotation-control';
+	var rotationLabelAttr = 'data-upc-smartslider-rotation-label';
+	var rotationContainerAttr = 'data-upc-smartslider-rotation-container';
+	var scrollControlAttr = 'data-upc-smartslider-scroll-control';
+	var orderedControlAttr = 'data-upc-smartslider-ordered-control';
+	var reducedMotion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+	var runningLabel = 'Mettre le diaporama en pause';
+	var pausedLabel = 'Relancer le diaporama';
+
+	var keyboardNavigationMode = false;
+
+	function isKeyboardMode() {
+		return keyboardNavigationMode || document.documentElement.classList.contains('upc-using-keyboard');
+	}
+
+	document.addEventListener('keydown', function (event) {
+		if (event.key === 'Tab') {
+			keyboardNavigationMode = true;
+		}
+	}, true);
+
+	['mousedown', 'pointerdown', 'touchstart'].forEach(function (eventName) {
+		document.addEventListener(eventName, function () {
+			keyboardNavigationMode = false;
+		}, true);
+	});
+
+	function normalizeText(value) {
+		return value ? value.replace(/\s+/g, ' ').trim() : '';
+	}
+
+	function toArray(list) {
+		return Array.prototype.slice.call(list || []);
+	}
+
+	function isVisible(element) {
+		var style = null;
+		var rect = null;
+
+		if (!element || !element.isConnected) {
+			return false;
+		}
+
+		style = window.getComputedStyle(element);
+		if (
+			style.display === 'none' ||
+			style.visibility === 'hidden' ||
+			style.visibility === 'collapse'
+		) {
+			return false;
+		}
+
+		rect = element.getBoundingClientRect();
+		return rect.width > 0 && rect.height > 0;
+	}
+
+	function isNaturallyFocusable(element) {
+		var tagName = '';
+
+		if (!element || !element.tagName) {
+			return false;
+		}
+
+		tagName = element.tagName.toUpperCase();
+
+		if (tagName === 'A') {
+			return element.hasAttribute('href');
+		}
+
+		if (tagName === 'INPUT') {
+			return element.type !== 'hidden';
+		}
+
+		return (
+			tagName === 'BUTTON' ||
+			tagName === 'SELECT' ||
+			tagName === 'TEXTAREA'
+		);
+	}
+
+	function isFocusable(element) {
+		if (!element || !element.isConnected || element.disabled) {
+			return false;
+		}
+
+		if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+			return false;
+		}
+
+		return isVisible(element);
+	}
+
+	function isTabbable(element) {
+		var tabindex = null;
+
+		if (!isFocusable(element)) {
+			return false;
+		}
+
+		tabindex = element.getAttribute('tabindex');
+		if (tabindex !== null) {
+			return parseInt(tabindex, 10) >= 0;
+		}
+
+		return isNaturallyFocusable(element);
+	}
+
+	function storeOriginalTabindex(element) {
+		var original = null;
+
+		if (!element || element.hasAttribute(originalTabindexAttr)) {
+			return;
+		}
+
+		original = element.getAttribute('tabindex');
+		element.setAttribute(originalTabindexAttr, original === null ? '' : original);
+	}
+
+	function restoreOriginalTabindex(element) {
+		var original = '';
+
+		if (!element || !element.hasAttribute(originalTabindexAttr)) {
+			return;
+		}
+
+		original = element.getAttribute(originalTabindexAttr);
+		if (original === '') {
+			element.removeAttribute('tabindex');
+		} else {
+			element.setAttribute('tabindex', original);
+		}
+	}
+
+	function getSliderRoot(element) {
+		return element && element.closest ? element.closest(sliderSelector) : null;
+	}
+
+	function getOrderedControlRoot(element) {
+		if (!element) {
+			return null;
+		}
+
+		return element._upcSmartsliderOrderRoot || getSliderRoot(element);
+	}
+
+	function getSliderId(root) {
+		return root && root.id ? root.id : '';
+	}
+
+	function getSliderApi(root) {
+		var sliderId = getSliderId(root);
+
+		if (!sliderId || !window._N2) {
+			return null;
+		}
+
+		return window._N2['#' + sliderId] || null;
+	}
+
+	function whenSliderReady(root, callback, onFail) {
+		var readyApi = getSliderApi(root);
+		var sliderKey = '';
+		var attempts = 0;
+
+		if (!root) {
+			return;
+		}
+
+		if (readyApi) {
+			callback(readyApi);
+			return;
+		}
+
+		sliderKey = '#' + getSliderId(root);
+		if (window._N2 && typeof window._N2.r === 'function' && sliderKey !== '#') {
+			window._N2.r(sliderKey, function () {
+				var api = getSliderApi(root);
+
+				if (api) {
+					callback(api);
+					return;
+				}
+
+				if (typeof onFail === 'function') {
+					onFail();
+				}
+			});
+			return;
+		}
+
+		function poll() {
+			var api = getSliderApi(root);
+
+			if (api) {
+				callback(api);
+				return;
+			}
+
+			attempts += 1;
+			if (attempts < 45) {
+				window.requestAnimationFrame(poll);
+				return;
+			}
+
+			if (typeof onFail === 'function') {
+				onFail();
+			}
+		}
+
+		window.requestAnimationFrame(poll);
+	}
+
+	function getSliderViewport(root) {
+		return root ? root.querySelector(viewportSelector) : null;
+	}
+
+	function getSlides(root) {
+		return root ? toArray(root.querySelectorAll(slideSelector)) : [];
+	}
+
+	function isSlideVisible(root, slide) {
+		var viewport = getSliderViewport(root);
+		var viewportRect = null;
+		var slideRect = null;
+		var overlapX = 0;
+		var overlapY = 0;
+
+		if (!viewport || !slide || !isVisible(viewport) || !isVisible(slide)) {
+			return false;
+		}
+
+		viewportRect = viewport.getBoundingClientRect();
+		slideRect = slide.getBoundingClientRect();
+		overlapX = Math.max(0, Math.min(viewportRect.right, slideRect.right) - Math.max(viewportRect.left, slideRect.left));
+		overlapY = Math.max(0, Math.min(viewportRect.bottom, slideRect.bottom) - Math.max(viewportRect.top, slideRect.top));
+
+		return (
+			overlapX >= Math.min(viewportRect.width, slideRect.width) * 0.35 &&
+			overlapY >= Math.min(viewportRect.height, slideRect.height) * 0.35
+		);
+	}
+
+	function getCardSlideMetrics(root, slide) {
+		var viewport = getSliderViewport(root);
+		var viewportRect = null;
+		var slideRect = null;
+		var overlapX = 0;
+		var overlapY = 0;
+		var centerX = 0;
+
+		if (!viewport || !slide || !isVisible(viewport) || !isVisible(slide)) {
+			return null;
+		}
+
+		viewportRect = viewport.getBoundingClientRect();
+		slideRect = slide.getBoundingClientRect();
+		overlapX = Math.max(0, Math.min(viewportRect.right, slideRect.right) - Math.max(viewportRect.left, slideRect.left));
+		overlapY = Math.max(0, Math.min(viewportRect.bottom, slideRect.bottom) - Math.max(viewportRect.top, slideRect.top));
+		centerX = slideRect.left + (slideRect.width / 2);
+
+		return {
+			viewportRect: viewportRect,
+			slideRect: slideRect,
+			overlapX: overlapX,
+			overlapY: overlapY,
+			centerX: centerX
+		};
+	}
+
+	function syncSliderKind(root) {
+		var kind = 'hero';
+
+		if (!root) {
+			return;
+		}
+
+		if (root.querySelector('.titre_carrousel')) {
+			kind = 'cards';
+		} else if (getSlides(root).filter(function (slide) {
+			return isSlideVisible(root, slide);
+		}).length > 1) {
+			kind = 'cards';
+		}
+
+		if (kind === 'cards') {
+			root.setAttribute('data-upc-smart-slider-kind', 'cards');
+			return;
+		}
+
+		root.removeAttribute('data-upc-smart-slider-kind');
+	}
+
+	function isCardsSlider(root) {
+		return !!(root && root.getAttribute('data-upc-smart-slider-kind') === 'cards');
+	}
+
+	function normalizeButtonLikeControl(element, label) {
+		var tagName = '';
+
+		if (!element || !isVisible(element)) {
+			return;
+		}
+
+		tagName = element.tagName ? element.tagName.toUpperCase() : '';
+		if (tagName !== 'BUTTON') {
+			element.setAttribute('role', 'button');
+		}
+
+		if (!normalizeText(element.getAttribute('aria-label'))) {
+			element.setAttribute('aria-label', label);
+		}
+
+		storeOriginalTabindex(element);
+		if (!element.hasAttribute('tabindex') || parseInt(element.getAttribute('tabindex'), 10) < 0) {
+			element.setAttribute('tabindex', '0');
+		}
+
+		if (element.dataset.upcSmartsliderControlEnhanced === 'true') {
+			return;
+		}
+
+		element.dataset.upcSmartsliderControlEnhanced = 'true';
+		element.addEventListener('keydown', function (event) {
+			if (event.key !== 'Enter' && event.key !== ' ') {
+				return;
+			}
+
+			if (event.key === ' ' || tagName !== 'BUTTON') {
+				event.preventDefault();
+				element.click();
+			}
+		});
+	}
+
+	function syncNavigationControls(root) {
+		var bullets = [];
+		var previousArrow = null;
+		var nextArrow = null;
+
+		if (!root) {
+			return;
+		}
+
+		previousArrow = getPreviousArrow(root);
+		nextArrow = getNextArrow(root);
+
+		normalizeButtonLikeControl(previousArrow, 'Diapositive precedente');
+		normalizeButtonLikeControl(nextArrow, 'Diapositive suivante');
+		bindCardsArrowRefresh(root, previousArrow);
+		bindCardsArrowRefresh(root, nextArrow);
+
+		bullets = toArray(root.querySelectorAll(bulletSelector)).filter(function (bullet) {
+			return !bullet.closest(slideRootSelector);
+		});
+
+		bullets.forEach(function (bullet, index) {
+			normalizeButtonLikeControl(bullet, 'Aller a la diapositive ' + (index + 1));
+
+			if (bullet.classList.contains('n2-active')) {
+				bullet.setAttribute('aria-current', 'true');
+				return;
+			}
+
+			bullet.removeAttribute('aria-current');
+		});
+	}
+
+	function neutralizeStructuralTabStops(root) {
+		var structuralElements = [];
+
+		if (!root) {
+			return;
+		}
+
+		structuralElements = dedupeControls(
+			[root].concat(toArray(root.querySelectorAll(structuralSelector)))
+		);
+
+		structuralElements.forEach(function (element) {
+			if (!element || element.getAttribute(orderedControlAttr) === 'true') {
+				return;
+			}
+
+			storeOriginalTabindex(element);
+			element.setAttribute('tabindex', '-1');
+		});
+	}
+
+	function getControlText(element) {
+		return normalizeText([
+			element.getAttribute('aria-label') || '',
+			element.getAttribute('title') || '',
+			element.getAttribute('class') || '',
+			element.id || '',
+			element.textContent || ''
+		].join(' ')).toLowerCase();
+	}
+
+	function hasControlKeyword(text, keywords) {
+		var safeText = normalizeText(text).toLowerCase();
+
+		return keywords.some(function (keyword) {
+			return new RegExp('(^|[^a-z])' + keyword + '([^a-z]|$)', 'i').test(safeText);
+		});
+	}
+
+	function isNavigationControl(element) {
+		return !!(
+			element &&
+			element.matches &&
+			element.matches(
+				previousArrowSelector + ', ' +
+				nextArrowSelector + ', ' +
+				bulletSelector + ', ' +
+				scrollDownSelector
+			)
+		);
+	}
+
+	function inferControlState(control) {
+		var text = '';
+
+		if (!control) {
+			return 'running';
+		}
+
+		if (control.getAttribute('aria-pressed') === 'true') {
+			return 'paused';
+		}
+
+		text = getControlText(control);
+		if (hasControlKeyword(text, ['relancer', 'resume', 'start', 'play', 'paused', 'stopped'])) {
+			return 'paused';
+		}
+
+		return 'running';
+	}
+
+	function getCurrentState(root) {
+		var state = '';
+
+		if (!root) {
+			return 'running';
+		}
+
+		state = root.getAttribute('data-upc-autoplay-state');
+		if (state === 'paused' || state === 'running') {
+			return state;
+		}
+
+		return inferControlState(getRotationControl(root));
+	}
+
+	function shouldManageAutoplay(root) {
+		return !!getRotationControl(root);
+	}
+
+	function getRotationControlTextNode(control) {
+		var textNode = null;
+		var plainText = '';
+
+		if (!control || control.tagName === 'INPUT') {
+			return null;
+		}
+
+		textNode = control.querySelector('[' + rotationLabelAttr + '="true"]');
+		if (textNode) {
+			return textNode;
+		}
+
+		textNode = control.querySelector('.screen-reader-text, .sr-only, .visually-hidden, [class*="screen-reader"], [class*="sr-only"], [class*="visually-hidden"]');
+		if (textNode) {
+			textNode.setAttribute(rotationLabelAttr, 'true');
+			return textNode;
+		}
+
+		plainText = normalizeText(control.textContent);
+		if (/[a-z]/i.test(plainText)) {
+			return null;
+		}
+
+		textNode = document.createElement('span');
+		textNode.className = 'upc-smart-slider-visually-hidden';
+		textNode.setAttribute(rotationLabelAttr, 'true');
+		control.appendChild(textNode);
+
+		return textNode;
+	}
+
+	function syncRotationControlLabel(control, label) {
+		var textNode = getRotationControlTextNode(control);
+
+		if (!control) {
+			return;
+		}
+
+		control.setAttribute('aria-label', label);
+		control.setAttribute('title', label);
+		control.setAttribute('aria-pressed', label === pausedLabel ? 'true' : 'false');
+
+		if (textNode) {
+			textNode.textContent = label;
+		}
+	}
+
+	function normalizeRotationControl(control) {
+		var tagName = '';
+
+		if (!control || !isVisible(control)) {
+			return;
+		}
+
+		tagName = control.tagName ? control.tagName.toUpperCase() : '';
+		if (tagName !== 'BUTTON') {
+			control.setAttribute('role', 'button');
+		}
+
+		storeOriginalTabindex(control);
+		if (!control.hasAttribute('tabindex') || parseInt(control.getAttribute('tabindex'), 10) < 0) {
+			control.setAttribute('tabindex', '0');
+		}
+
+		toArray(control.querySelectorAll(focusableSelector)).forEach(function (child) {
+			if (child === control) {
+				return;
+			}
+
+			storeOriginalTabindex(child);
+			child.setAttribute('tabindex', '-1');
+		});
+
+		if (control.dataset.upcSmartsliderKeyboardBound === 'true') {
+			return;
+		}
+
+		control.dataset.upcSmartsliderKeyboardBound = 'true';
+		control.addEventListener('keydown', function (event) {
+			if (event.key !== 'Enter' && event.key !== ' ') {
+				return;
+			}
+
+			if (event.key === ' ' || tagName !== 'BUTTON') {
+				event.preventDefault();
+				control.click();
+			}
+		});
+	}
+
+	function bindRotationControl(root, control) {
+		if (!root || !control || control.dataset.upcSmartsliderBound === 'true') {
+			return;
+		}
+
+		control.dataset.upcSmartsliderBound = 'true';
+		control.addEventListener('click', function () {
+			var expectedState = root._upcExpectedAutoplayState || '';
+			var nextState = expectedState || (getCurrentState(root) === 'paused' ? 'running' : 'paused');
+
+			window.setTimeout(function () {
+				root._upcExpectedAutoplayState = '';
+				setAutoplayState(root, nextState, nextState === 'paused' ? 'button' : null);
+				syncRotationControlState(root);
+				whenSliderReady(root, function (api) {
+					if (getCurrentState(root) !== nextState) {
+						return;
+					}
+
+					if (nextState === 'running' && typeof api.startAutoplay === 'function') {
+						api.startAutoplay();
+					}
+
+					if (nextState === 'paused' && typeof api.pauseAutoplay === 'function') {
+						api.pauseAutoplay();
+					}
+
+					syncRotationControlState(root);
+				});
+			}, 0);
+		});
+	}
+
+	function markRotationControlContainers(control, root) {
+		var node = control;
+		var depth = 0;
+
+		while (node && node !== root && depth < 3) {
+			node.setAttribute(rotationContainerAttr, 'true');
+			node = node.parentElement;
+			depth += 1;
+		}
+	}
+
+	function getRotationControl(root) {
+		var existing = null;
+		var selector = [
+			'[' + rotationControlAttr + '="true"]',
+			'.nextend-autoplay',
+			'.n2-ss-control-autoplay',
+			'[class*="autoplay"]',
+			'[id*="autoplay"]',
+			'[class*="play"]',
+			'[class*="pause"]',
+			'[aria-label]',
+			'[title]'
+		].join(', ');
+		var bestMatch = null;
+		var bestScore = 0;
+
+		if (!root) {
+			return null;
+		}
+
+		existing = root.querySelector('[' + rotationControlAttr + '="true"]');
+		if (
+			existing &&
+			!existing.closest(slideRootSelector) &&
+			isVisible(existing) &&
+			!isNavigationControl(existing)
+		) {
+			return existing;
+		}
+
+		toArray(root.querySelectorAll(selector)).forEach(function (candidate) {
+			var score = 0;
+			var control = candidate;
+			var nestedControl = null;
+			var parentControl = null;
+			var text = '';
+
+			if (!candidate || candidate.closest(slideRootSelector)) {
+				return;
+			}
+
+			parentControl = candidate.closest('button, a[href], [role="button"], [tabindex]');
+			if (parentControl && !parentControl.closest(slideRootSelector)) {
+				control = parentControl;
+			} else if (!candidate.matches('button, a[href], [role="button"], [tabindex]')) {
+				nestedControl = candidate.querySelector('button, a[href], [role="button"], [tabindex]');
+				if (nestedControl && !nestedControl.closest(slideRootSelector)) {
+					control = nestedControl;
+				}
+			}
+
+			if (!isVisible(control)) {
+				return;
+			}
+
+			if (isNavigationControl(control)) {
+				return;
+			}
+
+			text = getControlText(candidate) + ' ' + getControlText(control);
+			if (control.getAttribute(rotationControlAttr) === 'true') {
+				score += 200;
+			}
+
+			if (hasControlKeyword(text, ['autoplay', 'diaporama'])) {
+				score += 120;
+			}
+
+			if (hasControlKeyword(text, ['pause', 'play', 'relancer', 'resume', 'start', 'stop'])) {
+				score += 60;
+			}
+
+			if (control.matches('button, a[href], [role="button"], [tabindex]')) {
+				score += 20;
+			}
+
+			if (score > bestScore) {
+				bestScore = score;
+				bestMatch = control;
+			}
+		});
+
+		if (!bestMatch || bestScore < 60) {
+			return null;
+		}
+
+		bestMatch.setAttribute(rotationControlAttr, 'true');
+		markRotationControlContainers(bestMatch, root);
+		return bestMatch;
+	}
+
+	function getActiveSlide(root) {
+		var activeSlide = null;
+
+		if (!root) {
+			return null;
+		}
+
+		activeSlide = root.querySelector('.n2-ss-slide-active');
+		if (activeSlide && isVisible(activeSlide)) {
+			return activeSlide;
+		}
+
+		return getSlides(root).find(function (slide) {
+			return isSlideVisible(root, slide);
+		}) || null;
+	}
+
+	function getTitleLink(root) {
+		var activeSlide = getActiveSlide(root);
+
+		if (!activeSlide) {
+			return null;
+		}
+
+		return activeSlide.querySelector('.n2-ss-item-content:not(.n2-ss-button-container) > a[href]:not(.continue)');
+	}
+
+	function getReadMoreLink(root) {
+		var activeSlide = getActiveSlide(root);
+		var buttonLink = null;
+
+		if (!activeSlide) {
+			return null;
+		}
+
+		buttonLink = activeSlide.querySelector('.n2-ss-button-container a[href]');
+		if (buttonLink) {
+			return buttonLink;
+		}
+
+		return activeSlide.querySelector('a.continue[href]');
+	}
+
+	function getBulletControls(root) {
+		return toArray(root.querySelectorAll(bulletSelector)).filter(function (bullet) {
+			return isVisible(bullet) && !bullet.closest(slideRootSelector);
+		});
+	}
+
+	function getCardTitleLink(slide) {
+		if (!slide) {
+			return null;
+		}
+
+		return slide.querySelector('.titre_carrousel .n2-ss-item-content > a[href], .n2-ss-item-content:not(.n2-ss-button-container) > a[href]:not(.continue)');
+	}
+
+	function getCardSecondaryLinks(slide, titleLink) {
+		return toArray(slide.querySelectorAll('a[href]')).filter(function (link) {
+			if (!isVisible(link) || link === titleLink) {
+				return false;
+			}
+
+			if (link.classList.contains('continue')) {
+				return false;
+			}
+
+			if (link.closest('.titre_carrousel, .n2-ss-button-container')) {
+				return false;
+			}
+
+			return true;
+		});
+	}
+
+	function getControlViewportMetrics(root, element) {
+		var viewport = getSliderViewport(root);
+		var viewportRect = null;
+		var elementRect = null;
+		var overlapX = 0;
+		var overlapY = 0;
+		var centerX = 0;
+
+		if (!viewport || !element || !isVisible(viewport) || !isVisible(element)) {
+			return null;
+		}
+
+		viewportRect = viewport.getBoundingClientRect();
+		elementRect = element.getBoundingClientRect();
+		overlapX = Math.max(0, Math.min(viewportRect.right, elementRect.right) - Math.max(viewportRect.left, elementRect.left));
+		overlapY = Math.max(0, Math.min(viewportRect.bottom, elementRect.bottom) - Math.max(viewportRect.top, elementRect.top));
+		centerX = elementRect.left + (elementRect.width / 2);
+
+		return {
+			viewportRect: viewportRect,
+			elementRect: elementRect,
+			overlapX: overlapX,
+			overlapY: overlapY,
+			centerX: centerX
+		};
+	}
+
+	function getCardKey(slide) {
+		var titleLink = getCardTitleLink(slide);
+		var firstLink = null;
+
+		if (!slide) {
+			return '';
+		}
+
+		if (titleLink && titleLink.href) {
+			return titleLink.href;
+		}
+
+		firstLink = slide.querySelector('a[href]');
+		if (firstLink && firstLink.href) {
+			return firstLink.href;
+		}
+
+		return normalizeText(slide.textContent || '');
+	}
+
+	function dedupeCardSlides(slides) {
+		var seenKeys = [];
+
+		return slides.filter(function (slide) {
+			var key = getCardKey(slide);
+
+			if (!key || seenKeys.indexOf(key) !== -1) {
+				return false;
+			}
+
+			seenKeys.push(key);
+			return true;
+		});
+	}
+
+	function getAllCardSlides(root) {
+		return dedupeCardSlides(getSlides(root));
+	}
+
+	function getCardLinkKey(link) {
+		var slide = link ? link.closest(slideRootSelector) : null;
+		var slideKey = getCardKey(slide);
+
+		if (!link) {
+			return '';
+		}
+
+		return [
+			slideKey,
+			link.getAttribute('href') || '',
+			normalizeText(link.textContent || ''),
+			link.className || ''
+		].join('||');
+	}
+
+	function isCardContentLink(link) {
+		if (!link || !link.matches || !link.matches('a[href]')) {
+			return false;
+		}
+
+		if (!link.closest(slideRootSelector)) {
+			return false;
+		}
+
+		if (link.classList.contains('continue')) {
+			return false;
+		}
+
+		if (link.closest('.n2-ss-button-container')) {
+			return false;
+		}
+
+		return true;
+	}
+
+	function isCardLinkVisible(root, link) {
+		var metrics = null;
+
+		if (!isCardContentLink(link)) {
+			return false;
+		}
+
+		metrics = getControlViewportMetrics(root, link);
+		if (!metrics || metrics.overlapY <= 0) {
+			return false;
+		}
+
+		return (
+			metrics.overlapX > 0 &&
+			metrics.centerX >= metrics.viewportRect.left + 1 &&
+			metrics.centerX <= metrics.viewportRect.right - 1
+		);
+	}
+
+	function dedupeCardLinks(links) {
+		var seenKeys = [];
+
+		return links.filter(function (link) {
+			var key = getCardLinkKey(link);
+
+			if (!key || seenKeys.indexOf(key) !== -1) {
+				return false;
+			}
+
+			seenKeys.push(key);
+			return true;
+		});
+	}
+
+	function getAllCardTitleLinks(root) {
+		return dedupeCardLinks(
+			getAllCardSlides(root).map(function (slide) {
+				return getCardTitleLink(slide);
+			}).filter(function (link) {
+				return !!link;
+			})
+		);
+	}
+
+	function getVisibleCardLinks(root) {
+		return dedupeCardLinks(
+			toArray(root.querySelectorAll(slideRootSelector + ' a[href]')).filter(function (link) {
+				return isCardLinkVisible(root, link);
+			})
+		);
+	}
+
+	function limitVisibleCardEntriesToViewport(root, entries) {
+		var viewport = getSliderViewport(root);
+		var viewportRect = null;
+		var fullyVisibleEntries = [];
+		var estimatedCount = 0;
+		var averageWidth = 0;
+		var limitedEntries = [];
+
+		if (!viewport || !entries.length) {
+			return entries;
+		}
+
+		viewportRect = viewport.getBoundingClientRect();
+
+		fullyVisibleEntries = entries.filter(function (entry) {
+			return (
+				entry.slideRect.left >= viewportRect.left + 1 &&
+				entry.slideRect.right <= viewportRect.right - 1
+			);
+		});
+
+		if (fullyVisibleEntries.length) {
+			return entries.slice(0, fullyVisibleEntries.length);
+		}
+
+		averageWidth = entries.reduce(function (sum, entry) {
+			return sum + entry.slideRect.width;
+		}, 0) / entries.length;
+
+		if (averageWidth > 0) {
+			estimatedCount = Math.max(1, Math.round(viewportRect.width / averageWidth));
+		}
+
+		if (!estimatedCount) {
+			estimatedCount = 1;
+		}
+
+		limitedEntries = entries.slice(0, estimatedCount);
+		return limitedEntries.length ? limitedEntries : entries.slice(0, 1);
+	}
+
+	function getVisibleCardTitleLinks(root) {
+		return dedupeCardLinks(
+			getVisibleCardSlides(root).map(function (slide) {
+				var titleLink = getCardTitleLink(slide);
+
+				if (!titleLink || !isCardLinkVisible(root, titleLink)) {
+					return null;
+				}
+
+				return titleLink;
+			}).filter(function (link) {
+				return !!link;
+			})
+		);
+	}
+
+	function getVisibleCardSlides(root) {
+		var visibleEntries = [];
+
+		visibleEntries = getSlides(root)
+			.map(function (slide) {
+				var metrics = getCardSlideMetrics(root, slide);
+				var isCenterVisible = false;
+				var hasEnoughHorizontalOverlap = false;
+
+				if (!metrics || metrics.overlapY <= 0) {
+					return null;
+				}
+
+				isCenterVisible =
+					metrics.centerX >= metrics.viewportRect.left + 1 &&
+					metrics.centerX <= metrics.viewportRect.right - 1;
+
+				hasEnoughHorizontalOverlap =
+					metrics.overlapX >= metrics.slideRect.width * 0.75;
+
+				if (!isCenterVisible && !hasEnoughHorizontalOverlap) {
+					return null;
+				}
+
+				return {
+					slide: slide,
+					left: metrics.slideRect.left,
+					centerX: metrics.centerX,
+					slideRect: metrics.slideRect,
+					viewportRect: metrics.viewportRect
+				};
+			})
+			.filter(function (entry) {
+				return !!entry;
+			})
+			.sort(function (leftEntry, rightEntry) {
+				return leftEntry.left - rightEntry.left || leftEntry.centerX - rightEntry.centerX;
+			});
+
+		visibleEntries = dedupeCardSlides(
+			limitVisibleCardEntriesToViewport(root, visibleEntries).map(function (entry) {
+				return entry.slide;
+			})
+		);
+
+		return visibleEntries;
+	}
+
+	function getVisibleCardControls(root) {
+		return dedupeControls(
+			getVisibleCardSlides(root).reduce(function (controls, slide) {
+				var titleLink = getCardTitleLink(slide);
+				var secondaryLinks = [];
+
+				if (titleLink && isCardLinkVisible(root, titleLink)) {
+					controls.push(titleLink);
+				}
+
+				secondaryLinks = getCardSecondaryLinks(slide, titleLink).filter(function (link) {
+					return isCardLinkVisible(root, link);
+				});
+
+				return controls.concat(secondaryLinks);
+			}, [])
+		);
+	}
+
+	function getVisibleCardContentControls(root) {
+		return getVisibleCardControls(root).filter(function (control) {
+			return !isArrowControl(root, control);
+		});
+	}
+
+	function getExternalArrow(root, suffix, selector) {
+		var sliderId = getSliderId(root);
+		var scopedArrow = null;
+
+		if (!root || !sliderId) {
+			return null;
+		}
+
+		scopedArrow = root.querySelector(selector);
+		if (scopedArrow) {
+			return scopedArrow;
+		}
+
+		return document.getElementById(sliderId + suffix);
+	}
+
+	function getPreviousArrow(root) {
+		return getExternalArrow(root, '-arrow-previous', previousArrowSelector);
+	}
+
+	function getNextArrow(root) {
+		return getExternalArrow(root, '-arrow-next', nextArrowSelector);
+	}
+
+	function getCardsOrderedControls(root) {
+		return dedupeControls(getVisibleCardControls(root));
+	}
+
+	function getCardsNavigationSequence(root) {
+		return dedupeControls(getVisibleCardContentControls(root));
+	}
+
+	function getHeroOrderedControls(root) {
+		return dedupeControls(
+			[
+				getRotationControl(root),
+				getTitleLink(root),
+				getReadMoreLink(root)
+			].concat(getBulletControls(root), [getScrollDownControl(root)])
+		);
+	}
+
+	function getHeaderScope(root) {
+		return (
+			root.closest('.et_pb_fullwidth_header') ||
+			root.closest('.et_pb_fullwidth_header_container') ||
+			null
+		);
+	}
+
+	function getScrollDownControl(root) {
+		var headerScope = getHeaderScope(root);
+		var control = null;
+
+		if (!headerScope) {
+			return null;
+		}
+
+		control = toArray(headerScope.querySelectorAll(scrollDownSelector)).find(function (candidate) {
+			return isVisible(candidate);
+		}) || null;
+
+		if (control) {
+			control.setAttribute(scrollControlAttr, 'true');
+		}
+
+		return control;
+	}
+
+	function dedupeControls(controls) {
+		var seen = [];
+
+		return controls.filter(function (control) {
+			if (!control || !isVisible(control) || seen.indexOf(control) !== -1) {
+				return false;
+			}
+
+			seen.push(control);
+			return true;
+		});
+	}
+
+	function getOrderedControls(root) {
+		if (isCardsSlider(root)) {
+			return getCardsOrderedControls(root);
+		}
+
+		return getHeroOrderedControls(root);
+	}
+
+	function getManagedFocusableElements(root) {
+		return dedupeControls(
+			toArray(root.querySelectorAll(focusableSelector)).concat([
+				getPreviousArrow(root),
+				getNextArrow(root)
+			])
+		).filter(function (element) {
+			return !element.matches(structuralSelector);
+		});
+	}
+
+	function allowOrderedControl(control) {
+		if (!control) {
+			return;
+		}
+
+		restoreOriginalTabindex(control);
+		control.removeAttribute(managedTabStopAttr);
+		control.setAttribute(orderedControlAttr, 'true');
+
+		if (!isTabbable(control)) {
+			storeOriginalTabindex(control);
+			control.setAttribute('tabindex', '0');
+		}
+	}
+
+	function keepOrderedControlOutOfTabOrder(control) {
+		if (!control) {
+			return;
+		}
+
+		storeOriginalTabindex(control);
+		control.setAttribute('tabindex', '-1');
+		control.removeAttribute(managedTabStopAttr);
+		control.setAttribute(orderedControlAttr, 'true');
+	}
+
+	function disableControl(control) {
+		if (!control) {
+			return;
+		}
+
+		storeOriginalTabindex(control);
+		control.setAttribute('tabindex', '-1');
+		control.setAttribute(managedTabStopAttr, 'true');
+		control.removeAttribute(orderedControlAttr);
+	}
+
+	function syncCardsTabStops(root, orderedControls) {
+		getManagedFocusableElements(root).forEach(function (element) {
+			if (orderedControls.indexOf(element) !== -1) {
+				allowOrderedControl(element);
+				return;
+			}
+
+			disableControl(element);
+		});
+	}
+
+	function syncManagedTabStops(root) {
+		var orderedControls = getOrderedControls(root);
+		var lastOrderedControl = orderedControls.length ? orderedControls[orderedControls.length - 1] : null;
+
+		if (isCardsSlider(root)) {
+			syncCardsTabStops(root, orderedControls);
+			getManagedFocusableElements(root).forEach(function (control) {
+				bindOrderedControl(control, root);
+			});
+			return;
+		}
+
+		getManagedFocusableElements(root).forEach(function (element) {
+			disableControl(element);
+		});
+
+		orderedControls.forEach(function (control, index) {
+			if (index === 0 || control === lastOrderedControl) {
+				allowOrderedControl(control);
+			} else {
+				keepOrderedControlOutOfTabOrder(control);
+			}
+
+			bindOrderedControl(control, root);
+		});
+	}
+
+	function focusControl(control) {
+		if (!control) {
+			return;
+		}
+
+		try {
+			control.focus({ preventScroll: true });
+		} catch (error) {
+			control.focus();
+		}
+	}
+
+	function getLastVisibleCardContentControl(root) {
+		var controls = getVisibleCardContentControls(root);
+
+		return controls.length ? controls[controls.length - 1] : null;
+	}
+
+	function getTabbableDocumentElements() {
+		return dedupeControls(
+			toArray(document.querySelectorAll(focusableSelector)).filter(function (element) {
+				if (!element || !element.isConnected) {
+					return false;
+				}
+
+				if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+					return false;
+				}
+
+				return isTabbable(element);
+			})
+		);
+	}
+
+	function getSliderBridgeAnchor(root) {
+		if (!root) {
+			return null;
+		}
+
+		return root.closest('.et_pb_module') || root;
+	}
+
+	function findNextTabbableAfterElement(anchor, root) {
+		var tabbables = [];
+		var foundAnchor = false;
+		var i = 0;
+		var candidate = null;
+
+		if (!anchor) {
+			return null;
+		}
+
+		tabbables = getTabbableDocumentElements();
+
+		for (i = 0; i < tabbables.length; i += 1) {
+			candidate = tabbables[i];
+
+			if (!candidate) {
+				continue;
+			}
+
+			if (candidate === anchor || anchor.contains(candidate)) {
+				foundAnchor = true;
+				continue;
+			}
+
+			if (!foundAnchor) {
+				continue;
+			}
+
+			if (root && root.contains(candidate)) {
+				continue;
+			}
+
+			return candidate;
+		}
+
+		return null;
+	}
+
+	function bindSliderExitBridge(root) {
+		var anchor = null;
+		var nextTabbable = null;
+
+		if (!root || root.dataset.upcSmartsliderExitBridgeBound === 'true') {
+			return;
+		}
+
+		if (!isCardsSlider(root)) {
+			return;
+		}
+
+		anchor = getSliderBridgeAnchor(root);
+		nextTabbable = findNextTabbableAfterElement(anchor, root);
+
+		if (!nextTabbable) {
+			return;
+		}
+
+		root.dataset.upcSmartsliderExitBridgeBound = 'true';
+
+		nextTabbable.addEventListener('keydown', function (event) {
+			var target = null;
+
+			if (event.key !== 'Tab' || !event.shiftKey || event.altKey || event.ctrlKey || event.metaKey) {
+				return;
+			}
+
+			target = getLastVisibleCardContentControl(root);
+			if (!target) {
+				return;
+			}
+
+			event.preventDefault();
+			event.stopPropagation();
+			if (typeof event.stopImmediatePropagation === 'function') {
+				event.stopImmediatePropagation();
+			}
+
+			focusControl(target);
+		}, true);
+	}
+
+	function getEquivalentOrderedControl(root, control) {
+		var orderedControls = [];
+		var controlText = '';
+		var cardLinkKey = '';
+
+		if (!root || !control) {
+			return null;
+		}
+
+		if (control === getPreviousArrow(root) || (control.matches && control.matches(previousArrowSelector))) {
+			return getPreviousArrow(root);
+		}
+
+		if (control === getNextArrow(root) || (control.matches && control.matches(nextArrowSelector))) {
+			return getNextArrow(root);
+		}
+
+		orderedControls = isCardsSlider(root) ? getCardsNavigationSequence(root) : getOrderedControls(root);
+		if (control.tagName && control.tagName.toUpperCase() === 'A' && control.href) {
+			if (isCardsSlider(root)) {
+				cardLinkKey = getCardLinkKey(control);
+				return orderedControls.find(function (candidate) {
+					return (
+						candidate &&
+						candidate.tagName &&
+						candidate.tagName.toUpperCase() === 'A' &&
+						getCardLinkKey(candidate) === cardLinkKey
+					);
+				}) || null;
+			}
+
+			controlText = normalizeText(control.textContent || '');
+			return orderedControls.find(function (candidate) {
+				return (
+					candidate &&
+					candidate.tagName &&
+					candidate.tagName.toUpperCase() === 'A' &&
+					candidate.href === control.href &&
+					normalizeText(candidate.textContent || '') === controlText
+				);
+			}) || null;
+		}
+
+		return null;
+	}
+
+	function isPreviousArrowControl(root, control) {
+		var previousArrow = getPreviousArrow(root);
+
+		return !!(
+			control &&
+			(
+				control === previousArrow ||
+				(control.matches && control.matches(previousArrowSelector))
+			)
+		);
+	}
+
+	function isNextArrowControl(root, control) {
+		var nextArrow = getNextArrow(root);
+
+		return !!(
+			control &&
+			(
+				control === nextArrow ||
+				(control.matches && control.matches(nextArrowSelector))
+			)
+		);
+	}
+
+	function isArrowControl(root, control) {
+		return isPreviousArrowControl(root, control) || isNextArrowControl(root, control);
+	}
+
+	function handleCardsOrderedTabKeydown(event) {
+		var activeControl = null;
+		var root = null;
+		var equivalentControl = null;
+		var orderedControls = [];
+		var currentIndex = -1;
+		var nextIndex = -1;
+
+		if (event.key !== 'Tab' || event.altKey || event.ctrlKey || event.metaKey) {
+			return;
+		}
+
+		activeControl = document.activeElement;
+		root =
+			getOrderedControlRoot(activeControl) ||
+			getOrderedControlRoot(event.target);
+
+		if (!root || !isCardsSlider(root)) {
+			return;
+		}
+
+		orderedControls = getCardsNavigationSequence(root);
+		if (!orderedControls.length) {
+			return;
+		}
+
+		equivalentControl = getEquivalentOrderedControl(root, activeControl);
+		currentIndex = orderedControls.indexOf(equivalentControl || activeControl);
+		if (currentIndex === -1) {
+			equivalentControl = getEquivalentOrderedControl(root, event.target);
+			currentIndex = orderedControls.indexOf(equivalentControl || event.target);
+		}
+		if (currentIndex === -1) {
+			return;
+		}
+
+		nextIndex = event.shiftKey ? currentIndex - 1 : currentIndex + 1;
+		if (nextIndex < 0 || nextIndex >= orderedControls.length) {
+			return;
+		}
+
+		event.preventDefault();
+		event.stopPropagation();
+		if (typeof event.stopImmediatePropagation === 'function') {
+			event.stopImmediatePropagation();
+		}
+
+		if (shouldManageAutoplay(root) && isKeyboardMode()) {
+			pauseAutoplay(root, 'focus');
+		}
+
+		focusControl(orderedControls[nextIndex]);
+	}
+
+	function bindOrderedControl(control, root) {
+		if (!control || control.dataset.upcSmartsliderOrderBound === 'true') {
+			return;
+		}
+
+		control.dataset.upcSmartsliderOrderBound = 'true';
+		control._upcSmartsliderOrderRoot = root;
+
+		control.addEventListener('focus', function () {
+			var sliderRoot = control._upcSmartsliderOrderRoot;
+
+			if (!sliderRoot || !isKeyboardMode()) {
+				return;
+			}
+
+			if (shouldManageAutoplay(sliderRoot)) {
+				pauseAutoplay(sliderRoot, 'focus');
+			}
+		}, true);
+
+		control.addEventListener('keydown', function (event) {
+			var activeControl = null;
+			var equivalentControl = null;
+			var orderedControls = [];
+			var currentIndex = -1;
+			var nextIndex = -1;
+
+			if (event.key !== 'Tab' || event.altKey || event.ctrlKey || event.metaKey) {
+				return;
+			}
+
+			if (isCardsSlider(control._upcSmartsliderOrderRoot)) {
+				return;
+			}
+
+			orderedControls = getOrderedControls(control._upcSmartsliderOrderRoot);
+			if (!orderedControls.length) {
+				return;
+			}
+
+			activeControl = document.activeElement;
+			equivalentControl = getEquivalentOrderedControl(control._upcSmartsliderOrderRoot, activeControl);
+			currentIndex = orderedControls.indexOf(equivalentControl || activeControl);
+			if (currentIndex === -1) {
+				equivalentControl = getEquivalentOrderedControl(control._upcSmartsliderOrderRoot, control);
+				currentIndex = orderedControls.indexOf(equivalentControl || control);
+			}
+			if (currentIndex === -1) {
+				return;
+			}
+
+			nextIndex = event.shiftKey ? currentIndex - 1 : currentIndex + 1;
+			if (nextIndex < 0 || nextIndex >= orderedControls.length) {
+				return;
+			}
+
+			event.preventDefault();
+			event.stopPropagation();
+			if (typeof event.stopImmediatePropagation === 'function') {
+				event.stopImmediatePropagation();
+			}
+
+			if (shouldManageAutoplay(control._upcSmartsliderOrderRoot) && isKeyboardMode()) {
+				pauseAutoplay(control._upcSmartsliderOrderRoot, 'focus');
+			}
+
+			focusControl(orderedControls[nextIndex]);
+		}, true);
+	}
+
+	function setAutoplayState(root, state, reason) {
+		if (!root) {
+			return;
+		}
+
+		root.setAttribute('data-upc-autoplay-state', state);
+
+		if (state === 'paused') {
+			root.setAttribute('data-upc-paused', 'true');
+		} else {
+			root.removeAttribute('data-upc-paused');
+		}
+
+		if (state === 'running') {
+			root.setAttribute('data-upc-paused-by-focus', 'false');
+			return;
+		}
+
+		if (reason === 'focus') {
+			root.setAttribute('data-upc-paused-by-focus', 'true');
+			return;
+		}
+
+		root.setAttribute('data-upc-paused-by-focus', 'false');
+	}
+
+	function syncRotationControlState(root) {
+		var control = getRotationControl(root);
+		var state = '';
+
+		if (!root || !control) {
+			return;
+		}
+
+		state = getCurrentState(root);
+		normalizeRotationControl(control);
+		bindRotationControl(root, control);
+		control.setAttribute('data-upc-autoplay-state', state);
+		syncRotationControlLabel(control, state === 'paused' ? pausedLabel : runningLabel);
+	}
+
+	function triggerRotationFallback(root, desiredState, previousState, reason) {
+		var control = getRotationControl(root);
+
+		if (!control || previousState === desiredState) {
+			return;
+		}
+
+		root._upcExpectedAutoplayState = desiredState;
+		control.click();
+		setAutoplayState(root, desiredState, reason);
+		syncRotationControlState(root);
+	}
+
+	function pauseAutoplay(root, reason) {
+		var previousState = getCurrentState(root);
+
+		if (!root) {
+			return;
+		}
+
+		setAutoplayState(root, 'paused', reason);
+		syncRotationControlState(root);
+		whenSliderReady(
+			root,
+			function (api) {
+				if (getCurrentState(root) !== 'paused') {
+					return;
+				}
+
+				if (typeof api.pauseAutoplay === 'function') {
+					api.pauseAutoplay();
+				}
+
+				setAutoplayState(root, 'paused', reason);
+				syncRotationControlState(root);
+			},
+			function () {
+				if (getCurrentState(root) !== 'paused') {
+					return;
+				}
+
+				triggerRotationFallback(root, 'paused', previousState, reason);
+			}
+		);
+	}
+
+	function handleSliderFocusIn(event) {
+		var root = getSliderRoot(event.target);
+		var relatedRoot = getSliderRoot(event.relatedTarget);
+
+		if (!root || relatedRoot === root) {
+			return;
+		}
+
+		if (!isKeyboardMode()) {
+			return;
+		}
+
+		if (!shouldManageAutoplay(root)) {
+			return;
+		}
+
+		pauseAutoplay(root, 'focus');
+	}
+
+	function refreshSlider(root) {
+		if (!root || !root.isConnected) {
+			return;
+		}
+
+		syncSliderKind(root);
+		neutralizeStructuralTabStops(root);
+		syncNavigationControls(root);
+		syncRotationControlState(root);
+		syncManagedTabStops(root);
+		bindSliderExitBridge(root);
+
+		if (
+			shouldManageAutoplay(root) &&
+			reducedMotion &&
+			reducedMotion.matches &&
+			root.dataset.upcReducedMotionReady !== 'true'
+		) {
+			root.dataset.upcReducedMotionReady = 'true';
+			pauseAutoplay(root, 'reduced-motion');
+		}
+	}
+
+	function scheduleCardsRefreshAfterInteraction(root) {
+		if (!root) {
+			return;
+		}
+
+		window.setTimeout(function () {
+			scheduleRefresh(root);
+			window.requestAnimationFrame(function () {
+				scheduleRefresh(root);
+			});
+		}, 0);
+		window.setTimeout(function () {
+			scheduleRefresh(root);
+		}, 220);
+	}
+
+	function bindCardsArrowRefresh(root, control) {
+		if (!root || !control || control.dataset.upcSmartsliderCardsRefreshBound === 'true') {
+			return;
+		}
+
+		if (!isCardsSlider(root)) {
+			return;
+		}
+
+		control.dataset.upcSmartsliderCardsRefreshBound = 'true';
+		control.addEventListener('click', function () {
+			scheduleCardsRefreshAfterInteraction(root);
+		});
+	}
+
+	function mutationRequiresCardsRefresh(root, mutations) {
+		return mutations.some(function (mutation) {
+			var target = mutation.target;
+
+			if (mutation.type === 'childList') {
+				return mutation.addedNodes.length > 0 || mutation.removedNodes.length > 0;
+			}
+
+			if (!target || !target.isConnected) {
+				return false;
+			}
+
+			if (!target.matches) {
+				return target === root;
+			}
+
+			return (
+				target === root ||
+				target.matches(
+					sliderSelector + ', ' +
+					viewportSelector + ', ' +
+					'.n2-ss-slider-pipeline, ' +
+					slideRootSelector
+				)
+			);
+		});
+	}
+
+	function scheduleRefresh(root) {
+		if (!root || root._upcSmartsliderRefreshFrame) {
+			return;
+		}
+
+		root._upcSmartsliderRefreshFrame = window.requestAnimationFrame(function () {
+			root._upcSmartsliderRefreshFrame = 0;
+			refreshSlider(root);
+		});
+	}
+
+	function initSlider(root) {
+		var previousArrow = null;
+		var nextArrow = null;
+
+		if (!root) {
+			return;
+		}
+
+		if (root.dataset.upcSmartsliderInit === 'true') {
+			scheduleRefresh(root);
+			return;
+		}
+
+		root.dataset.upcSmartsliderInit = 'true';
+		root.addEventListener('focusin', handleSliderFocusIn);
+
+		previousArrow = getPreviousArrow(root);
+		nextArrow = getNextArrow(root);
+		bindCardsArrowRefresh(root, previousArrow);
+		bindCardsArrowRefresh(root, nextArrow);
+
+		root._upcSmartsliderObserver = new MutationObserver(function (mutations) {
+			if (isCardsSlider(root) && !mutationRequiresCardsRefresh(root, mutations)) {
+				return;
+			}
+
+			scheduleRefresh(root);
+		});
+
+		root._upcSmartsliderObserver.observe(root, {
+			childList: true,
+			subtree: true,
+			attributes: true,
+			attributeFilter: ['class', 'style', 'hidden', 'aria-hidden']
+		});
+
+		whenSliderReady(root, function () {
+			scheduleRefresh(root);
+		});
+
+		scheduleRefresh(root);
+	}
+
+	function initAllSliders(context) {
+		var scope = context && context.nodeType === Node.ELEMENT_NODE ? context : document;
+		var sliders = [];
+
+		if (scope.matches && scope.matches(sliderSelector)) {
+			sliders.push(scope);
+		}
+
+		sliders = sliders.concat(toArray(scope.querySelectorAll ? scope.querySelectorAll(sliderSelector) : []));
+		sliders.forEach(function (root) {
+			initSlider(root);
+		});
+	}
+
+	document.addEventListener('keydown', handleCardsOrderedTabKeydown, true);
+	initAllSliders(document);
+
+	window.addEventListener('resize', function () {
+		toArray(document.querySelectorAll(sliderSelector)).forEach(function (root) {
+			scheduleRefresh(root);
+		});
+	}, { passive: true });
+
+	new MutationObserver(function (mutations) {
+		mutations.forEach(function (mutation) {
+			toArray(mutation.addedNodes).forEach(function (node) {
+				if (node.nodeType !== Node.ELEMENT_NODE) {
+					return;
+				}
+
+				initAllSliders(node);
+			});
+		});
+	}).observe(document.body, {
+		childList: true,
+		subtree: true
+	});
+});

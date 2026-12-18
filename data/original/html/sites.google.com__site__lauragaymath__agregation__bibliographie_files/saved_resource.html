@@ -1,0 +1,1445 @@
+
+<!-- saved from url=(0259)https://987720024-atari-embeds.googleusercontent.com/embeds/ce54a24f4a92db1444480df30308e955/inner-frame-minified.html?jsh=m%3B%2F_%2Fscs%2Fabc-static%2F_%2Fjs%2Fk%3Dgapi.lb.en.smUXTMp7CeY.O%2Fd%3D1%2Frs%3DAHpOoo_-UMASGI-dbLvJPxfO6N46l3l46A%2Fm%3D__features__ -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><!--<base href="https://987720024-atari-embeds.googleusercontent.com/embeds/ce54a24f4a92db1444480df30308e955/inner-frame-minified.html?jsh=m%3B%2F_%2Fscs%2Fabc-static%2F_%2Fjs%2Fk%3Dgapi.lb.en.smUXTMp7CeY.O%2Fd%3D1%2Frs%3DAHpOoo_-UMASGI-dbLvJPxfO6N46l3l46A%2Fm%3D__features__" target="_blank">--><base href="." target="_blank">
+      <script>
+        (function() {
+          if (window.__atariInitRender) {
+            window.__atariInitRender(false);
+            return;
+          }
+          var isLiquid = false;
+          var guardsInstalled = false;
+          var LOCAL_DOWNLOAD_URL_RE = /^(?:blob|data):/i;
+          var PROTOCOL_RELATIVE_RE = /^[\/\\]{2}/;
+          var FORBIDDEN_TAG_RE = /^(?:iframe|frame|object|embed)$/i;
+          var XLINK_NS = 'http://www.w3.org/1999/xlink';
+          var origPreventDefault = Event.prototype.preventDefault;
+          var origStopPropagation = Event.prototype.stopPropagation;
+          var origStopImmediatePropagation =
+              Event.prototype.stopImmediatePropagation;
+          var origAddEventListener = EventTarget.prototype.addEventListener;
+          var origRemoveEventListener =
+              EventTarget.prototype.removeEventListener;
+          var origWindowStop = window.stop ? window.stop.bind(window) : null;
+          var origElementRemove = Element.prototype.remove;
+          var origGetAttribute = Element.prototype.getAttribute;
+          var origGetAttributeNS = Element.prototype.getAttributeNS;
+          var origHasAttribute = Element.prototype.hasAttribute;
+          var origHasAttributeNS = Element.prototype.hasAttributeNS;
+          var origSetAttribute = Element.prototype.setAttribute;
+          var origSetAttributeNS = Element.prototype.setAttributeNS;
+          var origSetAttributeNode = Element.prototype.setAttributeNode;
+          var origSetAttributeNodeNS = Element.prototype.setAttributeNodeNS;
+          var origRemoveAttribute = Element.prototype.removeAttribute;
+          var origRemoveAttributeNS = Element.prototype.removeAttributeNS;
+          var origComposedPath = Event.prototype.composedPath;
+          var origCreateElement = Document.prototype.createElement;
+          var origCreateElementNS = Document.prototype.createElementNS;
+          var validatingEvents =
+              typeof WeakSet !== 'undefined' ? new WeakSet() : null;
+          var activeDeferredListeners = null;
+          var inProgrammaticClick = 0;
+
+          function isLinkElement(el) {
+            var tag = el && el.tagName && el.tagName.toLowerCase();
+            return tag === 'a' || tag === 'area';
+          }
+
+          function hasLinkHref(link) {
+            return origHasAttribute.call(link, 'href') ||
+                origHasAttributeNS.call(link, XLINK_NS, 'href');
+          }
+
+          // Returns the href of an HTML or SVG link, which may only have the
+          // legacy xlink:href attribute.
+          function getLinkHref(link) {
+            return origGetAttribute.call(link, 'href') ||
+                origGetAttributeNS.call(link, XLINK_NS, 'href');
+          }
+
+          function removeLinkHref(link) {
+            origRemoveAttribute.call(link, 'href');
+            origRemoveAttributeNS.call(link, XLINK_NS, 'href');
+          }
+
+          // Returns whether the link downloads a file that the app created,
+          // which doesn't send data to other sites.
+          function isLocalDownloadLink(link, href) {
+            return origHasAttribute.call(link, 'download') &&
+                LOCAL_DOWNLOAD_URL_RE.test(href);
+          }
+
+          function isRefreshValue(val) {
+            return String(val || '').trim().toLowerCase() === 'refresh';
+          }
+
+          function purgeMetaRefresh(root) {
+            if (!root || !root.querySelectorAll) return;
+            var metas = root.querySelectorAll('meta[http-equiv]');
+            for (var i = 0; i < metas.length; i++) {
+              if (isRefreshValue(
+                  origGetAttribute.call(metas[i], 'http-equiv'))) {
+                origElementRemove.call(metas[i]);
+              }
+            }
+            var frames = root.querySelectorAll('iframe, frame, object, embed');
+            for (var j = 0; j < frames.length; j++) {
+              origElementRemove.call(frames[j]);
+            }
+          }
+
+          function getParentOrHost(node) {
+            if (!node) return null;
+            if (node.parentElement) return node.parentElement;
+            var parent = node.parentNode;
+            return parent && parent.host ? parent.host : null;
+          }
+
+          function findLinkFromNode(startNode, requireHref) {
+            var el = startNode;
+            while (el && el !== document) {
+              if (isLinkElement(el) && (!requireHref || hasLinkHref(el))) {
+                return el;
+              }
+              el = getParentOrHost(el);
+            }
+            return null;
+          }
+
+          function findLinkFromEvent(e) {
+            if (origComposedPath) {
+              try {
+                var path = origComposedPath.call(e);
+                for (var i = 0; i < path.length; i++) {
+                  var node = path[i];
+                  if (isLinkElement(node) && hasLinkHref(node)) {
+                    return node;
+                  }
+                }
+              } catch (err) {}
+            }
+            return findLinkFromNode(e.target, true);
+          }
+
+          // Keeps the app from opening popups, navigating its frame, and
+          // adding meta refresh tags. document.open() keeps the window, its
+          // prototypes, and the document, so these are installed once per
+          // frame rather than on every render.
+          function installNavigationGuards() {
+            try {
+              Object.defineProperty(window, 'open', {
+                value: function() {
+                  return null;
+                },
+                writable: false,
+                configurable: false
+              });
+            } catch (err) {
+              window.open = function() {
+                return null;
+              };
+            }
+            if (window.navigation && window.navigation.addEventListener) {
+              origAddEventListener.call(
+                  window.navigation, 'navigate', function(e) {
+                    if (!e.cancelable || e.destination.sameDocument) return;
+                    if (e.downloadRequest !== null &&
+                        LOCAL_DOWNLOAD_URL_RE.test(e.destination.url)) {
+                      return;
+                    }
+                    origPreventDefault.call(e);
+                  }, true);
+            }
+            var iframeWinDesc = typeof HTMLIFrameElement !== 'undefined' &&
+                Object.getOwnPropertyDescriptor(
+                    HTMLIFrameElement.prototype, 'contentWindow');
+            if (iframeWinDesc && iframeWinDesc.get) {
+              Object.defineProperty(
+                  HTMLIFrameElement.prototype, 'contentWindow', {
+                    get: function() {
+                      return null;
+                    },
+                    configurable: false,
+                    enumerable: true
+                  });
+            }
+            var iframeDocDesc = typeof HTMLIFrameElement !== 'undefined' &&
+                Object.getOwnPropertyDescriptor(
+                    HTMLIFrameElement.prototype, 'contentDocument');
+            if (iframeDocDesc && iframeDocDesc.get) {
+              Object.defineProperty(
+                  HTMLIFrameElement.prototype, 'contentDocument', {
+                    get: function() {
+                      return null;
+                    },
+                    configurable: false,
+                    enumerable: true
+                  });
+            }
+            Document.prototype.createElement = function(tagName, options) {
+              if (FORBIDDEN_TAG_RE.test(String(tagName || ''))) {
+                return origCreateElement.call(this, 'div', options);
+              }
+              return origCreateElement.apply(this, arguments);
+            };
+            if (origCreateElementNS) {
+              Document.prototype.createElementNS = function(ns, qName, opts) {
+                var local = String(qName || '').split(':').pop();
+                if (FORBIDDEN_TAG_RE.test(local)) {
+                  return origCreateElement.call(this, 'div');
+                }
+                return origCreateElementNS.apply(this, arguments);
+              };
+            }
+            var origClick = HTMLElement.prototype.click;
+            HTMLElement.prototype.click = function() {
+              var link = findLinkFromNode(this, true);
+              if (link) {
+                var clickHref = (getLinkHref(link) || '').trim();
+                if (!clickHref.startsWith('#') &&
+                    !isLocalDownloadLink(link, clickHref)) {
+                  return;
+                }
+              }
+              inProgrammaticClick++;
+              try {
+                return origClick.apply(this, arguments);
+              } finally {
+                inProgrammaticClick--;
+              }
+            };
+            function isMetaRefreshAttr(el, name, value) {
+              return el && el.tagName &&
+                  el.tagName.toLowerCase() === 'meta' &&
+                  String(name || '').trim().toLowerCase() === 'http-equiv' &&
+                  isRefreshValue(value);
+            }
+            function validateIfActiveLink(el) {
+              if (!activeDeferredListeners || !isLinkElement(el) ||
+                  !hasLinkHref(el)) {
+                return;
+              }
+              var curHref = (getLinkHref(el) || '').trim();
+              if (!curHref.startsWith('#')) {
+                handleLiquidExternalLink(
+                    activeDeferredListeners.event, el, curHref,
+                    activeDeferredListeners.programmatic);
+              }
+            }
+            Element.prototype.setAttribute = function(name, value) {
+              if (isMetaRefreshAttr(this, name, value)) {
+                origElementRemove.call(this);
+                return;
+              }
+              var res = origSetAttribute.apply(this, arguments);
+              if (String(name || '').toLowerCase() === 'href') {
+                validateIfActiveLink(this);
+              }
+              return res;
+            };
+            if (origSetAttributeNS) {
+              Element.prototype.setAttributeNS = function(ns, name, value) {
+                var local = String(name || '');
+                if (local.includes(':')) local = local.split(':').pop();
+                if (isMetaRefreshAttr(this, local, value)) {
+                  origElementRemove.call(this);
+                  return;
+                }
+                var res = origSetAttributeNS.apply(this, arguments);
+                if (local.toLowerCase() === 'href') {
+                  validateIfActiveLink(this);
+                }
+                return res;
+              };
+            }
+            if (origSetAttributeNode) {
+              Element.prototype.setAttributeNode = function(attr) {
+                if (attr && isMetaRefreshAttr(this, attr.name, attr.value)) {
+                  origElementRemove.call(this);
+                  return null;
+                }
+                var res = origSetAttributeNode.apply(this, arguments);
+                if (attr && String(attr.name || '').toLowerCase() === 'href') {
+                  validateIfActiveLink(this);
+                }
+                return res;
+              };
+            }
+            if (origSetAttributeNodeNS) {
+              Element.prototype.setAttributeNodeNS = function(attr) {
+                var name = attr && (attr.localName || attr.name);
+                if (attr && isMetaRefreshAttr(this, name, attr.value)) {
+                  origElementRemove.call(this);
+                  return null;
+                }
+                var res = origSetAttributeNodeNS.apply(this, arguments);
+                if (String(name || '').toLowerCase() === 'href') {
+                  validateIfActiveLink(this);
+                }
+                return res;
+              };
+            }
+            function wrapHrefSetter(ctor) {
+              if (!ctor || !ctor.prototype) return;
+              var hrefDesc = Object.getOwnPropertyDescriptor(
+                  ctor.prototype, 'href');
+              if (hrefDesc && hrefDesc.set) {
+                Object.defineProperty(ctor.prototype, 'href', {
+                  get: hrefDesc.get,
+                  set: function(value) {
+                    hrefDesc.set.call(this, value);
+                    validateIfActiveLink(this);
+                  },
+                  configurable: true,
+                  enumerable: true
+                });
+              }
+            }
+            if (typeof HTMLAnchorElement !== 'undefined') {
+              wrapHrefSetter(HTMLAnchorElement);
+            }
+            if (typeof HTMLAreaElement !== 'undefined') {
+              wrapHrefSetter(HTMLAreaElement);
+            }
+            if (typeof HTMLMetaElement !== 'undefined') {
+              var desc = Object.getOwnPropertyDescriptor(
+                  HTMLMetaElement.prototype, 'httpEquiv');
+              if (desc && desc.set) {
+                Object.defineProperty(HTMLMetaElement.prototype, 'httpEquiv', {
+                  get: desc.get,
+                  set: function(value) {
+                    if (isRefreshValue(value)) {
+                      origElementRemove.call(this);
+                      return;
+                    }
+                    desc.set.call(this, value);
+                  },
+                  configurable: true,
+                  enumerable: true
+                });
+              }
+            }
+            Event.prototype.stopPropagation = function() {
+              if (validatingEvents && validatingEvents.has(this)) {
+                return;
+              }
+              return origStopPropagation.apply(this, arguments);
+            };
+            Event.prototype.stopImmediatePropagation = function() {
+              if (validatingEvents && validatingEvents.has(this)) {
+                return;
+              }
+              return origStopImmediatePropagation.apply(this, arguments);
+            };
+            var cancelBubbleDesc = Object.getOwnPropertyDescriptor(
+                Event.prototype, 'cancelBubble');
+            if (cancelBubbleDesc && cancelBubbleDesc.set) {
+              Object.defineProperty(Event.prototype, 'cancelBubble', {
+                get: cancelBubbleDesc.get,
+                set: function(val) {
+                  if (val && validatingEvents && validatingEvents.has(this)) {
+                    return;
+                  }
+                  cancelBubbleDesc.set.call(this, val);
+                },
+                configurable: true,
+                enumerable: true
+              });
+            }
+            function wrapAddEventListener(origFn) {
+              return function(type, listener, options) {
+                var res = origFn.apply(this, arguments);
+                if (activeDeferredListeners &&
+                    type === activeDeferredListeners.type) {
+                  origRemoveEventListener.call(
+                      window, activeDeferredListeners.type,
+                      activeDeferredListeners.fn, false);
+                  origAddEventListener.call(
+                      window, activeDeferredListeners.type,
+                      activeDeferredListeners.fn, false);
+                }
+                return res;
+              };
+            }
+            var origWinAdd = window.addEventListener || origAddEventListener;
+            EventTarget.prototype.addEventListener =
+                wrapAddEventListener(origAddEventListener);
+            if (typeof Window !== 'undefined' && Window.prototype) {
+              try {
+                Window.prototype.addEventListener =
+                    wrapAddEventListener(origWinAdd);
+              } catch (err) {}
+            }
+            try {
+              window.addEventListener = wrapAddEventListener(origWinAdd);
+            } catch (err) {}
+            function observeMutations(target) {
+              if (!target || typeof MutationObserver === 'undefined') return;
+              new MutationObserver(function(mutations) {
+                if (activeDeferredListeners) {
+                  for (var i = 0; i < mutations.length; i++) {
+                    var m = mutations[i];
+                    if (m.type === 'attributes' &&
+                        isLinkElement(m.target) &&
+                        hasLinkHref(m.target)) {
+                      var mHref = (getLinkHref(m.target) || '').trim();
+                      if (!mHref.startsWith('#')) {
+                        handleLiquidExternalLink(
+                            activeDeferredListeners.event, m.target, mHref,
+                            activeDeferredListeners.programmatic);
+                      }
+                    }
+                  }
+                }
+                purgeMetaRefresh(target);
+              }).observe(target, {
+                childList: true,
+                subtree: true,
+                attributes: true,
+                attributeFilter: ['http-equiv', 'href']
+              });
+            }
+            observeMutations(document);
+            if (Element.prototype.attachShadow) {
+              var origAttachShadow = Element.prototype.attachShadow;
+              Element.prototype.attachShadow = function() {
+                var sr = origAttachShadow.apply(this, arguments);
+                observeMutations(sr);
+                return sr;
+              };
+            }
+          }
+
+          // Returns the URL of an absolute or protocol-relative href, or null.
+          function parseAbsoluteUrl(href) {
+            var candidate =
+                PROTOCOL_RELATIVE_RE.test(href) ? 'https:' + href : href;
+            try {
+              return new URL(candidate);
+            } catch (err) {
+              return null;
+            }
+          }
+
+          // Opens the link in a new tab through the Google redirector, which
+          // warns users before they leave for another site.
+          function routeThroughRedirector(link, url) {
+            var redirectUrl = url.href;
+            if (url.origin !== 'https://www.google.com' ||
+                url.pathname !== '/url' ||
+                !url.searchParams.has('q')) {
+              redirectUrl = 'https://www.google.com/url?q=' +
+                  encodeURIComponent(url.href);
+            }
+            origSetAttribute.call(link, 'href', redirectUrl);
+            origRemoveAttributeNS.call(link, XLINK_NS, 'href');
+            origSetAttribute.call(link, 'target', '_blank');
+            origSetAttribute.call(link, 'rel', 'noopener noreferrer');
+          }
+
+          // Lets Liquid App links open web pages only through the redirector,
+          // and blocks links with other protocols, such as javascript:.
+          // Context menu events rewrite or remove the link attribute so that
+          // "Open link in new tab" also goes through the redirector or is
+          // disabled.
+          function handleLiquidExternalLink(e, link, href, programmatic) {
+            if (isLocalDownloadLink(link, href)) return;
+            if (programmatic || inProgrammaticClick > 0) {
+              removeLinkHref(link);
+              origPreventDefault.call(e);
+              origStopPropagation.call(e);
+              return;
+            }
+            var url = parseAbsoluteUrl(href);
+            var protocol = url ? url.protocol : '';
+            if (protocol === 'http:' || protocol === 'https:') {
+              routeThroughRedirector(link, url);
+            } else if (protocol !== 'mailto:' && protocol !== 'tel:') {
+              if (e.type === 'contextmenu') {
+                removeLinkHref(link);
+              } else {
+                origPreventDefault.call(e);
+                origStopPropagation.call(e);
+              }
+            }
+          }
+
+          function validateLiquidLinkAfterBubble(e, anchor, programmatic) {
+            if (validatingEvents) {
+              validatingEvents.add(e);
+            }
+            var state = {
+              type: e.type,
+              fn: onBubble,
+              event: e,
+              programmatic: programmatic
+            };
+            activeDeferredListeners = state;
+            function checkTarget(ev) {
+              var targetLink = anchor || findLinkFromEvent(ev);
+              if (!targetLink || !hasLinkHref(targetLink)) return;
+              var latestHref = (getLinkHref(targetLink) || '').trim();
+              if (!latestHref.startsWith('#')) {
+                handleLiquidExternalLink(
+                    ev, targetLink, latestHref, programmatic);
+              }
+            }
+            Promise.resolve().then(function() {
+              checkTarget(e);
+              if (activeDeferredListeners === state) {
+                activeDeferredListeners = null;
+              }
+            });
+            function onBubble(ev) {
+              origRemoveEventListener.call(window, ev.type, onBubble, false);
+              checkTarget(ev);
+            }
+            origAddEventListener.call(window, e.type, onBubble, false);
+          }
+
+          function handleLinkClick(e) {
+            var programmatic = inProgrammaticClick > 0;
+            // Find the nearest ancestor link (handles nested icons, spans,
+            // svgs, and shadow DOM).
+            var anchor = findLinkFromEvent(e);
+            if (!anchor) {
+              if (isLiquid) {
+                validateLiquidLinkAfterBubble(e, null, programmatic);
+              }
+              return;
+            }
+
+            if (isLiquid) {
+              validateLiquidLinkAfterBubble(e, anchor, programmatic);
+            }
+            var href = (getLinkHref(anchor) || '').trim();
+            if (!href.startsWith('#')) {
+              if (isLiquid) {
+                handleLiquidExternalLink(e, anchor, href, programmatic);
+              }
+              return;
+            }
+            if (e.type === 'contextmenu') return;
+
+            // Prevent default <base target="_blank"> navigation to a new blank tab.
+            origPreventDefault.call(e);
+            if (!isLiquid) {
+              origStopPropagation.call(e);
+            }
+
+            // Handle empty anchor or top anchor.
+            if (href === '#' || href === '#top') {
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+              return;
+            }
+
+            // Resolve target element by id, falling back to legacy name attribute.
+            var targetId = href.slice(1);
+            try {
+              targetId = decodeURIComponent(targetId);
+            } catch (err) {}
+
+            var targetEl = document.getElementById(targetId);
+            if (!targetEl) {
+              try {
+                var escaped = window.CSS && CSS.escape ? CSS.escape(targetId) : targetId.replace(/["\\]/g, '\\$&');
+                targetEl = document.querySelector('[name="' + escaped + '"]');
+              } catch (err) {}
+            }
+
+            // Smoothly scroll to the target within the embed and update URL hash history.
+            if (targetEl) {
+              targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+              if (window.history && window.history.pushState) {
+                window.history.pushState(null, '', href);
+              }
+            }
+          }
+
+          function initRender(nextIsLiquid) {
+            isLiquid = isLiquid || !!nextIsLiquid;
+            if (isLiquid) {
+              if (!guardsInstalled) {
+                guardsInstalled = true;
+                installNavigationGuards();
+              } else {
+                try {
+                  window.addEventListener =
+                      EventTarget.prototype.addEventListener;
+                } catch (err) {}
+              }
+              // document.open() removes the window's listeners, so this is
+              // added on every render.
+              origAddEventListener.call(window, 'beforeunload', function(e) {
+                origPreventDefault.call(e);
+                if (origWindowStop) {
+                  origWindowStop();
+                }
+              }, true);
+              purgeMetaRefresh(document);
+            }
+            // Listen during capturing phase to preempt <base target="_blank">.
+            origAddEventListener.call(
+                document, 'click', handleLinkClick, true);
+            if (isLiquid) {
+              origAddEventListener.call(
+                  document, 'auxclick', handleLinkClick, true);
+              origAddEventListener.call(
+                  document, 'contextmenu', handleLinkClick, true);
+            }
+          }
+
+          try {
+            Object.defineProperty(window, '__atariInitRender', {
+              value: initRender,
+              writable: false,
+              configurable: false
+            });
+          } catch (err) {
+            window.__atariInitRender = initRender;
+          }
+          initRender(false);
+        })();
+      </script>
+    </head><body><table xmlns="http://www.w3.org/1999/xhtml" border="1" cellpadding="0" cellspacing="0" dir="ltr" style="table-layout:fixed;font-size:13px;font-family:calibri,arial,sans,sans-serif;border-collapse:collapse;border:1px solid rgb(204,204,204)" data-table-local-id="table-2">
+  <colgroup>
+    <col width="120">
+    <col width="120">
+    <col width="120">
+    <col width="120">
+  </colgroup>
+  <tbody>
+    <tr style="height:20px">
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;font-weight:bold;width:290px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Algèbre</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;font-weight:bold;width:240px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Mixte</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;font-weight:bold;width:340px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Analyse</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;font-weight:bold;width:275px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Modé (en plus de ceux d'analyse)</font>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Alessandri : Thèmes de géométrie</font>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:240px;height:37px">
+        <span style="background-color:rgb(255,255,0)">
+          <font color="#000000" face="arial, sans-serif" size="2">Beck &amp; al, Objectif agrégation 2e édition</font>
+        </span>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Ababou-Boumaaz, Francheteau&nbsp;: Problèmes classiques en théorie des équations aux dérivées partielles</font>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:275px;height:37px">
+        <span style="color:rgb(0,0,0);font-family:arial,sans-serif;font-size:small">Dupont :&nbsp;</span>
+        <font color="#000000" face="arial, sans-serif" size="2">proba pour l'enseignement&nbsp;</font>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Al Fakir</font>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:240px;height:18px">
+        <span style="background-color:rgb(255,255,0)">
+          <font color="#000000" face="arial, sans-serif" size="2">Amar-Matheron, Analyse complexe</font>
+        </span>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Albert, Topologie</font>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:275px;height:18px">
+        <span style="color:rgb(0,0,0);font-family:arial,sans-serif;font-size:small">Dress :&nbsp;</span>
+        <font color="#000000" face="arial, sans-serif" size="2">proba de a a z&nbsp;</font>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Arnaudies, Délézoide, Fraysse&nbsp;: Exercices résolus d'algèbre du cours de mathématiques 1</font>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:240px;height:37px">
+        <span style="background-color:rgb(255,255,0)">
+          <font color="#000000" face="arial, sans-serif" size="2">Caldero, Germoni&nbsp;: Histoires hédonistes de groupes et de géométries. Tome 1</font>
+        </span>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;font-style:italic;text-align:center;width:340px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Avez : Calcul différentiel</font>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:275px;height:37px">
+        <font color="#000000" face="arial, sans-serif">Bertrand -&nbsp;</font>
+        <span style="font-size:small;color:rgb(0,0,0);font-family:arial,sans-serif">Maumy Bertrand:&nbsp;</span>
+        <font color="#000000" face="arial, sans-serif" size="2">statistique&nbsp;</font>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Arnaudies, Fraysse&nbsp;: tome 1</font>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:240px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">
+          <span style="background-color:rgb(255,255,0)">Debeaumarché</span>
+          Volume,1,
+          <span style="background-color:rgb(255,255,0)">3 ,4</span>
+        </font>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Barbe, Ledoux : Probabilités</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Benaïm, El Karoui : Promenade aléatoire</font>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:18px">
+        <span style="background-color:rgb(255,255,0)">
+          <font color="#000000" face="arial, sans-serif" size="2">Audin : géométrie</font>
+        </span>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:240px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Gourdon : Algèbre</font>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Benaïm, El Karoui : Promenade aléatoire</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Foata, Fuchs : Processus stochastiques</font>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:41px">
+        <font color="#000000" face="arial, sans-serif" size="2">Berhuy&nbsp;: Modules&nbsp;: théorie, pratique et un peu d'arithmétique</font>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:240px;height:41px">
+        <span style="background-color:rgb(255,255,0)">
+          <font color="#000000" face="arial, sans-serif" size="2">Gourdon : Analyse</font>
+        </span>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:41px">
+        <font color="#000000" face="arial, sans-serif" size="2">Bony, J-M. : Cours d'analyse. Théorie des distributions et analyse de Fourier</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:41px">
+        <font color="#000000" face="arial, sans-serif" size="2">Rivoirard et Stoltz : Statistique en action</font>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;font-style:italic;text-align:center;width:290px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Biasi (de), J.&nbsp;: Mathématiques pour le CAPES et l'agrégation interne : Livre I : algèbre</font>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:240px;height:37px">
+        <span style="background-color:rgb(255,255,0)">
+          <font color="#000000" face="arial, sans-serif" size="2">Hauchecorne : contre-exemples</font>
+        </span>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:37px">
+        <span style="background-color:rgb(255,255,0)">
+          <font color="#000000" face="arial, sans-serif" size="2">Brézis : Analyse fonctionnelle</font>
+        </span>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:37px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:37px">
+        <span style="background-color:rgb(255,255,0)">
+          <font color="#000000" face="arial, sans-serif" size="2">Calais : Théorie des groupes</font>
+        </span>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:240px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Hiriart-Urruty : Optimisation et analyse convexe</font>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Briane, Pagès : Théorie de l'intégration</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:37px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Carrega&nbsp;: Théorie des corps</font>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:240px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Mneimné, Testard : groupes de lie classiques</font>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:37px">
+        <span style="background-color:rgb(255,255,0)">
+          <font color="#000000" face="arial, sans-serif" size="2">Cadre, Vial : Statistiques</font>
+        </span>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:37px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Cognet : Algèbre bilinéaire</font>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:240px;height:18px">
+        <span style="background-color:rgb(255,255,0)">
+          <font color="#000000" face="arial, sans-serif" size="2">MethodX Analyse / algebre</font>
+        </span>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Carrieu&nbsp;: Probabilités&nbsp;: Exercices corrigés</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:18px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Cognet : Algèbre linéaire</font>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:240px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Nourdin</font>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Cartan : Calcul différentiel</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:18px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Colmez, P. : Eléments d'analyse et d'algèbre</font>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:240px;height:37px">
+        <span style="background-color:rgb(255,255,0)">
+          <font color="#000000" face="arial, sans-serif" size="2">Rouvière : Petit guide de calcul différentiel</font>
+        </span>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;font-style:italic;text-align:center;width:340px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Chambert-Loir : 1 (2e édition) 2 3 (BA)</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:37px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:22px">
+        <span style="background-color:rgb(255,255,0)">
+          <font color="#000000" face="arial, sans-serif" size="2">Combes : Algèbre et géométrie</font>
+        </span>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:240px;height:22px">
+        <span style="background-color:rgb(255,255,0)">
+          <font color="#000000" face="arial, sans-serif" size="2">Zavidovique : Un max de maths</font>
+        </span>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;font-style:italic;text-align:center;width:340px;height:22px">
+        <font color="#000000" face="arial, sans-serif" size="2">Choquet Bruhat distribtions théorie et problèmes</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:22px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">De Koninck, Mercier&nbsp;: 1001 problèmes en théorie classique des nombres</font>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:240px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">rapport du jury</font>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Ciarlet : Analyse numérique matricielle</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:37px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Demazure : Cours d'Algèbre&nbsp;: primalité, divisibilté, codes</font>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:240px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">les 7 fgn</font>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;font-style:italic;text-align:center;width:340px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Combes : Suites et séries ISBN&nbsp;: 213037347X</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:37px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:22px">
+        <font color="#000000" face="arial, sans-serif" size="2">Duverney&nbsp;: Théorie des nombres</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:22px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:22px">
+        <font color="#000000" face="arial, sans-serif" size="2">Cottrell, Duhamel : Exercices de probabilité</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:22px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:22px">
+        <font color="#000000" face="arial, sans-serif" size="2">Eiden : Géométrie analytique</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:22px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:22px">
+        <font color="#000000" face="arial, sans-serif" size="2">David, Gosselet&nbsp;: Equations aux dérivées partielles</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:22px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:41px">
+        <font color="#000000" face="arial, sans-serif" size="2">Francinou, Gianella : Exercices algèbre 1 pour l'agreg</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:41px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:41px">
+        <font color="#000000" face="arial, sans-serif" size="2">Demailly : Analyse numérique et équations différentielles</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:41px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Goblot : Algèbre commutative</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:37px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:37px">
+        <span style="background-color:rgb(255,255,0)">
+          <font color="#000000" face="arial, sans-serif" size="2">El Amrani&nbsp;: Suites et séries numériques, suites et séries de fonctions</font>
+        </span>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:37px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Goblot : Algèbre linéaire</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:18px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Faraut : Calcul intégral</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:18px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Gozard : Théorie de Galois</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:18px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;font-style:italic;text-align:center;width:340px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Foata, Fuchs : Calcul des probabilités</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:18px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:22px">
+        <font color="#000000" face="arial, sans-serif" size="2">Grifone : Algèbre linéaire (4e édition)</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:22px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:22px">
+        <font color="#000000" face="arial, sans-serif" size="2">Foata, Fuchs : Processus stochastiques</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:22px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Ladegaillerie : Géométrie euclidienne affine projective et anallagmatique (cours et exercices)</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:37px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Garet, Kurtzmann&nbsp;: Intégration et probabilités.</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:37px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:22px">
+        <font color="#000000" face="arial, sans-serif" size="2">Lelong-Ferrand, Arnaudiès tome 1</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:22px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:22px">
+        <font color="#000000" face="arial, sans-serif" size="2">Hirsh, Lacombe, Element d'analyse fonctionnelle</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:22px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;font-style:italic;text-align:center;width:290px;height:56px">
+        <font color="#000000" face="arial, sans-serif" size="2">Leichtnam&nbsp;: Oral Polytechnique Algèbre-Géométrie</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:56px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:56px">
+        <font color="#000000" face="arial, sans-serif" size="2">Laamri, El Haj&nbsp;:Mesures, intégration, convolution, et transformée de Fourier des fonctions : rappels de cours et exercices corrigés</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:56px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:37px">
+        <span style="background-color:rgb(255,255,0)">
+          <font color="#000000" face="arial, sans-serif" size="2">Madère, K. : Leçons d'algèbre</font>
+        </span>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:37px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Lafontaine : Introduction aux variétés différentiables ISBN&nbsp;: 2868834558</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:37px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:41px">
+        <font color="#000000" face="arial, sans-serif" size="2">Mansuy&nbsp;: Algèbre linéaire. Réduction des endomorphismes</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:41px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:41px">
+        <span style="background-color:rgb(255,255,0)">
+          <font color="#000000" face="arial, sans-serif" size="2">Madère, K. : Leçons d'analyse</font>
+        </span>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:41px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:41px">
+        <font color="#000000" face="arial, sans-serif" size="2">Mercier&nbsp;: Fondamentaux de géométrie pour les concours</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:41px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:41px">
+        <font color="#000000" face="arial, sans-serif" size="2">
+          Madere Developpements
+          <br>
+        </font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:41px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:22px">
+        <font color="#000000" face="arial, sans-serif" size="2">Mercier, D-J. : Cours de Géométrie</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:22px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;font-style:italic;text-align:center;width:340px;height:22px">
+        <font color="#000000" face="arial, sans-serif" size="2">
+          Marco&nbsp;: Mathématiques L2&nbsp;
+          <br>
+        </font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:22px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:79px">
+        <font color="#000000" face="arial, sans-serif" size="2">Mercier, Rombaldi&nbsp;: Annales du CAPES externe de mathématiques 2009 à 2011 + 2pb corrigés.</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:79px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:79px">
+        <font color="#000000" face="arial, sans-serif" size="2">Marco, Jean-Pierre&nbsp;: Mathématiques L3. Analyse : cours complet avec 600 tests et exercices corrigés</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:79px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Mérindol, J.-Y.&nbsp;: Nombres et&nbsp;algèbre</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:37px">
+        <br>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:340px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Méléard : Aléatoire introduction à la théorie &amp; au calcul des probabilités</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:37px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:22px">
+        <font color="#000000" face="arial, sans-serif" size="2">Mignotte : mathematiques pr le calcul formel</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:22px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:22px">
+        <font color="#000000" face="arial, sans-serif" size="2">Ouvrard : Probabilités 1&amp;2 (BA)</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:22px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Monier : Géométrie MPSI</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:18px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:18px">
+        <span style="background-color:rgb(255,255,0)">
+          <font color="#000000" face="arial, sans-serif" size="2">Pommellet : Analyse pour l'agrégation</font>
+        </span>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:18px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Ortiz : Exercices d'algèbre</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:18px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Queffelec : Topologie</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:18px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Perrin : Cours d'algèbre</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:18px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">RDO 3</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:18px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:41px">
+        <font color="#000000" face="arial, sans-serif" size="2">Peyré, G. : L'algèbre discrète et la transformée de Fourier</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:41px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:41px">
+        <font color="#000000" face="arial, sans-serif" size="2">Rivoirard et Stoltz : Statistique en action</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:41px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">RDO algebre 1</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:18px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Rombaldi : Interpolation et approximation polynomiale</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:18px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:60px">
+        <font color="#000000" face="arial, sans-serif" size="2">Rauch, G. : Les groupes finis et leurs représentations ISBN&nbsp;: 2729801804</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:60px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:60px">
+        <font color="#000000" face="arial, sans-serif" size="2">Rombaldi : Elements d'analyse réelle</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:60px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:22px">
+        <font color="#000000" face="arial, sans-serif" size="2">Risler, Boyer : Algèbre pour la Licence 3</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:22px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:22px">
+        <font color="#000000" face="arial, sans-serif" size="2">Rudin : Analyse réelle et complexe</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:22px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:22px">
+        <font color="#000000" face="arial, sans-serif" size="2">Samuel&nbsp;: Géométrie projective</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:22px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:22px">
+        <font color="#000000" face="arial, sans-serif" size="2">Tauvel : Analyse complexe cours+exercices</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:22px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Samuel&nbsp;: Théorie algébrique des nombres</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:37px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;font-style:italic;text-align:center;width:340px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Tisseron&nbsp;: Notions de topologie et introduction aux espaces fonctionnels, deuxième cycle.</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:37px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:41px">
+        <font color="#000000" face="arial, sans-serif" size="2">Saux, Picart : Cours de calcul formel : algorithmes fondamentaux -&gt;&gt;&gt; mixte</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:41px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:41px">
+        <font color="#000000" face="arial, sans-serif" size="2">Toulouse : Thèmes de Probabilités et statistiques</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:41px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;font-style:italic;text-align:center;width:290px;height:60px">
+        <font color="#000000" face="arial, sans-serif" size="2">Saux, Picart, Rannou : Cours de calcul formel : corps finis, systèmes polynomiaux, applications</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:60px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:60px">
+        <font color="#000000" face="arial, sans-serif" size="2">Willem&nbsp;: Analyse fonctionnelle élémentaire</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:60px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:41px">
+        <font color="#000000" face="arial, sans-serif" size="2">Serre, J-P. : Representations lineaires des groupes finis</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:41px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:41px">
+        <font color="#000000" face="arial, sans-serif" size="2">Willem : Analyse harmonique réelle</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:41px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">Szpirglas : Algèbre L3</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:18px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:18px">
+        <font color="#000000" face="arial, sans-serif" size="2">ZUILY QUEFFELEC</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:18px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:56px">
+        <font color="#000000" face="arial, sans-serif" size="2">Tauvel : Algèbre: agrégation...</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:56px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:56px">
+        <font color="#000000" face="arial, sans-serif" size="2">Zuily, C. : Distributions et équations aux dérivées partielles. Exercices corrigés (Hermann) ISBN&nbsp;: 2705660399 ou cassini ?</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:56px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Tauvel : Géométrie: agrégation...</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:37px">
+        <br>
+      </td>
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:340px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Zuily, C. : Éléments de distributions et d'équations aux dérivées partielles</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:37px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:37px">
+        <font color="#000000" face="arial, sans-serif" size="2">Tisseron&nbsp;: Géométrie affine projective et euclidienne</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:37px">
+        <br>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:340px;height:37px">
+        <br>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:37px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:22px">
+        <font color="#000000" face="arial, sans-serif" size="2">Trignan&nbsp;:La géométrie des nombres complexes</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:22px">
+        <br>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:340px;height:22px">
+        <br>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:22px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:41px">
+        <font color="#000000" face="arial, sans-serif" size="2">Truffault&nbsp;: Géométrie élémentaire. Cours et exercices.</font>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:240px;height:41px">
+        <br>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:340px;height:41px">
+        <br>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;text-align:center;width:275px;height:41px">
+        <br>
+      </td>
+    </tr>
+    <tr style="height:20px">
+      <td style="vertical-align:middle;padding:0px 3px;text-align:center;width:290px;height:18px">
+        <span style="background-color:rgb(255,255,0)">
+          <font color="#000000">Ulmer, Théorie des groupes</font>
+        </span>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;width:240px;height:18px">
+        <br>
+      </td>
+      <td style="vertical-align:bottom;padding:0px 3px;width:340px;height:18px">
+        <br>
+      </td>
+    </tr>
+  </tbody>
+</table>
+      <script>
+        (function() {
+          // The root element's background fills the whole page. As in CSS,
+          // the body's background is used when the root element has none.
+          function getPageBackgroundColor() {
+            var docStyle = window.getComputedStyle(document.documentElement);
+            var color = docStyle.backgroundColor;
+            if ((color === 'rgba(0, 0, 0, 0)' || color === 'transparent') &&
+                docStyle.backgroundImage === 'none' && document.body) {
+              color = window.getComputedStyle(document.body).backgroundColor;
+            }
+            return color || '';
+          }
+
+          var lastReportedColor = '';
+          function reportBackgroundColor() {
+            try {
+              var color = getPageBackgroundColor();
+              if (color === lastReportedColor) return;
+              lastReportedColor = color;
+              window.parent.postMessage({
+                type: 'ATARI_CODE_EMBED_BACKGROUND_COLOR',
+                backgroundColor: color
+              }, '*');
+            } catch (e) {}
+          }
+
+          // The page background usually changes through an attribute on html
+          // or body (for example a theme class), a style sheet in head, or the
+          // system color scheme.
+          if (typeof MutationObserver !== 'undefined') {
+            var observer = new MutationObserver(reportBackgroundColor);
+            observer.observe(document.documentElement, {attributes: true});
+            if (document.body) {
+              observer.observe(document.body, {attributes: true});
+            }
+            if (document.head) {
+              observer.observe(document.head, {
+                attributes: true,
+                childList: true,
+                subtree: true,
+                characterData: true
+              });
+            }
+          }
+          var colorSchemeQuery =
+              window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)');
+          if (colorSchemeQuery && colorSchemeQuery.addEventListener) {
+            colorSchemeQuery.addEventListener('change', reportBackgroundColor);
+          }
+          window.addEventListener('load', reportBackgroundColor);
+          window.addEventListener('transitionend', reportBackgroundColor);
+          window.addEventListener('animationend', reportBackgroundColor);
+          reportBackgroundColor();
+        })();
+      </script>
+    </body></html>

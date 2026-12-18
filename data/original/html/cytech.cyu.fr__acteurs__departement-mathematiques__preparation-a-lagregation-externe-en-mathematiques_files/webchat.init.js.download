@@ -1,0 +1,1030 @@
+var loadJS = function(url, implementationCode, location){
+    //url is URL of external file, implementationCode is the code
+    //to be called from the file, location is the location to 
+    //insert the <script> element
+
+    var scriptTag = document.createElement('script');
+    scriptTag.src = url;
+
+    scriptTag.onload = implementationCode;
+    scriptTag.onreadystatechange = implementationCode;
+
+    location.appendChild(scriptTag);
+};
+
+function StudizzFadeIn(element,speed)
+{
+    element.style.visibility = 'visible';
+    if(element.style.opacity < 1.1)
+    {
+        var op = 0.1;
+        var timer = setInterval(function ()
+        {
+            if (op >= 1)
+            {
+                clearInterval(timer);
+            }
+
+            //if (element.className=="studizz-icon")
+            //console.log("icon");
+
+            element.style.opacity = op;
+            element.style.MozOpacity = op;
+
+            //if (element.className == "studizz-icon")
+            //console.log("icon");
+
+            op += 0.1;
+            //console.log(element,op);
+        }, speed);
+    }
+
+
+}
+
+function StudizzFadeOut(element,speed)
+{
+
+    if(element.style.opacity >= 1.1)
+    {
+        var op = 1;  // initial opacity
+        var timer = setInterval(function ()
+        {
+            if (op <= 0.1)
+            {
+                clearInterval(timer);
+            }
+            element.style.opacity = op;
+            element.style.MozOpacity = op;
+            op -= 0.1;
+        }, speed);
+
+    }
+    element.style.visibility = 'hidden';
+}
+
+
+function StudizzBouncePlay() {
+    var studizz_bouncing = document.getElementById('studizz-bounce')
+
+    if(studizz_bouncing.className == 'studizz-notBouncing')
+    {
+        studizz_bouncing.className = 'studizz-bouncing';
+        window.requestAnimationFrame(function(time) {
+            window.requestAnimationFrame(function(time) {
+                studizz_bouncing.className = 'studizz-bouncing';
+            });
+        });
+        studizz_bouncing.className = 'studizz-notBouncing';
+
+    }
+
+    if(studizz_bouncing.className == 'studizz-bouncing')
+    {
+        studizz_bouncing.className = '';
+        window.requestAnimationFrame(function(time) {
+            window.requestAnimationFrame(function(time) {
+                studizz_bouncing.className = 'studizz-bouncing';
+            });
+
+        });
+    }
+}
+
+
+
+
+
+
+
+
+function StudizzBounceStop(element)
+{ 
+  element.style.webkitAnimationPlayState = "paused";
+}
+    function StudizzOpenBubble()
+{
+    
+    setTimeout("StudizzFadeIn(studizz_pB,50)", 1000);
+    setTimeout("StudizzFadeIn(studizz_sB,50)", 2000);
+    setTimeout("StudizzFadeIn(studizz_message,50)", 3000);    
+}function StudizzCloseBubble()
+{
+   setTimeout("StudizzFadeOut(studizz_message,50)", 1000);
+   setTimeout("StudizzFadeOut(studizz_sB,50)",  2000);
+   setTimeout("StudizzFadeOut(studizz_pB,50)", 3000);
+   //setTimeout("StudizzOpen()", 30000);
+}
+function StudizzOpenCloseAlternate()
+{
+
+		setTimeout("StudizzOpenBubble()", studizz_timeDelayOpenBubble);
+        setTimeout("StudizzCloseBubble()", studizz_timeDelayCloseBubble);
+}        function StudizzShow(element)
+{
+    //element.style = "display:block!important";
+        element.classList.remove('studizz-hide');
+    element.classList.add('studizz-show');
+}
+
+
+function StudizzHide(element)
+{
+    element.classList.remove('studizz-show');
+    element.classList.add('studizz-hide');
+}
+
+
+
+
+// Renvoie les paramètres utm_* de la page hôte sous la forme "&utm_source=...&utm_medium=..."
+function StudizzGetUtmQuery()
+{
+  var utmKeys = ['utm_campaign', 'utm_content', 'utm_id', 'utm_media', 'utm_medium', 'utm_source', 'utm_term'];
+  var query = '';
+  var search = window.location.search ? window.location.search.substring(1) : '';
+  var pairs = search.length > 0 ? search.split('&') : [];
+
+  for (var i = 0; i < utmKeys.length; i++) {
+    for (var j = 0; j < pairs.length; j++) {
+      var pair = pairs[j].split('=');
+      if (pair[0] !== utmKeys[i] || pair.length < 2 || pair[1] === '')
+        continue;
+
+      var value = pair.slice(1).join('=');
+      try {
+        value = decodeURIComponent(value.replace(/\+/g, ' '));
+      } catch (e) {}
+
+      query += '&' + utmKeys[i] + '=' + encodeURIComponent(value);
+      break;
+    }
+  }
+
+  return query;
+}
+
+function StudizzFitToVisualViewport()
+{
+  var c = document.getElementById('studizzbot_iframe_container');
+  var vv = window.visualViewport;
+  if (!c || !vv)
+    return;
+
+  var props = ['top', 'left', 'right', 'bottom', 'width', 'height', 'max-width', 'margin'];
+  var zoomed = studizzIframeOpened && vv.scale > 1.01 && window.matchMedia('(max-width: 480px)').matches;
+
+  if (!zoomed) {
+    for (var i = 0; i < props.length; i++)
+      c.style.removeProperty(props[i]);
+    return;
+  }
+
+  c.style.setProperty('margin', '0');
+  c.style.setProperty('right', 'auto');
+  c.style.setProperty('bottom', 'auto');
+  c.style.setProperty('max-width', 'none');
+  c.style.setProperty('left', (vv.offsetLeft + vv.width * 0.05) + 'px');
+  c.style.setProperty('top', (vv.offsetTop + vv.height * 0.05) + 'px');
+  c.style.setProperty('width', (vv.width * 0.9) + 'px');
+  c.style.setProperty('height', (vv.height * 0.9) + 'px');
+}
+
+function StudizzBotOpen()
+{
+  if (myTimer != null) {
+    clearTimeout(myTimer);
+  }
+
+  if (studizzIframeOpened)
+    return;
+
+  //new version
+  var iframeContainer = document.getElementById('studizzbot_iframe_container');
+
+    
+
+  iframeContainer.innerHTML = '<iframe title="Studizz Web Chat" class="studizz_iframe" frameborder="0" scrolling="no" style="margin: 0 !important;background-color:white;width:100%; height:100%;visibility:visible !important;" src="https://webchat.studizz.fr/view?vid=6b24bcc6d8a48c6107415ea1&token=' + studizz_token + '&etudia=true&page='+encodeURIComponent(window.location.href)+StudizzGetUtmQuery()+'"></iframe><span class="studizz-exitWebchat" aria-hidden="true"><svg class="studizz-ico-x" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M18 6L6 18"></path><path d="M6 6l12 12"></path></svg><svg class="studizz-ico-down" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M6 9l6 6 6-6"></path></svg></span>';
+
+    StudizzShow(iframeContainer);
+
+  var studizz_exitWebchat = iframeContainer.querySelector('.studizz-exitWebchat');
+  studizz_exitWebchat.addEventListener('click', StudizzCloseChatbotInterface);
+
+    if (typeof studizzHeaderIconColor !== 'undefined' && studizzHeaderIconColor)
+    studizz_exitWebchat.style.color = studizzHeaderIconColor;
+
+
+  studizzIframeOpened = true;
+
+  StudizzFitToVisualViewport();
+  if (window.visualViewport && !window.studizzVisualViewportBound) {
+    window.studizzVisualViewportBound = true;
+    window.visualViewport.addEventListener('resize', StudizzFitToVisualViewport);
+    window.visualViewport.addEventListener('scroll', StudizzFitToVisualViewport);
+  }
+
+
+
+
+
+
+
+  
+    
+          
+                      }
+function StudizzBotClose()
+{
+  var studizzbot_iframe_container = document.getElementById('studizzbot_iframe_container');
+  if (studizzbot_iframe_container!=null)
+    studizzbot_iframe_container.innerHTML = "";
+
+  studizzIframeOpened=false;
+
+  StudizzHide(studizzbot_iframe_container);
+}var studizz_iframe_container;
+var studizzIframeOpened = false;
+
+function StudizzContrastColor(color, onLight, onDark)
+{
+  var hex = String(color || '').replace('#', '').trim();
+  if (/^[0-9a-fA-F]{3}$/.test(hex))
+    hex = hex.charAt(0) + hex.charAt(0) + hex.charAt(1) + hex.charAt(1) + hex.charAt(2) + hex.charAt(2);
+  if (!/^[0-9a-fA-F]{6}$/.test(hex))
+    return null;
+  var lum = [0, 2, 4].map(function (i) {
+    var v = parseInt(hex.substr(i, 2), 16) / 255;
+    return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4);
+  });
+  var L = 0.2126 * lum[0] + 0.7152 * lum[1] + 0.0722 * lum[2];
+  var onWhite = 1.05 / (L + 0.05);
+  var onDarkText = (L + 0.05) / (0.0093 + 0.05);
+  return onWhite >= onDarkText ? onDark : onLight;
+}
+
+var studizzHeaderIconColor = StudizzContrastColor("\x23404849", '#374151', '#FFFFFF') || '#374151';
+
+function StudizzCloseAndSetCookie()
+{
+    StudizzBotClose();
+
+    StudizzHide(studizz_croix);
+    StudizzShow(studizz_icon);
+    StudizzFadeIn(studizz_icon,10);
+    StudizzBounceStop(studizz_icon);
+    StudizzFadeOut(studizz_iframe_container,10);
+
+    StudizzSetCookie("stdcid_"+studizz_token+"_close", "true", 5,null);
+}
+
+function StudizzCloseChatbotInterface (event)
+{   
+    StudizzCloseAndSetCookie();
+
+    event.stopPropagation();
+}
+
+
+function StudizzBotInit($id, showMessage)
+{
+    if ((studizz_token != 0) || ($id==""))
+        return false;
+
+    //Problème de timeout avec wix
+    const isWix = [...document.getElementsByTagName("meta")].some(
+        meta => meta.name === "generator" && meta.content.includes("Wix")
+    );
+
+    console.log(isWix ? "Site Wix" : "Pas Wix");
+
+    studizz_token = $id;
+
+        var chatstyle = document.createElement('link');
+    chatstyle.type = 'text/css';
+    chatstyle.rel = 'stylesheet';
+    
+                chatstyle.href = "https://studizz-data.s3.eu-west-1.amazonaws.com/cdn/webchat.min.css";
+    chatstyle.id = "studizz_style";
+    document.head.appendChild(chatstyle);
+
+    var chatconfigstyle = document.createElement('link');
+    chatconfigstyle.type = 'text/css';
+    chatconfigstyle.rel = 'stylesheet';
+    
+    chatconfigstyle.href = "https://webchat.studizz.fr/webchat.config.css?token="+studizz_token+"&vid="+studizz_vid+"&page="+encodeURIComponent(window.location.href);
+    
+    
+    
+    document.head.appendChild(chatconfigstyle);
+
+    chatconfigstyle.onload = function() 
+    {
+                
+        var studizz_container = document.createElement('div');
+        studizz_container.className = 'studizz-container';
+        
+                                studizz_container.innerHTML = "<div id=\"studizz-bounce\" class=\"studizz-notBouncing\"><img class=\"studizz-icon\" alt=\"Studizz Bot\" title=\"Studizz Bot\" src=\"https://studizz-data.s3.eu-west-1.amazonaws.com/cdn/botbtn2low.png\"><div class=\"studizz-notif\">2</div></div><div class = \"studizz-exit studizz-hide\" ><svg class=\"studizz-exitChevron\" width=\"26\" height=\"26\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M6 9l6 6 6-6\"></path></svg></div><div id=\"studizz-bubbleContainer\" class=\"studizz-noclick\"><div id=\"studizz-pBulle\"></div><div id=\"studizz-sBulle\"></div><div class=\"studizz-message\" role=\"button\"><span class=\"studizz-teaser-avatar\"><img alt=\"\" src=\"https://studizz-data.s3.eu-west-1.amazonaws.com/cdn/botbtn2low.png\"><span class=\"studizz-teaser-dot\" aria-hidden=\"true\"></span></span><div class=\"studizz-text\">"+studizz_message+"</div><span class=\"studizz-exitBubble\" role=\"button\" aria-label=\"Fermer\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M18 6L6 18\"></path><path d=\"M6 6l12 12\"></path></svg></span></div></div></div>";
+                        (function () {
+            var studizzExit = studizz_container.querySelector('.studizz-exit');
+            var color = StudizzContrastColor("#404849", '#16181D', '#FFFFFF');
+            if (studizzExit && color)
+                studizzExit.style.color = color;
+        })();
+                
+                studizz_iframe_container = document.createElement('div');
+        studizz_iframe_container.id = "studizzbot_iframe_container";
+        studizz_iframe_container.className = "studizzbot_iframe_class studizz-hide";
+                        
+        //studizz_notBouncing = document.querySelector('.studizz-notBouncing'); 
+        //studizz_bouncing = document.querySelector('.studizz-bouncing');
+        studizz_icon = studizz_container.querySelector('.studizz-icon');
+        studizz_croix = studizz_container.querySelector('.studizz-exit');
+        studizz_bubbleContainer = studizz_container.querySelector('#studizz-bubbleContainer');
+        studizz_pB = studizz_container.querySelector('#studizz-pBulle');
+        studizz_sB = studizz_container.querySelector('#studizz-sBulle');
+        studizz_message = studizz_container.querySelector('.studizz-message');
+        studizz_notif = studizz_container.querySelector('.studizz-notif');
+        
+
+        studizz_exitBubble = studizz_container.querySelector('.studizz-exitBubble');
+        studizz_exitBubble.addEventListener('click', function (event)
+        {
+            StudizzFadeOut(studizz_pB,10);
+            StudizzFadeOut(studizz_sB,10);
+            StudizzFadeOut(studizz_message,10);
+            
+            clearTimeout(firstApparition);
+            clearInterval(bulleApparition);
+
+            StudizzHide(studizz_bubbleContainer);
+
+            StudizzSetCookie("stdcid_"+studizz_token+"_bubble", "false", 120,null);
+
+            event.stopPropagation();
+        });
+
+
+
+        
+                                        
+        
+        if (isWix==true)
+            studizz_icon.style.opacity = 1;
+        else
+            studizz_icon.style.opacity = 0;
+        studizz_pB.style.opacity = 0;
+        studizz_sB.style.opacity = 0;
+        studizz_notif.style.opacity = 0;
+        studizz_message.style.opacity = 0;
+        studizz_croix.style.opacity = 0;
+
+
+                
+
+
+
+
+
+
+
+        
+        
+        
+        StudizzHide(studizz_croix);
+        StudizzShow(studizz_icon);
+
+                document.body.appendChild(studizz_container);
+        document.body.appendChild(studizz_iframe_container);
+
+                var studizz_backdrop = document.createElement('div');
+        studizz_backdrop.className = 'studizz-backdrop';
+        studizz_backdrop.addEventListener('click', StudizzCloseChatbotInterface);
+        document.body.appendChild(studizz_backdrop);
+
+                studizz_container.addEventListener('click', function (event)
+        {
+            StudizzBotOpen();
+            event.stopPropagation();
+        });
+
+                
+        function stopAnimation()
+        {
+            StudizzFadeIn(studizz_iframe_container,10);
+            StudizzFadeOut(studizz_pB,10);
+            StudizzFadeOut(studizz_sB,10);
+            StudizzFadeOut(studizz_message,10);
+            StudizzFadeOut(studizz_notif,50);
+
+            clearTimeout(firstApparition);
+            clearTimeout(notifFade);
+            clearInterval(bulleApparition);
+
+            clearInterval(bouncing);
+            
+            StudizzHide(studizz_icon);
+            StudizzShow(studizz_croix);
+
+            StudizzFadeIn(studizz_croix,10);
+            StudizzBounceStop(studizz_icon);
+            
+           
+            StudizzHide(studizz_bubbleContainer);
+
+            StudizzDeleteCookie("stdcid_"+studizz_token+"_close");
+        }
+
+
+        studizz_icon.addEventListener('click', function (event)
+        {    
+        
+            StudizzBotOpen();
+            stopAnimation();
+                        
+            event.stopPropagation();
+        });
+
+        studizz_croix.addEventListener('click', StudizzCloseChatbotInterface);
+        
+        
+
+        studizz_message.addEventListener('click', function (event)
+        {
+            StudizzFadeOut(studizz_notif);
+            StudizzBotOpen();
+            stopAnimation();
+
+            event.stopPropagation();
+        });
+
+        studizz_pB.addEventListener('click', function (event)
+        {
+            StudizzFadeOut(studizz_notif);
+            StudizzBotOpen();
+            stopAnimation();
+
+            event.stopPropagation();
+        });
+
+        studizz_sB.addEventListener('click', function (event)
+        {
+            StudizzFadeOut(studizz_notif);
+            StudizzBotOpen();
+            stopAnimation();
+
+            event.stopPropagation();
+        });
+
+        studizz_notif.addEventListener('click', function (event)
+        {
+            StudizzFadeOut(studizz_notif);
+            StudizzBotOpen();
+            stopAnimation();
+
+            event.stopPropagation();
+        });
+
+        var iconApparition = setTimeout("StudizzFadeIn(studizz_icon,10)", studizz_timeFadeIcon );
+        
+        if (showMessage)
+        {
+            var bubble = StudizzGetCookie("stdcid_"+studizz_token+"_bubble");
+            if(bubble != "false"){
+                var firstApparition = setTimeout("StudizzOpenCloseAlternate()", 0000);
+                var bulleApparition = setInterval("StudizzOpenCloseAlternate()", studizz_timeIntervalBubbleApparition);
+            }
+            var notifFade = setTimeout("StudizzFadeIn(studizz_notif,10)", studizz_timeFadeNotif)
+            
+        }
+
+                var bouncing = setInterval("StudizzBouncePlay()", studizz_timeIntervalBouncing);
+        
+                var cvalue = StudizzGetCookie("stdcid_"+studizz_token+"_close");
+        if (cvalue != "true")
+        {
+          StudizzBotOpen();
+          stopAnimation();
+
+          
+                  }
+                
+        if (!isMobile.any())
+        {
+                    }
+    }
+
+
+    return true;
+}
+
+var studizzDialog = (function () {
+    'use strict';
+
+    // Creating modal dialog's DOM
+    var dialog = document.createElement('div');
+    dialog.id = 'studizzDialog';
+    dialog.className = 'modal';
+    dialog.style.cssText = `
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        z-index: 10000000000;
+        margin: 0px !important;
+    `;
+    var styleTag = document.createElement('style');
+    styleTag.innerHTML = `
+        #studizzDialog .modal-content {
+            background: white;
+            /* Même design que la fenêtre du bot (maquette v2) : un seul arrondi de 20px qui découpe l'iframe, ombre de la maquette */
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 24px 60px rgba(17, 20, 28, 0.16), 0 2px 8px rgba(17, 20, 28, 0.06);
+            text-align: center;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 90vw;
+            height: 90vh;
+            max-width: 1000px;
+            max-height: 1000px;
+            min-width: 300px;
+            min-height: 300px;
+        }
+
+        @media (min-width: 768px) {
+            #studizzDialog .modal-content {
+                width: 70vw;
+                height: 70vh;
+            }
+        }
+
+        /* L'iframe n'a ni fond blanc ni arrondi propre : sinon liseré clair sur les coins (lissage des deux arrondis) */
+        #studizzDialog .modal-body iframe {
+            background-color: transparent !important;
+            border-radius: 0 !important;
+            display: block;
+        }
+
+        /* Croix de la maquette : bouton 44x44 dans la barre de titre (69px), centré verticalement à 8px du bord droit */
+        #studizzDialog .close-button {
+            position: absolute;
+            top: 12px;
+            right: 8px;
+            z-index: 1;
+            width: 44px;
+            height: 44px;
+            padding: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            line-height: 0;
+            cursor: pointer;
+            color: #374151;
+            background: transparent;
+            transition: background-color 0.15s ease;
+        }
+        #studizzDialog .close-button:hover {
+            background-color: rgba(0, 0, 0, 0.06);
+        }
+        #studizzDialog .close-button svg {
+            display: block;
+            width: 20px;
+            height: 20px;
+        }
+
+        /* Modale de 480px de large ou moins (90vw sous 533px d'écran) : la barre de titre React passe en version compacte (65px) */
+        @media (max-width: 533px) {
+            #studizzDialog .close-button {
+                top: 10px;
+                right: 6px;
+            }
+        }
+    `;
+    document.head.appendChild(styleTag);
+    dialog.innerHTML = `
+        <div class="modal-content"><span class="close-button" role="button" aria-label="Fermer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 6L6 18"></path><path d="M6 6l12 12"></path></svg></span><div id="studizz-modal-iframe" class="modal-body" style="
+                width: 100%;
+                height: 100%;
+                max-height: 100% !important;
+                padding: 0px !important;
+                display: flex;
+                justify-content: center;
+                align-items: center;"></div></div>`;
+
+    document.body.appendChild(dialog);
+
+    // Couleur de la croix selon le fond de la barre de titre (calculée dans function.bot.init.js.twig)
+    if (typeof studizzHeaderIconColor !== 'undefined' && studizzHeaderIconColor)
+        dialog.querySelector('.close-button').style.color = studizzHeaderIconColor;
+
+    // Close dialog when clicking outside
+    dialog.addEventListener('click', function (event) {
+        if (event.target === dialog) {
+            studizzDialog.hide();
+        }
+    });
+
+    // Close dialog when clicking on the close button
+    dialog.querySelector('.close-button').addEventListener('click', function () {
+        studizzDialog.hide();
+    });
+
+    return {
+        /**
+         * Opens the dialog
+         * @param {string} message - Custom message
+         * @param {Object} options - Custom options
+         */
+        show: function (message, options) {
+            if (!options) options = {};
+
+            var settings = {
+                onHide: typeof options.onHide === 'function' ? options.onHide : null
+            };
+
+            dialog.style.display = 'flex';
+        },
+        
+        /**
+         * Closes the dialog
+         */
+        hide: function () {
+            dialog.style.display = 'none';
+            StudizzSetCookie("stdcid_"+studizz_token+"_modal_close", "true", 5,null);
+        }
+    };
+})();
+
+
+function StudizzEtudiaModalOpen()
+{
+  if (studizzEtudiaModalIframeOpened)
+    return;
+
+  var iframeModalContainer = document.getElementById('studizz-modal-iframe');
+  
+  iframeModalContainer.innerHTML = '<iframe title="Studizz Web Chat" frameborder="0" scrolling="no" style="margin: 0 !important;background-color:white;width:100%; height:100%;" src="https://webchat.studizz.fr/view?vid=6b24bcc6d8a48c6107415ea1&token=5d8e7b4675549ab02cd0227d&etudia=true'+StudizzGetUtmQuery()+'"></iframe>'
+
+  studizzDialog.show("");
+
+  studizzEtudiaModalIframeOpened = true;
+}var studizz_etudia_modal_iframe_container;
+var studizzEtudiaModalIframeOpened = false;
+
+function StudizzEtudiaModalInit($id)
+{
+    studizz_token = $id;
+
+    var modalClosed = StudizzGetCookie("stdcid_"+studizz_token+"_modal_close");
+    if (modalClosed != "true")
+    {
+        StudizzEtudiaModalOpen();
+        //stopAnimation();
+
+        StudizzSetCookie("stdcid_"+studizz_token+"_close", "true", 5,null);
+    }
+
+    return true;
+}
+
+var studizz_token = 0;
+var studizz_cid = 0;
+var studizz_icon = null; 
+var studizz_pB = null;
+var studizz_sB = null; 
+var studizz_message = null; 
+var studizz_notif = null;
+var_studizz_vid = null;
+function StudizzSetCookie(cname, cvalue, exminutes,domain)
+{
+  var d = new Date();
+  d.setTime(d.getTime() + (exminutes * 60 * 1000));
+  var expires = "expires=" + d.toUTCString();
+  var value = cname + "=" + cvalue + ";" + expires + ";path=/";
+  if ((domain!=null) && (domain!="undefined"))
+    value += ";secure=false;httpOnly=false;SameSite=None;domain="+domain;
+  
+  document.cookie = value;
+}
+
+function StudizzGetAllCookies()
+{
+  var getting = document.cookies.getAll();
+}
+
+function StudizzGetCookie(cname)
+{
+  var name = cname + "=";
+  var decodedCookie = decodeURIComponent(document.cookie);
+  var ca = decodedCookie.split(';');
+  for (var i = 0; i < ca.length; i++)
+  {
+    var c = ca[i];
+    while (c.charAt(0) == ' ')
+    {
+      c = c.substring(1);
+    }
+    if (c.indexOf(name) == 0)
+    {
+      return c.substring(name.length, c.length);
+    }
+  }
+  return "";
+}
+
+function StudizzDeleteCookie(cname)
+{
+  document.cookie = cname + "=;expires=Thu, 01 Jan 1970 00:00:00.000Z;path=/";
+}
+
+function postClientInfos(components,callback)
+{
+	const Http = new XMLHttpRequest();
+	const url='https://webchat.studizz.fr/tva?token='+studizz_token+'&vid='+studizz_vid;//&fp='+fingerprint;//+'&referer='+referer;
+	Http.open("POST", url);
+
+	Http.onreadystatechange = function() //(e) => 
+	{
+		if (this.readyState === XMLHttpRequest.DONE && this.status === 200)
+		{
+		  	//console.log(Http.responseText);
+		  	callback(JSON.parse(Http.responseText));
+		}
+	}
+
+	Http.send(JSON.stringify(components));
+}
+
+function getClientInfos(callback)
+{
+	loadJS('https://cdnjs.cloudflare.com/ajax/libs/fingerprintjs2/2.1.0/fingerprint2.js',function () 
+		{
+	  
+	  if (window.requestIdleCallback) 
+	  {
+	      requestIdleCallback(function () 
+	      {
+	          Fingerprint2.get(function (components) 
+	          {
+	            //console.log(components) // an array of components: {key: ..., value: ...}
+
+	            postClientInfos(components,callback);
+
+	          });
+	      })
+	  } 
+	  else 
+	  {
+	      setTimeout(function () 
+	      {
+	          Fingerprint2.get(function (components) 
+	          {
+	            //console.log(components) // an array of components: {key: ..., value: ...}
+	            postClientInfos(components,callback);
+	          });
+	      }, 500)
+	  }
+
+	},document.body);
+}
+	
+function getClientId()
+{
+	var client = new ClientJS(); // Create A New Client Object
+
+	/*
+	if( client.isMobile() ) { // Check For Mobile Device
+
+		if( client.isMobileAndroid() ) { // Check For Android
+			alert('We Got Us Some Android!');
+
+		}else if( client.isMobileIOS() ){ // Check For iOS
+			alert('We Got Us Some Apple iOS!');
+
+		}else{
+			alert('Unknown Mobile Device...');
+		}
+	}else{
+		if( client.isJava() ) { // Check If Java Is Installed
+  			alert('Java ' + client.getJavaVersion() ); // Get Java Version
+
+		}else{
+			alert('No Java Installed...');
+		}
+	}
+	*/
+
+	var value = "";
+	var values = new Array();
+
+	var canvasPrint = client.getCanvasPrint();
+	//value += " | canvasPrint = " + canvasPrint;
+	values.push({'key':'canvasPrint','value':canvasPrint});
+
+	var ua = client.getBrowserData().ua;
+	values.push({'key':'userAgent','value':ua});
+	//value += "ua = " + ua;
+
+	var userAgentLowerCase = client.getUserAgentLowerCase(); 
+	value += " | userAgentLowerCase = " + userAgentLowerCase;
+	values.push({'key':'userAgentLowerCase','value':userAgentLowerCase});
+	
+	var browser = client.getBrowser(); // Get Browser
+	value += " | browser = "+ browser;
+	values.push({'key':'browser','value':browser});
+
+
+	var CPU = client.getCPU(); // Get CPU Architecture
+	value += " | CPU = " + CPU;
+	values.push({'key':'cpu','value':CPU});
+
+	var fonts = client.getFonts(); // Get Fonts
+	value += " | fonts = " + fonts;
+	values.push({'key':'fonts','value':fonts});
+
+	var plugins = client.getPlugins(); // Get Plugins
+	value += " | plugins="+plugins;
+	values.push({'key':'plugins','value':plugins});
+
+	var screenPrint = client.getScreenPrint(); // Get Screen Print
+	value += " | screenPrint="+screenPrint;
+	values.push({'key':'screenPrint','value':screenPrint});
+
+	var fingerprint = client.getCustomFingerprint(ua, canvasPrint, fonts,plugins);
+	value += " | fingerprint = "+fingerprint;
+	values.push({'key':'fingerprint','value':fingerprint});
+
+	var referer = document.location;
+	value += " | referer="+referer;
+	values.push({'key':'referer','value':referer});
+
+	//var fingerprint = client.getFingerprint(); // Calculate Device/Browser Fingerprint	
+	console.log("value = "+value);
+
+	console.log(values);
+
+	alert("value="+value);
+
+	const Http = new XMLHttpRequest();
+	const url='/tva?token='+studizz_token+'&fp='+fingerprint+'&vid='+studizz_vid;//+'&referer='+referer;
+	Http.open("GET", url);
+	Http.send();
+
+	Http.onreadystatechange = (e) => {
+	  	console.log(Http.responseText)
+	}
+}
+
+
+
+
+function StudizzGetParams(script_name) 
+{
+  // Find all script tags
+
+  var scripts = document.getElementsByTagName("script");
+  
+  // Look through them trying to find ourselves
+
+  for(var i=0; i<scripts.length; i++) {
+    if(scripts[i].src!=null && scripts[i].src!=undefined && scripts[i].src.indexOf("/" + script_name) > -1) {
+      // Get an array of key=value strings of params
+
+      var pa = scripts[i].src.split("?").pop().split("&");
+
+      // Split each key=value into array, the construct js object
+
+      var p = {};
+      for(var j=0; j<pa.length; j++) {
+        var kv = pa[j].split("=");
+        p[kv[0]] = kv[1];
+      }
+      return p;
+    }
+  }
+  
+  // No scripts match
+
+  return {};
+}
+
+
+var isMobile = {
+  Android: function ()
+  {
+    return navigator.userAgent.match(/Android/i);
+  },
+  BlackBerry: function ()
+  {
+    return navigator.userAgent.match(/BlackBerry/i);
+  },
+  iOS: function ()
+  {
+    return navigator.userAgent.match(/iPhone|iPad|iPod/i);
+  },
+  Opera: function ()
+  {
+    return navigator.userAgent.match(/Opera Mini/i);
+  },
+  Windows: function ()
+  {
+    return navigator.userAgent.match(/IEMobile/i);
+  },
+  any: function ()
+  {
+    return (isMobile.Android() || isMobile.BlackBerry() || isMobile.iOS() || isMobile.Opera() || isMobile.Windows());
+  }
+};
+var myTimer = null;
+
+
+if ((typeof disableStudizzBot === 'undefined') || (disableStudizzBot == false))
+{
+
+  var params = StudizzGetParams("webchat.js");
+  var token = "";
+
+  if ((typeof params !== 'undefined') && (typeof params.token !== 'undefined'))
+    token = params.token;
+  else
+    token = "5d8e7b4675549ab02cd0227d";
+
+
+  //----------------------------------------------------------
+  // Config
+  //----------------------------------------------------------  
+  var studizz_timeFadeIcon = 2000;
+  var studizz_timeDelayOpenBubble = 3000;
+  var studizz_timeDelayCloseBubble = 12000;
+  var studizz_timeFadeNotif = studizz_timeDelayCloseBubble + 15000;
+  var studizz_timeIntervalBouncing = 15000;
+  var studizz_timeIntervalBubbleApparition = 40000;
+  
+  studizz_message = ""; 
+
+  var aiInsteadBot = 1;
+  
+  //----------------------------------------------------------
+  //
+  //----------------------------------------------------------
+    studizz_vid = StudizzGetCookie('stdvid');
+
+        if ((studizz_vid==="undefined") || (studizz_vid===""))
+    {
+            studizz_vid = "6b24bcc6d8a48c6107415ea1";
+            StudizzSetCookie('stdvid', studizz_vid, 3600 * 24 * 390,"studizz.fr");
+    }
+        
+  /*getClientInfos(function(obj)
+  {
+
+      //getClientId()
+
+   });*/
+
+
+    
+    
+    var width = window.innerWidth-30-10;
+    var height = window.innerHeight-15-10;
+
+        var showMessage = false;
+    const enableEtudiaModal = false;
+    
+    if (document.body !== 'undefined' && document.body!=null)
+    {
+      StudizzBotInit(token, showMessage);
+
+      if(enableEtudiaModal) {
+        StudizzEtudiaModalInit(token);
+      }
+    }
+    else
+    {
+        document.addEventListener("DOMContentLoaded", function(event) 
+        {
+            var container = document.getElementsByClassName('studizz-container');
+
+            if ((container.length==0) || (container==null)) {
+              StudizzBotInit(token, showMessage);
+            }
+
+            if(enableEtudiaModal) {
+              StudizzEtudiaModalInit(token);
+            }
+
+        });
+    }
+  //----------------------------------------------------------
+
+}

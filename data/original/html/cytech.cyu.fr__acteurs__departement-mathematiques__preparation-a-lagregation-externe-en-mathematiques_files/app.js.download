@@ -1,0 +1,84 @@
+import { createApp } from "./petite-vue.js"
+
+function debounce(func, wait, immediate, context) {
+    var result;
+    var timeout = null;
+    return function() {
+        var ctx = context || this, args = arguments;
+        var later = function() {
+            timeout = null;
+            if (!immediate) result = func.apply(ctx, args);
+        };
+        var callNow = immediate && !timeout;
+        // Tant que la fonction est appelée, on reset le timeout.
+        clearTimeout(timeout);
+        timeout = setTimeout(later, wait);
+        if (callNow) result = func.apply(ctx, args);
+        return result;
+    };
+}
+
+createApp({
+    menus: { },
+
+    statusOf(id) {
+        return this.menus[id]?.status
+    },
+
+    toggleMenu(id, status = null) {
+        if (!id) {
+            this.menus[id].status = false
+        } else {
+            if (status === null) {
+                this.menus[id].status = this.menus[id].status === id ? null : id
+            } else {
+                this.menus[id].status = status ? id : null
+            }
+        }
+        this.updateMenuDisplay()
+    },
+
+    updateMenuDisplay() {
+        for (const { el, status } of Object.values(this.menus)) {
+            el.classList.toggle('active', status)
+        }
+    },
+
+    scrollerScrollLeft($event) {
+        const itemsWrapper = $event.target.closest('.scroller-parent').querySelector('.scroller-items-wrapper')
+        itemsWrapper.scrollBy({
+            left: itemsWrapper.clientWidth * -1,
+            behavior: 'smooth'
+        })
+    },
+
+    scrollerScrollRight($event) {
+        const itemsWrapper = $event.target.closest('.scroller-parent').querySelector('.scroller-items-wrapper')
+        itemsWrapper.scrollBy({
+            left: itemsWrapper.clientWidth,
+            behavior: 'smooth'
+        })
+    }
+})
+.directive('menu', ({ ctx: { scope }, el, exp }) => {
+    scope.menus[exp] = { el, status: el.classList.contains('active') ? exp : null }
+})
+.directive('click-away', ({ el, get }) => {
+    const listener = event => {
+        if (!(el.contains(event.target))) {
+            get()
+        }
+    }
+    document.addEventListener('click', listener)
+    return () => {
+        document.removeEventListener(listener)
+    }
+})
+.directive('scroller', ({ el }) => {
+    const scrollerUpdate = debounce(() => {
+        el.parentNode.classList.toggle('scroller--oversize', el.scrollWidth > el.clientWidth)
+    }, 300, false)
+    window.addEventListener('resize', scrollerUpdate)
+    scrollerUpdate()
+})
+.mount()

@@ -1,0 +1,20 @@
+    function loadStudizzScript() 
+{
+            
+    var studizzScript = document.createElement('script');
+    studizzScript.type = 'text/javascript';
+    studizzScript.src = "https://webchat.studizz.fr/webchat.init.js?token=5d8e7b4675549ab02cd0227d";
+    studizzScript.async = true;
+    document.body.appendChild(studizzScript);
+}
+
+if (document.readyState !== 'loading') {
+    loadStudizzScript();
+} else {
+    document.addEventListener('DOMContentLoaded', function () {
+        loadStudizzScript();
+    });
+}
+
+
+  
