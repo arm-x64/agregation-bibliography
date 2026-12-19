@@ -54,6 +54,7 @@ $migrationDb = "agreg_test_migration_$suffix"
 $fixDb = "agreg_test_fix_$suffix"
 $completeDb = "agreg_test_complete_$suffix"
 $mappingDb = "agreg_test_mapping_$suffix"
+$dupDb = "agreg_test_dup_$suffix"
 $skipMigrationRequested = $SkipMigration.IsPresent
 $dumpFile = Join-Path ([System.IO.Path]::GetTempPath()) "agreg_dump_$suffix.sql"
 
@@ -292,6 +293,76 @@ FROM import_book_candidate WHERE source_filename = 'layout_extra.csv' AND source
         }
     }
 
+    Write-Host '== Duplicate detection and merge (scripts/python/find_duplicate_books.py, merge_duplicate_books.py)'
+    if (-not (Get-Command uv -ErrorAction SilentlyContinue)) {
+        Write-Warning 'uv not found; duplicate detection and merge tests skipped.'
+    }
+    else {
+        New-ScratchDatabase $dupDb
+        foreach ($script in '01_create_book', '02_create_dependency', '03_prevent_dependency_cycles',
+                            '04_create_location_and_availability', '05_create_import_staging') {
+            Invoke-Sql -Database $dupDb -File (Join-Path $sqlDir "$script.sql") | Out-Null
+        }
+        Invoke-Sql -Database $dupDb -Sql @'
+INSERT INTO book(title, authors, publisher, publication_year, isbn, volume) VALUES
+ ('Algèbre linéaire', 'Joseph Grifone', 'Éditions Cépaduès', 2019, '2364936737', NULL),   -- 1 survivor
+ ('Algèbre linéaire', 'GRIFONE J.', NULL, NULL, NULL, NULL),                              -- 2
+ ('Algèbre Linéaire', 'Grifone', NULL, NULL, NULL, NULL),                                 -- 3
+ ('Cours de mathématiques', 'J.M. Arnaudiès; H. Fraysse', NULL, NULL, NULL, NULL),        -- 4
+ ('Cours de mathématiques', 'Arnaudiès; Bertin', NULL, NULL, NULL, NULL),                 -- 5 other authors
+ ('Géométrie', 'Berger', NULL, 1977, NULL, NULL),                                         -- 6
+ ('Géométrie', 'Berger', NULL, 2009, NULL, NULL),                                         -- 7 other year
+ ('Exercices corrigés', 'Ahuès', NULL, NULL, NULL, NULL),                                 -- 8 the set
+ ('Exercices corrigés', 'Ahuès', NULL, NULL, NULL, 'Tome 1'),                             -- 9 one volume
+ ('Théorie des groupes', 'Delcourt', NULL, NULL, NULL, NULL),                             -- 10
+ ('Théorie des groupes', 'Delcourt', NULL, NULL, NULL, NULL),                             -- 11 same location as 10
+ ('Titre sans auteur', NULL, NULL, NULL, NULL, NULL),                                     -- 12
+ ('Titre sans auteur', 'Quelqu''un', NULL, NULL, NULL, NULL);                             -- 13
+INSERT INTO book_availability(book_id, location_id, copies)
+SELECT b, (SELECT location_id FROM location WHERE name = 'Exam center library'), c
+FROM (VALUES (2, 2), (10, 1), (11, 3)) AS v(b, c);
+WITH batch AS (INSERT INTO import_batch(source_filename, batch_status) VALUES ('dup.csv', 'IMPORTED') RETURNING batch_id),
+     rows AS (INSERT INTO import_row(batch_id, source_row_number, raw_data)
+              SELECT batch_id, n, '{}'::jsonb FROM batch, generate_series(1, 3) n RETURNING import_row_id, source_row_number)
+INSERT INTO book_source(book_id, import_row_id) SELECT source_row_number, import_row_id FROM rows;
+'@ | Out-Null
+
+        $dupOut = Join-Path $env:TEMP "agreg_dup_$suffix"
+        $savedUrl = $env:DATABASE_URL
+        $env:DATABASE_URL = if ($PgHost.StartsWith('/')) { "postgresql://$User@/${dupDb}?host=$PgHost" } else { "postgresql://$User@$PgHost/$dupDb" }
+        try {
+            $finder = Join-Path $projectRoot 'scripts\python\find_duplicate_books.py'
+            $merger = Join-Path $projectRoot 'scripts\python\merge_duplicate_books.py'
+
+            uv run python $finder --output-dir $dupOut 2>&1 | Out-Null
+            if ($LASTEXITCODE -ne 0) { throw 'FAIL: find_duplicate_books.py failed.' }
+            $proposed = (Import-Csv (Join-Path $dupOut 'duplicate_merges.csv') | ForEach-Object { "$($_.survivor_id)>$($_.duplicate_id)" }) -join ','
+            Assert-Equal $proposed '1>2,1>3' 'only spelling variants of the same author are proposed (other authors, year, volume, same location are not)'
+            $review = (Import-Csv (Join-Path $dupOut 'duplicate_review.csv') | ForEach-Object { "$($_.a_id)/$($_.b_id)" }) -join ','
+            Assert-Equal $review '13/12' 'same title with a missing author goes to the review list'
+
+            $dryOut = uv run python $merger --csv (Join-Path $dupOut 'duplicate_merges.csv') 2>&1 | Out-String
+            if ($LASTEXITCODE -ne 0) { throw "FAIL: merge dry run failed: $dryOut" }
+            Assert-Equal (Invoke-Sql -Database $dupDb -Sql 'SELECT COUNT(*) FROM book;') 13 'dry run changes nothing'
+
+            $applyOut = uv run python $merger --csv (Join-Path $dupOut 'duplicate_merges.csv') --apply 2>&1 | Out-String
+            if ($LASTEXITCODE -ne 0) { throw "FAIL: merge --apply failed: $applyOut" }
+            Assert-Equal (Invoke-Sql -Database $dupDb -Sql 'SELECT COUNT(*) FROM book;') 11 'two duplicates removed'
+            $kept = Invoke-Sql -Database $dupDb -Sql "SELECT publisher || '|' || isbn || '|' || (SELECT COUNT(*) FROM book_source WHERE book_id = 1) || '|' || (SELECT copies FROM book_availability WHERE book_id = 1) || '|' || (notes LIKE '%Merged duplicate book(s): 2, 3.%') FROM book WHERE book_id = 1;"
+            Assert-Equal $kept 'Éditions Cépaduès|2364936737|3|2|true' 'survivor keeps its values, gets the source links, the exam-center copies and a note'
+            Assert-Equal (Invoke-Sql -Database $dupDb -Sql 'SELECT COUNT(*) FROM book_source;') 3 'no source link lost'
+
+            "survivor_id,duplicate_id`n10,11" | Set-Content -Encoding UTF8 (Join-Path $dupOut 'bad.csv')
+            uv run python $merger --csv (Join-Path $dupOut 'bad.csv') --apply 2>&1 | Out-Null
+            if ($LASTEXITCODE -eq 0) { throw 'FAIL: a merge of two books available at the same location was accepted.' }
+            Assert-Equal (Invoke-Sql -Database $dupDb -Sql 'SELECT COUNT(*) FROM book;') 11 'merge refused when both books are at the same location, nothing changed'
+        }
+        finally {
+            $env:DATABASE_URL = $savedUrl
+            Remove-Item $dupOut -Recurse -ErrorAction SilentlyContinue
+        }
+    }
+
     Write-Host '== Cycle detection in sql/10_validate_database.sql'
     Invoke-Sql -Database $freshDb -Sql @'
 ALTER TABLE dependency DISABLE TRIGGER trg_prevent_dependency_cycles;
@@ -436,5 +507,6 @@ finally {
     Remove-ScratchDatabase $fixDb
     Remove-ScratchDatabase $completeDb
     Remove-ScratchDatabase $mappingDb
+    Remove-ScratchDatabase $dupDb
     Remove-Item $dumpFile -ErrorAction SilentlyContinue
 }

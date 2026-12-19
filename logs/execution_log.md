@@ -640,3 +640,43 @@ all entries: `68a0db10d6ee2e5096fafbd939d79b5827ccf849` (all changes uncommitted
 - **Environment:** production (the real database); backup taken just before (06:44).
 - **Result:** PARTIAL, exit 1. 33 files imported (one batch each, rows kept as JSONB); 4 already imported and skipped by the duplicate guard; 1 excluded (`…InformationsRentree2.csv`, exam subjects); 6 FAILED, each rejected before any write (the importer validates a file fully first), so nothing partial: `animathor.fr__…` (row 19: 10 columns instead of 7), `megamathsblog.blogspot.com__…` (row 32: 4 instead of 5), `perso.ens-rennes.fr__…` (row 27: 2 instead of 3), `sites.google.com__site__lauragaymath__…` (row 2: 8 instead of 7), `sites.google.com__view__newmegamaths__…` (row 2: 4 instead of 5), `www.agregorio.net__…` (row 14: 6 instead of 5). Cause: unquoted commas or missing fields in the source CSV. To be fixed, then re-imported.
 - **Git commit (HEAD):** `22e335c03df662ffc31bddda5d34341e7bd1a8e5` (changes uncommitted).
+
+---
+
+## 2026-12-19 06:47–06:49 +01:00 — Find and repair the 6 malformed CSV files (no database access)
+
+- **Scripts:** `scripts/python/check_csv_columns.py` (new, read-only: lists rows with the wrong number of columns) and `scripts/python/repair_csv.py` (new: writes repaired copies to `data/csv_repaired/` plus `repair_report.txt`; originals in `data/csv/` untouched). The user chose this approach when asked.
+- **Commands:** `uv run python scripts/python/check_csv_columns.py <6 files>`; `uv run python scripts/python/repair_csv.py` (run twice: the first version put an `ISBN …` value in the edition column and made ` CAPES` a publisher; refined with a text-based ISBN/edition rule and one explicit, guarded override for `newmegamaths` row 116; its orphan next row `2022,` is deliberately left as is, the loader will flag it).
+- **Environment:** development (local files only).
+- **Result:** SUCCESS, exit 0. About 45 rows repaired (commas merged back into a title or subject, missing trailing fields padded, extra empty column resolved); every change is in `data/csv_repaired/repair_report.txt` (before/after). Temporary output `tmp\repair_out.txt` (gitignored) is not needed.
+- **Git commit (HEAD):** `22e335c03df662ffc31bddda5d34341e7bd1a8e5` (changes uncommitted).
+
+---
+
+## 2026-12-19 06:50 +01:00 — Import of the 6 repaired CSV files into staging (real database)
+
+- **Script:** `scripts/powershell/import_all_csv.ps1` with `-CsvDir data\csv_repaired` (runs `scripts/python/import_csv.py`).
+- **Command:** `$env:PGPASSWORD='...'; $env:DATABASE_URL='postgresql://postgres@localhost:5432/agregation-bibliography'; .\scripts\powershell\import_all_csv.ps1 -CsvDir data\csv_repaired`
+- **Environment:** production (the real database); backup of 06:44 precedes the first import.
+- **Result:** SUCCESS, exit 0. 6 files imported (68, 51, 27, 124, 153, 20 rows); `import_batch.source_filename` is the original file name. With the 06:46 run, 39 new files are now staged, plus the 4 earlier ones.
+- **Git commit (HEAD):** `22e335c03df662ffc31bddda5d34341e7bd1a8e5` (changes uncommitted).
+
+---
+
+## 2026-12-19 06:50 +01:00 — Backup, then load books from the staged rows (real database)
+
+- **Scripts:** `scripts/powershell/backup_database.ps1`, then `sql/09_load_books_from_import.sql` and `sql/10_validate_database.sql` via `scripts/powershell/run_sql.ps1` (the loader was tested on synthetic rows and on a copy earlier; it was not rehearsed on a copy of this much larger staging data before this run, backup taken instead).
+- **Commands:** `$env:PGPASSWORD='...'; .\scripts\powershell\backup_database.ps1 -Database agregation-bibliography -User postgres -PgDumpPath '<pg>\pg_dump.exe'`; `.\scripts\powershell\run_sql.ps1 sql\09_load_books_from_import.sql, sql\10_validate_database.sql -Database agregation-bibliography -User postgres -PsqlPath '<pg>\psql.exe'` (output saved to the gitignored `tmp\load_out.txt`).
+- **Environment:** production (the real database).
+- **Result:** SUCCESS, exit 0. Backup `backups/agregation-bibliography_20261219_065018.sql` (1109378 bytes, git-ignored). Loader processed 2123 pending rows: 3055 `IMPORTED`, 22 `REVIEWED`, 5 `REVIEW_REQUIRED`. Validation: every problem check empty; summary `3201 books | 0 dependencies | 3082 staged rows | 5 rows to handle`; Mathematics AVAILABLE 563, COUNT_UNKNOWN 13, MUST_BUY 2625 (inflated by duplicates not merged yet).
+- **Git commit (HEAD):** `22e335c03df662ffc31bddda5d34341e7bd1a8e5` (changes uncommitted).
+
+---
+
+## 2026-12-19 06:50 +01:00 — Review the 5 flagged rows (read-only)
+
+- **Script:** `sql/diagnostics/review_import_mismatches.sql` (updated to also show `source_url_raw`; by mistake first written as a second file `review_import_mismatches_tmp.sql`, which was never executed and was moved over the original, so no stray file remains), via `scripts/powershell/run_sql.ps1`.
+- **Command:** `$env:PGPASSWORD='...'; .\scripts\powershell\run_sql.ps1 sql\diagnostics\review_import_mismatches.sql -Database agregation-bibliography -User postgres -PsqlPath '<pg>\psql.exe'`
+- **Environment:** production (read-only `SELECT`).
+- **Result:** SUCCESS, exit 0. 5 rows, all with no title in the source: `perso.ens-rennes…ref.csv` rows 21–23 (authors Carton; Cormen; Lassaigne et Rougemont), `lauragaymath…` row 2 (Al Fakir), `newmegamaths…` row 117 (the orphan "2022"). Left `REVIEW_REQUIRED`; nothing invented.
+- **Git commit (HEAD):** `22e335c03df662ffc31bddda5d34341e7bd1a8e5` (changes uncommitted).
