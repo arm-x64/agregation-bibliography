@@ -2312,3 +2312,29 @@ FAILURE in PGlite test environment. `NODE_PATH=/tmp/bib-test/node_modules node s
 ## 2026-12-19 19:03:01 UTC — Full correction retest (3987ce3)
 
 PGlite test environment. `NODE_PATH=/tmp/bib-test/node_modules node scripts/tests/newmegamaths_year.cjs` using scripts/tests/newmegamaths_year.sql, sql/01_create_book.sql, sql/05_create_import_staging.sql, sql/06_create_import_book_candidate_view.sql and sql/data/06_resolve_missing_titles.sql. Previous exit 1 caused by pending fixture batches. Marked fixture batches imported. SUCCESS exit 0. Conflict, cross-batch, duplicate year, rollback, apply, provenance and rerun checks passed without warnings. No production changes.
+
+## 2026-12-19 19:09:50 UTC — Create a fresh local test database for the downloadable copy
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `fc0266e`.
+- Command `docker exec catalog16 createdb -U postgres rennes_full_check`
+- SUCCESS, exit 0.
+
+## 2026-12-19 19:09:51 UTC — Restore the byte-verified Rennes download
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `fc0266e`.
+- Command `docker exec -i catalog16 pg_restore -U postgres -d rennes_full_check --single-transaction --exit-on-error < /workspace/shared/downloads/agregation-bibliography-2509-rennes.dump`
+- SUCCESS, exit 0.
+
+## 2026-12-19 19:09:52 UTC — Rehearse the upstream publisher corrections on the complete Rennes backup
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `fc0266e`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d rennes_full_check -f - < sql/data/06_resolve_missing_titles.sql`
+- FAILURE, exit 3. Report saved to `tmp/rennes_publisher_preflight.txt`.
+
+```text
+BEGIN
+SET
+LOCK TABLE
+psql:<stdin>:141: ERROR:  Another Formulaire de maths book or this ISBN already exists. Review the duplicate first. No changes made
+CONTEXT:  PL/pgSQL function inline_code_block line 81 at RAISE
+```
