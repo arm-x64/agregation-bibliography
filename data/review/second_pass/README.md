@@ -2,14 +2,50 @@
 
 The read-only scan covered 2,513 books in the PostgreSQL 16 restore after the first 688 merges. The reports use IDs from that restore. No books were changed.
 
-Start with [likely.csv](likely.csv). Its 127 pairs involve 254 distinct records. The two pairs at the top have matching ISBN-10 and ISBN-13 identifiers, titles, author names, publishers, publication years and editions.
+## Review of the 127 shortlisted pairs
+
+**Four pairs have enough evidence for a same-edition merge.** The [decision register](decisions.csv) covers all 254 records in [likely.csv](likely.csv). It records recommendations only. No merge was applied.
+
+| Decision | Pairs | Evidence or next check |
+|---|---:|---|
+| Recommend | 4 | Two pairs have equivalent ISBNs and two specify the same edition in both titles. |
+| Check year | 1 | Compare Cartan’s title pages with the separate course listing. |
+| Check holdings | 2 | Reconcile overlapping volume 2 listings with the physical inventory. |
+| Hold | 120 | The lists identify the work but leave the edition uncertain. |
+
+### Equivalent ISBNs
 
 | Book IDs | Title | Edition | Year | ISBN-10 | ISBN-13 |
 |---|---|---|---|---|---|
 | 1004 and 1105 | Analyse numérique et équations différentielles | 4th | 2016 | 2759819264 | 9782759819263 |
 | 1014 and 1350 | Les contre-exemples en mathématiques | 2nd | 2007 | 2729834184 | 9782729834180 |
 
-The other **125 pairs** match on normalized title, author tokens and publisher. Both sides lack year, edition label and ISBN. All 125 include a record from the 2026 jury report. In 124 pairs the archived Rennes bibliography also appears. The dates of the lists do not establish publication years. Confirm the edition before treating a pair as one book.
+- **1004 and 1105** have 11 source links. Keep the ISBN-13 on 1105 and preserve the ISBN-10 in source history. The [Eyrolles listing](https://www.eyrolles.com/Sciences/Livre/analyse-numerique-et-equations-differentielles-9782759819263/) corroborates Demailly’s 2016 fourth edition.
+- **1014 and 1350** have 10 source links. Keep the ISBN-13 and the descriptive edition label. One source says “D. Hauchecorne”. The [publisher](https://www.editions-ellipses.fr/fr/accueil/5328-les-contre-exemples-en-mathematiques-9782729834180.html) and [Biskra library](https://documentation.univ-biskra.dz/bibsenv/opac_css/index.php?id=4052&lvl=notice_display) support Bertrand Hauchecorne, 2007, second edition.
+
+### Edition numbers in the titles
+
+In the other 125 pairs, the structured year, edition and ISBN columns are empty on both sides. The [2026 jury report](../../../data/original/pdf/agreg.org__data__uploads__rapports__rapport_2026.pdf) and the [Rennes archive](../../../data/original/html/) explicitly agree on two editions. The archive identifies the bibliography as the **2007** jury list. Its 2010 capture date and the jury session dates give no publication year.
+
+| Book IDs | Title | Edition | Jury PDF | Archived Rennes HTML | Jury copies to retain |
+|---|---|---|---|---|---:|
+| 540 and 2601 | Théorie de l’intégration, cours et exercices | 3rd | p. 159 | A, line 2616 | 3 on 540 |
+| 782 and 2793 | Algèbre pour la licence, cours et exercices | 2nd | p. 175 | H, line 1147 | 1 on 782 |
+
+### Why the other 123 pairs stay separate
+
+- **556 and 2611** both say *Calcul différentiel (1971)*. Page 160 also lists *Cours de calcul différentiel (1971)* as 555. The archived course entry instead says 1977. Verify the title pages before assigning an edition. Preserve the separate counts of one and five.
+- **509 and 2584** list Berger’s *Géométrie tome 2*. Page 157 also lists the subtitled second volume under Cédic/Nathan (505). Both 505 and 509 have one copy at the same location.
+- **548 and 2235** list volume 2 of Caldero and Germoni. Page 160 lists three copies twice, once in the series (547) and once separately (548). [Riche’s bibliography](../../../data/original/pdf/riche.perso.math.cnrs.fr__livres.pdf) describes the two-volume set on page 1. Its extracted volume 2 row cannot clarify whether the three copies were counted twice.
+- **120 other pairs** share title, author tokens and publisher across the 2007 and 2026 lists. Without an edition number, dated imprint or ISBN, these describe likely matches at work level. For 15 of them, `other_edition_leads` identifies records with the same normalized title and author tokens and additional publication details. Verify those details against the physical copies before adopting them.
+
+### Source verification
+
+The [source check](../../../scripts/python/check_likely_sources.py) reproduced the shortlist against the restored PostgreSQL database and matched all 275 links to 25 CSV files. The [evidence table](../../../tmp/second_pass/linked_evidence.csv) lists the original fields. Copy counts repeat for each source link to a book. Count each holding once, as in the [inventory checks](../../../tmp/second_pass/volume_checks.csv).
+
+Five source locations required manual inspection. Page 163 and Rennes D, line 210 list the textbook and exercises jointly. IDs 1038 and 2640 describe the textbook, while 1039 and 2641 describe the exercises. For 2626, Rennes A, line 3800 spells Königsberg “K¨onisberg”. The [decision script](../../../scripts/python/document_pair_review.py) records those locations and verifies coverage. The [execution log](../../../logs/execution_log.md) contains the commands and results.
+
+## Initial scan
 
 [Source rows](likely_sources.csv) trace all 254 records to 275 source links. Filter on the two IDs. Each row gives the book ID, original filename and one-based data row after the header. Check the repaired CSV when one exists.
 
