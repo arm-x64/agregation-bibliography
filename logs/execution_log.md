@@ -2396,6 +2396,14 @@ DO
 ROLLBACK
 ```
 
+## 2026-12-19 19:11:41 UTC — Read-only duplicate audit (d914816)
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH PYTHONPATH=/workspace/scratch/driver bash scripts/bash/audit_resolved.sh ../resolved ../duplicate-audit`
+
+SUCCESS exit 0, no warnings. PostgreSQL 17 verified restore, psycopg 3.3.10. scripts/python/find_duplicate_books.py proposed 264 merges and 43 missing-author comparisons. scripts/python/review_remaining_duplicates.py classified 123 likely pairs (246 books), 469 review and 472 conflicting pairs. 53 valid ISBN records, three matching pairs. No catalog edits.
+
+Spot check of the matching ISBN pairs in review.csv and conflicts.csv found strong matches 1027/1089 (2020, fifth edition) and 1002/1102 (2017, volume 1). Check 1023/1104 separately because their years disagree (2015 vs 2014).
+
 ## 2026-12-19 19:11:54 UTC — Create an isolated database for rennes_reviewed
 
 - Test environment, PostgreSQL 16 in catalog16, HEAD `f9e05ba`.
