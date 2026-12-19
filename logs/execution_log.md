@@ -2338,3 +2338,36 @@ LOCK TABLE
 psql:<stdin>:141: ERROR:  Another Formulaire de maths book or this ISBN already exists. Review the duplicate first. No changes made
 CONTEXT:  PL/pgSQL function inline_code_block line 81 at RAISE
 ```
+
+## 2026-12-19 19:10:49 UTC — Rehearse the two publisher corrections and reviewed print match on the restored copy
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `de137fc`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d rennes_full_check -f - < sql/data/06_resolve_missing_titles.sql`
+- SUCCESS, exit 0. Report saved to `tmp/rennes_publisher_dry_run.txt`.
+
+```text
+BEGIN
+SET
+LOCK TABLE
+DO
+ book_id |             title              |                     subtitle                     |               authors                |     publisher      | edition_label | publication_year |     isbn      | subject
+---------+--------------------------------+--------------------------------------------------+--------------------------------------+--------------------+---------------+------------------+---------------+---------
+    1024 | Formulaire de maths            | Avec résumés de cours - Licence • Prépas • Capes | Olivier Rodot; Jean-Étienne Rombaldi | De Boeck Supérieur | 1e édition    |             2022 | 9782807339880 |
+    3203 | Algèbre et théorie des nombres | Cryptographie - Primalité                        | Sabah Al Fakir                       | Ellipses           |               |             2003 | 9782729814809 | Algèbre
+(2 rows)
+
+                           source_filename                           | source_row_number | processing_status | book_id
+---------------------------------------------------------------------+-------------------+-------------------+---------
+ agreg.skyhost.eu__bibliographie.csv                                 |                27 | IMPORTED          |    1024
+ sites.google.com__site__lauragaymath__agregation__bibliographie.csv |                 2 | REVIEWED          |    3203
+ sites.google.com__view__newmegamaths__agregation.csv                |               116 | IMPORTED          |    1024
+ sites.google.com__view__newmegamaths__agregation.csv                |               117 | REVIEWED          |    1024
+(4 rows)
+
+ books | source_links | unresolved
+-------+--------------+------------
+  2509 |         3209 |          0
+(1 row)
+
+ROLLBACK
+```
