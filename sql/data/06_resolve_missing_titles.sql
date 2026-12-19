@@ -17,11 +17,9 @@
 --    as row 117 (author "2022", no title). Publisher page (De Boeck
 --    Supérieur): "Formulaire de maths - Avec résumés de cours - Licence •
 --    Prépas • Capes", Olivier Rodot and Jean-Étienne Rombaldi, 1e édition,
---    août 2022, 448 pages, ISBN 978-2-8073-4142-5. The existing book of row 116
---    is COMPLETED (no new book), and row 117 is linked to that same book.
---
--- ISBNs are stored as digits only, like the loader does. Both were checked:
--- ISBN-13 check digits are 9 (2729814809) and 5 (2807341425).
+--    https://www.deboecksuperieur.com/livre/9782807339880-formulaire-de-maths
+--    Skyhost row 27 identifies the same first edition by ISBN-10 2807339883.
+--    Keep its catalog ID and both MégaMaths source links when present.
 -- The original raw_data of the import rows is never changed.
 --
 -- psql defaults to a rehearsal (ROLLBACK). Pass -v apply=1 to commit.
@@ -43,6 +41,7 @@ DECLARE
     rombaldi_row uuid;
     year_row uuid;
     formulaire_id bigint;
+    existing_id bigint;
     new_id bigint;
 BEGIN
     -- ---- 1. Al Fakir: locate and check the source row -------------------
@@ -112,9 +111,30 @@ BEGIN
     IF formulaire_id IS NULL THEN
         RAISE EXCEPTION 'The book of newmegamaths row 116 is missing or already completed. No changes made';
     END IF;
+    SELECT b.book_id INTO existing_id
+    FROM book b JOIN book_source s USING (book_id)
+    JOIN import_book_candidate c USING (import_row_id)
+    WHERE c.source_filename = 'agreg.skyhost.eu__bibliographie.csv'
+      AND c.source_row_number = 27 AND b.isbn = '2807339883'
+      AND b.title = 'Formulaire de maths Avec résumés de cours'
+      AND b.authors = 'Olivier Rodot, Jean-Étienne Rombaldi'
+      AND b.publication_year = 2022 AND b.notes IS NULL
+      AND b.subtitle IS NULL AND b.edition_label IS NULL AND b.volume IS NULL;
+    IF existing_id IS NOT NULL THEN
+        IF (SELECT count(*) FROM book_source WHERE book_id = formulaire_id) <> 1
+           OR EXISTS (SELECT FROM book WHERE book_id = formulaire_id
+                      AND coalesce(notes, language, subject) IS NOT NULL) THEN
+            RAISE EXCEPTION 'Unexpected extra Formulaire metadata or sources';
+        END IF;
+        UPDATE book_source SET book_id = existing_id WHERE import_row_id = rombaldi_row
+            AND book_id = formulaire_id;
+        -- Restrictive foreign keys protect any holdings and dependencies.
+        DELETE FROM book WHERE book_id = formulaire_id;
+        formulaire_id := existing_id;
+    END IF;
     IF EXISTS (SELECT FROM book
                WHERE book_id <> formulaire_id
-                 AND (regexp_replace(upper(coalesce(isbn, '')), '[^0-9X]', '', 'g') = '9782807341425'
+                 AND (regexp_replace(upper(coalesce(isbn, '')), '[^0-9X]', '', 'g') IN ('9782807341425','9782807339880','2807339883')
                       OR (title ~* 'formulaire de maths' AND authors ~* 'rombaldi|rodot'))) THEN
         RAISE EXCEPTION 'Another Formulaire de maths book or this ISBN already exists. Review the duplicate first. No changes made';
     END IF;
@@ -126,7 +146,7 @@ BEGIN
         publisher = 'De Boeck Supérieur',
         edition_label = '1e édition',
         publication_year = 2022,
-        isbn = '9782807341425',
+        isbn = '9782807339880',
         notes = '448 pages, August 2022. Details from the De Boeck Supérieur page. '
                 'The source list had the year on a separate line (newmegamaths row 117).'
     WHERE book_id = formulaire_id;
@@ -140,10 +160,10 @@ BEGIN
     WHERE import_row_id = year_row;
 END $$;
 
--- Result: the three books and the rows that are still unresolved.
+-- Result: the two books and the rows that are still unresolved.
 SELECT book_id, title, subtitle, authors, publisher, edition_label, publication_year, isbn, subject
 FROM book
-WHERE isbn IN ('9782729814809', '9782807341425')
+WHERE isbn IN ('9782729814809', '9782807339880')
 ORDER BY book_id;
 
 SELECT c.source_filename, c.source_row_number, r.processing_status, s.book_id

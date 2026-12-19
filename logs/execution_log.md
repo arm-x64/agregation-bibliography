@@ -2292,3 +2292,27 @@ FAILURE in PGlite test environment. `NODE_PATH=/tmp/bib-test/node_modules node s
 ## 2026-12-19 19:03:01 UTC — Full correction retest (3987ce3)
 
 PGlite test environment. `NODE_PATH=/tmp/bib-test/node_modules node scripts/tests/newmegamaths_year.cjs` using scripts/tests/newmegamaths_year.sql, sql/01_create_book.sql, sql/05_create_import_staging.sql, sql/06_create_import_book_candidate_view.sql and sql/data/06_resolve_missing_titles.sql. Previous exit 1 caused by pending fixture batches. Marked fixture batches imported. SUCCESS exit 0. Conflict, cross-batch, duplicate year, rollback, apply, provenance and rerun checks passed without warnings. No production changes.
+
+## 2026-12-19 19:08:57 UTC — Isolated PostgreSQL 17.12 catalog (2f7658d)
+
+PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/finish_rennes.sh ../attachments/*/agregation-bibliography-2509-rennes.dump ../catalog2510
+
+FAILURE exit 3. sql/10_validate_database.sql confirmed 2509 books and two flags. sql/data/06_resolve_missing_titles.sql refused a potential Formulaire duplicate in rehearsal. No changes.
+
+## 2026-12-19 19:09:14 UTC — Isolated PostgreSQL 17.12 catalog (2f7658d)
+
+PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/finish_rennes.sh ../attachments/*/agregation-bibliography-2509-rennes.dump ../catalog-review
+
+PARTIAL exit 3. Same validation and guarded rehearsal. sql/diagnostics/formulaire_editions.sql found 1024 (ISBN 2807339883) and 2494 (no ISBN). Neither has holdings. Transaction rolled back.
+
+## 2026-12-19 19:09:52 UTC — Isolated PostgreSQL 17.12 catalog (2f7658d)
+
+PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/finish_rennes.sh ../attachments/*/agregation-bibliography-2509-rennes.dump ../resolved
+
+SUCCESS exit 0. sql/diagnostics/formulaire_editions.sql and De Boeck confirmed Skyhost ISBN 2807339883 (9782807339880). sql/data/06_resolve_missing_titles.sql rehearsed then committed in restored copy. Kept 1024, linked 2494's source and row 117, added 3203. sql/10_validate_database.sql passed before and after, including fresh restore. 2509 books, 3209 links, 3082 rows, zero unresolved or dependencies. Export SHA256 2e2696e464da393bbfe8a90d1b726bedefa5f0a2399d1a45c25c214190e6acbf. No warnings.
+
+## 2026-12-19 19:10:00 UTC — Isolated PostgreSQL 17.12 catalog (2f7658d)
+
+NODE_PATH=/tmp/bib-test/node_modules node scripts/tests/newmegamaths_year.cjs
+
+SUCCESS exit 0. PGlite test (separate from PostgreSQL 17), scripts/tests/newmegamaths_year.sql with schema 01,05,06 and sql/data/06_resolve_missing_titles.sql. Conflict, batch, rollback, apply, provenance and rerun checks passed without warnings.

@@ -43,8 +43,8 @@ async function test() {
         ORDER BY source_row_number`);
     assert.deepEqual(result.rows, [
         { publication_year: 2003, processing_status: 'REVIEWED', isbn: '9782729814809' },
-        { publication_year: 2022, processing_status: 'IMPORTED', isbn: '9782807341425' },
-        { publication_year: 2022, processing_status: 'REVIEWED', isbn: '9782807341425' }
+        { publication_year: 2022, processing_status: 'IMPORTED', isbn: '9782807339880' },
+        { publication_year: 2022, processing_status: 'REVIEWED', isbn: '9782807339880' }
     ]);
     await db.close();
     console.log('Passed conflict, batch, rollback, apply, provenance and rerun checks');
