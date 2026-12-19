@@ -680,3 +680,928 @@ all entries: `68a0db10d6ee2e5096fafbd939d79b5827ccf849` (all changes uncommitted
 - **Environment:** production (read-only `SELECT`).
 - **Result:** SUCCESS, exit 0. 5 rows, all with no title in the source: `perso.ens-rennes…ref.csv` rows 21–23 (authors Carton; Cormen; Lassaigne et Rougemont), `lauragaymath…` row 2 (Al Fakir), `newmegamaths…` row 117 (the orphan "2022"). Left `REVIEW_REQUIRED`; nothing invented.
 - **Git commit (HEAD):** `22e335c03df662ffc31bddda5d34341e7bd1a8e5` (changes uncommitted).
+
+## 2026-12-19 09:06:58 UTC — Offline duplicate mapping check
+Development workspace, HEAD ed7822f. Ran `python3 scripts/python/check_merge_plan.py` against `data/review/duplicate_merges.csv`. SUCCESS (exit 0). 688 unique duplicates mapped to 311 survivors, no overlapping roles or warnings. No SQL or database access.
+
+- 2026-12-19 09:11:34 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | docker exec -i catalog16 psql -U postgres -d catalog -v ON_ERROR_STOP=1 -f /tmp/sql/01_create_book.sql
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+
+- 2026-12-19 09:11:34 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | docker exec -i catalog16 psql -U postgres -d catalog -v ON_ERROR_STOP=1 -f /tmp/sql/02_create_dependency.sql
+CREATE TABLE
+CREATE INDEX
+
+- 2026-12-19 09:11:34 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | docker exec -i catalog16 psql -U postgres -d catalog -v ON_ERROR_STOP=1 -f /tmp/sql/03_prevent_dependency_cycles.sql
+CREATE FUNCTION
+CREATE TRIGGER
+
+- 2026-12-19 09:11:34 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | docker exec -i catalog16 psql -U postgres -d catalog -v ON_ERROR_STOP=1 -f /tmp/sql/04_create_location_and_availability.sql
+INSERT 0 1
+INSERT 0 1
+INSERT 0 2
+
+- 2026-12-19 09:11:34 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | docker exec -i catalog16 psql -U postgres -d catalog -v ON_ERROR_STOP=1 -f /tmp/sql/05_create_import_staging.sql
+CREATE INDEX
+CREATE TABLE
+CREATE INDEX
+
+- 2026-12-19 09:11:34 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | docker exec -i catalog16 psql -U postgres -d catalog -v ON_ERROR_STOP=1 -f /tmp/sql/06_create_import_book_candidate_view.sql
+DROP VIEW
+psql:/tmp/sql/06_create_import_book_candidate_view.sql:22: NOTICE:  view "import_book_candidate" does not exist, skipping
+CREATE VIEW
+
+- 2026-12-19 09:11:34 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | docker exec -i catalog16 psql -U postgres -d catalog -v ON_ERROR_STOP=1 -f /tmp/sql/07_create_analysis_views.sql
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+
+- 2026-12-19 09:11:34 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | docker exec -i catalog16 psql -U postgres -d catalog -v ON_ERROR_STOP=1 -f /tmp/sql/08_create_availability_views.sql
+CREATE VIEW
+CREATE VIEW
+
+- 2026-12-19 09:11:35 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | docker exec -i catalog16 psql -U postgres -d catalog -v ON_ERROR_STOP=1 -f /tmp/sql/data/01_set_exam_center_address.sql
+             |                     |             |         | France                 |
+(1 row)
+
+
+- 2026-12-19 09:11:35 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/5livres.fr__livres-agregation-mathematiques.csv
+File: 5livres.fr__livres-agregation-mathematiques.csv
+Rows imported: 9
+Batch ID: cb11a454-d7e0-4220-a339-61993fc901ef
+
+- 2026-12-19 09:11:35 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agreg-maths.fr__livres.csv
+File: agreg-maths.fr__livres.csv
+Rows imported: 444
+Batch ID: 45c963e4-c580-4562-97da-a1adff514c9b
+
+- 2026-12-19 09:11:35 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agreg.math.univ-toulouse.fr__conseils-bibliographiques.csv
+File: agreg.math.univ-toulouse.fr__conseils-bibliographiques.csv
+Rows imported: 10
+Batch ID: 8224e985-1a14-4f45-910c-03885e5e1c6a
+
+- 2026-12-19 09:11:35 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agreg.math.upmc.fr__optionC2027.csv
+File: agreg.math.upmc.fr__optionC2027.csv
+Rows imported: 5
+Batch ID: 1f8a8388-67eb-4206-aaf3-ea3b37a2cecf
+
+- 2026-12-19 09:11:35 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agreg.org__data__uploads__rapports__rapport_2026-online.csv
+File: agreg.org__data__uploads__rapports__rapport_2026-online.csv
+Rows imported: 36
+Batch ID: 5f70defe-be28-44ea-a836-547d6a777694
+
+- 2026-12-19 09:11:36 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agreg.org__data__uploads__rapports__rapport_2026.csv
+File: agreg.org__data__uploads__rapports__rapport_2026.csv
+Rows imported: 449
+Batch ID: 98b7929b-fe65-42f4-93e4-24abe7bae74c
+
+- 2026-12-19 09:11:36 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agreg.skyhost.eu__bibliographie.csv
+File: agreg.skyhost.eu__bibliographie.csv
+Rows imported: 30
+Batch ID: 8e156ef3-91ca-4a83-9b23-d547c80a71de
+
+- 2026-12-19 09:11:36 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agregmaster.fr__blog__bibliographie-ideale-agregation.csv
+File: agregmaster.fr__blog__bibliographie-ideale-agregation.csv
+Rows imported: 27
+Batch ID: e9a40fce-bb74-4bf5-8b3c-85edcfb563d8
+
+- 2026-12-19 09:11:36 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agregmaths.free.fr__doc__divers__malle-lyon.csv
+File: agregmaths.free.fr__doc__divers__malle-lyon.csv
+Rows imported: 193
+Batch ID: b34e93d3-40d5-4117-9085-06545dc328cf
+
+- 2026-12-19 09:11:36 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agregmaths.free.fr__page=livres.csv
+File: agregmaths.free.fr__page=livres.csv
+Rows imported: 46
+Batch ID: a703239b-4e71-4f61-9079-c03980d07141
+
+- 2026-12-19 09:11:36 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv_repaired/animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv
+File: animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv
+Rows imported: 68
+Batch ID: d4b3d9e3-4a26-4c7b-a1c4-1704b3c02846
+
+- 2026-12-19 09:11:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_devs.csv
+File: antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_devs.csv
+Rows imported: 34
+Batch ID: 16682251-5649-49cb-a253-7282c58655e0
+
+- 2026-12-19 09:11:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_lecons.csv
+File: antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_lecons.csv
+Rows imported: 60
+Batch ID: ddcd8864-1bc1-4db3-a495-ef28df353993
+
+- 2026-12-19 09:11:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/benjamin.dadoun.free.fr__couplages.csv
+File: benjamin.dadoun.free.fr__couplages.csv
+Rows imported: 51
+Batch ID: 49ebc396-1ce2-46b6-8b79-fe74e669be43
+
+- 2026-12-19 09:11:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/coindesmaths.fr__files__agreg__livre.csv
+File: coindesmaths.fr__files__agreg__livre.csv
+Rows imported: 51
+Batch ID: 8262b246-2488-4eb5-8edd-ed0b3beb651a
+
+- 2026-12-19 09:11:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/cytech.cyu.fr__acteurs__departement-mathematiques__preparation-a-lagregation-externe-en-mathematiques.csv
+File: cytech.cyu.fr__acteurs__departement-mathematiques__preparation-a-lagregation-externe-en-mathematiques.csv
+Rows imported: 9
+Batch ID: cb77736f-fbb3-4780-af58-15c614511537
+
+- 2026-12-19 09:11:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv
+File: cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv
+Rows imported: 74
+Batch ID: 41409cc8-30da-414f-82a4-6f57dbc4217d
+
+- 2026-12-19 09:11:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/formations.univ-brest.fr__fr__master-XB_INR9ACG9_INR9AFHK__INR9AICJ.csv
+File: formations.univ-brest.fr__fr__master-XB_INR9ACG9_INR9AFHK__INR9AICJ.csv
+Rows imported: 7
+Batch ID: 66f3bc3b-bed6-4d57-8e25-6759fbaf310b
+
+- 2026-12-19 09:11:38 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv
+File: github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv
+Rows imported: 150
+Batch ID: 71584092-aa43-47a8-a1ef-e23f2e15a4ac
+
+- 2026-12-19 09:11:38 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/h-k.fr__antoine.barrier.csv
+File: h-k.fr__antoine.barrier.csv
+Rows imported: 5
+Batch ID: 1cacfb1e-0c91-4170-8190-ef397a710454
+
+- 2026-12-19 09:11:38 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/imo.universite-paris-saclay.fr__damien.thomine__fr__archives__Enseignement2223__AgregationInterne__InformationsRentree.csv
+File: imo.universite-paris-saclay.fr__damien.thomine__fr__archives__Enseignement2223__AgregationInterne__InformationsRentree.csv
+Rows imported: 42
+Batch ID: b64cd317-3d9e-415b-9be0-0a75b7a6d4c6
+
+- 2026-12-19 09:11:38 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/irems.u-paris.fr__bibliographie-pour-lagregation-de-mathematiques-annales-et-corriges.csv
+File: irems.u-paris.fr__bibliographie-pour-lagregation-de-mathematiques-annales-et-corriges.csv
+Rows imported: 12
+Batch ID: a18e492c-224b-4ad5-b6f5-9b55c8d47ae8
+
+- 2026-12-19 09:11:38 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/irems.u-paris.fr__bibliographie-pour-lagregation-de-mathematiques-preparation-a-loral.csv
+File: irems.u-paris.fr__bibliographie-pour-lagregation-de-mathematiques-preparation-a-loral.csv
+Rows imported: 28
+Batch ID: df1aaf23-e4da-4259-a5b3-10adfe3caa43
+
+- 2026-12-19 09:11:38 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/jill-jenn.net___static__dog.csv
+File: jill-jenn.net___static__dog.csv
+Rows imported: 24
+Batch ID: d8cf9fe8-5f20-4ef9-8ca4-1a69c1f87b04
+
+- 2026-12-19 09:11:38 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/les-livres.net__lagregation-de-mathematiques.csv
+File: les-livres.net__lagregation-de-mathematiques.csv
+Rows imported: 13
+Batch ID: a9759558-9a89-4079-a311-12c0f58ed7e2
+
+- 2026-12-19 09:11:39 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/maths.ac-noumea.nc__IMG__pdf__bibliographie-agreg-int-maths.csv
+File: maths.ac-noumea.nc__IMG__pdf__bibliographie-agreg-int-maths.csv
+Rows imported: 28
+Batch ID: 52be64d0-ab89-4678-9ddf-ea6be7d486ac
+
+- 2026-12-19 09:11:39 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/mdupuy.pages.math.cnrs.fr__agreg-option-B-website.csv
+File: mdupuy.pages.math.cnrs.fr__agreg-option-B-website.csv
+Rows imported: 11
+Batch ID: fe015f26-c0ce-44fa-88dd-0e74bf7f87bf
+
+- 2026-12-19 09:11:39 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv_repaired/megamathsblog.blogspot.com__2018__05__ils-ont-reussi-lagregation-interne-2018.csv
+File: megamathsblog.blogspot.com__2018__05__ils-ont-reussi-lagregation-interne-2018.csv
+Rows imported: 51
+Batch ID: 90a85bfb-033a-43e0-a676-348da4007327
+
+- 2026-12-19 09:11:39 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/nicolas.patrois.free.fr__maths__agregation__index.csv
+File: nicolas.patrois.free.fr__maths__agregation__index.csv
+Rows imported: 79
+Batch ID: e0dcb606-f5be-4de4-8ec4-5813395b053b
+
+- 2026-12-19 09:11:39 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/nthiery.github.io__agregation.csv
+File: nthiery.github.io__agregation.csv
+Rows imported: 22
+Batch ID: fb1e88e9-59b4-4a97-96b5-608e7120c7a7
+
+- 2026-12-19 09:11:39 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv_repaired/perso.ens-rennes.fr__pierre.le-barbenchon__ref.csv
+File: perso.ens-rennes.fr__pierre.le-barbenchon__ref.csv
+Rows imported: 27
+Batch ID: 8c034a58-25a5-4b5f-9bcd-7bf443fa1bc6
+
+- 2026-12-19 09:11:39 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/perso.lpsm.paris__~ozindy__Agregation_optionA_2017.csv
+File: perso.lpsm.paris__~ozindy__Agregation_optionA_2017.csv
+Rows imported: 15
+Batch ID: c8585eed-d4d6-4ad9-845c-3a77b4be3c1c
+
+- 2026-12-19 09:11:40 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/riche.perso.math.cnrs.fr__livres.csv
+File: riche.perso.math.cnrs.fr__livres.csv
+Rows imported: 24
+Batch ID: 085d2e6e-54f4-493a-ad88-d7e20215b747
+
+- 2026-12-19 09:11:40 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv_repaired/sites.google.com__site__lauragaymath__agregation__bibliographie.csv
+File: sites.google.com__site__lauragaymath__agregation__bibliographie.csv
+Rows imported: 124
+Batch ID: f5e7734a-0325-46aa-9fdd-827c557582f8
+
+- 2026-12-19 09:11:40 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv_repaired/sites.google.com__view__newmegamaths__agregation.csv
+File: sites.google.com__view__newmegamaths__agregation.csv
+Rows imported: 153
+Batch ID: 2e115db1-c088-4862-89a8-6de107bd269b
+
+- 2026-12-19 09:11:40 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv
+File: web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv
+Rows imported: 108
+Batch ID: eacd77ea-7b4a-439f-b790-5075e08ee9f6
+
+- 2026-12-19 09:11:40 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv
+File: web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv
+Rows imported: 86
+Batch ID: 6d599439-436a-4e0b-80e8-c76603a8b887
+
+- 2026-12-19 09:11:40 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv
+File: web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv
+Rows imported: 109
+Batch ID: 29aff5ee-af77-4fc7-a272-404fba32b2df
+
+- 2026-12-19 09:11:40 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv
+File: web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv
+Rows imported: 96
+Batch ID: 76f6fb68-1195-4cd4-84b3-c1942d6d99ea
+
+- 2026-12-19 09:11:41 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/web.archive.org__web__20221024215927__https__minerve.bretagne.ens-cachan.fr__images__Biblioagreg.csv
+File: web.archive.org__web__20221024215927__https__minerve.bretagne.ens-cachan.fr__images__Biblioagreg.csv
+Rows imported: 61
+Batch ID: 989a9760-2336-47b1-b7fc-23599344369c
+
+- 2026-12-19 09:11:41 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.csv
+File: webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.csv
+Rows imported: 77
+Batch ID: 867d0b22-a059-4728-9749-0fcd1045aace
+
+- 2026-12-19 09:11:41 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv_repaired/www.agregorio.net__biblio.php.csv
+File: www.agregorio.net__biblio.php.csv
+Rows imported: 20
+Batch ID: 4e743c42-496f-4857-a583-f9de9e7cc107
+
+- 2026-12-19 09:11:41 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/www.scribd.com__document__916078441__Bibliographie-Pour-l-Agregation.csv
+File: www.scribd.com__document__916078441__Bibliographie-Pour-l-Agregation.csv
+Rows imported: 114
+Batch ID: 68456a4f-b492-4b70-a4b1-d42dd9f849e6
+
+- 2026-12-19 09:11:41 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh load | SUCCESS exit 0 | docker exec -i catalog16 psql -U postgres -d catalog -v ON_ERROR_STOP=1 -f /tmp/sql/09_load_books_from_import.sql
+ REVIEW_REQUIRED   |   27
+(2 rows)
+
+
+- 2026-12-19 09:11:44 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh fix | SUCCESS exit 0 | docker exec -i catalog16 psql -U postgres -d catalog -v ON_ERROR_STOP=1 -f /tmp/sql/data/02_fix_flagged_import_rows.sql
+                        14
+(1 row)
+
+
+- 2026-12-19 09:11:44 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh fix | SUCCESS exit 0 | docker exec -i catalog16 psql -U postgres -d catalog -v ON_ERROR_STOP=1 -f /tmp/sql/data/03_complete_book_details_from_pdf.sql
+    3201 | Generatingfunctionology             | WILF H.                               | Academic Press
+(14 rows)
+
+
+- 2026-12-19 09:11:44 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh fix | SUCCESS exit 0 | docker exec -i catalog16 psql -U postgres -d catalog -v ON_ERROR_STOP=1 -f /tmp/sql/10_validate_database.sql
+---------------------
+(0 rows)
+
+
+- 2026-12-19 09:11:44 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh fix | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/find_duplicate_books.py --output-dir tmp/catalog
+pairs to review (author missing on one side): 75
+written: tmp/catalog/duplicate_merges.csv
+written: tmp/catalog/duplicate_review.csv
+
+- 2026-12-19 09:12:09 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh plan | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/remap_catalog.py
+Unmatched or ambiguous IDs: 325
+Mapped pairs: 347
+
+- 2026-12-19 09:12:10 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh plan | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/merge_duplicate_books.py --csv tmp/catalog/mapped.csv
+would merge (dry run, nothing written): 347 duplicate books into 220 survivors
+source links moved: 347; availability rows moved: 6
+
+- 2026-12-19 09:12:34 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | docker exec catalog16 createdb -U postgres replay
+
+- 2026-12-19 09:12:35 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay -v ON_ERROR_STOP=1 -f /tmp/replay/01_create_book.sql
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+
+- 2026-12-19 09:12:35 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay -v ON_ERROR_STOP=1 -f /tmp/replay/02_create_dependency.sql
+CREATE TABLE
+CREATE INDEX
+
+- 2026-12-19 09:12:35 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay -v ON_ERROR_STOP=1 -f /tmp/replay/03_prevent_dependency_cycles.sql
+CREATE FUNCTION
+CREATE TRIGGER
+
+- 2026-12-19 09:12:35 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay -v ON_ERROR_STOP=1 -f /tmp/replay/04_create_location_and_availability.sql
+INSERT 0 1
+INSERT 0 1
+INSERT 0 2
+
+- 2026-12-19 09:12:35 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay -v ON_ERROR_STOP=1 -f /tmp/replay/05_create_import_staging.sql
+CREATE INDEX
+CREATE TABLE
+CREATE INDEX
+
+- 2026-12-19 09:12:35 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay -v ON_ERROR_STOP=1 -f /tmp/replay/06_create_import_book_candidate_view.sql
+DROP VIEW
+psql:/tmp/replay/06_create_import_book_candidate_view.sql:22: NOTICE:  view "import_book_candidate" does not exist, skipping
+CREATE VIEW
+
+- 2026-12-19 09:12:35 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay -v ON_ERROR_STOP=1 -f /tmp/replay/07_create_analysis_views.sql
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+
+- 2026-12-19 09:12:35 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay -v ON_ERROR_STOP=1 -f /tmp/replay/08_create_availability_views.sql
+CREATE VIEW
+CREATE VIEW
+
+- 2026-12-19 09:12:35 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay -v ON_ERROR_STOP=1 -f /tmp/replay/data/01_set_exam_center_address.sql
+             |                     |             |         | France                 |
+(1 row)
+
+
+- 2026-12-19 09:12:36 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agreg-maths.fr__livres.csv
+File: agreg-maths.fr__livres.csv
+Rows imported: 444
+Batch ID: 9a661b45-cf92-47da-9828-37442cdda13b
+
+- 2026-12-19 09:12:36 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agreg.skyhost.eu__bibliographie.csv
+File: agreg.skyhost.eu__bibliographie.csv
+Rows imported: 30
+Batch ID: 5f5f4095-8343-4ee6-aa0d-6810ba00034b
+
+- 2026-12-19 09:12:36 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agreg.org__data__uploads__rapports__rapport_2026-online.csv
+File: agreg.org__data__uploads__rapports__rapport_2026-online.csv
+Rows imported: 36
+Batch ID: eaea8764-a152-4e91-a335-033e1983fb21
+
+- 2026-12-19 09:12:36 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agreg.org__data__uploads__rapports__rapport_2026.csv
+File: agreg.org__data__uploads__rapports__rapport_2026.csv
+Rows imported: 449
+Batch ID: cfa74116-0216-44f7-aa33-7f7b3b424de3
+
+- 2026-12-19 09:12:36 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay -v ON_ERROR_STOP=1 -f /tmp/replay/09_load_books_from_import.sql
+ REVIEW_REQUIRED   |   22
+(2 rows)
+
+
+- 2026-12-19 09:12:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay -v ON_ERROR_STOP=1 -f /tmp/replay/data/02_fix_flagged_import_rows.sql
+                        14
+(1 row)
+
+
+- 2026-12-19 09:12:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay -v ON_ERROR_STOP=1 -f /tmp/replay/data/03_complete_book_details_from_pdf.sql
+    1086 | Generatingfunctionology             | WILF H.                               | Academic Press
+(14 rows)
+
+
+- 2026-12-19 09:12:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/5livres.fr__livres-agregation-mathematiques.csv
+File: 5livres.fr__livres-agregation-mathematiques.csv
+Rows imported: 9
+Batch ID: 21bf8d37-b092-4b07-9aa5-36c48ec9c6c9
+
+- 2026-12-19 09:12:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agreg.math.univ-toulouse.fr__conseils-bibliographiques.csv
+File: agreg.math.univ-toulouse.fr__conseils-bibliographiques.csv
+Rows imported: 10
+Batch ID: 5c2fbb9d-872d-4d12-9905-11ef80425ac9
+
+- 2026-12-19 09:12:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agreg.math.upmc.fr__optionC2027.csv
+File: agreg.math.upmc.fr__optionC2027.csv
+Rows imported: 5
+Batch ID: 8d046f5c-594a-45da-aa82-9af9bf994423
+
+- 2026-12-19 09:12:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agregmaster.fr__blog__bibliographie-ideale-agregation.csv
+File: agregmaster.fr__blog__bibliographie-ideale-agregation.csv
+Rows imported: 27
+Batch ID: 4e227b5d-d943-481c-8698-732497248f66
+
+- 2026-12-19 09:12:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agregmaths.free.fr__doc__divers__malle-lyon.csv
+File: agregmaths.free.fr__doc__divers__malle-lyon.csv
+Rows imported: 193
+Batch ID: bbf43834-7b01-4c99-834c-438d00e82598
+
+- 2026-12-19 09:12:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agregmaths.free.fr__page=livres.csv
+File: agregmaths.free.fr__page=livres.csv
+Rows imported: 46
+Batch ID: b6dfbdd0-c6b1-451c-be56-4281f3e8dd8a
+
+- 2026-12-19 09:12:38 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv_repaired/animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv
+File: animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv
+Rows imported: 68
+Batch ID: c7968136-d63a-416c-893b-92a1a838df10
+
+- 2026-12-19 09:12:38 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_devs.csv
+File: antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_devs.csv
+Rows imported: 34
+Batch ID: d57a93b7-0970-4370-8dab-b6eb30583e9a
+
+- 2026-12-19 09:12:38 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_lecons.csv
+File: antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_lecons.csv
+Rows imported: 60
+Batch ID: 7c6f78b8-04cc-4b6c-89a3-474b9236856e
+
+- 2026-12-19 09:12:38 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/benjamin.dadoun.free.fr__couplages.csv
+File: benjamin.dadoun.free.fr__couplages.csv
+Rows imported: 51
+Batch ID: 0203b418-4531-4958-8eb5-218ba40ddb0d
+
+- 2026-12-19 09:12:38 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/coindesmaths.fr__files__agreg__livre.csv
+File: coindesmaths.fr__files__agreg__livre.csv
+Rows imported: 51
+Batch ID: 126fe86b-73f3-4081-950a-cd201214e7b0
+
+- 2026-12-19 09:12:38 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/cytech.cyu.fr__acteurs__departement-mathematiques__preparation-a-lagregation-externe-en-mathematiques.csv
+File: cytech.cyu.fr__acteurs__departement-mathematiques__preparation-a-lagregation-externe-en-mathematiques.csv
+Rows imported: 9
+Batch ID: 2061db15-3139-457b-982f-adbbb61c67af
+
+- 2026-12-19 09:12:39 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv
+File: cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv
+Rows imported: 74
+Batch ID: d38a6e8f-236f-44c2-9bb1-c6cc1c0f1040
+
+- 2026-12-19 09:12:39 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/formations.univ-brest.fr__fr__master-XB_INR9ACG9_INR9AFHK__INR9AICJ.csv
+File: formations.univ-brest.fr__fr__master-XB_INR9ACG9_INR9AFHK__INR9AICJ.csv
+Rows imported: 7
+Batch ID: 04d9a33e-7dee-4f7b-b3b7-78a8eaef7680
+
+- 2026-12-19 09:12:39 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv
+File: github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv
+Rows imported: 150
+Batch ID: 0da599d2-c913-4b55-b696-2f5b0fc75d69
+
+- 2026-12-19 09:12:39 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/h-k.fr__antoine.barrier.csv
+File: h-k.fr__antoine.barrier.csv
+Rows imported: 5
+Batch ID: 9e0dcdcd-43ed-4cc5-96c1-ef34f8773718
+
+- 2026-12-19 09:12:39 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/imo.universite-paris-saclay.fr__damien.thomine__fr__archives__Enseignement2223__AgregationInterne__InformationsRentree.csv
+File: imo.universite-paris-saclay.fr__damien.thomine__fr__archives__Enseignement2223__AgregationInterne__InformationsRentree.csv
+Rows imported: 42
+Batch ID: 00d0c6a9-307f-4314-b5ad-6f421bc10101
+
+- 2026-12-19 09:12:39 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/irems.u-paris.fr__bibliographie-pour-lagregation-de-mathematiques-annales-et-corriges.csv
+File: irems.u-paris.fr__bibliographie-pour-lagregation-de-mathematiques-annales-et-corriges.csv
+Rows imported: 12
+Batch ID: 9fbf7bf1-d7e1-43d4-999d-62dba966d57b
+
+- 2026-12-19 09:12:39 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/irems.u-paris.fr__bibliographie-pour-lagregation-de-mathematiques-preparation-a-loral.csv
+File: irems.u-paris.fr__bibliographie-pour-lagregation-de-mathematiques-preparation-a-loral.csv
+Rows imported: 28
+Batch ID: 86bbbc16-3797-44f2-a8de-933648113bb7
+
+- 2026-12-19 09:12:40 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/jill-jenn.net___static__dog.csv
+File: jill-jenn.net___static__dog.csv
+Rows imported: 24
+Batch ID: 9068c222-faf6-419b-a202-a54208935692
+
+- 2026-12-19 09:12:40 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/les-livres.net__lagregation-de-mathematiques.csv
+File: les-livres.net__lagregation-de-mathematiques.csv
+Rows imported: 13
+Batch ID: 0b4d381a-0609-4a9a-adae-af57d1143b25
+
+- 2026-12-19 09:12:40 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/maths.ac-noumea.nc__IMG__pdf__bibliographie-agreg-int-maths.csv
+File: maths.ac-noumea.nc__IMG__pdf__bibliographie-agreg-int-maths.csv
+Rows imported: 28
+Batch ID: 8f5e8c2c-a9c6-472e-adcd-199140400a79
+
+- 2026-12-19 09:12:40 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/mdupuy.pages.math.cnrs.fr__agreg-option-B-website.csv
+File: mdupuy.pages.math.cnrs.fr__agreg-option-B-website.csv
+Rows imported: 11
+Batch ID: 8943e26f-295d-4078-8f04-e9b53835e792
+
+- 2026-12-19 09:12:40 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv_repaired/megamathsblog.blogspot.com__2018__05__ils-ont-reussi-lagregation-interne-2018.csv
+File: megamathsblog.blogspot.com__2018__05__ils-ont-reussi-lagregation-interne-2018.csv
+Rows imported: 51
+Batch ID: 608e8621-f6c2-42e7-9fe7-58865a5c709a
+
+- 2026-12-19 09:12:40 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/nicolas.patrois.free.fr__maths__agregation__index.csv
+File: nicolas.patrois.free.fr__maths__agregation__index.csv
+Rows imported: 79
+Batch ID: 2377e643-9edf-4152-9d80-b72b9bb7c816
+
+- 2026-12-19 09:12:41 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/nthiery.github.io__agregation.csv
+File: nthiery.github.io__agregation.csv
+Rows imported: 22
+Batch ID: 9509326e-f019-43a9-a5f5-1230818f5de6
+
+- 2026-12-19 09:12:41 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv_repaired/perso.ens-rennes.fr__pierre.le-barbenchon__ref.csv
+File: perso.ens-rennes.fr__pierre.le-barbenchon__ref.csv
+Rows imported: 27
+Batch ID: 63f0411e-176c-46aa-9bf7-906b9a80b051
+
+- 2026-12-19 09:12:41 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/perso.lpsm.paris__~ozindy__Agregation_optionA_2017.csv
+File: perso.lpsm.paris__~ozindy__Agregation_optionA_2017.csv
+Rows imported: 15
+Batch ID: 9a4dd89b-af03-4b5a-97f9-8bac30380d4d
+
+- 2026-12-19 09:12:41 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/riche.perso.math.cnrs.fr__livres.csv
+File: riche.perso.math.cnrs.fr__livres.csv
+Rows imported: 24
+Batch ID: d759e3c6-5ceb-42b5-8f3e-1a8c93bfb070
+
+- 2026-12-19 09:12:41 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv_repaired/sites.google.com__site__lauragaymath__agregation__bibliographie.csv
+File: sites.google.com__site__lauragaymath__agregation__bibliographie.csv
+Rows imported: 124
+Batch ID: 3727804f-5c14-4021-a8b1-07b0d1eda6cd
+
+- 2026-12-19 09:12:41 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv_repaired/sites.google.com__view__newmegamaths__agregation.csv
+File: sites.google.com__view__newmegamaths__agregation.csv
+Rows imported: 153
+Batch ID: ff14491c-281d-4aee-9df1-ce8a1eb55c96
+
+- 2026-12-19 09:12:41 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv
+File: web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv
+Rows imported: 108
+Batch ID: 76336af9-088b-4d56-829e-653fcaa3345e
+
+- 2026-12-19 09:12:42 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv
+File: web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv
+Rows imported: 86
+Batch ID: a537836b-e582-4bf8-923e-d98373c6b2f5
+
+- 2026-12-19 09:12:42 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv
+File: web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv
+Rows imported: 109
+Batch ID: 37d57980-6fa5-4f42-a88a-e8201fce3d74
+
+- 2026-12-19 09:12:42 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv
+File: web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv
+Rows imported: 96
+Batch ID: 2d1d57ef-adf0-416a-8aff-d24bc741b1eb
+
+- 2026-12-19 09:12:42 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/web.archive.org__web__20221024215927__https__minerve.bretagne.ens-cachan.fr__images__Biblioagreg.csv
+File: web.archive.org__web__20221024215927__https__minerve.bretagne.ens-cachan.fr__images__Biblioagreg.csv
+Rows imported: 61
+Batch ID: 2cc3a3a1-407d-44da-8aac-94c2cd49a287
+
+- 2026-12-19 09:12:42 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.csv
+File: webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.csv
+Rows imported: 77
+Batch ID: 6957f328-a517-4e24-ad7c-57811e7cab5d
+
+- 2026-12-19 09:12:42 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv_repaired/www.agregorio.net__biblio.php.csv
+File: www.agregorio.net__biblio.php.csv
+Rows imported: 20
+Batch ID: 7410bf91-003f-4ac4-bb6b-05291fcc289f
+
+- 2026-12-19 09:12:42 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/www.scribd.com__document__916078441__Bibliographie-Pour-l-Agregation.csv
+File: www.scribd.com__document__916078441__Bibliographie-Pour-l-Agregation.csv
+Rows imported: 114
+Batch ID: c1c12b10-6dcf-4663-9a8b-bdd250b790ac
+
+- 2026-12-19 09:12:43 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay -v ON_ERROR_STOP=1 -f /tmp/replay/09_load_books_from_import.sql
+ REVIEW_REQUIRED   |    5
+(3 rows)
+
+
+- 2026-12-19 09:12:43 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/find_duplicate_books.py --output-dir tmp/replay
+pairs to review (author missing on one side): 75
+written: tmp/replay/duplicate_merges.csv
+written: tmp/replay/duplicate_review.csv
+
+- 2026-12-19 09:12:52 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replayplan | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/remap_catalog.py
+Identical IDs: 818
+Unmatched or ambiguous IDs: 47
+Mapped pairs: 613
+
+- 2026-12-19 09:12:52 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replayplan | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/merge_duplicate_books.py --csv tmp/catalog/mapped.csv
+would merge (dry run, nothing written): 613 duplicate books into 294 survivors
+source links moved: 613; availability rows moved: 9
+
+- 2026-12-19 09:12:59 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replayplan | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/remap_catalog.py
+Identical IDs: 818
+Unmatched or ambiguous IDs: 2
+Mapped pairs: 672
+
+- 2026-12-19 09:13:00 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replayplan | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/merge_duplicate_books.py --csv tmp/catalog/mapped.csv
+would merge (dry run, nothing written): 672 duplicate books into 309 survivors
+source links moved: 672; availability rows moved: 9
+
+- 2026-12-19 09:13:05 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replayplan | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/remap_catalog.py
+Identical IDs: 818
+Unmatched or ambiguous IDs: 2
+Mapped pairs: 672
+
+- 2026-12-19 09:13:06 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replayplan | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/merge_duplicate_books.py --csv tmp/catalog/mapped.csv
+would merge (dry run, nothing written): 672 duplicate books into 309 survivors
+source links moved: 672; availability rows moved: 9
+
+- 2026-12-19 09:13:34 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | docker exec catalog16 createdb -U postgres replay_sorted
+
+- 2026-12-19 09:13:34 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay_sorted -v ON_ERROR_STOP=1 -f /tmp/replay/01_create_book.sql
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+
+- 2026-12-19 09:13:34 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay_sorted -v ON_ERROR_STOP=1 -f /tmp/replay/02_create_dependency.sql
+CREATE TABLE
+CREATE INDEX
+
+- 2026-12-19 09:13:34 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay_sorted -v ON_ERROR_STOP=1 -f /tmp/replay/03_prevent_dependency_cycles.sql
+CREATE FUNCTION
+CREATE TRIGGER
+
+- 2026-12-19 09:13:34 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay_sorted -v ON_ERROR_STOP=1 -f /tmp/replay/04_create_location_and_availability.sql
+INSERT 0 1
+INSERT 0 1
+INSERT 0 2
+
+- 2026-12-19 09:13:34 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay_sorted -v ON_ERROR_STOP=1 -f /tmp/replay/05_create_import_staging.sql
+CREATE INDEX
+CREATE TABLE
+CREATE INDEX
+
+- 2026-12-19 09:13:34 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay_sorted -v ON_ERROR_STOP=1 -f /tmp/replay/06_create_import_book_candidate_view.sql
+DROP VIEW
+psql:/tmp/replay/06_create_import_book_candidate_view.sql:22: NOTICE:  view "import_book_candidate" does not exist, skipping
+CREATE VIEW
+
+- 2026-12-19 09:13:35 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay_sorted -v ON_ERROR_STOP=1 -f /tmp/replay/07_create_analysis_views.sql
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+
+- 2026-12-19 09:13:35 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay_sorted -v ON_ERROR_STOP=1 -f /tmp/replay/08_create_availability_views.sql
+CREATE VIEW
+CREATE VIEW
+
+- 2026-12-19 09:13:35 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay_sorted -v ON_ERROR_STOP=1 -f /tmp/replay/data/01_set_exam_center_address.sql
+             |                     |             |         | France                 |
+(1 row)
+
+
+- 2026-12-19 09:13:35 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agreg-maths.fr__livres.csv
+File: agreg-maths.fr__livres.csv
+Rows imported: 444
+Batch ID: a75f53c6-5f79-4d30-be4c-2b11925ea5d3
+
+- 2026-12-19 09:13:35 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agreg.skyhost.eu__bibliographie.csv
+File: agreg.skyhost.eu__bibliographie.csv
+Rows imported: 30
+Batch ID: 23070172-293d-4cb6-b560-c88a805984ec
+
+- 2026-12-19 09:13:35 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agreg.org__data__uploads__rapports__rapport_2026-online.csv
+File: agreg.org__data__uploads__rapports__rapport_2026-online.csv
+Rows imported: 36
+Batch ID: 2e3ec6e9-8257-4b28-9ad2-cda15ea339af
+
+- 2026-12-19 09:13:35 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agreg.org__data__uploads__rapports__rapport_2026.csv
+File: agreg.org__data__uploads__rapports__rapport_2026.csv
+Rows imported: 449
+Batch ID: 1915e12b-e213-4c17-b658-f15c4ee21b2a
+
+- 2026-12-19 09:13:36 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay_sorted -v ON_ERROR_STOP=1 -f /tmp/replay/09_load_books_from_import.sql
+ REVIEW_REQUIRED   |   22
+(2 rows)
+
+
+- 2026-12-19 09:13:36 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay_sorted -v ON_ERROR_STOP=1 -f /tmp/replay/data/02_fix_flagged_import_rows.sql
+                        14
+(1 row)
+
+
+- 2026-12-19 09:13:36 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay_sorted -v ON_ERROR_STOP=1 -f /tmp/replay/data/03_complete_book_details_from_pdf.sql
+    1086 | Generatingfunctionology             | WILF H.                               | Academic Press
+(14 rows)
+
+
+- 2026-12-19 09:13:36 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/5livres.fr__livres-agregation-mathematiques.csv
+File: 5livres.fr__livres-agregation-mathematiques.csv
+Rows imported: 9
+Batch ID: 9a4c33ed-f87c-46d7-97f6-5d4e7f6e33e2
+
+- 2026-12-19 09:13:36 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agreg.math.univ-toulouse.fr__conseils-bibliographiques.csv
+File: agreg.math.univ-toulouse.fr__conseils-bibliographiques.csv
+Rows imported: 10
+Batch ID: 4423774b-b0b8-4beb-a67c-115be42a983a
+
+- 2026-12-19 09:13:36 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agreg.math.upmc.fr__optionC2027.csv
+File: agreg.math.upmc.fr__optionC2027.csv
+Rows imported: 5
+Batch ID: 5b42e0df-cb9b-4e93-a4b1-44858fb8065a
+
+- 2026-12-19 09:13:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agregmaster.fr__blog__bibliographie-ideale-agregation.csv
+File: agregmaster.fr__blog__bibliographie-ideale-agregation.csv
+Rows imported: 27
+Batch ID: c9520715-2150-480d-bf56-11e637311e9c
+
+- 2026-12-19 09:13:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agregmaths.free.fr__doc__divers__malle-lyon.csv
+File: agregmaths.free.fr__doc__divers__malle-lyon.csv
+Rows imported: 193
+Batch ID: 4edff119-8be3-482c-8b11-0c099b7017a4
+
+- 2026-12-19 09:13:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/agregmaths.free.fr__page=livres.csv
+File: agregmaths.free.fr__page=livres.csv
+Rows imported: 46
+Batch ID: 28fc85e1-2beb-40df-869d-200d6470f33d
+
+- 2026-12-19 09:13:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv_repaired/animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv
+File: animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv
+Rows imported: 68
+Batch ID: f942976e-aec9-4c93-8e7e-b2eef3de2f06
+
+- 2026-12-19 09:13:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_devs.csv
+File: antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_devs.csv
+Rows imported: 34
+Batch ID: 8f7c3450-c6f6-4a0a-b40e-7b014ce6583e
+
+- 2026-12-19 09:13:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_lecons.csv
+File: antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_lecons.csv
+Rows imported: 60
+Batch ID: 6394e856-7416-48ed-9411-5826f7d4baf1
+
+- 2026-12-19 09:13:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/benjamin.dadoun.free.fr__couplages.csv
+File: benjamin.dadoun.free.fr__couplages.csv
+Rows imported: 51
+Batch ID: f99fca8a-dd84-4f86-9da5-4a351ace7d6e
+
+- 2026-12-19 09:13:37 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/coindesmaths.fr__files__agreg__livre.csv
+File: coindesmaths.fr__files__agreg__livre.csv
+Rows imported: 51
+Batch ID: 09239212-d268-4d4a-82da-5a1d57760b0c
+
+- 2026-12-19 09:13:38 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/cytech.cyu.fr__acteurs__departement-mathematiques__preparation-a-lagregation-externe-en-mathematiques.csv
+File: cytech.cyu.fr__acteurs__departement-mathematiques__preparation-a-lagregation-externe-en-mathematiques.csv
+Rows imported: 9
+Batch ID: 257be601-899c-4e34-ac2c-84e6edb37fd5
+
+- 2026-12-19 09:13:38 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv
+File: cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv
+Rows imported: 74
+Batch ID: 5e7192b4-17ec-4399-b4d9-45965a5400b9
+
+- 2026-12-19 09:13:38 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/formations.univ-brest.fr__fr__master-XB_INR9ACG9_INR9AFHK__INR9AICJ.csv
+File: formations.univ-brest.fr__fr__master-XB_INR9ACG9_INR9AFHK__INR9AICJ.csv
+Rows imported: 7
+Batch ID: 4360aa98-829b-4084-975a-22ac42fcb092
+
+- 2026-12-19 09:13:38 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv
+File: github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv
+Rows imported: 150
+Batch ID: bf9db45a-6406-4df3-a106-40b92cbfdf82
+
+- 2026-12-19 09:13:38 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/h-k.fr__antoine.barrier.csv
+File: h-k.fr__antoine.barrier.csv
+Rows imported: 5
+Batch ID: b91bfb20-40ed-4cb6-937d-5608620a6530
+
+- 2026-12-19 09:13:38 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/imo.universite-paris-saclay.fr__damien.thomine__fr__archives__Enseignement2223__AgregationInterne__InformationsRentree.csv
+File: imo.universite-paris-saclay.fr__damien.thomine__fr__archives__Enseignement2223__AgregationInterne__InformationsRentree.csv
+Rows imported: 42
+Batch ID: 220dc99e-92d4-4214-9e4e-5d136addeaaa
+
+- 2026-12-19 09:13:39 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/irems.u-paris.fr__bibliographie-pour-lagregation-de-mathematiques-annales-et-corriges.csv
+File: irems.u-paris.fr__bibliographie-pour-lagregation-de-mathematiques-annales-et-corriges.csv
+Rows imported: 12
+Batch ID: 3a76965c-32ca-4a3d-8e1e-02bf6f92dd51
+
+- 2026-12-19 09:13:39 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/irems.u-paris.fr__bibliographie-pour-lagregation-de-mathematiques-preparation-a-loral.csv
+File: irems.u-paris.fr__bibliographie-pour-lagregation-de-mathematiques-preparation-a-loral.csv
+Rows imported: 28
+Batch ID: 33b2628a-33aa-4feb-bc1c-9aec15de6312
+
+- 2026-12-19 09:13:39 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/jill-jenn.net___static__dog.csv
+File: jill-jenn.net___static__dog.csv
+Rows imported: 24
+Batch ID: 93f391a4-83ba-43f5-b4da-8e2b43c269b3
+
+- 2026-12-19 09:13:39 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/les-livres.net__lagregation-de-mathematiques.csv
+File: les-livres.net__lagregation-de-mathematiques.csv
+Rows imported: 13
+Batch ID: 7a17d524-ca8d-43e1-b9d6-18602017b20b
+
+- 2026-12-19 09:13:39 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/maths.ac-noumea.nc__IMG__pdf__bibliographie-agreg-int-maths.csv
+File: maths.ac-noumea.nc__IMG__pdf__bibliographie-agreg-int-maths.csv
+Rows imported: 28
+Batch ID: f688944c-69a3-4cd1-923f-cfdad110311a
+
+- 2026-12-19 09:13:39 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/mdupuy.pages.math.cnrs.fr__agreg-option-B-website.csv
+File: mdupuy.pages.math.cnrs.fr__agreg-option-B-website.csv
+Rows imported: 11
+Batch ID: e3ce4e4c-9fad-4458-9c62-d3e6e3cb1e60
+
+- 2026-12-19 09:13:39 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv_repaired/megamathsblog.blogspot.com__2018__05__ils-ont-reussi-lagregation-interne-2018.csv
+File: megamathsblog.blogspot.com__2018__05__ils-ont-reussi-lagregation-interne-2018.csv
+Rows imported: 51
+Batch ID: e995f0fa-23e7-48ef-b84d-1e34e7a3a91f
+
+- 2026-12-19 09:13:40 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/nicolas.patrois.free.fr__maths__agregation__index.csv
+File: nicolas.patrois.free.fr__maths__agregation__index.csv
+Rows imported: 79
+Batch ID: cf62ed33-6613-44d3-9f93-9a22333143f9
+
+- 2026-12-19 09:13:40 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/nthiery.github.io__agregation.csv
+File: nthiery.github.io__agregation.csv
+Rows imported: 22
+Batch ID: c4390a22-d073-4a48-b978-a405b133c1fc
+
+- 2026-12-19 09:13:40 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv_repaired/perso.ens-rennes.fr__pierre.le-barbenchon__ref.csv
+File: perso.ens-rennes.fr__pierre.le-barbenchon__ref.csv
+Rows imported: 27
+Batch ID: 2a825288-174b-4a80-87af-a4f82758a763
+
+- 2026-12-19 09:13:40 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/perso.lpsm.paris__~ozindy__Agregation_optionA_2017.csv
+File: perso.lpsm.paris__~ozindy__Agregation_optionA_2017.csv
+Rows imported: 15
+Batch ID: 38f08194-703c-4903-aa59-2ab673315a38
+
+- 2026-12-19 09:13:40 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/riche.perso.math.cnrs.fr__livres.csv
+File: riche.perso.math.cnrs.fr__livres.csv
+Rows imported: 24
+Batch ID: b280b195-3f75-4c05-a982-2a5f4fccec78
+
+- 2026-12-19 09:13:40 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv_repaired/sites.google.com__site__lauragaymath__agregation__bibliographie.csv
+File: sites.google.com__site__lauragaymath__agregation__bibliographie.csv
+Rows imported: 124
+Batch ID: c277c553-0e4a-43ae-8a32-49587dfb920c
+
+- 2026-12-19 09:13:40 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv_repaired/sites.google.com__view__newmegamaths__agregation.csv
+File: sites.google.com__view__newmegamaths__agregation.csv
+Rows imported: 153
+Batch ID: 8265dc63-0dea-4f28-893d-78c149388eef
+
+- 2026-12-19 09:13:41 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv
+File: web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv
+Rows imported: 108
+Batch ID: 1c7a7a1f-72c1-40d3-a7c5-182821526fba
+
+- 2026-12-19 09:13:41 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv
+File: web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv
+Rows imported: 86
+Batch ID: b4ef83f5-fbff-4214-8351-1510807baed3
+
+- 2026-12-19 09:13:41 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv
+File: web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv
+Rows imported: 109
+Batch ID: 30b5ae40-2147-445f-a19d-36c301a24932
+
+- 2026-12-19 09:13:41 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv
+File: web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv
+Rows imported: 96
+Batch ID: 65d4f4de-92bb-4333-97e2-30ca7c1e4ddd
+
+- 2026-12-19 09:13:41 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/web.archive.org__web__20221024215927__https__minerve.bretagne.ens-cachan.fr__images__Biblioagreg.csv
+File: web.archive.org__web__20221024215927__https__minerve.bretagne.ens-cachan.fr__images__Biblioagreg.csv
+Rows imported: 61
+Batch ID: 933d5826-0ba0-40d6-8181-77c0a96171fe
+
+- 2026-12-19 09:13:41 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.csv
+File: webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.csv
+Rows imported: 77
+Batch ID: 3e068d23-9144-4d44-95fa-b949d7e41fbb
+
+- 2026-12-19 09:13:41 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv_repaired/www.agregorio.net__biblio.php.csv
+File: www.agregorio.net__biblio.php.csv
+Rows imported: 20
+Batch ID: 13e87b5e-9fb3-4389-a976-ed5c7ba76405
+
+- 2026-12-19 09:13:42 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/import_csv.py data/csv/www.scribd.com__document__916078441__Bibliographie-Pour-l-Agregation.csv
+File: www.scribd.com__document__916078441__Bibliographie-Pour-l-Agregation.csv
+Rows imported: 114
+Batch ID: c9ad033a-d1ea-4759-8a16-ee7f71c665fe
+
+- 2026-12-19 09:13:42 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay_sorted -v ON_ERROR_STOP=1 -f /tmp/replay/09_load_books_from_import.sql
+ REVIEW_REQUIRED   |    5
+(3 rows)
+
+
+- 2026-12-19 09:13:42 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replay_sorted | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/find_duplicate_books.py --output-dir tmp/replay
+pairs to review (author missing on one side): 74
+written: tmp/replay/duplicate_merges.csv
+written: tmp/replay/duplicate_review.csv
+
+- 2026-12-19 09:13:42 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replayplan | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/remap_catalog.py
+Identical IDs: 960
+Unmatched or ambiguous IDs: 0
+Mapped pairs: 688
+
+- 2026-12-19 09:13:43 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replayplan | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/merge_duplicate_books.py --csv tmp/catalog/mapped.csv
+would merge (dry run, nothing written): 688 duplicate books into 311 survivors
+source links moved: 688; availability rows moved: 9
+
+- 2026-12-19 09:13:46 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replayapply | SUCCESS exit 0 | docker exec catalog16 pg_dump -U postgres -Fc -f /tmp/before.dump replay_sorted
+
+- 2026-12-19 09:13:46 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replayapply | SUCCESS exit 0 | /tmp/bibenv/bin/python scripts/python/merge_duplicate_books.py --csv tmp/catalog/mapped.csv --apply
+merged: 688 duplicate books into 311 survivors
+source links moved: 688; availability rows moved: 9
+
+- 2026-12-19 09:13:47 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replayapply | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d replay_sorted -v ON_ERROR_STOP=1 -f /tmp/sql/10_validate_database.sql
+---------------------
+(0 rows)
+
+
+- 2026-12-19 09:13:47 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replayapply | SUCCESS exit 0 | docker exec catalog16 pg_dump -U postgres -Fc -f /tmp/merged.dump replay_sorted
+
+- 2026-12-19 09:13:47 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replayapply | SUCCESS exit 0 | docker exec catalog16 createdb -U postgres verified
+
+- 2026-12-19 09:13:47 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replayapply | SUCCESS exit 0 | docker exec catalog16 pg_restore -U postgres -e -d verified /tmp/merged.dump
+
+- 2026-12-19 09:13:47 UTC | test catalog PostgreSQL 16 | ed7822f | bash scripts/bash/catalog_copy.sh replayapply | SUCCESS exit 0 | docker exec catalog16 psql -U postgres -d verified -v ON_ERROR_STOP=1 -f /tmp/sql/10_validate_database.sql
+---------------------
+(0 rows)
+
+## PostgreSQL 16 isolated catalog replay and verification
+
+At ed7822f, the load and fix phases reconstructed 3,201 books. The plan phase was a dry run only. The replay phase loaded the four original files first. The replay_sorted phase used C ordering for the remaining files so that shared ISBNs retained the expected titles. The final replayplan matched 960 IDs directly and remapped 39 by metadata, breaking ties by ID within equal-sized sets. No IDs remained unmatched. Only the saved 688 proposals were applied. The regenerated 950 proposals were diagnostic only.
+
+The replayapply phase merged 688 books into 311 survivors, moved 688 source links and 9 holdings, and restored the dump to verified. Both validation runs passed with 2,513 books, 3,082 staging rows and five unresolved source rows. No production connection was used. The committed runner adds a repeat mapping and dry run guard before applying. This guard was syntax checked only.
+2026-12-19 09:14:20 UTC | test | 8f09994 | bash -n scripts/bash/catalog_copy.sh | SUCCESS exit 0, no warnings
