@@ -39,18 +39,22 @@ LOCK TABLE book, book_source, import_row, import_batch IN SHARE ROW EXCLUSIVE MO
 DO $$
 DECLARE
     al_fakir_row uuid;
+    matches bigint;
     rombaldi_row uuid;
     year_row uuid;
     formulaire_id bigint;
     new_id bigint;
 BEGIN
     -- ---- 1. Al Fakir: locate and check the source row -------------------
-    SELECT c.import_row_id INTO al_fakir_row
+    SELECT c.import_row_id, count(*) OVER () INTO al_fakir_row, matches
     FROM import_book_candidate c JOIN import_row r USING (import_row_id)
     WHERE c.source_filename = 'sites.google.com__site__lauragaymath__agregation__bibliographie.csv'
       AND c.source_row_number = 2 AND c.author_raw = 'Al Fakir'
       AND c.title_raw IS NULL AND r.processing_status = 'REVIEW_REQUIRED'
       AND NOT EXISTS (SELECT FROM book_source s WHERE s.import_row_id = c.import_row_id);
+    IF matches > 1 THEN
+        RAISE EXCEPTION 'Ambiguous Al Fakir import batches';
+    END IF;
     IF al_fakir_row IS NULL THEN
         RAISE EXCEPTION 'Laura Gay row 2 (Al Fakir) is missing or already handled. No changes made';
     END IF;
@@ -76,18 +80,24 @@ BEGIN
     WHERE import_row_id = al_fakir_row;
 
     -- ---- 2. Formulaire de maths: locate the rows and the existing book ---
-    SELECT c.import_row_id INTO year_row
+    SELECT c.import_row_id, count(*) OVER () INTO year_row, matches
     FROM import_book_candidate c JOIN import_row r USING (import_row_id)
     WHERE c.source_filename = 'sites.google.com__view__newmegamaths__agregation.csv'
       AND c.source_row_number = 117 AND c.author_raw = '2022'
       AND c.title_raw IS NULL AND r.processing_status = 'REVIEW_REQUIRED'
       AND NOT EXISTS (SELECT FROM book_source s WHERE s.import_row_id = c.import_row_id);
+    IF matches > 1 THEN
+        RAISE EXCEPTION 'Ambiguous year import batches';
+    END IF;
     IF year_row IS NULL THEN
         RAISE EXCEPTION 'newmegamaths row 117 ("2022") is missing or already handled. No changes made';
     END IF;
 
-    SELECT c.import_row_id, b.book_id INTO rombaldi_row, formulaire_id
+    SELECT c.import_row_id, b.book_id, count(*) OVER () INTO rombaldi_row, formulaire_id, matches
     FROM import_book_candidate c
+    JOIN import_row original USING (import_row_id)
+    JOIN import_row continuation ON continuation.import_row_id = year_row
+        AND continuation.batch_id = original.batch_id
     JOIN book_source s ON s.import_row_id = c.import_row_id
     JOIN book b ON b.book_id = s.book_id
     WHERE c.source_filename = 'sites.google.com__view__newmegamaths__agregation.csv'
@@ -96,6 +106,9 @@ BEGIN
       AND b.authors = 'J.-E. Rombaldi; O. Rodot'
       AND b.subtitle IS NULL AND b.volume IS NULL AND b.publisher IS NULL
       AND b.edition_label IS NULL AND b.publication_year IS NULL AND b.isbn IS NULL;
+    IF matches > 1 THEN
+        RAISE EXCEPTION 'Ambiguous Formulaire book links';
+    END IF;
     IF formulaire_id IS NULL THEN
         RAISE EXCEPTION 'The book of newmegamaths row 116 is missing or already completed. No changes made';
     END IF;

@@ -2284,3 +2284,11 @@ source_row_number | author_raw | subject_raw | processing_status | book_id | pro
 ## 2026-12-19 19:01:40 UTC — Verify relocated fixture during merge (358574c + 48d89df)
 
 Test only. `NODE_PATH=/tmp/bib-test/node_modules node scripts/tests/newmegamaths_year.cjs` with PGlite, sql/01_create_book.sql, sql/05_create_import_staging.sql and scripts/tests/newmegamaths_year.sql. SUCCESS, exit 0, conflict guard, year, provenance, status and rerun checks passed without warnings. The isolated fixture is superseded for catalog use by sql/data/06_resolve_missing_titles.sql.
+
+## 2026-12-19 19:02:35 UTC — Full correction test (3987ce3)
+
+FAILURE in PGlite test environment. `NODE_PATH=/tmp/bib-test/node_modules node scripts/tests/newmegamaths_year.cjs` using scripts/tests/newmegamaths_year.sql, sql/01, 05, 06 schema files and sql/data/06_resolve_missing_titles.sql. Expected a row 116 conflict but Al Fakir lookup failed first. No catalog changes.
+
+## 2026-12-19 19:03:01 UTC — Full correction retest (3987ce3)
+
+PGlite test environment. `NODE_PATH=/tmp/bib-test/node_modules node scripts/tests/newmegamaths_year.cjs` using scripts/tests/newmegamaths_year.sql, sql/01_create_book.sql, sql/05_create_import_staging.sql, sql/06_create_import_book_candidate_view.sql and sql/data/06_resolve_missing_titles.sql. Previous exit 1 caused by pending fixture batches. Marked fixture batches imported. SUCCESS exit 0. Conflict, cross-batch, duplicate year, rollback, apply, provenance and rerun checks passed without warnings. No production changes.
