@@ -18,6 +18,9 @@
 --    Supérieur): "Formulaire de maths - Avec résumés de cours - Licence •
 --    Prépas • Capes", Olivier Rodot and Jean-Étienne Rombaldi, 1e édition,
 --    https://www.deboecksuperieur.com/livre/9782807339880-formulaire-de-maths
+--    https://www.deboecksuperieur.com/numerique/9782807341425-formulaire-de-maths
+--    MégaMaths item 83 (p. 45) specifies no format. The digital ISBN is
+--    recorded in notes without implying online availability.
 --    Skyhost row 27 identifies the same first edition by ISBN-10 2807339883.
 --    Keep its catalog ID and both MégaMaths source links when present.
 -- The original raw_data of the import rows is never changed.
@@ -58,7 +61,7 @@ BEGIN
         RAISE EXCEPTION 'Laura Gay row 2 (Al Fakir) is missing or already handled. No changes made';
     END IF;
     IF EXISTS (SELECT FROM book
-               WHERE regexp_replace(upper(coalesce(isbn, '')), '[^0-9X]', '', 'g') = '9782729814809'
+               WHERE regexp_replace(upper(isbn), '[^0-9X]', '', 'g') ~ '^(978)?272981480[0-9X]$'
                   OR authors ~* 'fak[iy]r') THEN
         RAISE EXCEPTION 'A book with this ISBN or author already exists. Review it instead. No changes made';
     END IF;
@@ -100,41 +103,47 @@ BEGIN
     JOIN book_source s ON s.import_row_id = c.import_row_id
     JOIN book b ON b.book_id = s.book_id
     WHERE c.source_filename = 'sites.google.com__view__newmegamaths__agregation.csv'
-      AND c.source_row_number = 116
+      AND c.source_row_number = 116 AND original.processing_status = 'IMPORTED'
       AND b.title = 'Formulaire de maths : avec résumés de cours : Licence, prépas, CAPES'
       AND b.authors = 'J.-E. Rombaldi; O. Rodot'
       AND b.subtitle IS NULL AND b.volume IS NULL AND b.publisher IS NULL
-      AND b.edition_label IS NULL AND b.publication_year IS NULL AND b.isbn IS NULL;
+      AND b.edition_label IS NULL AND b.publication_year IS NULL AND b.isbn IS NULL
+      AND b.notes IS NULL AND b.language IS NULL AND b.subject IS NULL;
     IF matches > 1 THEN
         RAISE EXCEPTION 'Ambiguous Formulaire book links';
     END IF;
     IF formulaire_id IS NULL THEN
         RAISE EXCEPTION 'The book of newmegamaths row 116 is missing or already completed. No changes made';
     END IF;
-    SELECT b.book_id INTO existing_id
+    SELECT b.book_id, count(*) OVER () INTO existing_id, matches
     FROM book b JOIN book_source s USING (book_id)
     JOIN import_book_candidate c USING (import_row_id)
     WHERE c.source_filename = 'agreg.skyhost.eu__bibliographie.csv'
       AND c.source_row_number = 27 AND b.isbn = '2807339883'
+      AND c.isbn_raw = '2807339883' AND b.publisher = 'Éditions De Boeck Supérieur'
       AND b.title = 'Formulaire de maths Avec résumés de cours'
       AND b.authors = 'Olivier Rodot, Jean-Étienne Rombaldi'
       AND b.publication_year = 2022 AND b.notes IS NULL
       AND b.subtitle IS NULL AND b.edition_label IS NULL AND b.volume IS NULL;
+    IF matches > 1 THEN
+        RAISE EXCEPTION 'Ambiguous Skyhost print record';
+    END IF;
     IF existing_id IS NOT NULL THEN
         IF (SELECT count(*) FROM book_source WHERE book_id = formulaire_id) <> 1
-           OR EXISTS (SELECT FROM book WHERE book_id = formulaire_id
-                      AND coalesce(notes, language, subject) IS NOT NULL) THEN
-            RAISE EXCEPTION 'Unexpected extra Formulaire metadata or sources';
+           OR (SELECT count(*) FROM book_source WHERE import_row_id = rombaldi_row) <> 1 THEN
+            RAISE EXCEPTION 'Unexpected extra Formulaire sources';
         END IF;
         UPDATE book_source SET book_id = existing_id WHERE import_row_id = rombaldi_row
             AND book_id = formulaire_id;
         -- Restrictive foreign keys protect any holdings and dependencies.
         DELETE FROM book WHERE book_id = formulaire_id;
+        UPDATE book SET notes = format('Merged duplicate book(s): %s.', formulaire_id)
+        WHERE book_id = existing_id;
         formulaire_id := existing_id;
     END IF;
     IF EXISTS (SELECT FROM book
                WHERE book_id <> formulaire_id
-                 AND (regexp_replace(upper(coalesce(isbn, '')), '[^0-9X]', '', 'g') IN ('9782807341425','9782807339880','2807339883')
+                 AND (regexp_replace(upper(isbn), '[^0-9X]', '', 'g') ~ '^(978)?(280734142|280733988)[0-9X]$'
                       OR (title ~* 'formulaire de maths' AND authors ~* 'rombaldi|rodot'))) THEN
         RAISE EXCEPTION 'Another Formulaire de maths book or this ISBN already exists. Review the duplicate first. No changes made';
     END IF;
@@ -147,8 +156,10 @@ BEGIN
         edition_label = '1e édition',
         publication_year = 2022,
         isbn = '9782807339880',
-        notes = '448 pages, August 2022. Details from the De Boeck Supérieur page. '
-                'The source list had the year on a separate line (newmegamaths row 117).'
+        notes = concat_ws(E'\n', notes,
+            'Print ISBN-10: 2807339883. Digital ISBN-13: 9782807341425.',
+            '448 pages, August 2022. Details from the De Boeck Supérieur page. '
+            'The source list had the year on a separate line (newmegamaths row 117).')
     WHERE book_id = formulaire_id;
 
     INSERT INTO book_source (book_id, import_row_id) VALUES (formulaire_id, year_row);
@@ -174,6 +185,8 @@ WHERE (c.source_filename = 'sites.google.com__site__lauragaymath__agregation__bi
        AND c.source_row_number = 2)
    OR (c.source_filename = 'sites.google.com__view__newmegamaths__agregation.csv'
        AND c.source_row_number IN (116, 117))
+   OR (c.source_filename = 'agreg.skyhost.eu__bibliographie.csv'
+       AND c.source_row_number = 27)
 ORDER BY c.source_filename, c.source_row_number;
 
 SELECT (SELECT count(*) FROM book) AS books,
