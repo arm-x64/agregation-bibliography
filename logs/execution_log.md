@@ -2228,3 +2228,21 @@ copy_count_raw        |
 source_url_raw        |
 ocr_transcription_raw |
 ```
+
+## 2026-12-19 10:21:06 UTC — Check Laura Gay row 2 and search verified for the publisher title, author or ISBN
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `86c0895`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d verified -f - < sql/diagnostics/review_al_fakir.sql`
+- SUCCESS, exit 0. Report saved to `tmp/al_fakir_before.txt`.
+
+```text
+source_row_number | author_raw | subject_raw | processing_status | book_id | processing_notes
+-------------------+------------+-------------+-------------------+---------+------------------
+                 2 | Al Fakir   | Algèbre     | REVIEW_REQUIRED   |         | Missing title
+(1 row)
+
+ book_id |                          title                          | subtitle |    authors    | publisher | publication_year | isbn |     subject
+---------+---------------------------------------------------------+----------+---------------+-----------+------------------+------+------------------
+    1413 | Éléments d'analyse, d'algèbre et de théorie des nombres |          | Pierre Colmez |           |                  |      | Analyse complexe
+(1 row)
+```

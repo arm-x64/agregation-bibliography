@@ -1,0 +1,9 @@
+source_row_number | author_raw | subject_raw | processing_status | book_id | processing_notes
+-------------------+------------+-------------+-------------------+---------+------------------
+                 2 | Al Fakir   | Algèbre     | REVIEW_REQUIRED   |         | Missing title
+(1 row)
+
+ book_id |                          title                          | subtitle |    authors    | publisher | publication_year | isbn |     subject
+---------+---------------------------------------------------------+----------+---------------+-----------+------------------+------+------------------
+    1413 | Éléments d'analyse, d'algèbre et de théorie des nombres |          | Pierre Colmez |           |                  |      | Analyse complexe
+(1 row)
