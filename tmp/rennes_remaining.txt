@@ -1,0 +1,21 @@
+Expanded display is on.
+-[ RECORD 1 ]---------+--------------------------------------------------------------------
+source_filename       | sites.google.com__site__lauragaymath__agregation__bibliographie.csv
+source_row_number     | 2
+import_row_id         | bb124fee-e8f4-40fb-b65b-b37d76a96434
+processing_notes      | Missing title
+author_raw            | Al Fakir
+title_raw             |
+copy_count_raw        |
+source_url_raw        |
+ocr_transcription_raw |
+-[ RECORD 2 ]---------+--------------------------------------------------------------------
+source_filename       | sites.google.com__view__newmegamaths__agregation.csv
+source_row_number     | 117
+import_row_id         | 93f615d0-921b-42bc-862e-fb52cff3fe10
+processing_notes      | Missing title
+author_raw            | 2022
+title_raw             |
+copy_count_raw        |
+source_url_raw        |
+ocr_transcription_raw |

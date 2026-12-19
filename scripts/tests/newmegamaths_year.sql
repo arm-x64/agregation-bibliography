@@ -1,3 +1,4 @@
+-- Test fixture only. Use sql/data/06_resolve_missing_titles.sql for the catalog.
 -- MégaMaths PDF entry 83 wraps after CAPES. Keep both raw rows as evidence.
 -- Run after 09_load_books_from_import.sql. A reviewed continuation is skipped.
 DO $$

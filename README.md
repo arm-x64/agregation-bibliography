@@ -114,6 +114,14 @@ This sequence numbers only the current top-level schema and loading scripts. Upg
 
 [sql/diagnostics/](sql/diagnostics) contains read-only queries to inspect the imported data, review rows that need attention, and find duplicates.
 
+#### Running a single SQL script
+
+```powershell
+"C:\Program Files\PostgreSQL\19\bin\psql.exe" -U postgres -X -v ON_ERROR_STOP=1 -d agregation-bibliography -f "C:\Users\arm-x64\Documents\agregation-bibliography\sql\data\06_resolve_missing_titles.sql" 
+```
+
+The above command runs a single SQL script in a PostgreSQL database. Adjust the path to `psql.exe`, the username (-U) and the script file (-f) as needed.
+
 ### Example setup
 
 From the repository root:

@@ -20,7 +20,7 @@ async function test() {
         INSERT INTO book_source SELECT book_id, import_row_id FROM book CROSS JOIN import_row
         WHERE source_row_number = 116;
     `);
-    const fix = sql('data/04_fix_newmegamaths_year');
+    const fix = readFileSync(__dirname + '/newmegamaths_year.sql', 'utf8');
     await assert.rejects(db.exec(fix), { code: 'P0002' });
     await db.exec('UPDATE book SET publication_year = NULL');
     await db.exec(fix);

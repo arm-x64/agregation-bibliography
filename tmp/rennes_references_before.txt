@@ -1,0 +1,26 @@
+row_number,author_raw,title_raw,processing_status,book_id,title,processing_notes
+21,Carton,,REVIEW_REQUIRED,,,Missing title
+22,Cormen,,REVIEW_REQUIRED,,,Missing title
+23,Lassaigne et Rougemont,,REVIEW_REQUIRED,,,Missing title
+book_id,title,authors,publisher,publication_year,edition_label,isbn,links
+188,"Langages formels, Calculabilité et Complexité",Carton,,,,,2
+192,Introduction à l'algorithmique,"Thomas H. Cormen, Charles E. Leiserson, Clifford Stein, Ronald Rivest",,,,,1
+207,Algorithmique parallèle,Legrand,,,,,1
+229,Logique et fondements de l'informatique,"Rougemont, Lassaigne",,,,,1
+388,Algorithmique algébrique,"P. Naudin, C. Quitté",,,,,1
+827,Algorithmique algébrique avec exercices corrigés,NAUDIN P.; QUITTE C.,Masson,,,,1
+1107,Algorithmique algébrique,P. Naudin; C. Quitté,Masson,1992,,,1
+1185,Introduction à l'algorithmique. Cours et exercices,Cormen,,,2,,1
+1550,Algorithmique. 3ème,"CORMEN, Thomas H. et al.",Dunod,,,,1
+1566,Algorithmique (Agrégation),"HADDAD, Serge",,,,,1
+1820,Algorithmique : cours avec 957 exercices et 158 problèmes,Cormen,,,4e édition,,1
+1829,Algorithmique du texte,Crochemore,,,,,1
+1837,"Langages formels, Calculabilité et Complexité : cours et exercices corrigés",Carton; Perrin,,,,,1
+1855,Logique et complexité,Lassaigne,,,Édition anglaise mentionnée : 2004,,1
+1859,"Logique et fondements de l’informatique : logique du 1er ordre, calculabilité et lambda-calcul",Lassaigne2,,,,,1
+2487,Algorithmique numérique et Ada,J.-E. Rombaldi,Masson,1994,,,1
+2632,Introduction à l’algorithmique,"CORMEN T. H., LEISERSON C. E., RIVEST R. L., STEIN C.",Dunod,,,,1
+2642,Algorithmique et optimisation,"DARTE A., VAUDENAY S.",Dunod,,,,1
+2835,Algorithmique algébrique avec exercices corrigés,NAUDIN P. & QUITTE C.,Masson,,,,1
+3158,Introduction to Algorithms,"Cormen, Thomas H., Charles Leiserson et Ronald Rivest",MIT Press,2001,2nd ed.,,1
+3159,Introduction à l’algorithmique,"Cormen, Thomas H., Charles Leiserson et Ronald Rivest",Dunod,1994,"Traduction française, 1ère éd.",,2

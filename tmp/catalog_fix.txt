@@ -1,0 +1,99 @@
+BEGIN
+CREATE TABLE
+INSERT 0 59
+DO
+COMMIT
+ processing_status | rows 
+-------------------+------
+ IMPORTED          | 3055
+ REVIEWED          |   22
+ REVIEW_REQUIRED   |    5
+(3 rows)
+
+ books_to_check_in_the_pdf 
+---------------------------
+                        14
+(1 row)
+
+BEGIN
+CREATE TABLE
+INSERT 0 14
+psql:/tmp/sql/data/03_complete_book_details_from_pdf.sql:85: NOTICE:  14 books completed.
+DO
+COMMIT
+ books_still_to_check_in_the_pdf 
+---------------------------------
+                               0
+(1 row)
+
+ book_id |                title                |                authors                |          publisher          
+---------+-------------------------------------+---------------------------------------+-----------------------------
+    3146 | Discrete mathematics                | BIGGS N.L.                            | Oxford Science Publications
+    3148 | Mathématique L1                     | BROUZET J.C.; ELSNER B.; KACZMAREK L. | Pearson Education
+    3150 | Éléments de théorie des groupes     | CALAIS J.                             | PUF
+    3158 | Théorie des groupes                 | DELCOURT J.                           | Dunod
+    3162 | Fourier series and integrals        | DYM H.; McKEAN H.P.                   | Academic Press
+    3164 | Modern computer algebra             | GATHEN (von zur) J.; GERHARD J.       | Cambridge University Press
+    3166 | Cours de probabilités               | HAMMAD P.                             | Cujas
+    3168 | Fourier analysis                    | KÖRNER T.W.                           | Cambridge
+    3170 | Mathématiques pour le calcul formel | MIGNOTTE M.                           | PUF
+    3174 | Algèbre, arithmétique et MAPLE      | PERRIN-RIOU B.                        | Cassini
+    3176 | Analyse complexe et applications    | QUEFFÉLEC H.; QUEFFÉLEC M.            | Calvage & Mounet
+    3178 | Exercices de calcul différentiel    | RIDEAU F.                             | Hermann
+    3182 | Théorie algébrique des nombres      | SAMUEL P.                             | Hermann
+    3201 | Generatingfunctionology             | WILF H.                               | Academic Press
+(14 rows)
+
+ table_name | constraint_name 
+------------+-----------------
+(0 rows)
+
+ book_in_cycle 
+---------------
+(0 rows)
+
+ problem 
+---------
+(0 rows)
+
+ isbn | books | book_ids 
+------+-------+----------
+(0 rows)
+
+ book_id | title | isbn 
+---------+-------+------
+(0 rows)
+
+ book_id | title | publication_year 
+---------+-------+------------------
+(0 rows)
+
+ import_row_id | batch_id | source_row_number 
+---------------+----------+-------------------
+(0 rows)
+
+ book_id | name | copies 
+---------+------+--------
+(0 rows)
+
+ books | dependencies | essential | isolated_books | staged_rows | rows_to_handle 
+-------+--------------+-----------+----------------+-------------+----------------
+  3201 |            0 |         0 |           3201 |        3082 |              5
+(1 row)
+
+    exam     | exam_day_status | books 
+-------------+-----------------+-------
+ Mathematics | AVAILABLE       |   563
+ Mathematics | COUNT_UNKNOWN   |    13
+ Mathematics | MUST_BUY        |  2625
+(3 rows)
+
+ exam_without_center 
+---------------------
+(0 rows)
+
+books: 3201
+proposed merges: 949 (books that would disappear: 949; books left: 2252)
+pairs to review (author missing on one side): 75
+written: tmp/catalog/duplicate_merges.csv
+written: tmp/catalog/duplicate_review.csv

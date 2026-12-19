@@ -1,0 +1,128 @@
+decision,a_id,b_id,title,authors,publisher,evidence,source_locations,source_links,other_edition_leads,review_note
+RECOMMEND,782,2793,Algèbre pour la licence Cours et exercices (2ème édition),LION G.,Vuibert,Both titles specify edition 2.,2026 p. 175 / 2007 H line 1147,2,,Preserve the 2e édition label and the jury holding on 782.
+RECOMMEND,1004,1105,Analyse numérique et équations différentielles,Jean-Pierre Demailly,Éditions EDP Sciences,"Equivalent ISBNs, 2016, edition 4.",9782759819263,11,,Keep 1105 with the ISBN-13. Exclude the earlier editions.
+RECOMMEND,1014,1350,Les contre-exemples en mathématiques,Bertrand Hauchecorne,Éditions Ellipses,"Equivalent ISBNs, 2007, edition 2.",9782729834180,10,,Keep Bertrand Hauchecorne despite one D. initial. Preserve the ISBN-13 and the full edition label.
+RECOMMEND,540,2601,"Théorie de l’intégration Cours et exercices, 3ème édition",BRIANE M.; PAGÈS G.,Vuibert,Both titles specify edition 3.,2026 p. 159 / 2007 A line 2616,2,,Preserve the 3e édition label and the jury holding on 540.
+CHECK YEAR,556,2611,Calcul différentiel (1971),CARTAN H.,Hermann,Both titles include 1971.,2026 p. 160 / 2007 A line 3079,2,,Verify the title page against 555 (Cours de calcul différentiel). Keep its one copy separate from the five on 556.
+CHECK HOLDINGS,509,2584,Géométrie tome 2,BERGER M.,Nathan,Another volume 2 at the same location.,2026 p. 157 / 2007 A line 1844,2,,"Both lists also describe the subtitled volume. Check 505 (Cédic/Nathan) and 509 (Nathan), one copy each, before combining anything."
+CHECK HOLDINGS,548,2235,Histoires hédonistes de groupes et de géométries : Tome 2,CALDERO P.; GERMONI J.,Calvage & Mounet,Another volume 2 at the same location.,2026 p. 160 / Riche p. 1,2,,547 and 548 each show three copies. Riche lists a two-volume set. Check the inventory before treating 2235 as a specific edition.
+HOLD,575,2620,A concrete introduction to Higher Algebra,CHILDS L.,Springer Verlag,Same work likely. No edition identifier in either listing.,2026 p. 161 / 2007 A line 3505,2,,
+HOLD,1085,2922,A course of modern analysis,WHITTAKER E.T.; WATSON G.N.,Cambridge,Same work likely. No edition identifier in either listing.,2026 p. 186 / 2007 N line 1500,2,,Checked the individual title in the PDF after splitting a combined source row.
+HOLD,847,2850,Agrégation de Mathématiques. Cours d’Analyse,POMMELLET A.,Ellipses,Same work likely. No edition identifier in either listing.,2026 p. 179 / 2007 N line 451,2,,
+HOLD,483,2560,Algebra,ARTIN M.,Prentice Hall,Same work likely. No edition identifier in either listing.,2026 p. 155 / 2007 A line 981,2,,
+HOLD,755,2770,Algebra,LANG S.,Addison Wesley,Same work likely. No edition identifier in either listing.,2026 p. 173 / 2007 H line 846,2,,
+HOLD,583,2627,Algebra Volume 1,COHN P.M.,John Wiley,Same work likely. No edition identifier in either listing.,2026 p. 162 / 2007 A line 3815,2,,
+HOLD,785,2795,Algebraic combinatorics on words,LOTHAIRE M.,Cambridge,Same work likely. No edition identifier in either listing.,2026 p. 175 / 2007 H line 1159,2,,
+HOLD,1059,2846,"Algèbre, arithmétique et MAPLE",PERRIN-RIOU B.,Cassini,Same work likely. No edition identifier in either listing.,2026 p. 179 / 2007 N line 392,2,,Checked the individual title in the PDF after splitting a combined source row.
+HOLD,682,2705,Algèbre commutative,GOBLOT R.,Masson,Same work likely. No edition identifier in either listing.,2026 p. 169 / 2007 D line 1826,2,,
+HOLD,836,2842,Algèbre discrète et codes correcteurs,PAPINI O.; WOLFMANN J.,Springer,Same work likely. No edition identifier in either listing.,2026 p. 178 / 2007 N line 303,2,,
+HOLD,904,2880,"Algèbre linéaire, cours et exercices",SAVIOZ J.C.,Vuibert,Same work likely. No edition identifier in either listing.,2026 p. 183 / 2007 N line 912,2,,
+HOLD,791,2801,Algèbre linéaire et géométrie classique. Exercices,MALLIAVIN M. P.; WARUSFEL A.,Masson,Same work likely. No edition identifier in either listing.,2026 p. 175 / 2007 H line 1264,2,,
+HOLD,615,2660,Algèbre linéaire et géométrie élémentaire,DIEUDONNÉ J.,Hermann,Same work likely. No edition identifier in either listing.,2026 p. 164 / 2007 D line 762,2,,
+HOLD,779,2792,"Algèbre linéaire, géométrie",LESIEUR L.; MEYER Y.; JOULAIN C.; LEFEBVRE J.,Armand Colin,Same work likely. No edition identifier in either listing.,2026 p. 175 / 2007 H line 1125,2,,
+HOLD,827,2835,Algorithmique algébrique avec exercices corrigés,NAUDIN P.; QUITTE C.,Masson,Same work likely. No edition identifier in either listing.,2026 p. 177 / 2007 N line 163,2,,
+HOLD,714,2736,An introduction to the theory of numbers,HARDY G.H.; WRIGHT E.M.,Oxford,Same work likely. No edition identifier in either listing.,2026 p. 171 / 2007 H line 288,2,,
+HOLD,453,2536,Analyse complexe,AMAR E.; MATHERON É.,Cassini,Same work likely. No edition identifier in either listing.,2026 p. 153 / 2007 A line 331,2,2994,
+HOLD,950,2924,Analyse fonctionnelle élémentaire,WILLEM M.,Cassini,Same work likely. No edition identifier in either listing.,2026 p. 187 / 2007 N line 1544,2,,
+HOLD,538,2600,"Analyse fonctionnelle, théorie et applications",BRÉZIS H.,Masson,Same work likely. No edition identifier in either listing.,2026 p. 159 / 2007 A line 2561,2,1446 3007,
+HOLD,882,2868,Analyse matricielle,ROMBALDI J.-E.,EDP Sciences,Same work likely. No edition identifier in either listing.,2026 p. 181 / 2007 N line 696,2,,
+HOLD,892,2871,Analyse réelle et complexe,RUDIN W.,Masson,Same work likely. No edition identifier in either listing.,2026 p. 182 / 2007 N line 739,2,1526 1629,
+HOLD,646,2679,Analyse sur les groupes de Lie,FARAUT J.,Calvage & Mounet,Same work likely. No edition identifier in either listing.,2026 p. 166 / 2007 D line 1234,2,,
+HOLD,647,2680,"Arithmétique Cours, Exercices et Travaux Pratiques sur Micro-Ordinateur",FARAUT J.; KHALILI E.,Ellipses,Same work likely. No edition identifier in either listing.,2026 p. 167 / 2007 D line 1244,2,,
+HOLD,871,2862,Atlas des mathématiques,REINHARDT F.; SOEDER H.,Livre de Poche,Same work likely. No edition identifier in either listing.,2026 p. 180 / 2007 N line 591,2,,
+HOLD,582,2626,"Au-delà des ponts de Königsberg. Théorie des graphes. Problèmes, théorie, algorithmes",COGIS O.; ROBERT C.,Vuibert,Same work likely. No edition identifier in either listing.,2026 p. 162 / 2007 A line 3800,2,,The archived spelling K¨onisberg was regularized to Königsberg in the CSV.
+HOLD,452,2535,"Automatic sequences theory, applications, generalizations",ALLOUCHE J. P.; SHALLIT J.,Cambridge,Same work likely. No edition identifier in either listing.,2026 p. 153 / 2007 A line 311,2,,
+HOLD,828,2836,Base mathématique du calcul des probabilités,NEVEU J.,Masson,Same work likely. No edition identifier in either listing.,2026 p. 178 / 2007 N line 186,2,,
+HOLD,928,2906,Calcul des probabilités et introduction aux processus aléatoires,TORTRAT A.,Masson,Same work likely. No edition identifier in either listing.,2026 p. 185 / 2007 N line 1328,2,,
+HOLD,764,2774,Calcul différentiel et géométrie,LEBORGNE D.,PUF,Same work likely. No edition identifier in either listing.,2026 p. 174 / 2007 H line 907,2,,
+HOLD,616,2658,Calcul infinitésimal,DIEUDONNÉ J.,Hermann,Same work likely. No edition identifier in either listing.,2026 p. 164 / 2007 D line 696,6,,The five sources of 616 do not establish the edition. Two copies belong to 616 in total.
+HOLD,478,2558,Chapitre supplémentaire de la théorie des équations différentielles ordinaires,ARNOLD V.,MIR,Same work likely. No edition identifier in either listing.,2026 p. 155 / 2007 A line 870,2,,
+HOLD,930,2907,Constructions géométriques et courbes remarquables,TRIGNAN J.,Vuibert,Same work likely. No edition identifier in either listing.,2026 p. 185 / 2007 N line 1351,2,,
+HOLD,877,2865,Contes et décomptes de la statistique- Une initiation par l’exemple,ROBERT C.,Vuibert,Same work likely. No edition identifier in either listing.,2026 p. 181 / 2007 N line 642,2,,
+HOLD,759,2771,Courbes et surfaces,LAVILLE G.,Ellipses,Same work likely. No edition identifier in either listing.,2026 p. 173 / 2007 H line 868,2,,
+HOLD,687,2707,Cours d’Algèbre,GODEMENT R.,Hermann,Same work likely. No edition identifier in either listing.,2026 p. 169 / 2007 D line 1874,2,2434,
+HOLD,607,2652,"Cours d’algèbre : primalité, divisibilité, codes",DEMAZURE M.,Cassini,Same work likely. No edition identifier in either listing.,2026 p. 164 / 2007 D line 525,2,,
+HOLD,937,2913,Cours d’Analyse Mathématique de l’Agrégation,VAUTHIER J.; PRAT J-J.,Masson,Same work likely. No edition identifier in either listing.,2026 p. 186 / 2007 N line 1422,2,,
+HOLD,915,2888,Cours d’arithmétique,SERRE J.P.,PUF,Same work likely. No edition identifier in either listing.,2026 p. 183 / 2007 N line 1027,2,1631,
+HOLD,544,2606,Cours de Mécanique générale,CABANNES H.,Dunod,Same work likely. No edition identifier in either listing.,2026 p. 159 / 2007 A line 2829,2,,
+HOLD,1051,2733,Cours de probabilités,HAMMAD P.,Cujas,Same work likely. No edition identifier in either listing.,2026 p. 171 / 2007 H line 222,2,,Checked the individual title in the PDF after splitting a combined source row.
+HOLD,494,2577,Decrypted secrets. Methods and maxims of cryptology,BAUER F. L.,Springer,Same work likely. No edition identifier in either listing.,2026 p. 156 / 2007 A line 1664,2,,
+HOLD,833,2839,Differential geometry,OPREA J.,Prentice hall,Same work likely. No edition identifier in either listing.,2026 p. 178 / 2007 N line 252,2,,
+HOLD,722,2744,Éléments d’analyse fonctionnelle,HIRSCH F.; LACOMBE G.,Masson,Same work likely. No edition identifier in either listing.,2026 p. 171 / 2007 H line 399,2,1455 1617,
+HOLD,743,2758,Éléments de la théorie des fonctions et de l’analyse fonctionnelle,KOLMOGOROV A.; FOMINE S.,Ellipses,Same work likely. No edition identifier in either listing.,2026 p. 172 / 2007 H line 624,2,,
+HOLD,1034,2607,Éléments de théorie des anneaux,CALAIS J.,PUF,Same work likely. No edition identifier in either listing.,2026 p. 159 / 2007 A line 2884,2,,Checked the individual title in the PDF after splitting a combined source row.
+HOLD,1035,2608,Éléments de théorie des groupes,CALAIS J.,PUF,Same work likely. No edition identifier in either listing.,2026 p. 160 / 2007 A line 2929,2,,Checked the individual title in the PDF after splitting a combined source row.
+HOLD,611,2654,Éléments de théorie des nombres,DESCOMBES R.,PUF,Same work likely. No edition identifier in either listing.,2026 p. 164 / 2007 D line 592,2,,
+HOLD,479,2557,Équations différentielles ordinaires,ARNOLD V.,MIR,Same work likely. No edition identifier in either listing.,2026 p. 155 / 2007 A line 815,2,,
+HOLD,815,2822,Exercices corrigés de mathématiques spéciales Analyse : suites et séries de fonctions,MOISAN J.; VERNOTTE A.; TOSEL N.,Ellipses,Same work likely. No edition identifier in either listing.,2026 p. 177 / 2007 H line 1573,2,,
+HOLD,814,2821,Exercices corrigés de mathématiques spéciales Analyse : topologie et séries,MOISAN J.; VERNOTTE A.,Ellipses,Same work likely. No edition identifier in either listing.,2026 p. 177 / 2007 H line 1548,2,,
+HOLD,1080,2895,Exercices d’algèbre,SZPIRGLAS A.,Cassini,Same work likely. No edition identifier in either listing.,2026 p. 184 / 2007 N line 1137,2,,Checked the individual title in the PDF after splitting a combined source row.
+HOLD,1063,2863,Exercices de calcul différentiel,RIDEAU F.,Hermann,Same work likely. No edition identifier in either listing.,2026 p. 181 / 2007 N line 596,2,,Checked the individual title in the PDF after splitting a combined source row.
+HOLD,666,2692,Exercices de Mathématiques Algèbre 1,FRANCINOU S.; GIANELLA H.,Masson,Same work likely. No edition identifier in either listing.,2026 p. 168 / 2007 D line 1455,2,,
+HOLD,659,2691,Exercices de mathématiques Oraux X-ens Algèbre 1,FRANCINOU S.; GIANELLA H.; NICOLAS S.,Cassini,Same work likely. No edition identifier in either listing.,2026 p. 167 / 2007 D line 1443,2,3018,
+HOLD,918,2897,Exercices de mathématiques pour l’agrégation Algèbre 2,TAUVEL P.,Masson,Same work likely. No edition identifier in either listing.,2026 p. 185 / 2007 N line 1170,2,,
+HOLD,748,2764,Exercices de Mathématiques pour physiciens,KRIVINE H.,Cassini,Same work likely. No edition identifier in either listing.,2026 p. 173 / 2007 H line 741,2,,
+HOLD,713,2734,Exercices de probabilités,HAMMAD P.; TARANCO A.,Cujas,Same work likely. No edition identifier in either listing.,2026 p. 171 / 2007 H line 244,2,,
+HOLD,1039,2641,Exercices de Probabilités et Statistiques 1. Problèmes à temps fixe,DACUNHA-CASTELLE D.; DUFLO M.,Masson,Same work likely. No edition identifier in either listing.,2026 p. 163 / 2007 D line 210,2,,Second item in the joint entry. Keep separate from the textbook in 1038.
+HOLD,468,2552,Exercices résolus d’algèbre bilinéaire et géométrie du cours de Mathématiques tome 4,ARNAUDIÈS J-M.; DELEZOIDE P.; FRAYSSE H.,Dunod,Same work likely. No edition identifier in either listing.,2026 p. 154 / 2007 A line 679,2,,
+HOLD,467,2551,Exercices résolus d’analyse,ARNAUDIÈS J-M.; DELEZOIDE P.; FRAYSSE H.,Dunod,Same work likely. No edition identifier in either listing.,2026 p. 154 / 2007 A line 634,2,,
+HOLD,899,2874,Fonctions analytiques,SAKS S.; ZYGMUND A.,Masson,Same work likely. No edition identifier in either listing.,2026 p. 182 / 2007 N line 805,2,,
+HOLD,557,2610,Formes différentielles,CARTAN H.,Hermann,Same work likely. No edition identifier in either listing.,2026 p. 160 / 2007 A line 3024,2,,
+HOLD,1086,2923,Generatingfunctionology,WILF H.,Academic Press,Same work likely. No edition identifier in either listing.,2026 p. 187 / 2007 N line 1522,2,,Checked the individual title in the PDF after splitting a combined source row.
+HOLD,485,2563,Géométrie de la licence à l’agrégation,AUDIN M.,Belin,Same work likely. No edition identifier in either listing.,2026 p. 155 / 2007 A line 1119,2,,
+HOLD,736,2754,Géométrie des courbes et des surfaces,KERBRAT Y.; BRAEMER J.-M.,Hermann,Same work likely. No edition identifier in either listing.,2026 p. 172 / 2007 H line 566,2,,
+HOLD,512,2586,Géométrie différentielle,BERGER M.; GOSTIAUX B.,Armand Colin,Same work likely. No edition identifier in either listing.,2026 p. 157 / 2007 A line 1951,2,,
+HOLD,776,2786,Géométrie différentielle,LELONG-FERRAND J.,Masson,Same work likely. No edition identifier in either listing.,2026 p. 174 / 2007 H line 1062,2,,
+HOLD,792,2799,Géométrie différentielle intrinsèque,MALLIAVIN P.,Hermann,Same work likely. No edition identifier in either listing.,2026 p. 175 / 2007 H line 1218,2,,
+HOLD,703,2721,Géométrie élémentaire,GRAMAIN A.,Hermann,Same work likely. No edition identifier in either listing.,2026 p. 170 / 2007 D line 2111,2,2440,
+HOLD,604,2649,Géométrie et compléments,DELTHEIL R.; CAIRE D.,Jacques Gabay,Same work likely. No edition identifier in either listing.,2026 p. 164 / 2007 D line 448,2,,
+HOLD,628,2665,Géométrie plane,DUBUC S.,PUF,Same work likely. No edition identifier in either listing.,2026 p. 165 / 2007 D line 913,2,,
+HOLD,1066,2876,Géométrie projective,SAMUEL P.,PUF,Same work likely. No edition identifier in either listing.,2026 p. 182 / 2007 N line 849,2,2497,Checked the individual title in the PDF after splitting a combined source row.
+HOLD,1069,2891,Géométrie Projective,SIDLER J.C.,Dunod,Same work likely. No edition identifier in either listing.,2026 p. 184 / 2007 N line 1076,2,,Checked the individual title in the PDF after splitting a combined source row.
+HOLD,925,2903,"Géométries affine, projective et euclidienne",TISSERON C.,Hermann,Same work likely. No edition identifier in either listing.,2026 p. 185 / 2007 N line 1290,2,2508,
+HOLD,536,2598,Groupes,BOUVIER A.; RICHARD D.,Hermann,Same work likely. No edition identifier in either listing.,2026 p. 159 / 2007 A line 2451,2,,
+HOLD,1044,2667,Histoire de l’analyse. Autour de la notion de limite et de ses voisinages,DUGAC P.,Vuibert,Same work likely. No edition identifier in either listing.,2026 p. 165 / 2007 D line 959,2,,Checked the individual title in the PDF after splitting a combined source row.
+HOLD,581,2625,Introduction à l’analyse numérique matricielle et à l’optimisation,CIARLET P.G.,Masson,Same work likely. No edition identifier in either listing.,2026 p. 162 / 2007 A line 3744,2,1643,
+HOLD,1042,2759,Introduction à la théorie des nombres,DE KONNINCK J.M.; MERCIER A.,Modulo,Same work likely. No edition identifier in either listing.,2026 p. 163 / 2007 H line 647,2,,Checked the individual title in the PDF after splitting a combined source row.
+HOLD,747,2762,Introduction aux Mathématiques et à leurs applications fondamentales M.P.2,KREE P.,Dunod,Same work likely. No edition identifier in either listing.,2026 p. 173 / 2007 H line 696,2,,
+HOLD,537,2599,Introduction aux probabilités,BRÉMAUD P.,Springer,Same work likely. No edition identifier in either listing.,2026 p. 159 / 2007 A line 2506,2,,
+HOLD,595,2637,Introduction to Geometry,COXETER H.S.M.,John Wiley,Same work likely. No edition identifier in either listing.,2026 p. 163 / 2007 A line 4186,2,,
+HOLD,788,2798,Introduction to optimal control theory,MACKI J.; STRAUSS A.,Springer,Same work likely. No edition identifier in either listing.,2026 p. 175 / 2007 H line 1196,2,,
+HOLD,579,2621,L’enseignement de la géométrie,CHOQUET G.,Hermann,Same work likely. No edition identifier in either listing.,2026 p. 162 / 2007 A line 3560,2,,
+HOLD,601,2644,L’intégrale,DEHEUVELS P.,PUF,Same work likely. No edition identifier in either listing.,2026 p. 163 / 2007 D line 283,2,,
+HOLD,826,2834,Le théorème de Gödel,NAGEL E.; NEWMAN J. R.; GÖDEL K.; GIRARD J. Y.,Seuil,Same work likely. No edition identifier in either listing.,2026 p. 177 / 2007 N line 158,2,,
+HOLD,521,2590,Les corps non commutatifs,BLANCHARD A.,PUF,Same work likely. No edition identifier in either listing.,2026 p. 158 / 2007 A line 2136,2,,
+HOLD,720,2743,Les fonctions analytiques,HERVÉ M.,PUF,Same work likely. No edition identifier in either listing.,2026 p. 171 / 2007 H line 377,2,,
+HOLD,777,2785,Les fondements de la géométrie,LELONG-FERRAND J.,PUF,Same work likely. No edition identifier in either listing.,2026 p. 174 / 2007 H line 1040,2,,
+HOLD,756,2769,Linear Algebra,LANG S.,Addison Wesley,Same work likely. No edition identifier in either listing.,2026 p. 173 / 2007 H line 824,2,,
+HOLD,762,2773,Linear Algebra,LAX P. D.,Wiley,Same work likely. No edition identifier in either listing.,2026 p. 174 / 2007 H line 884,2,,
+HOLD,926,2904,Mathématiques générales : exercices avec solutions,TISSIER A.,Bréal,Same work likely. No edition identifier in either listing.,2026 p. 185 / 2007 N line 1295,2,,
+HOLD,650,2683,Mathématiques pour la licence,FERRIER J.P.,Masson,Same work likely. No edition identifier in either listing.,2026 p. 167 / 2007 D line 1321,2,,
+HOLD,1055,2816,Mathématiques pour le calcul formel,MIGNOTTE M.,PUF,Same work likely. No edition identifier in either listing.,2026 p. 177 / 2007 H line 1470,2,,Checked the individual title in the PDF after splitting a combined source row.
+HOLD,464,2548,Mathématiques. Première année de DEUG,ARIBAUD F.; VAUTHIER J.,ESKA,Same work likely. No edition identifier in either listing.,2026 p. 154 / 2007 A line 523,2,,
+HOLD,671,2700,"Matrices, géométrie, algèbre linéaire",GABRIEL P.,Cassini,Same work likely. No edition identifier in either listing.,2026 p. 168 / 2007 D line 1697,2,,
+HOLD,541,2602,Mécanique MP- PC.- Spéciales A. A’. B. B’.,BROUSSE P.,Armand Colin,Same work likely. No edition identifier in either listing.,2026 p. 159 / 2007 A line 2636,2,,
+HOLD,679,2703,Mesure et intégration. Théorie élémentaire. Cours et exercices résolus,GENET J.,Vuibert,Same work likely. No edition identifier in either listing.,2026 p. 169 / 2007 D line 1768,2,,
+HOLD,667,2696,Méthodes modernes en géométrie,FRESNEL J.,Hermann,Same work likely. No edition identifier in either listing.,2026 p. 168 / 2007 D line 1565,2,,
+HOLD,487,2570,Méthodes numériques,BAKHVALOV N.,MIR,Same work likely. No edition identifier in either listing.,2026 p. 155 / 2007 A line 1365,2,,
+HOLD,680,2704,Petits problèmes d’analyse,GHIDAGLIA J.M.,Springer,Same work likely. No edition identifier in either listing.,2026 p. 169 / 2007 D line 1802,2,,
+HOLD,589,2629,Probabilités et statistiques,COMBROUZE A.,PUF,Same work likely. No edition identifier in either listing.,2026 p. 162 / 2007 A line 3927,2,,
+HOLD,1038,2640,Probabilités et Statistiques 1. Problèmes à temps fixe,DACUNHA-CASTELLE D.; DUFLO M.,Masson,Same work likely. No edition identifier in either listing.,2026 p. 163 / 2007 D line 210,2,,First item in the joint entry. Keep separate from the exercises in 1039.
+HOLD,511,2585,Problèmes de géométrie commentés et rédigés,BERGER M.; BERRY J-P.; PANSU P.; SAINT RAYMOND X.,Cédic/Nathan,Same work likely. No edition identifier in either listing.,2026 p. 157 / 2007 A line 1894,2,,
+HOLD,634,2671,Quelques aspects des mathématiques actuelles,EL KACIMI ALAOUI A.; QUEFFÉLEC H.; SACRÉ C.; VASSALLO V.,Ellipses,Same work likely. No edition identifier in either listing.,2026 p. 166 / 2007 D line 1044,2,,
+HOLD,644,2677,Recueil d’exercices d’Algèbre Supérieure,FADDEEV D.; SOMINSKI I.,MIR,Same work likely. No edition identifier in either listing.,2026 p. 166 / 2007 D line 1168,2,,
+HOLD,596,2639,Recueil de problèmes de calcul des probabilités,DACUNHA-CASTELLE D.; REVUZ D.; SCHREIBER M.,Masson,Same work likely. No edition identifier in either listing.,2026 p. 163 / 2007 D line 176,2,,
+HOLD,735,2752,Séries de Fourier et ondelettes,KAHANE J.P.; GILLES P.,Cassini,Same work likely. No edition identifier in either listing.,2026 p. 172 / 2007 H line 527,2,,
+HOLD,943,2916,Structures algébriques finies,WARUSFEL A.,Classiques Hachette,Same work likely. No edition identifier in either listing.,2026 p. 186 / 2007 N line 1463,2,,
+HOLD,617,2659,Sur les groupes classiques,DIEUDONNÉ J.,Hermann,Same work likely. No edition identifier in either listing.,2026 p. 164 / 2007 D line 729,2,,
+HOLD,449,2534,Thèmes de géométrie,ALESSANDRI M.,Dunod,Same work likely. No edition identifier in either listing.,2026 p. 153 / 2007 A line 291,2,1479,
+HOLD,683,2706,Thèmes de géométrie,GOBLOT R.,Masson,Same work likely. No edition identifier in either listing.,2026 p. 169 / 2007 D line 1859,2,,
+HOLD,885,2867,Thèmes pour l’Agrégation de mathématiques,ROMBALDI J.E.,EDP Sciences,Same work likely. No edition identifier in either listing.,2026 p. 181 / 2007 N line 672,2,2490,
+HOLD,1067,2875,Théorie algébrique des nombres,SAMUEL P.,Hermann,Same work likely. No edition identifier in either listing.,2026 p. 183 / 2007 N line 827,2,2496,Checked the individual title in the PDF after splitting a combined source row.
+HOLD,749,2763,Théorie axiomatique des ensembles,KRIVINE J.-L.,PUF,Same work likely. No edition identifier in either listing.,2026 p. 173 / 2007 H line 719,2,,
+HOLD,553,2609,Théorie des corps,CARREGA J.C.,Hermann,Same work likely. No edition identifier in either listing.,2026 p. 160 / 2007 A line 2984,2,,
+HOLD,716,2739,Théorie des probabilités et quelques applications,HENNEQUIN P.L.; TORTRAT A.,Masson,Same work likely. No edition identifier in either listing.,2026 p. 171 / 2007 H line 320,2,,
+HOLD,878,2866,Théorie des séries 2- Séries entières,ROLLAND R.,Cédic/Nathan,Same work likely. No edition identifier in either listing.,2026 p. 181 / 2007 N line 648,2,,
+HOLD,558,2613,Théorie élémentaire des fonctions analytiques,CARTAN H.,Hermann,Same work likely. No edition identifier in either listing.,2026 p. 160 / 2007 A line 3189,2,3008,
+HOLD,1071,2893,Topologie et analyse,SKANDALIS G.,Dunod,Same work likely. No edition identifier in either listing.,2026 p. 184 / 2007 N line 1098,2,,Checked the individual title in the PDF after splitting a combined source row.
+HOLD,729,2748,Une initiation aux probabilités (Trad. R. Mansuy),ISAAC R.,Vuibert Springer,Same work likely. No edition identifier in either listing.,2026 p. 172 / 2007 H line 472,2,,
