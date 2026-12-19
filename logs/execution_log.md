@@ -2246,3 +2246,23 @@ source_row_number | author_raw | subject_raw | processing_status | book_id | pro
     1413 | Éléments d'analyse, d'algèbre et de théorie des nombres |          | Pierre Colmez |           |                  |      | Analyse complexe
 (1 row)
 ```
+
+## 2026-12-19 10:22:01 UTC — Examine MégaMaths rows 116 and 117 and search for both print and digital identifiers
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `5c85d3b`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d verified -f - < sql/diagnostics/review_megamaths_formulaire.sql`
+- SUCCESS, exit 0. Report saved to `tmp/formulaire_before.txt`.
+
+```text
+source_row_number |        author_raw        |                              title_raw                               | publication_year_raw | processing_status | book_id | processing_notes
+-------------------+--------------------------+----------------------------------------------------------------------+----------------------+-------------------+---------+------------------
+               116 | J.-E. Rombaldi; O. Rodot | Formulaire de maths : avec résumés de cours : Licence, prépas, CAPES |                      | IMPORTED          |    2494 |
+               117 | 2022                     |                                                                      |                      | REVIEW_REQUIRED   |         | Missing title
+(2 rows)
+
+ book_id |                                title                                 | subtitle |               authors                |          publisher          | edition_label | volume | publication_year | language |    isbn    | subject | notes | links
+---------+----------------------------------------------------------------------+----------+--------------------------------------+-----------------------------+---------------+--------+------------------+----------+------------+---------+-------+-------
+    1024 | Formulaire de maths Avec résumés de cours                            |          | Olivier Rodot, Jean-Étienne Rombaldi | Éditions De Boeck Supérieur |               |        |             2022 |          | 2807339883 |         |       |     1
+    2494 | Formulaire de maths : avec résumés de cours : Licence, prépas, CAPES |          | J.-E. Rombaldi; O. Rodot             |                             |               |        |                  |          |            |         |       |     1
+(2 rows)
+```
