@@ -2473,3 +2473,105 @@ DO
 
 COMMIT
 ```
+
+## 2026-12-19 19:12:05 UTC — Export the separate reviewed copy, leaving the requested original intact
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `cf828a6`.
+- Command `docker exec catalog16 pg_dump -Fc -U postgres -d rennes_reviewed -f /tmp/agregation-bibliography-2509-reviewed.dump && docker cp catalog16:/tmp/agregation-bibliography-2509-reviewed.dump /workspace/shared/downloads/agregation-bibliography-2509-reviewed.dump && chmod 600 /workspace/shared/downloads/agregation-bibliography-2509-reviewed.dump && sha256sum /workspace/shared/downloads/agregation-bibliography-2509-reviewed.dump`
+- SUCCESS, exit 0.
+
+```text
+15dc130f33faab8eb7a872f56680518dd1f0cc3ab334122cff47641b1cfe474d  /workspace/shared/downloads/agregation-bibliography-2509-reviewed.dump
+```
+
+## 2026-12-19 19:12:06 UTC — Create an isolated database for rennes_reviewed_restore
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `cf828a6`.
+- Command `docker exec catalog16 createdb -U postgres rennes_reviewed_restore`
+- SUCCESS, exit 0.
+
+## 2026-12-19 19:12:07 UTC — Restore the archive in rennes_reviewed_restore
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `cf828a6`.
+- Command `docker exec -i catalog16 pg_restore -U postgres --single-transaction --exit-on-error -d rennes_reviewed_restore < /workspace/shared/downloads/agregation-bibliography-2509-reviewed.dump`
+- SUCCESS, exit 0.
+
+## 2026-12-19 19:12:08 UTC — Validate the freshly restored PostgreSQL 16 export
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `cf828a6`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d rennes_reviewed_restore -f - < sql/10_validate_database.sql`
+- SUCCESS, exit 0. Report saved to `tmp/rennes_publisher_validation.txt`.
+
+```text
+ table_name | constraint_name
+------------+-----------------
+(0 rows)
+
+ book_in_cycle
+---------------
+(0 rows)
+
+ problem
+---------
+(0 rows)
+
+ isbn | books | book_ids
+------+-------+----------
+(0 rows)
+
+ book_id | title | isbn
+---------+-------+------
+(0 rows)
+
+ book_id | title | publication_year
+---------+-------+------------------
+(0 rows)
+
+ import_row_id | batch_id | source_row_number
+---------------+----------+-------------------
+(0 rows)
+
+ book_id | name | copies
+---------+------+--------
+(0 rows)
+
+ books | dependencies | essential | isolated_books | staged_rows | rows_to_handle
+-------+--------------+-----------+----------------+-------------+----------------
+  2509 |            0 |         0 |           2509 |        3082 |              0
+(1 row)
+
+    exam     | exam_day_status | books
+-------------+-----------------+-------
+ Mathematics | AVAILABLE       |   563
+ Mathematics | COUNT_UNKNOWN   |    13
+ Mathematics | MUST_BUY        |  1933
+(3 rows)
+
+ exam_without_center
+---------------------
+(0 rows)
+```
+
+## 2026-12-19 19:12:26 UTC — Check raw imports and holdings on rennes_full_check
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `cf828a6`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d rennes_full_check --csv -f - < sql/diagnostics/compare_rennes_sources.sql`
+- SUCCESS, exit 0. Report saved to `tmp/rennes_full_check_sources.csv`.
+
+```text
+dataset,rows,sha256
+holdings,576,5c6d241e1bc653e4e6c43001ca9b75f87fef04a8514642675ceff2f365ed3f3d
+raw imports,3082,b842fff5e6c965b3af876555c186a90b5296fc9b81d7da1ac9ec9d2acc696e36
+```
+
+## 2026-12-19 19:12:27 UTC — Check raw imports and holdings on rennes_reviewed_restore
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `cf828a6`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d rennes_reviewed_restore --csv -f - < sql/diagnostics/compare_rennes_sources.sql`
+- SUCCESS, exit 0. Report saved to `tmp/rennes_reviewed_restore_sources.csv`.
+
+```text
+dataset,rows,sha256
+holdings,576,5c6d241e1bc653e4e6c43001ca9b75f87fef04a8514642675ceff2f365ed3f3d
+raw imports,3082,b842fff5e6c965b3af876555c186a90b5296fc9b81d7da1ac9ec9d2acc696e36
+```
