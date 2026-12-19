@@ -1619,3 +1619,17 @@ pairs to review (author missing on one side): 43
 written: tmp/second_pass/duplicate_merges.csv
 written: tmp/second_pass/duplicate_review.csv
 ```
+
+## 2026-12-19 09:31:16 UTC — Check second-pass proposals for competing editions, ISBN equivalence and variant titles
+
+- Test environment, HEAD `3b8c92a`. PostgreSQL 16, verified restore, read-only via psycopg. SQL embedded in the Python script.
+- Command `DATABASE_URL='host=/tmp/bibsock user=postgres dbname=verified' PGOPTIONS='-c default_transaction_read_only=on' /tmp/bibenv/bin/python scripts/python/review_remaining_duplicates.py --finder-dir tmp/second_pass --output-dir data/review/second_pass`
+- SUCCESS, exit 0.
+
+```text
+2513 books, 499 IDs in 234 proposed groups
+Valid ISBNs: 54. Matching ISBN pairs: 5
+likely: 126 pairs, 252 books. {'proposal': 91, 'within proposal group': 15, 'additional': 20}, {'title': 125, 'ISBN': 1}
+review: 487 pairs, 681 books. {'proposal': 173, 'missing author': 43, 'additional': 255, 'within proposal group': 16}, {'title': 371, 'similar title': 114, 'ISBN': 2}
+conflicts: 465 pairs, 392 books. {'proposal': 1, 'additional': 464}, {'title': 448, 'similar title': 15, 'ISBN': 2}
+```
