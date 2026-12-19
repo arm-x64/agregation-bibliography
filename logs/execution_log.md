@@ -1605,3 +1605,17 @@ At ed7822f, the load and fix phases reconstructed 3,201 books. The plan phase wa
 
 The replayapply phase merged 688 books into 311 survivors, moved 688 source links and 9 holdings, and restored the dump to verified. Both validation runs passed with 2,513 books, 3,082 staging rows and five unresolved source rows. No production connection was used. The committed runner adds a repeat mapping and dry run guard before applying. This guard was syntax checked only.
 2026-12-19 09:14:20 UTC | test | 8f09994 | bash -n scripts/bash/catalog_copy.sh | SUCCESS exit 0, no warnings
+
+## 2026-12-19 09:29:30 UTC — Scan the restored catalog after the 688 merges
+
+- Test environment, HEAD `89445b5`. PostgreSQL 16, verified restore, read-only via psycopg. SQL embedded in the Python script.
+- Command `DATABASE_URL='host=/tmp/bibsock user=postgres dbname=verified' PGOPTIONS='-c default_transaction_read_only=on' /tmp/bibenv/bin/python scripts/python/find_duplicate_books.py --output-dir tmp/second_pass`
+- SUCCESS, exit 0.
+
+```text
+books: 2513
+proposed merges: 265 (books that would disappear: 265; books left: 2248)
+pairs to review (author missing on one side): 43
+written: tmp/second_pass/duplicate_merges.csv
+written: tmp/second_pass/duplicate_review.csv
+```
