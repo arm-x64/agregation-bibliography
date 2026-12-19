@@ -2395,3 +2395,81 @@ DO
 
 ROLLBACK
 ```
+
+## 2026-12-19 19:11:54 UTC — Create an isolated database for rennes_reviewed
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `f9e05ba`.
+- Command `docker exec catalog16 createdb -U postgres rennes_reviewed`
+- SUCCESS, exit 0.
+
+## 2026-12-19 19:11:55 UTC — Restore the archive in rennes_reviewed
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `f9e05ba`.
+- Command `docker exec -i catalog16 pg_restore -U postgres --single-transaction --exit-on-error -d rennes_reviewed < /workspace/shared/downloads/agregation-bibliography-2509-rennes.dump`
+- SUCCESS, exit 0.
+
+## 2026-12-19 19:11:56 UTC — Rehearse the combined publisher repair in a new copy of the Rennes download
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `f9e05ba`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d rennes_reviewed -f - < sql/data/06_resolve_missing_titles.sql`
+- SUCCESS, exit 0. Report saved to `tmp/rennes_combined_rehearsal.txt`.
+
+```text
+BEGIN
+SET
+LOCK TABLE
+DO
+ book_id |             title              |                     subtitle                     |               authors                |     publisher      | edition_label | publication_year |     isbn      | subject
+---------+--------------------------------+--------------------------------------------------+--------------------------------------+--------------------+---------------+------------------+---------------+---------
+    1024 | Formulaire de maths            | Avec résumés de cours - Licence • Prépas • Capes | Olivier Rodot; Jean-Étienne Rombaldi | De Boeck Supérieur | 1e édition    |             2022 | 9782807339880 |
+    3202 | Algèbre et théorie des nombres | Cryptographie - Primalité                        | Sabah Al Fakir                       | Ellipses           |               |             2003 | 9782729814809 | Algèbre
+(2 rows)
+
+                           source_filename                           | source_row_number | processing_status | book_id
+---------------------------------------------------------------------+-------------------+-------------------+---------
+ agreg.skyhost.eu__bibliographie.csv                                 |                27 | IMPORTED          |    1024
+ sites.google.com__site__lauragaymath__agregation__bibliographie.csv |                 2 | REVIEWED          |    3202
+ sites.google.com__view__newmegamaths__agregation.csv                |               116 | IMPORTED          |    1024
+ sites.google.com__view__newmegamaths__agregation.csv                |               117 | REVIEWED          |    1024
+(4 rows)
+
+ books | source_links | unresolved
+-------+--------------+------------
+  2509 |         3209 |          0
+(1 row)
+
+ROLLBACK
+```
+
+## 2026-12-19 19:11:57 UTC — Apply both publisher records in the separate PostgreSQL 16 copy
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `f9e05ba`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d rennes_reviewed -v apply=1 -f - < sql/data/06_resolve_missing_titles.sql`
+- SUCCESS, exit 0. Report saved to `tmp/rennes_publisher_applied.txt`.
+
+```text
+BEGIN
+SET
+LOCK TABLE
+DO
+ book_id |             title              |                     subtitle                     |               authors                |     publisher      | edition_label | publication_year |     isbn      | subject
+---------+--------------------------------+--------------------------------------------------+--------------------------------------+--------------------+---------------+------------------+---------------+---------
+    1024 | Formulaire de maths            | Avec résumés de cours - Licence • Prépas • Capes | Olivier Rodot; Jean-Étienne Rombaldi | De Boeck Supérieur | 1e édition    |             2022 | 9782807339880 |
+    3203 | Algèbre et théorie des nombres | Cryptographie - Primalité                        | Sabah Al Fakir                       | Ellipses           |               |             2003 | 9782729814809 | Algèbre
+(2 rows)
+
+                           source_filename                           | source_row_number | processing_status | book_id
+---------------------------------------------------------------------+-------------------+-------------------+---------
+ agreg.skyhost.eu__bibliographie.csv                                 |                27 | IMPORTED          |    1024
+ sites.google.com__site__lauragaymath__agregation__bibliographie.csv |                 2 | REVIEWED          |    3203
+ sites.google.com__view__newmegamaths__agregation.csv                |               116 | IMPORTED          |    1024
+ sites.google.com__view__newmegamaths__agregation.csv                |               117 | REVIEWED          |    1024
+(4 rows)
+
+ books | source_links | unresolved
+-------+--------------+------------
+  2509 |         3209 |          0
+(1 row)
+
+COMMIT
+```
