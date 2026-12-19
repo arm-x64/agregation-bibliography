@@ -680,3 +680,9 @@ all entries: `68a0db10d6ee2e5096fafbd939d79b5827ccf849` (all changes uncommitted
 - **Environment:** production (read-only `SELECT`).
 - **Result:** SUCCESS, exit 0. 5 rows, all with no title in the source: `perso.ens-rennes…ref.csv` rows 21–23 (authors Carton; Cormen; Lassaigne et Rougemont), `lauragaymath…` row 2 (Al Fakir), `newmegamaths…` row 117 (the orphan "2022"). Left `REVIEW_REQUIRED`; nothing invented.
 - **Git commit (HEAD):** `22e335c03df662ffc31bddda5d34341e7bd1a8e5` (changes uncommitted).
+## 2026-12-19 18:56 UTC — Verify MégaMaths entry 83 (HEAD ed7822f)
+
+- Test environment, in-memory PostgreSQL via @electric-sql/pglite. Initial npm setup failed with ENOENT on the default cache. Installation succeeded with npm install --cache /tmp/bib-cache --prefix /tmp/bib-test --ignore-scripts @electric-sql/pglite.
+- Command and script: `NODE_PATH=/tmp/bib-test/node_modules node scripts/tests/newmegamaths_year.cjs` using sql/01_create_book.sql, sql/05_create_import_staging.sql and sql/data/04_fix_newmegamaths_year.sql.
+- SUCCESS (exit 0). Expected conflict rejected. Year, provenance, status and rerun checks passed without warnings. No production changes.
+- Archived PDFs inspected with pdftotext -layout. MégaMaths entry 83 confirms 2022 belongs to row 116. Rennes rows 21–23 give CAR14, CLRS10 and LDR93 only. Laura Gay row 2 gives Al Fakir without a title.
