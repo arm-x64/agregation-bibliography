@@ -188,7 +188,7 @@ VALUES (2, (SELECT location_id FROM location WHERE name = 'Computer science cent
     Invoke-Sql -Database $freshDb -Sql @'
 WITH holdings AS (
     INSERT INTO import_batch(source_filename, batch_status)
-    VALUES ('bibliographie_agregation_2026.csv', 'IMPORTED') RETURNING batch_id
+    VALUES ('agreg.org__data__uploads__rapports__rapport_2026.csv', 'IMPORTED') RETURNING batch_id
 ), other AS (
     INSERT INTO import_batch(source_filename, batch_status)
     VALUES ('other.csv', 'IMPORTED') RETURNING batch_id

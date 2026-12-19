@@ -564,3 +564,40 @@ all entries: `68a0db10d6ee2e5096fafbd939d79b5827ccf849` (all changes uncommitted
 - **Environment:** test, isolated Dev Container; migration test explicitly skipped.
 - **Result:** SUCCESS, exit 0. Fresh-schema, graph, availability, loader and database-validation checks passed.
 - **Git commit (HEAD):** `0afba25` (changes uncommitted).
+
+---
+
+## 2026-12-19 06:27 +01:00 (retroactive) — List the newly added CSV files (read-only, inline)
+
+- **Purpose:** answer whether the new CSV files must be consolidated before import; list `data/csv` and print the first two lines of each file.
+- **Script:** inline PowerShell (`Get-ChildItem`, `Get-Content -TotalCount 2`, `git status --short data`), **not saved** (violates AGENTS.md; read-only, no database access, nothing modified).
+- **Environment:** development.
+- **Result:** SUCCESS. 44 CSV files found in `data/csv/`; headers vary widely. Git commit not re-checked.
+
+---
+
+## 2026-12-19 06:32 +01:00 — Match the new CSV files to the imported batches (read-only)
+
+- **Script:** `scripts/powershell/match_csv_to_batches.ps1` (new); **command:** `$env:PGPASSWORD='...'; .\scripts\powershell\match_csv_to_batches.ps1`
+- **Environment:** production (read-only `SELECT` on `import_batch`/`import_row`) plus local file hashing.
+- **Result:** SUCCESS, exit 0. The 4 imported files are byte-identical (same SHA-256) to files in `data/csv/`: `agreg_maths_books.csv` = `agreg-maths.fr__livres.csv`; `agreg_skyhost_eu_bibliographie.csv` = `agreg.skyhost.eu__bibliographie.csv`; `bibliographie_agregation_2026.csv` = `agreg.org__…__rapport_2026.csv`; `bibliography_agregation_online_2026.csv` = `agreg.org__…__rapport_2026-online.csv`. 40 of 44 files are not yet imported.
+- **Git commit (HEAD):** `4ffe3d9068e41eaa24ad4d029a059813d1923db9` (changes uncommitted).
+
+---
+
+## 2026-12-19 06:34 +01:00 — Backup before the rename migration
+
+- **Script:** `scripts/powershell/backup_database.ps1` (now portable: its defaults are `agregation_bibliography` and `pg_dump` from PATH). A first attempt with the defaults failed (`pg_dump` not on PATH; nothing ran after it, no database change). Rerun with explicit parameters.
+- **Command:** `$env:PGPASSWORD='...'; .\scripts\powershell\backup_database.ps1 -Database agregation-bibliography -User postgres -PgDumpPath 'C:\Program Files\PostgreSQL\19\bin\pg_dump.exe'`
+- **Environment:** production (read-only `pg_dump`).
+- **Result:** FAILURE on the first attempt, then SUCCESS, exit 0: `backups/agregation-bibliography_20261219_063441.sql`, 497112 bytes. Note: `.gitignore` now ignores `backups/` (changed outside this task); this file is not tracked by git.
+
+---
+
+## 2026-12-19 06:35 +01:00 — Rename the 4 imported sources (real database)
+
+- **Scripts:** `sql/migrations/004_rename_imported_sources.sql`, then `sql/10_validate_database.sql`; saved and reviewed before execution, run through `scripts/powershell/run_sql.ps1`.
+- **Command:** `$env:PGPASSWORD='...'; .\scripts\powershell\run_sql.ps1 sql\migrations\004_rename_imported_sources.sql, sql\10_validate_database.sql -Database agregation-bibliography -User postgres -PsqlPath 'C:\Program Files\PostgreSQL\19\bin\psql.exe'`
+- **Environment:** production (the real database); backup taken just before.
+- **Result:** SUCCESS, exit 0. `UPDATE 4` (import_batch), `UPDATE 1` (location), `COMMIT`. Rows per batch unchanged (444, 36, 449, 30); the exam center is linked to `agreg.org__data__uploads__rapports__rapport_2026.csv`. Validation clean; summary `1086|0|0|1086|959|0`; Mathematics AVAILABLE 563, COUNT_UNKNOWN 13, MUST_BUY 510.
+- **Git commit (HEAD):** `4ffe3d9068e41eaa24ad4d029a059813d1923db9` (changes uncommitted).
