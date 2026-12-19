@@ -1894,3 +1894,92 @@ table_name | constraint_name
 ---------------------
 (0 rows)
 ```
+
+## 2026-12-19 10:03:49 UTC — Back up verified in custom format before restore checks
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `b275656`.
+- Command `docker exec catalog16 pg_dump -U postgres -Fc -f /tmp/agregation-bibliography-2509.dump verified`
+- SUCCESS, exit 0.
+
+## 2026-12-19 10:03:57 UTC — Create clean database for the final export test
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `b275656`.
+- Command `docker exec catalog16 createdb -U postgres restored_2509`
+- SUCCESS, exit 0.
+
+## 2026-12-19 10:03:57 UTC — Restore the delivered custom-format dump into restored_2509
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `b275656`.
+- Command `docker exec -i catalog16 pg_restore -U postgres --single-transaction --exit-on-error -d restored_2509 < /workspace/agregation-bibliography-2509.dump`
+- SUCCESS, exit 0.
+
+## 2026-12-19 10:03:58 UTC — Run project validation on restored_2509
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `b275656`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d restored_2509 -f - < sql/10_validate_database.sql`
+- SUCCESS, exit 0. Report saved to `tmp/second_pass/validation_restored.txt`.
+
+```text
+table_name | constraint_name
+------------+-----------------
+(0 rows)
+
+ book_in_cycle
+---------------
+(0 rows)
+
+ problem
+---------
+(0 rows)
+
+ isbn | books | book_ids
+------+-------+----------
+(0 rows)
+
+ book_id | title | isbn
+---------+-------+------
+(0 rows)
+
+ book_id | title | publication_year
+---------+-------+------------------
+(0 rows)
+
+ import_row_id | batch_id | source_row_number
+---------------+----------+-------------------
+(0 rows)
+
+ book_id | name | copies
+---------+------+--------
+(0 rows)
+
+ books | dependencies | essential | isolated_books | staged_rows | rows_to_handle
+-------+--------------+-----------+----------------+-------------+----------------
+  2509 |            0 |         0 |           2509 |        3082 |              5
+(1 row)
+
+    exam     | exam_day_status | books
+-------------+-----------------+-------
+ Mathematics | AVAILABLE       |   563
+ Mathematics | COUNT_UNKNOWN   |    13
+ Mathematics | MUST_BUY        |  1933
+(3 rows)
+
+ exam_without_center
+---------------------
+(0 rows)
+```
+
+## 2026-12-19 10:04:34 UTC — Compare all public tables before and after the merge and after restore (psycopg read-only, decisions.csv)
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `b275656`.
+- Command `PGHOST=/tmp/bibsock PGUSER=postgres /tmp/bibenv/bin/python scripts/python/verify_second_pass.py before_pass_two verified restored_2509`
+- SUCCESS, exit 0. Report saved to `tmp/second_pass/verify_restore.txt`.
+
+```text
+Restored data matches all 8 public tables of the merged catalog.
+Unchanged tables: book_availability, dependency, exam, import_batch, import_row, location
+Books: 2513 to 2509. Only the four reviewed IDs were removed.
+Only survivors [540, 782, 1014, 1105] changed. All 246 held records are unchanged.
+Preserved 3204 source links, 5 reassigned.
+Preserved 576 holdings and all earlier notes, subjects and ISBNs.
+```

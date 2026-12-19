@@ -13,6 +13,12 @@ The [transaction](../../../sql/data/04_merge_reviewed_pairs.sql) moved five link
 
 See the [eight original records](../../../tmp/second_pass/before_merge.csv), [four survivors](../../../tmp/second_pass/after_merge.csv), [transaction output](../../../tmp/second_pass/merge_applied.txt) and [validation results](../../../tmp/second_pass/validation_after_merge.txt). The SQL defaults to rollback and checks the pre-merge snapshot before writing. These IDs belong to the reconstructed database.
 
+### Backup verification
+
+The [restore comparison](../../../tmp/second_pass/verify_restore.txt) matched all eight public tables in the final dump to the merged database. Against the pre-merge backup, the [comparison script](../../../scripts/python/verify_second_pass.py) confirmed that only the four pairs and five reassigned links changed. All 246 records in the remaining 123 pairs were unchanged. The [restored catalog checks](../../../tmp/second_pass/validation_restored.txt) still show five incomplete source rows awaiting review.
+
+The custom-format PostgreSQL backups are distributed separately. Their [SHA-256 checksums](../../../tmp/second_pass/backups.sha256) identify the 2,513-book backup and the 2,509-book export. Restore the latter into an empty database to use the completed catalog.
+
 ## Review of the 127 shortlisted pairs
 
 The [decision register](decisions.csv) covers all 254 records in [likely.csv](likely.csv). These files preserve the original review of the 2,513-book snapshot. All four `RECOMMEND` decisions have been applied.

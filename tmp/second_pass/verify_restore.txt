@@ -1,0 +1,6 @@
+Restored data matches all 8 public tables of the merged catalog.
+Unchanged tables: book_availability, dependency, exam, import_batch, import_row, location
+Books: 2513 to 2509. Only the four reviewed IDs were removed.
+Only survivors [540, 782, 1014, 1105] changed. All 246 held records are unchanged.
+Preserved 3204 source links, 5 reassigned.
+Preserved 576 holdings and all earlier notes, subjects and ISBNs.
