@@ -1,0 +1,23 @@
+BEGIN
+SET
+LOCK TABLE
+DO
+ book_id |             title              |                     subtitle                     |               authors                |     publisher      | edition_label | publication_year |     isbn      | subject 
+---------+--------------------------------+--------------------------------------------------+--------------------------------------+--------------------+---------------+------------------+---------------+---------
+     239 | Formulaire de maths            | Avec résumés de cours - Licence • Prépas • Capes | Olivier Rodot; Jean-Étienne Rombaldi | De Boeck Supérieur | 1e édition    |             2022 | 9782807341425 | 
+     278 | Algèbre et théorie des nombres | Cryptographie - Primalité                        | Sabah Al Fakir                       | Ellipses           |               |             2003 | 9782729814809 | Algèbre
+(2 rows)
+
+                           source_filename                           | source_row_number | processing_status | book_id 
+---------------------------------------------------------------------+-------------------+-------------------+---------
+ sites.google.com__site__lauragaymath__agregation__bibliographie.csv |                 2 | REVIEWED          |     278
+ sites.google.com__view__newmegamaths__agregation.csv                |               116 | IMPORTED          |     239
+ sites.google.com__view__newmegamaths__agregation.csv                |               117 | REVIEWED          |     239
+(3 rows)
+
+ books | source_links | unresolved 
+-------+--------------+------------
+   276 |          277 |          0
+(1 row)
+
+COMMIT

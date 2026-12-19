@@ -2246,3 +2246,30 @@ source_row_number | author_raw | subject_raw | processing_status | book_id | pro
     1413 | Éléments d'analyse, d'algèbre et de théorie des nombres |          | Pierre Colmez |           |                  |      | Analyse complexe
 (1 row)
 ```
+
+## 2026-12-19 10:55:19 UTC — Rehearse the missing-title fixes on a rebuilt partial catalog
+
+- Test environment: PostgreSQL 16 in a sandbox, database `rehearsal` (UTF-8). It holds only the two affected sources, rebuilt with `sql/01`–`08`, `sql/migrations/005_extend_import_mapping.sql`, `scripts/python/import_csv.py` on the two `data/csv_repaired` files, and `sql/09_load_books_from_import.sql`. It is NOT the real catalog; HEAD `5c85d3b`.
+- Script `sql/data/06_resolve_missing_titles.sql`
+- Command `psql -X -d rehearsal -f sql/data/06_resolve_missing_titles.sql` (rehearsal, rolled back)
+- SUCCESS, exit 0. The rebuilt catalog had the same two REVIEW_REQUIRED rows as the real one. Output saved to `tmp/missing_titles_dry_run.txt`.
+
+## 2026-12-19 10:55:19 UTC — Apply the missing-title fixes on the rebuilt partial catalog
+
+- Test environment: same `rehearsal` database, HEAD `5c85d3b`.
+- Script `sql/data/06_resolve_missing_titles.sql`
+- Command `psql -X -d rehearsal -v apply=1 -f sql/data/06_resolve_missing_titles.sql`
+- SUCCESS, exit 0, COMMIT. One new book (Al Fakir) and one completed book (Formulaire de maths), plus two source links. REVIEW_REQUIRED rows: 2 -> 0. Output saved to `tmp/missing_titles_applied.txt`.
+
+## 2026-12-19 10:55:19 UTC — Re-run the fix to check it refuses to run twice
+
+- Test environment: same `rehearsal` database, HEAD `5c85d3b`.
+- Command `psql -X -d rehearsal -v apply=1 -f sql/data/06_resolve_missing_titles.sql`
+- FAILURE as intended (exit 3): "Laura Gay row 2 (Al Fakir) is missing or already handled. No changes made". Nothing changed.
+
+## 2026-12-19 10:55:19 UTC — Validate the rebuilt partial catalog after the fixes
+
+- Test environment: same `rehearsal` database, HEAD `5c85d3b`.
+- Command `psql -X -d rehearsal -f sql/10_validate_database.sql`
+- SUCCESS, exit 0. Report saved to `tmp/missing_titles_validation.txt`.
+- Not yet run on the real catalog: apply `sql/data/06_resolve_missing_titles.sql` there (rehearsal first, then `-v apply=1`) after a backup.
