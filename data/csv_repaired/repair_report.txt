@@ -1,0 +1,122 @@
+##### animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv  (rule: merge_into_last, 7 columns)
+row 19
+   before (10): ['Olivier Garet; Aline Kurtzmann', "De l'intégration aux probabilités", '', '', '', '', 'Analyse', ' intégration', ' analyse fonctionnelle', ' Fourier']
+   after  (7): ['Olivier Garet; Aline Kurtzmann', "De l'intégration aux probabilités", '', '', '', '', 'Analyse, intégration, analyse fonctionnelle, Fourier']
+row 20
+   before (10): ['Georges Skandalis', 'Topologie et analyse fonctionnelle', '', '', '', '', 'Analyse', ' intégration', ' analyse fonctionnelle', ' Fourier']
+   after  (7): ['Georges Skandalis', 'Topologie et analyse fonctionnelle', '', '', '', '', 'Analyse, intégration, analyse fonctionnelle, Fourier']
+row 21
+   before (10): ['Walter Rudin', 'Analyse réelle et complexe', '', '', '', '', 'Analyse', ' intégration', ' analyse fonctionnelle', ' Fourier']
+   after  (7): ['Walter Rudin', 'Analyse réelle et complexe', '', '', '', '', 'Analyse, intégration, analyse fonctionnelle, Fourier']
+row 22
+   before (10): ['Bernad Gelbaum; John Olmsted', 'Counterexamples in Analysis', '', '', '', '', 'Analyse', ' intégration', ' analyse fonctionnelle', ' Fourier']
+   after  (7): ['Bernad Gelbaum; John Olmsted', 'Counterexamples in Analysis', '', '', '', '', 'Analyse, intégration, analyse fonctionnelle, Fourier']
+row 23
+   before (10): ['B. M. Makarov; M. G. Goluzina; A. A. Lodkin; A. N. Podkorytov', "Problèmes d'analyse réelle", '', '', '', '', 'Analyse', ' intégration', ' analyse fonctionnelle', ' Fourier']
+   after  (7): ['B. M. Makarov; M. G. Goluzina; A. A. Lodkin; A. N. Podkorytov', "Problèmes d'analyse réelle", '', '', '', '', 'Analyse, intégration, analyse fonctionnelle, Fourier']
+row 24
+   before (10): ['Cédric Villani', 'Intégration et analyse de Fourier', '', '', '', '', 'Analyse', ' intégration', ' analyse fonctionnelle', ' Fourier']
+   after  (7): ['Cédric Villani', 'Intégration et analyse de Fourier', '', '', '', '', 'Analyse, intégration, analyse fonctionnelle, Fourier']
+row 28
+   before (8): ['François Rouvière', 'Petit guide de calcul différentiel', '', '', '', '', 'Calcul différentiel', ' équations différentielles']
+   after  (7): ['François Rouvière', 'Petit guide de calcul différentiel', '', '', '', '', 'Calcul différentiel, équations différentielles']
+row 29
+   before (8): ['John Hubbard; Beverly West', 'Équations différentielles et systèmes dynamiques', '', '', '', '', 'Calcul différentiel', ' équations différentielles']
+   after  (7): ['John Hubbard; Beverly West', 'Équations différentielles et systèmes dynamiques', '', '', '', '', 'Calcul différentiel, équations différentielles']
+
+##### megamathsblog.blogspot.com__2018__05__ils-ont-reussi-lagregation-interne-2018.csv  (rule: pad, 5 columns)
+row 32
+   before (4): ['Freslon', 'Exercices incontournables MP/MP*', '', '']
+   after  (5): ['Freslon', 'Exercices incontournables MP/MP*', '', '', '']
+
+##### perso.ens-rennes.fr__pierre.le-barbenchon__ref.csv  (rule: pad, 3 columns)
+row 27
+   before (2): ['Garey et Johnson', 'NP-complétude']
+   after  (3): ['Garey et Johnson', 'NP-complétude', '']
+
+##### sites.google.com__site__lauragaymath__agregation__bibliographie.csv  (rule: classify_middle, 7 columns)
+row 2
+   before (8): ['Al Fakir', '', '', '', '', '', '', 'Algèbre']
+   after  (7): ['Al Fakir', '', '', '', '', '', 'Algèbre']
+row 22
+   before (8): ['Grifone', 'Algèbre linéaire', '', '', '', '', '4e édition', 'Algèbre']
+   after  (7): ['Grifone', 'Algèbre linéaire', '', '', '', '4e édition', 'Algèbre']
+row 52
+   before (8): ['Beck et al.', 'Objectif agrégation', 'H&K', '', '', '', '2e édition', 'Mixte']
+   after  (7): ['Beck et al.', 'Objectif agrégation', 'H&K', '', '', '2e édition', 'Mixte']
+row 80
+   before (8): ['Chambert-Loir', 'Algèbre : volume 1', '', '', '', '', '2e édition', 'Analyse']
+   after  (7): ['Chambert-Loir', 'Algèbre : volume 1', '', '', '', '2e édition', 'Analyse']
+row 81
+   before (8): ['Chambert-Loir', 'Algèbre : volume 2', '', '', '', '', '', 'Analyse']
+   after  (7): ['Chambert-Loir', 'Algèbre : volume 2', '', '', '', '', 'Analyse']
+row 82
+   before (8): ['Chambert-Loir', 'Algèbre : volume 3', '', '', '', '', '', 'Analyse']
+   after  (7): ['Chambert-Loir', 'Algèbre : volume 3', '', '', '', '', 'Analyse']
+row 85
+   before (8): ['Combes', 'Suites et séries', '', '', '', '', 'ISBN 213037347X', 'Analyse']
+   after  (7): ['Combes', 'Suites et séries', '', '', 'ISBN 213037347X', '', 'Analyse']
+row 96
+   before (8): ['Lafontaine', 'Introduction aux variétés différentiables', '', '', '', '', 'ISBN 2868834558', 'Analyse']
+   after  (7): ['Lafontaine', 'Introduction aux variétés différentiables', '', '', 'ISBN 2868834558', '', 'Analyse']
+row 117
+   before (9): ['Zuily', 'Distributions et équations aux dérivées partielles : exercices corrigés', 'Hermann', '', '', '', '', 'ISBN 2705660399 ou Cassini ?', 'Analyse']
+   after  (7): ['Zuily', 'Distributions et équations aux dérivées partielles : exercices corrigés', 'Hermann', '', 'ISBN 2705660399 ou Cassini ?', '', 'Analyse']
+
+##### sites.google.com__view__newmegamaths__agregation.csv  (rule: merge_into_title, 5 columns)
+row 2
+   before (4): ['D.-J. Mercier', "Annales de l'agrégation interne 2005 à 2013", '', '']
+   after  (5): ['D.-J. Mercier', "Annales de l'agrégation interne 2005 à 2013", '', '', '']
+row 3
+   before (4): ['D.-J. Mercier; J.-E. Rombaldi', "Annales de l'agrégation interne 2005 à 2013", '', '']
+   after  (5): ['D.-J. Mercier; J.-E. Rombaldi', "Annales de l'agrégation interne 2005 à 2013", '', '', '']
+row 21
+   before (6): ['B. Aebischer', 'Géométrie : Licence 3 Mathématiques : Géométrie affine', ' géométrie euclidienne et introduction à la géométrie projective', 'Vuibert', '2011', '']
+   after  (5): ['B. Aebischer', 'Géométrie : Licence 3 Mathématiques : Géométrie affine, géométrie euclidienne et introduction à la géométrie projective', 'Vuibert', '2011', '']
+row 22
+   before (7): ['B. Aebischer', "Analyse : Introduction à l'analyse : Cours complet", ' de nombreux exercices', ' tous les corrigés', 'Vuibert', '2011', '']
+   after  (5): ['B. Aebischer', "Analyse : Introduction à l'analyse : Cours complet, de nombreux exercices, tous les corrigés", 'Vuibert', '2011', '']
+row 47
+   before (6): ['P. Donato', 'Calcul différentiel pour la licence : Cours', ' exercices et problèmes résolus', 'Dunod', '2000', '']
+   after  (5): ['P. Donato', 'Calcul différentiel pour la licence : Cours, exercices et problèmes résolus', 'Dunod', '2000', '']
+row 52
+   before (7): ['D. Foatta; A. Fuchs', 'Calcul des probabilités : Cours', ' exercices et problèmes corrigés : Licence', ' agrégation interne', 'Dunod', '', '']
+   after  (5): ['D. Foatta; A. Fuchs', 'Calcul des probabilités : Cours, exercices et problèmes corrigés : Licence, agrégation interne', 'Dunod', '', '']
+row 54
+   before (6): ['R. Godement', 'Analyse mathématique I : Convergence', ' fonctions élémentaires', 'Springer-Verlag', '', '']
+   after  (5): ['R. Godement', 'Analyse mathématique I : Convergence, fonctions élémentaires', 'Springer-Verlag', '', '']
+row 55
+   before (7): ['R. Godement', 'Analyse mathématique II : Calcul différentiel et intégral', ' séries de Fourier', ' fonctions holomorphes', 'Springer-Verlag', '', '']
+   after  (5): ['R. Godement', 'Analyse mathématique II : Calcul différentiel et intégral, séries de Fourier, fonctions holomorphes', 'Springer-Verlag', '', '']
+row 69
+   before (7): ['N. Ivan', "Agrégation de mathématiques : Leçons d'analyse", ' probabilités', ' algèbre et géométrie', 'Dunod', '2006', '']
+   after  (5): ['N. Ivan', "Agrégation de mathématiques : Leçons d'analyse, probabilités, algèbre et géométrie", 'Dunod', '2006', '']
+row 108
+   before (6): ['M. Rogalski; A. Robert; N. Pouyanne', 'Carrefours entre analyse', ' algèbre et géométrie', 'Ellipses', '', '']
+   after  (5): ['M. Rogalski; A. Robert; N. Pouyanne', 'Carrefours entre analyse, algèbre et géométrie', 'Ellipses', '', '']
+row 116  (explicit override)
+   before (6): ['J.-E. Rombaldi; O. Rodot', 'Formulaire de maths : avec résumés de cours : Licence', ' prépas', ' CAPES', '', '']
+   after  (5): ['J.-E. Rombaldi; O. Rodot', 'Formulaire de maths : avec résumés de cours : Licence, prépas, CAPES', '', '', '']
+row 117
+   before (2): ['2022', '']
+   after  (5): ['2022', '', '', '', '']
+row 131
+   before (6): ['C. Tisseron', 'Géométries affine', ' projective et euclidienne', 'Hermann', '1983', '']
+   after  (5): ['C. Tisseron', 'Géométries affine, projective et euclidienne', 'Hermann', '1983', '']
+
+##### www.agregorio.net__biblio.php.csv  (rule: merge_into_title, 5 columns)
+row 14
+   before (6): ['Jean-Marie Monier', 'Algèbre MPSI : Cours', ' méthodes et exercices corrigés', 'Dunod', '', '']
+   after  (5): ['Jean-Marie Monier', 'Algèbre MPSI : Cours, méthodes et exercices corrigés', 'Dunod', '', '']
+row 15
+   before (6): ['Jean-Marie Monier', 'Analyse MPSI : Cours', ' méthodes et exercices corrigés', 'Dunod', '', '']
+   after  (5): ['Jean-Marie Monier', 'Analyse MPSI : Cours, méthodes et exercices corrigés', 'Dunod', '', '']
+row 16
+   before (6): ['Jean-Marie Monier', 'Géométrie MPSI : Cours', ' méthodes et exercices corrigés', 'Dunod', '', '']
+   after  (5): ['Jean-Marie Monier', 'Géométrie MPSI : Cours, méthodes et exercices corrigés', 'Dunod', '', '']
+row 17
+   before (6): ['Jean-Marie Monier', 'Algèbre et géométrie MP : Cours', ' méthodes et exercices corrigés', 'Dunod', '', '']
+   after  (5): ['Jean-Marie Monier', 'Algèbre et géométrie MP : Cours, méthodes et exercices corrigés', 'Dunod', '', '']
+row 18
+   before (6): ['Jean-Marie Monier', 'Analyse MP : Cours', ' méthodes et exercices corrigés', 'Dunod', '', '']
+   after  (5): ['Jean-Marie Monier', 'Analyse MP : Cours, méthodes et exercices corrigés', 'Dunod', '', '']

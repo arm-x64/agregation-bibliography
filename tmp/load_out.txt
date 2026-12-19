@@ -1,0 +1,78 @@
+psql:sql/09_load_books_from_import.sql:182: NOTICE:  Processed 100 pending import rows
+psql:sql/09_load_books_from_import.sql:182: NOTICE:  Processed 200 pending import rows
+psql:sql/09_load_books_from_import.sql:182: NOTICE:  Processed 300 pending import rows
+psql:sql/09_load_books_from_import.sql:182: NOTICE:  Processed 400 pending import rows
+psql:sql/09_load_books_from_import.sql:182: NOTICE:  Processed 500 pending import rows
+psql:sql/09_load_books_from_import.sql:182: NOTICE:  Processed 600 pending import rows
+psql:sql/09_load_books_from_import.sql:182: NOTICE:  Processed 700 pending import rows
+psql:sql/09_load_books_from_import.sql:182: NOTICE:  Processed 800 pending import rows
+psql:sql/09_load_books_from_import.sql:182: NOTICE:  Processed 900 pending import rows
+psql:sql/09_load_books_from_import.sql:182: NOTICE:  Processed 1000 pending import rows
+psql:sql/09_load_books_from_import.sql:182: NOTICE:  Processed 1100 pending import rows
+psql:sql/09_load_books_from_import.sql:182: NOTICE:  Processed 1200 pending import rows
+psql:sql/09_load_books_from_import.sql:182: NOTICE:  Processed 1300 pending import rows
+psql:sql/09_load_books_from_import.sql:182: NOTICE:  Processed 1400 pending import rows
+psql:sql/09_load_books_from_import.sql:182: NOTICE:  Processed 1500 pending import rows
+psql:sql/09_load_books_from_import.sql:182: NOTICE:  Processed 1600 pending import rows
+psql:sql/09_load_books_from_import.sql:182: NOTICE:  Processed 1700 pending import rows
+psql:sql/09_load_books_from_import.sql:182: NOTICE:  Processed 1800 pending import rows
+psql:sql/09_load_books_from_import.sql:182: NOTICE:  Processed 1900 pending import rows
+psql:sql/09_load_books_from_import.sql:182: NOTICE:  Processed 2000 pending import rows
+psql:sql/09_load_books_from_import.sql:182: NOTICE:  Processed 2100 pending import rows
+psql:sql/09_load_books_from_import.sql:182: NOTICE:  Processed 2123 pending import rows
+DO
+ processing_status | rows 
+-------------------+------
+ IMPORTED          | 3055
+ REVIEW_REQUIRED   |    5
+ REVIEWED          |   22
+(3 lignes)
+
+ table_name | constraint_name 
+------------+-----------------
+(0 ligne)
+
+ book_in_cycle 
+---------------
+(0 ligne)
+
+ problem 
+---------
+(0 ligne)
+
+ isbn | books | book_ids 
+------+-------+----------
+(0 ligne)
+
+ book_id | title | isbn 
+---------+-------+------
+(0 ligne)
+
+ book_id | title | publication_year 
+---------+-------+------------------
+(0 ligne)
+
+ import_row_id | batch_id | source_row_number 
+---------------+----------+-------------------
+(0 ligne)
+
+ book_id | name | copies 
+---------+------+--------
+(0 ligne)
+
+ books | dependencies | essential | isolated_books | staged_rows | rows_to_handle 
+-------+--------------+-----------+----------------+-------------+----------------
+  3201 |            0 |         0 |           3201 |        3082 |              5
+(1 ligne)
+
+    exam     | exam_day_status | books 
+-------------+-----------------+-------
+ Mathematics | AVAILABLE       |   563
+ Mathematics | COUNT_UNKNOWN   |    13
+ Mathematics | MUST_BUY        |  2625
+(3 lignes)
+
+ exam_without_center 
+---------------------
+(0 ligne)
+

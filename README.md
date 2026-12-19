@@ -78,7 +78,7 @@ The development container uses trust authentication and listens only on a Unix s
 From the container terminal, import a CSV and load its books:
 
 ```bash
-uv run --locked python scripts/python/import_csv.py data/csv/agreg_skyhost_eu_bibliographie.csv
+uv run --locked python scripts/python/import_csv.py data/csv/agreg.skyhost.eu__bibliographie.csv
 psql -v ON_ERROR_STOP=1 -f sql/09_load_books_from_import.sql
 psql -v ON_ERROR_STOP=1 -f sql/10_validate_database.sql
 ```

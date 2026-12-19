@@ -98,7 +98,7 @@ Rules:
 - `PERSONAL`: books you own or plan to buy, which you can bring.
 - `ONLINE`: online access.
 
-[04_create_location_and_availability.sql](../sql/04_create_location_and_availability.sql) creates the exam `Mathematics` and three starting locations: `Exam center library` (attached to Mathematics, linked to `bibliographie_agregation_2026.csv`), `My books` and `Online`. Rename them or add libraries as you wish.
+[04_create_location_and_availability.sql](../sql/04_create_location_and_availability.sql) creates the exam `Mathematics` and three starting locations: `Exam center library` (attached to Mathematics, linked to `agreg.org__data__uploads__rapports__rapport_2026.csv`), `My books` and `Online`. Rename them or add libraries as you wish.
 
 To add another exam:
 

@@ -113,7 +113,7 @@ VALUES (
     'Exam center library',
     'EXAM_CENTER',
     (SELECT exam_id FROM exam WHERE name = 'Mathematics'),
-    'bibliographie_agregation_2026.csv'
+    'agreg.org__data__uploads__rapports__rapport_2026.csv'
 );
 
 INSERT INTO location (name, kind)

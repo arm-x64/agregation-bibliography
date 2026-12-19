@@ -564,3 +564,119 @@ all entries: `68a0db10d6ee2e5096fafbd939d79b5827ccf849` (all changes uncommitted
 - **Environment:** test, isolated Dev Container; migration test explicitly skipped.
 - **Result:** SUCCESS, exit 0. Fresh-schema, graph, availability, loader and database-validation checks passed.
 - **Git commit (HEAD):** `0afba25` (changes uncommitted).
+
+---
+
+## 2026-12-19 06:27 +01:00 (retroactive) — List the newly added CSV files (read-only, inline)
+
+- **Purpose:** answer whether the new CSV files must be consolidated before import; list `data/csv` and print the first two lines of each file.
+- **Script:** inline PowerShell (`Get-ChildItem`, `Get-Content -TotalCount 2`, `git status --short data`), **not saved** (violates AGENTS.md; read-only, no database access, nothing modified).
+- **Environment:** development.
+- **Result:** SUCCESS. 44 CSV files found in `data/csv/`; headers vary widely. Git commit not re-checked.
+
+---
+
+## 2026-12-19 06:32 +01:00 — Match the new CSV files to the imported batches (read-only)
+
+- **Script:** `scripts/powershell/match_csv_to_batches.ps1` (new); **command:** `$env:PGPASSWORD='...'; .\scripts\powershell\match_csv_to_batches.ps1`
+- **Environment:** production (read-only `SELECT` on `import_batch`/`import_row`) plus local file hashing.
+- **Result:** SUCCESS, exit 0. The 4 imported files are byte-identical (same SHA-256) to files in `data/csv/`: `agreg_maths_books.csv` = `agreg-maths.fr__livres.csv`; `agreg_skyhost_eu_bibliographie.csv` = `agreg.skyhost.eu__bibliographie.csv`; `bibliographie_agregation_2026.csv` = `agreg.org__…__rapport_2026.csv`; `bibliography_agregation_online_2026.csv` = `agreg.org__…__rapport_2026-online.csv`. 40 of 44 files are not yet imported.
+- **Git commit (HEAD):** `4ffe3d9068e41eaa24ad4d029a059813d1923db9` (changes uncommitted).
+
+---
+
+## 2026-12-19 06:34 +01:00 — Backup before the rename migration
+
+- **Script:** `scripts/powershell/backup_database.ps1` (now portable: its defaults are `agregation_bibliography` and `pg_dump` from PATH). A first attempt with the defaults failed (`pg_dump` not on PATH; nothing ran after it, no database change). Rerun with explicit parameters.
+- **Command:** `$env:PGPASSWORD='...'; .\scripts\powershell\backup_database.ps1 -Database agregation-bibliography -User postgres -PgDumpPath 'C:\Program Files\PostgreSQL\19\bin\pg_dump.exe'`
+- **Environment:** production (read-only `pg_dump`).
+- **Result:** FAILURE on the first attempt, then SUCCESS, exit 0: `backups/agregation-bibliography_20261219_063441.sql`, 497112 bytes. Note: `.gitignore` now ignores `backups/` (changed outside this task); this file is not tracked by git.
+
+---
+
+## 2026-12-19 06:35 +01:00 — Rename the 4 imported sources (real database)
+
+- **Scripts:** `sql/migrations/004_rename_imported_sources.sql`, then `sql/10_validate_database.sql`; saved and reviewed before execution, run through `scripts/powershell/run_sql.ps1`.
+- **Command:** `$env:PGPASSWORD='...'; .\scripts\powershell\run_sql.ps1 sql\migrations\004_rename_imported_sources.sql, sql\10_validate_database.sql -Database agregation-bibliography -User postgres -PsqlPath 'C:\Program Files\PostgreSQL\19\bin\psql.exe'`
+- **Environment:** production (the real database); backup taken just before.
+- **Result:** SUCCESS, exit 0. `UPDATE 4` (import_batch), `UPDATE 1` (location), `COMMIT`. Rows per batch unchanged (444, 36, 449, 30); the exam center is linked to `agreg.org__data__uploads__rapports__rapport_2026.csv`. Validation clean; summary `1086|0|0|1086|959|0`; Mathematics AVAILABLE 563, COUNT_UNKNOWN 13, MUST_BUY 510.
+- **Git commit (HEAD):** `4ffe3d9068e41eaa24ad4d029a059813d1923db9` (changes uncommitted).
+
+---
+
+## 2026-12-19 06:41 +01:00 — Dry run of the batch CSV import (no database access)
+
+- **Script:** `scripts/powershell/import_all_csv.ps1` (new); **command:** `$env:DATABASE_URL='postgresql://postgres@localhost:5432/agregation-bibliography'; .\scripts\powershell\import_all_csv.ps1 -DryRun` (no password in the URL; nothing is connected to in a dry run).
+- **Environment:** development.
+- **Result:** SUCCESS, exit 0. Lists the 44 files; 1 excluded (`…InformationsRentree2.csv`, exam subjects, not books). The 4 already-imported files are listed too; the importer's new duplicate guard skips them in a real run.
+- **Git commit (HEAD):** `22e335c03df662ffc31bddda5d34341e7bd1a8e5` (changes uncommitted).
+
+---
+
+## 2026-12-19 06:42–06:43 +01:00 — `test_schema.ps1` with the extended mapping, the duplicate guard and migration 005 (three runs)
+
+- **Script:** `scripts/powershell/test_schema.ps1` (updated: new-column mapping, `notes`, duplicate guard of `import_csv.py` through a real run against a scratch database, migration `005` on a copy of the real database). Files changed before these runs: `sql/06_create_import_book_candidate_view.sql`, `sql/09_load_books_from_import.sql`, `sql/migrations/005_extend_import_mapping.sql`, `scripts/python/import_csv.py`.
+- **Command:** `$env:PGPASSWORD='...'; .\scripts\powershell\test_schema.ps1 -User postgres -SourceDatabase agregation-bibliography -PsqlPath '<pg>\psql.exe' -PgDumpPath '<pg>\pg_dump.exe'`
+- **Environment:** test (scratch databases, dropped by the script; none left over). The real database was only read (state query and `pg_dump`).
+- **Result:** run 1 FAILURE (my bug: wrong project root for `import_csv.py` in the test); run 2 FAILURE (my test CSV had a blank trailing row, which the importer correctly rejects); run 3 SUCCESS, "All checks passed". Migration test of 003 skipped (already up to date); migration 005 on the copy: view returns every row, 5 new columns, safe to re-run.
+- **Git commit (HEAD):** `22e335c03df662ffc31bddda5d34341e7bd1a8e5` (changes uncommitted).
+
+---
+
+## 2026-12-19 06:44 +01:00 — Backup, then migration 005 (extended CSV mapping) on the real database
+
+- **Scripts:** `scripts/powershell/backup_database.ps1`, then `sql/migrations/005_extend_import_mapping.sql` (which includes `sql/06_create_import_book_candidate_view.sql`), via `scripts/powershell/run_sql.ps1`; saved, reviewed and tested on a copy before execution.
+- **Commands:** `$env:PGPASSWORD='...'; .\scripts\powershell\backup_database.ps1 -Database agregation-bibliography -User postgres -PgDumpPath '<pg>\pg_dump.exe'`; `.\scripts\powershell\run_sql.ps1 sql\migrations\005_extend_import_mapping.sql -Database agregation-bibliography -User postgres -PsqlPath '<pg>\psql.exe'`
+- **Environment:** production (the real database).
+- **Result:** SUCCESS, exit 0 for both. Backup `backups/agregation-bibliography_20261219_064420.sql` (497176 bytes, git-ignored). Migration: `DROP VIEW`, `CREATE VIEW`, `COMMIT` (only the view `import_book_candidate` changed; no data touched).
+- **Git commit (HEAD):** `22e335c03df662ffc31bddda5d34341e7bd1a8e5` (changes uncommitted).
+
+---
+
+## 2026-12-19 06:46 +01:00 — Import of the new CSV files into staging (real database)
+
+- **Script:** `scripts/powershell/import_all_csv.ps1` (runs `scripts/python/import_csv.py` per file).
+- **Command:** `$env:PGPASSWORD='...'; $env:DATABASE_URL='postgresql://postgres@localhost:5432/agregation-bibliography'; .\scripts\powershell\import_all_csv.ps1`
+- **Environment:** production (the real database); backup taken just before (06:44).
+- **Result:** PARTIAL, exit 1. 33 files imported (one batch each, rows kept as JSONB); 4 already imported and skipped by the duplicate guard; 1 excluded (`…InformationsRentree2.csv`, exam subjects); 6 FAILED, each rejected before any write (the importer validates a file fully first), so nothing partial: `animathor.fr__…` (row 19: 10 columns instead of 7), `megamathsblog.blogspot.com__…` (row 32: 4 instead of 5), `perso.ens-rennes.fr__…` (row 27: 2 instead of 3), `sites.google.com__site__lauragaymath__…` (row 2: 8 instead of 7), `sites.google.com__view__newmegamaths__…` (row 2: 4 instead of 5), `www.agregorio.net__…` (row 14: 6 instead of 5). Cause: unquoted commas or missing fields in the source CSV. To be fixed, then re-imported.
+- **Git commit (HEAD):** `22e335c03df662ffc31bddda5d34341e7bd1a8e5` (changes uncommitted).
+
+---
+
+## 2026-12-19 06:47–06:49 +01:00 — Find and repair the 6 malformed CSV files (no database access)
+
+- **Scripts:** `scripts/python/check_csv_columns.py` (new, read-only: lists rows with the wrong number of columns) and `scripts/python/repair_csv.py` (new: writes repaired copies to `data/csv_repaired/` plus `repair_report.txt`; originals in `data/csv/` untouched). The user chose this approach when asked.
+- **Commands:** `uv run python scripts/python/check_csv_columns.py <6 files>`; `uv run python scripts/python/repair_csv.py` (run twice: the first version put an `ISBN …` value in the edition column and made ` CAPES` a publisher; refined with a text-based ISBN/edition rule and one explicit, guarded override for `newmegamaths` row 116; its orphan next row `2022,` is deliberately left as is, the loader will flag it).
+- **Environment:** development (local files only).
+- **Result:** SUCCESS, exit 0. About 45 rows repaired (commas merged back into a title or subject, missing trailing fields padded, extra empty column resolved); every change is in `data/csv_repaired/repair_report.txt` (before/after). Temporary output `tmp\repair_out.txt` (gitignored) is not needed.
+- **Git commit (HEAD):** `22e335c03df662ffc31bddda5d34341e7bd1a8e5` (changes uncommitted).
+
+---
+
+## 2026-12-19 06:50 +01:00 — Import of the 6 repaired CSV files into staging (real database)
+
+- **Script:** `scripts/powershell/import_all_csv.ps1` with `-CsvDir data\csv_repaired` (runs `scripts/python/import_csv.py`).
+- **Command:** `$env:PGPASSWORD='...'; $env:DATABASE_URL='postgresql://postgres@localhost:5432/agregation-bibliography'; .\scripts\powershell\import_all_csv.ps1 -CsvDir data\csv_repaired`
+- **Environment:** production (the real database); backup of 06:44 precedes the first import.
+- **Result:** SUCCESS, exit 0. 6 files imported (68, 51, 27, 124, 153, 20 rows); `import_batch.source_filename` is the original file name. With the 06:46 run, 39 new files are now staged, plus the 4 earlier ones.
+- **Git commit (HEAD):** `22e335c03df662ffc31bddda5d34341e7bd1a8e5` (changes uncommitted).
+
+---
+
+## 2026-12-19 06:50 +01:00 — Backup, then load books from the staged rows (real database)
+
+- **Scripts:** `scripts/powershell/backup_database.ps1`, then `sql/09_load_books_from_import.sql` and `sql/10_validate_database.sql` via `scripts/powershell/run_sql.ps1` (the loader was tested on synthetic rows and on a copy earlier; it was not rehearsed on a copy of this much larger staging data before this run, backup taken instead).
+- **Commands:** `$env:PGPASSWORD='...'; .\scripts\powershell\backup_database.ps1 -Database agregation-bibliography -User postgres -PgDumpPath '<pg>\pg_dump.exe'`; `.\scripts\powershell\run_sql.ps1 sql\09_load_books_from_import.sql, sql\10_validate_database.sql -Database agregation-bibliography -User postgres -PsqlPath '<pg>\psql.exe'` (output saved to the gitignored `tmp\load_out.txt`).
+- **Environment:** production (the real database).
+- **Result:** SUCCESS, exit 0. Backup `backups/agregation-bibliography_20261219_065018.sql` (1109378 bytes, git-ignored). Loader processed 2123 pending rows: 3055 `IMPORTED`, 22 `REVIEWED`, 5 `REVIEW_REQUIRED`. Validation: every problem check empty; summary `3201 books | 0 dependencies | 3082 staged rows | 5 rows to handle`; Mathematics AVAILABLE 563, COUNT_UNKNOWN 13, MUST_BUY 2625 (inflated by duplicates not merged yet).
+- **Git commit (HEAD):** `22e335c03df662ffc31bddda5d34341e7bd1a8e5` (changes uncommitted).
+
+---
+
+## 2026-12-19 06:50 +01:00 — Review the 5 flagged rows (read-only)
+
+- **Script:** `sql/diagnostics/review_import_mismatches.sql` (updated to also show `source_url_raw`; by mistake first written as a second file `review_import_mismatches_tmp.sql`, which was never executed and was moved over the original, so no stray file remains), via `scripts/powershell/run_sql.ps1`.
+- **Command:** `$env:PGPASSWORD='...'; .\scripts\powershell\run_sql.ps1 sql\diagnostics\review_import_mismatches.sql -Database agregation-bibliography -User postgres -PsqlPath '<pg>\psql.exe'`
+- **Environment:** production (read-only `SELECT`).
+- **Result:** SUCCESS, exit 0. 5 rows, all with no title in the source: `perso.ens-rennes…ref.csv` rows 21–23 (authors Carton; Cormen; Lassaigne et Rougemont), `lauragaymath…` row 2 (Al Fakir), `newmegamaths…` row 117 (the orphan "2022"). Left `REVIEW_REQUIRED`; nothing invented.
+- **Git commit (HEAD):** `22e335c03df662ffc31bddda5d34341e7bd1a8e5` (changes uncommitted).

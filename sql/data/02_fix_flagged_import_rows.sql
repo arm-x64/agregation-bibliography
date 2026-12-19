@@ -1,7 +1,9 @@
 -- ============================================================
 -- data/02_fix_flagged_import_rows.sql
 -- Fixes by hand the 22 rows of bibliographie_agregation_2026.csv that the
--- loader flagged REVIEW_REQUIRED (several books merged into one row by the
+-- (now agreg.org__data__uploads__rapports__rapport_2026.csv, renamed by
+-- migration 004: on a database already renamed, replace the old name below
+-- before re-running) loader flagged REVIEW_REQUIRED (several books merged into one row by the
 -- original PDF extraction).
 --
 -- Source of every value: the "Transcription OCR complète" of each row, whose
