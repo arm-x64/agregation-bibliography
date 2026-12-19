@@ -1,0 +1,48 @@
+ table_name | constraint_name 
+------------+-----------------
+(0 rows)
+
+ book_in_cycle 
+---------------
+(0 rows)
+
+ problem 
+---------
+(0 rows)
+
+ isbn | books | book_ids 
+------+-------+----------
+(0 rows)
+
+ book_id | title | isbn 
+---------+-------+------
+(0 rows)
+
+ book_id | title | publication_year 
+---------+-------+------------------
+(0 rows)
+
+ import_row_id | batch_id | source_row_number 
+---------------+----------+-------------------
+(0 rows)
+
+ book_id | name | copies 
+---------+------+--------
+(0 rows)
+
+ books | dependencies | essential | isolated_books | staged_rows | rows_to_handle 
+-------+--------------+-----------+----------------+-------------+----------------
+  2513 |            0 |         0 |           2513 |        3082 |              5
+(1 row)
+
+    exam     | exam_day_status | books 
+-------------+-----------------+-------
+ Mathematics | AVAILABLE       |   563
+ Mathematics | COUNT_UNKNOWN   |    13
+ Mathematics | MUST_BUY        |  1937
+(3 rows)
+
+ exam_without_center 
+---------------------
+(0 rows)
+
