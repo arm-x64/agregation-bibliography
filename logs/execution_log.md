@@ -2050,3 +2050,71 @@ UPDATE 3
 
 ROLLBACK
 ```
+
+## 2026-12-19 10:19:28 UTC — Confirm titles, link Rennes rows 21–23 and mark them reviewed
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `2d9ab8c`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d verified -v apply=1 -f - < sql/data/05_link_rennes_references.sql`
+- SUCCESS, exit 0. Report saved to `tmp/rennes_references_applied.txt`.
+
+```text
+BEGIN
+SET
+LOCK TABLE
+CREATE TABLE
+INSERT 0 3
+CREATE TABLE
+INSERT 0 3
+DO
+INSERT 0 3
+UPDATE 3
+ row_no | citation | processing_status | book_id |                     title
+--------+----------+-------------------+---------+-----------------------------------------------
+     21 | CAR14    | REVIEWED          |     188 | Langages formels, Calculabilité et Complexité
+     22 | CLRS10   | REVIEWED          |    1550 | Algorithmique. 3ème
+     23 | LDR93    | REVIEWED          |     229 | Logique et fondements de l'informatique
+(3 rows)
+
+ books | source_links | unresolved
+-------+--------------+------------
+  2509 |         3207 |          2
+(1 row)
+
+COMMIT
+```
+
+## 2026-12-19 10:19:29 UTC — Confirm all three catalog assignments after commit
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `2d9ab8c`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d verified --csv -f - < sql/diagnostics/review_rennes_references.sql`
+- SUCCESS, exit 0. Report saved to `tmp/rennes_references_after.txt`.
+
+```text
+ed to book 188."
+22,Cormen,,REVIEWED,1550,Algorithmique. 3ème,"Missing title
+Title confirmed. Le Barbenchon p. 17 [CLRS10] Algorithmique (Dunod, 2010, 3e édition). Linked to book 1550."
+23,Lassaigne et Rougemont,,REVIEWED,229,Logique et fondements de l'informatique,"Missing title
+Title confirmed. Le Barbenchon p. 17 [LDR93] Logique et fondements de l’informatique (Hermes Science Publications, 1993). Linked to book 229."
+book_id,title,authors,publisher,publication_year,edition_label,isbn,links
+188,"Langages formels, Calculabilité et Complexité",Carton,,,,,3
+192,Introduction à l'algorithmique,"Thomas H. Cormen, Charles E. Leiserson, Clifford Stein, Ronald Rivest",,,,,1
+207,Algorithmique parallèle,Legrand,,,,,1
+229,Logique et fondements de l'informatique,"Rougemont, Lassaigne",,,,,2
+388,Algorithmique algébrique,"P. Naudin, C. Quitté",,,,,1
+827,Algorithmique algébrique avec exercices corrigés,NAUDIN P.; QUITTE C.,Masson,,,,1
+1107,Algorithmique algébrique,P. Naudin; C. Quitté,Masson,1992,,,1
+1185,Introduction à l'algorithmique. Cours et exercices,Cormen,,,2,,1
+1550,Algorithmique. 3ème,"CORMEN, Thomas H. et al.",Dunod,,,,2
+1566,Algorithmique (Agrégation),"HADDAD, Serge",,,,,1
+1820,Algorithmique : cours avec 957 exercices et 158 problèmes,Cormen,,,4e édition,,1
+1829,Algorithmique du texte,Crochemore,,,,,1
+1837,"Langages formels, Calculabilité et Complexité : cours et exercices corrigés",Carton; Perrin,,,,,1
+1855,Logique et complexité,Lassaigne,,,Édition anglaise mentionnée : 2004,,1
+1859,"Logique et fondements de l’informatique : logique du 1er ordre, calculabilité et lambda-calcul",Lassaigne2,,,,,1
+2487,Algorithmique numérique et Ada,J.-E. Rombaldi,Masson,1994,,,1
+2632,Introduction à l’algorithmique,"CORMEN T. H., LEISERSON C. E., RIVEST R. L., STEIN C.",Dunod,,,,1
+2642,Algorithmique et optimisation,"DARTE A., VAUDENAY S.",Dunod,,,,1
+2835,Algorithmique algébrique avec exercices corrigés,NAUDIN P. & QUITTE C.,Masson,,,,1
+3158,Introduction to Algorithms,"Cormen, Thomas H., Charles Leiserson et Ronald Rivest",MIT Press,2001,2nd ed.,,1
+3159,Introduction à l’algorithmique,"Cormen, Thomas H., Charles Leiserson et Ronald Rivest",Dunod,1994,"Traduction française, 1ère éd.",,2
+```
