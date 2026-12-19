@@ -13,3 +13,9 @@ The [Bibliothèque nationale de France](https://catalogue.bnf.fr/ark:/12148/cb42
 The [SQL correction](../../sql/data/05_link_rennes_references.sql) links each source row to a single existing book and records the confirmed title and citation in its review notes. The original CSV and raw staging fields stay intact. The publication details apply to these citations. The script leaves shared book metadata unchanged.
 
 Run with psql for a rollback by default. Use `-v apply=1` only on a catalog with the three outstanding rows and matching books. The script looks up books by their metadata and rejects multiple matches or previously handled rows.
+
+## Applied result
+
+[Three source links](../../tmp/rennes_references_applied.txt) were added to the reconstructed catalog. It contains 2,509 books and 3,207 source links. [Restore validation](../../tmp/rennes_validation.txt) passed and the restored query output matched the [post-commit records](../../tmp/rennes_references_after.txt) exactly. The [two remaining rows](../../tmp/rennes_remaining.txt) are Al Fakir and the detached year 2022.
+
+The separate PostgreSQL export `agregation-bibliography-2509-rennes.dump` has SHA-256 `7a9352f81f8e3940647f839f2f569ea4f3dc21a6eca706d6a5cefe4f6f0808c5`.

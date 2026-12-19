@@ -2118,3 +2118,113 @@ book_id,title,authors,publisher,publication_year,edition_label,isbn,links
 3158,Introduction to Algorithms,"Cormen, Thomas H., Charles Leiserson et Ronald Rivest",MIT Press,2001,2nd ed.,,1
 3159,Introduction à l’algorithmique,"Cormen, Thomas H., Charles Leiserson et Ronald Rivest",Dunod,1994,"Traduction française, 1ère éd.",,2
 ```
+
+## 2026-12-19 10:19:35 UTC — Back up verified in custom format before restore checks
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `fe1a8fa`.
+- Command `docker exec catalog16 pg_dump -U postgres -Fc -f /tmp/agregation-bibliography-2509-rennes.dump verified`
+- SUCCESS, exit 0.
+
+## 2026-12-19 10:19:41 UTC — Create a fresh database for the confirmed-title backup
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `fe1a8fa`.
+- Command `docker exec catalog16 createdb -U postgres restored_rennes`
+- SUCCESS, exit 0.
+
+## 2026-12-19 10:19:42 UTC — Restore and check the new catalog export
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `fe1a8fa`.
+- Command `docker exec -i catalog16 pg_restore -U postgres --single-transaction --exit-on-error -d restored_rennes < /workspace/agregation-bibliography-2509-rennes.dump`
+- SUCCESS, exit 0.
+
+## 2026-12-19 10:19:43 UTC — Run integrity checks on restored_rennes
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `fe1a8fa`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d restored_rennes -f - < sql/10_validate_database.sql`
+- SUCCESS, exit 0. Report saved to `tmp/rennes_validation.txt`.
+
+```text
+table_name | constraint_name
+------------+-----------------
+(0 rows)
+
+ book_in_cycle
+---------------
+(0 rows)
+
+ problem
+---------
+(0 rows)
+
+ isbn | books | book_ids
+------+-------+----------
+(0 rows)
+
+ book_id | title | isbn
+---------+-------+------
+(0 rows)
+
+ book_id | title | publication_year
+---------+-------+------------------
+(0 rows)
+
+ import_row_id | batch_id | source_row_number
+---------------+----------+-------------------
+(0 rows)
+
+ book_id | name | copies
+---------+------+--------
+(0 rows)
+
+ books | dependencies | essential | isolated_books | staged_rows | rows_to_handle
+-------+--------------+-----------+----------------+-------------+----------------
+  2509 |            0 |         0 |           2509 |        3082 |              2
+(1 row)
+
+    exam     | exam_day_status | books
+-------------+-----------------+-------
+ Mathematics | AVAILABLE       |   563
+ Mathematics | COUNT_UNKNOWN   |    13
+ Mathematics | MUST_BUY        |  1933
+(3 rows)
+
+ exam_without_center
+---------------------
+(0 rows)
+```
+
+## 2026-12-19 10:19:48 UTC — Compare the restored Rennes rows and matches byte-for-byte with the committed result
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `fe1a8fa`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d restored_rennes --csv -f - < sql/diagnostics/review_rennes_references.sql | cmp - tmp/rennes_references_after.txt`
+- SUCCESS, exit 0.
+
+## 2026-12-19 10:19:49 UTC — Check which two incomplete records remain after the restore
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `fe1a8fa`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d restored_rennes -f - < sql/diagnostics/review_import_mismatches.sql`
+- SUCCESS, exit 0. Report saved to `tmp/rennes_remaining.txt`.
+
+```text
+Expanded display is on.
+-[ RECORD 1 ]---------+--------------------------------------------------------------------
+source_filename       | sites.google.com__site__lauragaymath__agregation__bibliographie.csv
+source_row_number     | 2
+import_row_id         | bb124fee-e8f4-40fb-b65b-b37d76a96434
+processing_notes      | Missing title
+author_raw            | Al Fakir
+title_raw             |
+copy_count_raw        |
+source_url_raw        |
+ocr_transcription_raw |
+-[ RECORD 2 ]---------+--------------------------------------------------------------------
+source_filename       | sites.google.com__view__newmegamaths__agregation.csv
+source_row_number     | 117
+import_row_id         | 93f615d0-921b-42bc-862e-fb52cff3fe10
+processing_notes      | Missing title
+author_raw            | 2022
+title_raw             |
+copy_count_raw        |
+source_url_raw        |
+ocr_transcription_raw |
+```
