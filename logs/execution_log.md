@@ -1697,3 +1697,15 @@ Counter({'jury PDF': 125, 'Rennes HTML': 124, 'CSV': 26})
 Check original layout manually for IDs: [1038, 1039, 2626, 2640, 2641]
 Wrote linked_evidence.csv and volume_checks.csv in tmp/second_pass
 ```
+
+## 2026-12-19 09:58:22 UTC — Document edition decisions and manual checks for all pairs (check_likely_sources.py, review_remaining_duplicates.py, tmp/second_pass and data/review/second_pass)
+
+- Test environment, HEAD `7cc3441`. Offline Python checks.
+- Command `/tmp/bibenv/bin/python scripts/python/document_pair_review.py`
+- SUCCESS, exit 0.
+
+```text
+Reviewed 127 disjoint pairs, 254 records, 275 source links. {'RECOMMEND': 4, 'HOLD': 120, 'CHECK YEAR': 1, 'CHECK HOLDINGS': 2}
+Recommended pairs: [(782, 2793), (1004, 1105), (1014, 1350), (540, 2601)]
+Held pairs with related dated or edition-specific entries: 15
+```
