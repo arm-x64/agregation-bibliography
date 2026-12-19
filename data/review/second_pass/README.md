@@ -1,10 +1,21 @@
-# Remaining duplicate candidates
+# Second duplicate review and four completed merges
 
-The read-only scan covered 2,513 books in the PostgreSQL 16 restore after the first 688 merges. The reports use IDs from that restore. No books were changed.
+**The reconstructed PostgreSQL catalog now has 2,509 books.** The second pass merged four pairs and left the other 123 shortlisted pairs untouched. Both passes together consolidated 692 duplicate records from the original 3,201 books.
+
+| Retained ID | Removed ID | Edition retained | Source links after merge |
+|---:|---:|---|---:|
+| 540 | 2601 | Briane and Pagès, 3rd | 2 |
+| 782 | 2793 | Lion, 2nd | 2 |
+| 1014 | 1350 | Hauchecorne, 2nd, 2007 | 10 |
+| 1105 | 1004 | Demailly, 4th, 2016 | 11 |
+
+The [transaction](../../../sql/data/04_merge_reviewed_pairs.sql) moved five links, preserved all 3,204 source links and 576 holdings, and retained earlier merge notes. The two ISBN pairs now use ISBN-13 with the ISBN-10 in the notes. Book 1014 retains both subject descriptions. The two editions specified in titles now also appear in the edition field.
+
+See the [eight original records](../../../tmp/second_pass/before_merge.csv), [four survivors](../../../tmp/second_pass/after_merge.csv), [transaction output](../../../tmp/second_pass/merge_applied.txt) and [validation results](../../../tmp/second_pass/validation_after_merge.txt). The SQL defaults to rollback and checks the pre-merge snapshot before writing. These IDs belong to the reconstructed database.
 
 ## Review of the 127 shortlisted pairs
 
-**Four pairs have enough evidence for a same-edition merge.** The [decision register](decisions.csv) covers all 254 records in [likely.csv](likely.csv). It records recommendations only. No merge was applied.
+The [decision register](decisions.csv) covers all 254 records in [likely.csv](likely.csv). These files preserve the original review of the 2,513-book snapshot. All four `RECOMMEND` decisions have been applied.
 
 | Decision | Pairs | Evidence or next check |
 |---|---:|---|

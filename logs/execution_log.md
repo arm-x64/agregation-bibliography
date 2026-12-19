@@ -1782,3 +1782,115 @@ DO
 
 ROLLBACK
 ```
+
+## 2026-12-19 10:03:23 UTC — Commit four reviewed merges in the reconstructed verified catalog
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `fc046d7`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d verified -v apply=1 -f - < sql/data/04_merge_reviewed_pairs.sql`
+- SUCCESS, exit 0. Report saved to `tmp/second_pass/merge_applied.txt`.
+
+```text
+BEGIN
+SET
+SET
+LOCK TABLE
+CREATE TABLE
+INSERT 0 8
+DO
+SELECT 3204
+SELECT 576
+UPDATE 4
+UPDATE 5
+DELETE 4
+DO
+ duplicate_id | survivor_id | links_moved | links_after
+--------------+-------------+-------------+-------------
+         2601 |         540 |           1 |           2
+         2793 |         782 |           1 |           2
+         1350 |        1014 |           2 |          10
+         1004 |        1105 |           1 |          11
+(4 rows)
+
+ books | source_links | holdings
+-------+--------------+----------
+  2509 |         3204 |      576
+(1 row)
+
+COMMIT
+```
+
+## 2026-12-19 10:03:24 UTC — Inspect edition labels, identifiers, notes and source counts after commit
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `fc046d7`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d verified --csv -f - < sql/diagnostics/review_second_pass.sql`
+- SUCCESS, exit 0. Report saved to `tmp/second_pass/after_merge.csv`.
+
+```text
+book_id,title,authors,publisher,edition_label,publication_year,isbn,subject,language,subtitle,volume,source_links,copies,notes
+540,"Théorie de l’intégration Cours et exercices, 3ème édition",BRIANE M.; PAGÈS G.,Vuibert,3e édition,,,,,,,2,3,Merged duplicate book(s): 2601.
+782,Algèbre pour la licence Cours et exercices (2ème édition),LION G.,Vuibert,2e édition,,,,,,,2,1,Merged duplicate book(s): 2793.
+1014,Les contre-exemples en mathématiques,Bertrand Hauchecorne,Éditions Ellipses,2e édition,2007,9782729834180,Fondements; Mathématiques; contre-exemples,,,,10,,"Merged duplicate book(s): 95, 1375, 1511, 1616, 2029, 2079, 2314.
+Merged duplicate book(s): 1242.
+ISBN-10: 2729834184
+Merged duplicate book(s): 1350."
+1105,Analyse numérique et équations différentielles,Jean-Pierre Demailly,EDP Sciences,4e édition,2016,9782759819263,Analyse numérique; équations différentielles ordinaires; méthodes numériques,,,,11,,"La bibliographie de Toulouse le recommande pour les équations différentielles; édition papier.
+Merged duplicate book(s): 976, 1192, 1724, 1768, 1893, 2342, 2975, 3013, 3168.
+ISBN-10: 2759819264
+Merged duplicate book(s): 1004."
+```
+
+## 2026-12-19 10:03:28 UTC — Run project validation on the merged verified database
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `fc046d7`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d verified -f - < sql/10_validate_database.sql`
+- SUCCESS, exit 0. Report saved to `tmp/second_pass/validation_after_merge.txt`.
+
+```text
+table_name | constraint_name
+------------+-----------------
+(0 rows)
+
+ book_in_cycle
+---------------
+(0 rows)
+
+ problem
+---------
+(0 rows)
+
+ isbn | books | book_ids
+------+-------+----------
+(0 rows)
+
+ book_id | title | isbn
+---------+-------+------
+(0 rows)
+
+ book_id | title | publication_year
+---------+-------+------------------
+(0 rows)
+
+ import_row_id | batch_id | source_row_number
+---------------+----------+-------------------
+(0 rows)
+
+ book_id | name | copies
+---------+------+--------
+(0 rows)
+
+ books | dependencies | essential | isolated_books | staged_rows | rows_to_handle
+-------+--------------+-----------+----------------+-------------+----------------
+  2509 |            0 |         0 |           2509 |        3082 |              5
+(1 row)
+
+    exam     | exam_day_status | books
+-------------+-----------------+-------
+ Mathematics | AVAILABLE       |   563
+ Mathematics | COUNT_UNKNOWN   |    13
+ Mathematics | MUST_BUY        |  1933
+(3 rows)
+
+ exam_without_center
+---------------------
+(0 rows)
+```
