@@ -2362,3 +2362,11 @@ SUCCESS exit 0. sql/diagnostics/formulaire_editions.sql and De Boeck confirmed S
 NODE_PATH=/tmp/bib-test/node_modules node scripts/tests/newmegamaths_year.cjs
 
 SUCCESS exit 0. PGlite test (separate from PostgreSQL 17), scripts/tests/newmegamaths_year.sql with schema 01,05,06 and sql/data/06_resolve_missing_titles.sql. Conflict, batch, rollback, apply, provenance and rerun checks passed without warnings.
+
+## 2026-12-19 19:11:41 UTC — Read-only duplicate audit (d914816)
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH PYTHONPATH=/workspace/scratch/driver bash scripts/bash/audit_resolved.sh ../resolved ../duplicate-audit`
+
+SUCCESS exit 0, no warnings. PostgreSQL 17 verified restore, psycopg 3.3.10. scripts/python/find_duplicate_books.py proposed 264 merges and 43 missing-author comparisons. scripts/python/review_remaining_duplicates.py classified 123 likely pairs (246 books), 469 review and 472 conflicting pairs. 53 valid ISBN records, three matching pairs. No catalog edits.
+
+Spot check of the matching ISBN pairs in review.csv and conflicts.csv found strong matches 1027/1089 (2020, fifth edition) and 1002/1102 (2017, volume 1). Check 1023/1104 separately because their years disagree (2015 vs 2014).
