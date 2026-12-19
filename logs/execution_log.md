@@ -2266,3 +2266,49 @@ source_row_number |        author_raw        |                              titl
     2494 | Formulaire de maths : avec résumés de cours : Licence, prépas, CAPES |          | J.-E. Rombaldi; O. Rodot             |                             |               |        |                  |          |            |         |       |     1
 (2 rows)
 ```
+
+## 2026-12-19 10:55:19 UTC — Rehearse the missing-title fixes on a rebuilt partial catalog
+
+- Test environment: PostgreSQL 16 in a sandbox, database `rehearsal` (UTF-8). It holds only the two affected sources, rebuilt with `sql/01`–`08`, `sql/migrations/005_extend_import_mapping.sql`, `scripts/python/import_csv.py` on the two `data/csv_repaired` files, and `sql/09_load_books_from_import.sql`. It is NOT the real catalog; HEAD `5c85d3b`.
+- Script `sql/data/06_resolve_missing_titles.sql`
+- Command `psql -X -d rehearsal -f sql/data/06_resolve_missing_titles.sql` (rehearsal, rolled back)
+- SUCCESS, exit 0. The rebuilt catalog had the same two REVIEW_REQUIRED rows as the real one. Output saved to `tmp/missing_titles_dry_run.txt`.
+
+## 2026-12-19 10:55:19 UTC — Apply the missing-title fixes on the rebuilt partial catalog
+
+- Test environment: same `rehearsal` database, HEAD `5c85d3b`.
+- Script `sql/data/06_resolve_missing_titles.sql`
+- Command `psql -X -d rehearsal -v apply=1 -f sql/data/06_resolve_missing_titles.sql`
+- SUCCESS, exit 0, COMMIT. One new book (Al Fakir) and one completed book (Formulaire de maths), plus two source links. REVIEW_REQUIRED rows: 2 -> 0. Output saved to `tmp/missing_titles_applied.txt`.
+
+## 2026-12-19 10:55:19 UTC — Re-run the fix to check it refuses to run twice
+
+- Test environment: same `rehearsal` database, HEAD `5c85d3b`.
+- Command `psql -X -d rehearsal -v apply=1 -f sql/data/06_resolve_missing_titles.sql`
+- FAILURE as intended (exit 3): "Laura Gay row 2 (Al Fakir) is missing or already handled. No changes made". Nothing changed.
+
+## 2026-12-19 10:55:19 UTC — Validate the rebuilt partial catalog after the fixes
+
+- Test environment: same `rehearsal` database, HEAD `5c85d3b`.
+- Command `psql -X -d rehearsal -f sql/10_validate_database.sql`
+- SUCCESS, exit 0. Report saved to `tmp/missing_titles_validation.txt`.
+- Not yet run on the real catalog: apply `sql/data/06_resolve_missing_titles.sql` there (rehearsal first, then `-v apply=1`) after a backup.
+
+## 2026-12-19 18:56 UTC — Verify MégaMaths entry 83 (HEAD ed7822f)
+
+- Test environment, in-memory PostgreSQL via @electric-sql/pglite. Initial npm setup failed with ENOENT on the default cache. Installation succeeded with npm install --cache /tmp/bib-cache --prefix /tmp/bib-test --ignore-scripts @electric-sql/pglite.
+- Command and script: `NODE_PATH=/tmp/bib-test/node_modules node scripts/tests/newmegamaths_year.cjs` using sql/01_create_book.sql, sql/05_create_import_staging.sql and sql/data/04_fix_newmegamaths_year.sql.
+- SUCCESS (exit 0). Expected conflict rejected. Year, provenance, status and rerun checks passed without warnings. No production changes.
+- Archived PDFs inspected with pdftotext -layout. MégaMaths entry 83 confirms 2022 belongs to row 116. Rennes rows 21–23 give CAR14, CLRS10 and LDR93 only. Laura Gay row 2 gives Al Fakir without a title.
+
+## 2026-12-19 19:01:40 UTC — Verify relocated fixture during merge (358574c + 48d89df)
+
+Test only. `NODE_PATH=/tmp/bib-test/node_modules node scripts/tests/newmegamaths_year.cjs` with PGlite, sql/01_create_book.sql, sql/05_create_import_staging.sql and scripts/tests/newmegamaths_year.sql. SUCCESS, exit 0, conflict guard, year, provenance, status and rerun checks passed without warnings. The isolated fixture is superseded for catalog use by sql/data/06_resolve_missing_titles.sql.
+
+## 2026-12-19 19:02:35 UTC — Full correction test (3987ce3)
+
+FAILURE in PGlite test environment. `NODE_PATH=/tmp/bib-test/node_modules node scripts/tests/newmegamaths_year.cjs` using scripts/tests/newmegamaths_year.sql, sql/01, 05, 06 schema files and sql/data/06_resolve_missing_titles.sql. Expected a row 116 conflict but Al Fakir lookup failed first. No catalog changes.
+
+## 2026-12-19 19:03:01 UTC — Full correction retest (3987ce3)
+
+PGlite test environment. `NODE_PATH=/tmp/bib-test/node_modules node scripts/tests/newmegamaths_year.cjs` using scripts/tests/newmegamaths_year.sql, sql/01_create_book.sql, sql/05_create_import_staging.sql, sql/06_create_import_book_candidate_view.sql and sql/data/06_resolve_missing_titles.sql. Previous exit 1 caused by pending fixture batches. Marked fixture batches imported. SUCCESS exit 0. Conflict, cross-batch, duplicate year, rollback, apply, provenance and rerun checks passed without warnings. No production changes.
