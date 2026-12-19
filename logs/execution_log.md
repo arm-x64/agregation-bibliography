@@ -1668,3 +1668,18 @@ likely: 127 pairs, 254 books. {'additional': 21, 'proposal': 91, 'within proposa
 review: 473 pairs, 658 books. {'additional': 241, 'proposal': 173, 'missing author': 43, 'within proposal group': 16}, {'ISBN': 2, 'title': 371, 'similar title': 100}
 conflicts: 478 pairs, 417 books. {'additional': 477, 'proposal': 1}, {'ISBN': 1, 'title': 448, 'similar title': 29}
 ```
+
+## 2026-12-19 09:33:13 UTC — Verify finder metadata and trace likely pairs to staging rows within one snapshot
+
+- Test environment, HEAD `258238e`. PostgreSQL 16, verified restore, read-only via psycopg. SQL embedded in the Python script.
+- Command `DATABASE_URL='host=/tmp/bibsock user=postgres dbname=verified' PGOPTIONS='-c default_transaction_read_only=on' /tmp/bibenv/bin/python scripts/python/review_remaining_duplicates.py --finder-dir tmp/second_pass --output-dir data/review/second_pass`
+- SUCCESS, exit 0.
+
+```text
+2513 books, 499 IDs in 234 proposed groups
+Valid ISBNs: 54. Matching ISBN pairs: 5
+Traced 275 source links for 254 likely-match IDs.
+likely: 127 pairs, 254 books. {'additional': 21, 'proposal': 91, 'within proposal group': 15}, {'ISBN': 2, 'title': 125}
+review: 473 pairs, 658 books. {'additional': 241, 'proposal': 173, 'missing author': 43, 'within proposal group': 16}, {'ISBN': 2, 'title': 371, 'similar title': 100}
+conflicts: 478 pairs, 417 books. {'additional': 477, 'proposal': 1}, {'ISBN': 1, 'title': 448, 'similar title': 29}
+```

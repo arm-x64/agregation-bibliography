@@ -29,6 +29,14 @@ SELECT b.book_id AS id, b.title, b.authors, b.publisher, b.publication_year AS y
        (SELECT count(*) FROM book_source s WHERE s.book_id = b.book_id) AS sources
 FROM book b ORDER BY b.book_id
 """
+SOURCE_QUERY = """
+SELECT s.book_id, b.source_filename, r.source_row_number
+FROM book_source s
+JOIN import_row r USING (import_row_id)
+JOIN import_batch b USING (batch_id)
+WHERE s.book_id = ANY(%s)
+ORDER BY s.book_id, b.source_filename, r.source_row_number
+"""
 FIELDS = ("id", "title", "authors", "publisher", "year", "edition", "volume",
           "isbn", "subtitle", "language", "sources")
 DETAILS = ("volume", "year", "edition", "isbn", "publisher", "subtitle", "language")
@@ -143,8 +151,13 @@ def read_finder(directory, books):
             for row in csv.DictReader(stream):
                 a, b = (int(row[s + "_id"]) for s in (left, right))
                 for side, i in ((left, a), (right, b)):
-                    if books[i]["title"] != row[side + "_title"]:
-                        raise ValueError(f"Stale {filename} for book {i}")
+                    fields = {k: str(books[i][k] or "") for k in
+                              ("title", "authors", "publisher", "year", "edition")}
+                    fields["volume"] = normalise(books[i]["volume"])
+                    fields["isbn"] = normalise_isbn(books[i]["isbn"])
+                    for k, expected in fields.items():
+                        if expected != row[side + "_" + k]:
+                            raise ValueError(f"Stale {filename} for book {i}, field {k}")
                 pair = tuple(sorted((a, b)))
                 if a == b or pair in labels:
                     raise ValueError(f"Invalid pair {pair} in {filename}")
@@ -204,6 +217,20 @@ def audit(books, labels, roots):
         yield status, result
 
 
+def trace_likely(db, books, rows):
+    pairs = [(r["a_id"], r["b_id"]) for status, r in rows if status == "likely"]
+    ids = {i for pair in pairs for i in pair}
+    sources = defaultdict(list)
+    for row in db.execute(SOURCE_QUERY, (sorted(ids),)):
+        sources[row["book_id"]].append((row["source_filename"], row["source_row_number"]))
+    if any(len(sources[i]) != books[i]["sources"] for i in ids):
+        raise ValueError("Source counts changed during the scan")
+    for a, b in pairs:
+        for i in (a, b):
+            for filename, number in sources[i]:
+                yield a, b, i, filename, number
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--finder-dir", required=True, type=Path)
@@ -211,13 +238,20 @@ def main():
     args = parser.parse_args()
     with psycopg.connect(os.environ["DATABASE_URL"], row_factory=dict_row) as db:
         db.read_only = True
+        db.isolation_level = psycopg.IsolationLevel.REPEATABLE_READ
         books = {r["id"]: prepare(r) for r in db.execute(QUERY)}
-    labels, roots = read_finder(args.finder_dir, books)
-    rows = list(audit(books, labels, roots))
+        labels, roots = read_finder(args.finder_dir, books)
+        rows = list(audit(books, labels, roots))
+        sources = list(trace_likely(db, books, rows))
     print(f"{len(books)} books, {len(roots)} IDs in {len(set(roots.values()))} proposed groups")
     print(f"Valid ISBNs: {sum(bool(b['valid']) for b in books.values())}. "
           f"Matching ISBN pairs: {sum(r['match'] == 'ISBN' for _, r in rows)}")
     args.output_dir.mkdir(parents=True, exist_ok=True)
+    with (args.output_dir / "likely_sources.csv").open("w", encoding="utf-8", newline="") as out:
+        writer = csv.writer(out, lineterminator="\n")
+        writer.writerow(["a_id", "b_id", "book_id", "source_filename", "source_row_number"])
+        writer.writerows(sources)
+    print(f"Traced {len(sources)} source links for {len({s[2] for s in sources})} likely-match IDs.")
     fields = ["origin", "match", "authors", "shared", "missing_on_one_side", "conflicts",
               "cautions"] + [s + "_" + k for s in ("a", "b") for k in FIELDS]
     for status in ("likely", "review", "conflicts"):
