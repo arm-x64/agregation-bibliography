@@ -1633,3 +1633,38 @@ likely: 126 pairs, 252 books. {'proposal': 91, 'within proposal group': 15, 'add
 review: 487 pairs, 681 books. {'proposal': 173, 'missing author': 43, 'additional': 255, 'within proposal group': 16}, {'title': 371, 'similar title': 114, 'ISBN': 2}
 conflicts: 465 pairs, 392 books. {'proposal': 1, 'additional': 464}, {'title': 448, 'similar title': 15, 'ISBN': 2}
 ```
+
+## 2026-12-19 09:32:25 UTC — Test edition handling, author gaps, ambiguous matches and ISBN conversion
+
+- Test environment, HEAD `737bf55`. Offline Python checks.
+- Command `/tmp/bibenv/bin/python scripts/python/test_review_remaining_duplicates.py -v`
+- SUCCESS, exit 0.
+
+```text
+test_competing_editions (__main__.ReviewTests.test_competing_editions) ... ok
+test_conflicting_years_even_with_shared_isbn (__main__.ReviewTests.test_conflicting_years_even_with_shared_isbn) ... ok
+test_distinct_parts_and_tracks (__main__.ReviewTests.test_distinct_parts_and_tracks) ... ok
+test_equivalent_editions (__main__.ReviewTests.test_equivalent_editions) ... ok
+test_incomplete_or_unsafe_matches (__main__.ReviewTests.test_incomplete_or_unsafe_matches) ... ok
+test_isbn (__main__.ReviewTests.test_isbn) ... ok
+test_typo_review_and_different_numbers (__main__.ReviewTests.test_typo_review_and_different_numbers) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.003s
+
+OK
+```
+
+## 2026-12-19 09:32:29 UTC — Recheck title markers and ordinal edition labels against the restored books
+
+- Test environment, HEAD `737bf55`. PostgreSQL 16, verified restore, read-only via psycopg. SQL embedded in the Python script.
+- Command `DATABASE_URL='host=/tmp/bibsock user=postgres dbname=verified' PGOPTIONS='-c default_transaction_read_only=on' /tmp/bibenv/bin/python scripts/python/review_remaining_duplicates.py --finder-dir tmp/second_pass --output-dir data/review/second_pass`
+- SUCCESS, exit 0.
+
+```text
+2513 books, 499 IDs in 234 proposed groups
+Valid ISBNs: 54. Matching ISBN pairs: 5
+likely: 127 pairs, 254 books. {'additional': 21, 'proposal': 91, 'within proposal group': 15}, {'ISBN': 2, 'title': 125}
+review: 473 pairs, 658 books. {'additional': 241, 'proposal': 173, 'missing author': 43, 'within proposal group': 16}, {'ISBN': 2, 'title': 371, 'similar title': 100}
+conflicts: 478 pairs, 417 books. {'additional': 477, 'proposal': 1}, {'ISBN': 1, 'title': 448, 'similar title': 29}
+```

@@ -33,6 +33,12 @@ FIELDS = ("id", "title", "authors", "publisher", "year", "edition", "volume",
           "isbn", "subtitle", "language", "sources")
 DETAILS = ("volume", "year", "edition", "isbn", "publisher", "subtitle", "language")
 IGNORE = {"et", "and", "al", "dir", "direction", "collectif", "auteurs", "divers"}
+TITLE_MARKERS = {
+    "subject": {"analyse", "algebre", "geometrie", "probabilites"},
+    "track": {"mp", "mpsi", "mp2i", "pc", "pcsi", "psi", "pt", "ptsi", "bcpst"},
+    "exam": {"interne", "externe"},
+    "programming language": {"c", "ml", "java", "python", "ocaml"},
+}
 
 
 def isbn13(value):
@@ -54,6 +60,10 @@ def isbn13(value):
 def prepare(row):
     """Keep original values for inspection alongside comparison keys."""
     keys = {k: normalise(row[k]) for k in ("title", "volume", "edition", "subtitle", "language")}
+    # Fold unqualified ordinal labels only. Preserve "revue", years and other qualifiers.
+    edition = re.fullmatch(r"(\d{1,2})(?:e|eme|re|ere|er|st|nd|rd|th)?(?: ed| edition)?", keys["edition"])
+    if edition:
+        keys["edition"] = edition[1]
     valid = isbn13(row["isbn"])
     keys.update(year=row["year"], publisher=normalise_publisher(row["publisher"]),
                 isbn=valid or normalise_isbn(row["isbn"]))
@@ -70,6 +80,15 @@ def conflicts(a, b):
     track = r"\b[Mm]['’′](?!\w)"
     if bool(re.search(track, a["title"])) != bool(re.search(track, b["title"])):
         diff.append("M prime")
+    if x["title"] != y["title"]:
+        # A long series title can differ by only a subject, track, or part number.
+        left, right = set(x["title"].split()), set(y["title"].split())
+        for label, markers in TITLE_MARKERS.items():
+            if left & markers and right & markers and left & markers != right & markers:
+                diff.append(label)
+        roman = r"\b(?:I{1,3}|IV|VI{0,3}|IX|XI{0,3})\b"
+        if re.findall(roman, a["title"]) != re.findall(roman, b["title"]):
+            diff.append("Roman numeral")
     return diff
 
 
@@ -144,7 +163,7 @@ def audit(books, labels, roots):
     neighbors = defaultdict(set)
     for (i, j), reason in pairs.items():
         a, b = books[i], books[j]
-        if reason in ("title", "ISBN") and not conflicts(a, b):
+        if reason != "finder only" and not conflicts(a, b):
             if b["tokens"]:
                 neighbors[i].add(j)
             if a["tokens"]:
@@ -203,7 +222,8 @@ def main():
               "cautions"] + [s + "_" + k for s in ("a", "b") for k in FIELDS]
     for status in ("likely", "review", "conflicts"):
         group = [r for s, r in rows if s == status]
-        group.sort(key=lambda r: (r["origin"] != "proposal", normalise(r["a_title"]), r["a_id"], r["b_id"]))
+        group.sort(key=lambda r: (r["match"] != "ISBN", r["origin"] != "proposal",
+                                  normalise(r["a_title"]), r["a_id"], r["b_id"]))
         with (args.output_dir / (status + ".csv")).open("w", encoding="utf-8", newline="") as out:
             writer = csv.DictWriter(out, fields, lineterminator="\n")
             writer.writeheader()
