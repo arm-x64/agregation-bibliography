@@ -1709,3 +1709,40 @@ Reviewed 127 disjoint pairs, 254 records, 275 source links. {'RECOMMEND': 4, 'HO
 Recommended pairs: [(782, 2793), (1004, 1105), (1014, 1350), (540, 2601)]
 Held pairs with related dated or edition-specific entries: 15
 ```
+
+## 2026-12-19 10:02:02 UTC — Inspect the eight records in verified before merging
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `8141b69`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d verified --csv -f - < sql/diagnostics/review_second_pass.sql`
+- SUCCESS, exit 0. Report saved to `tmp/second_pass/before_merge.csv`.
+
+```text
+book_id,title,authors,publisher,edition_label,publication_year,isbn,subject,language,subtitle,volume,source_links,copies,notes
+540,"Théorie de l’intégration Cours et exercices, 3ème édition",BRIANE M.; PAGÈS G.,Vuibert,,,,,,,,1,3,
+782,Algèbre pour la licence Cours et exercices (2ème édition),LION G.,Vuibert,,,,,,,,1,1,
+1004,Analyse numérique et équations différentielles,Jean-Pierre Demailly,Éditions EDP Sciences,4e édition,2016,2759819264,,,,,1,,
+1014,Les contre-exemples en mathématiques,Bertrand Hauchecorne,Éditions Ellipses,2e édition,2007,2729834184,Fondements,,,,8,,"Merged duplicate book(s): 95, 1375, 1511, 1616, 2029, 2079, 2314."
+1105,Analyse numérique et équations différentielles,Jean-Pierre Demailly,EDP Sciences,4e édition,2016,9782759819263,Analyse numérique; équations différentielles ordinaires; méthodes numériques,,,,10,,"La bibliographie de Toulouse le recommande pour les équations différentielles; édition papier.
+Merged duplicate book(s): 976, 1192, 1724, 1768, 1893, 2342, 2975, 3013, 3168."
+1350,Les contre-exemples en mathématiques,Bertrand Hauchecorne,Ellipses,2,2007,9782729834180,Mathématiques; contre-exemples,,,,2,,Merged duplicate book(s): 1242.
+2601,"Théorie de l’intégration. Cours et exercices, 3ème édition","BRIANE M., PAGES G.",Vuibert,,,,,,,,1,,
+2793,Algèbre pour la licence. Cours et exercices (2ème édition),LION G.,Vuibert,,,,,,,,1,,
+```
+
+## 2026-12-19 10:02:09 UTC — Back up verified in custom format before restore checks
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `8141b69`.
+- Command `docker exec catalog16 pg_dump -U postgres -Fc -f /tmp/catalog-2513-before-second-pass.dump verified`
+- SUCCESS, exit 0.
+
+## 2026-12-19 10:02:16 UTC — Create isolated restore database before_pass_two
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `8141b69`.
+- Command `docker exec catalog16 createdb -U postgres before_pass_two`
+- SUCCESS, exit 0.
+
+## 2026-12-19 10:02:17 UTC — Test the catalog-2513-before-second-pass backup by restoring into before_pass_two
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `8141b69`.
+- Command `docker exec catalog16 pg_restore -U postgres --single-transaction --exit-on-error -d before_pass_two /tmp/catalog-2513-before-second-pass.dump`
+- SUCCESS, exit 0.
