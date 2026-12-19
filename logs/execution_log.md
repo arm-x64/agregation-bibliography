@@ -1683,3 +1683,17 @@ likely: 127 pairs, 254 books. {'additional': 21, 'proposal': 91, 'within proposa
 review: 473 pairs, 658 books. {'additional': 241, 'proposal': 173, 'missing author': 43, 'within proposal group': 16}, {'ISBN': 2, 'title': 371, 'similar title': 100}
 conflicts: 478 pairs, 417 books. {'additional': 477, 'proposal': 1}, {'ISBN': 1, 'title': 448, 'similar title': 29}
 ```
+
+## 2026-12-19 09:56:13 UTC — Verify all 127 pairs against staged sources, CSV files, jury PDF and Rennes HTML (Poppler pdftotext -raw, import_csv.py and review_remaining_duplicates.py)
+
+- Test environment, HEAD `a9daa9b`. PostgreSQL 16, verified restore, read-only via psycopg. SQL embedded in the Python script.
+- Command `DATABASE_URL='host=/tmp/bibsock user=postgres dbname=verified' PGOPTIONS='-c default_transaction_read_only=on' /tmp/bibenv/bin/python scripts/python/check_likely_sources.py`
+- SUCCESS, exit 0.
+
+```text
+2513 books. Reproduced 127 pairs, 254 IDs.
+275 links checked against 25 source files.
+Counter({'jury PDF': 125, 'Rennes HTML': 124, 'CSV': 26})
+Check original layout manually for IDs: [1038, 1039, 2626, 2640, 2641]
+Wrote linked_evidence.csv and volume_checks.csv in tmp/second_pass
+```
