@@ -1746,3 +1746,39 @@ Merged duplicate book(s): 976, 1192, 1724, 1768, 1893, 2342, 2975, 3013, 3168."
 - Test environment, PostgreSQL 16 in catalog16, HEAD `8141b69`.
 - Command `docker exec catalog16 pg_restore -U postgres --single-transaction --exit-on-error -d before_pass_two /tmp/catalog-2513-before-second-pass.dump`
 - SUCCESS, exit 0.
+
+## 2026-12-19 10:03:11 UTC — Rehearse the four reviewed merges on the restored backup with rollback
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `295422e`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d before_pass_two -f - < sql/data/04_merge_reviewed_pairs.sql`
+- SUCCESS, exit 0. Report saved to `tmp/second_pass/merge_dry_run.txt`.
+
+```text
+BEGIN
+SET
+SET
+LOCK TABLE
+CREATE TABLE
+INSERT 0 8
+DO
+SELECT 3204
+SELECT 576
+UPDATE 4
+UPDATE 5
+DELETE 4
+DO
+ duplicate_id | survivor_id | links_moved | links_after
+--------------+-------------+-------------+-------------
+         2601 |         540 |           1 |           2
+         2793 |         782 |           1 |           2
+         1350 |        1014 |           2 |          10
+         1004 |        1105 |           1 |          11
+(4 rows)
+
+ books | source_links | holdings
+-------+--------------+----------
+  2509 |         3204 |      576
+(1 row)
+
+ROLLBACK
+```
