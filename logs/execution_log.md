@@ -2247,6 +2247,26 @@ source_row_number | author_raw | subject_raw | processing_status | book_id | pro
 (1 row)
 ```
 
+## 2026-12-19 10:22:01 UTC — Examine MégaMaths rows 116 and 117 and search for both print and digital identifiers
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `5c85d3b`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d verified -f - < sql/diagnostics/review_megamaths_formulaire.sql`
+- SUCCESS, exit 0. Report saved to `tmp/formulaire_before.txt`.
+
+```text
+source_row_number |        author_raw        |                              title_raw                               | publication_year_raw | processing_status | book_id | processing_notes
+-------------------+--------------------------+----------------------------------------------------------------------+----------------------+-------------------+---------+------------------
+               116 | J.-E. Rombaldi; O. Rodot | Formulaire de maths : avec résumés de cours : Licence, prépas, CAPES |                      | IMPORTED          |    2494 |
+               117 | 2022                     |                                                                      |                      | REVIEW_REQUIRED   |         | Missing title
+(2 rows)
+
+ book_id |                                title                                 | subtitle |               authors                |          publisher          | edition_label | volume | publication_year | language |    isbn    | subject | notes | links
+---------+----------------------------------------------------------------------+----------+--------------------------------------+-----------------------------+---------------+--------+------------------+----------+------------+---------+-------+-------
+    1024 | Formulaire de maths Avec résumés de cours                            |          | Olivier Rodot, Jean-Étienne Rombaldi | Éditions De Boeck Supérieur |               |        |             2022 |          | 2807339883 |         |       |     1
+    2494 | Formulaire de maths : avec résumés de cours : Licence, prépas, CAPES |          | J.-E. Rombaldi; O. Rodot             |                             |               |        |                  |          |            |         |       |     1
+(2 rows)
+```
+
 ## 2026-12-19 10:55:19 UTC — Rehearse the missing-title fixes on a rebuilt partial catalog
 
 - Test environment: PostgreSQL 16 in a sandbox, database `rehearsal` (UTF-8). It holds only the two affected sources, rebuilt with `sql/01`–`08`, `sql/migrations/005_extend_import_mapping.sql`, `scripts/python/import_csv.py` on the two `data/csv_repaired` files, and `sql/09_load_books_from_import.sql`. It is NOT the real catalog; HEAD `5c85d3b`.
@@ -2292,6 +2312,32 @@ FAILURE in PGlite test environment. `NODE_PATH=/tmp/bib-test/node_modules node s
 ## 2026-12-19 19:03:01 UTC — Full correction retest (3987ce3)
 
 PGlite test environment. `NODE_PATH=/tmp/bib-test/node_modules node scripts/tests/newmegamaths_year.cjs` using scripts/tests/newmegamaths_year.sql, sql/01_create_book.sql, sql/05_create_import_staging.sql, sql/06_create_import_book_candidate_view.sql and sql/data/06_resolve_missing_titles.sql. Previous exit 1 caused by pending fixture batches. Marked fixture batches imported. SUCCESS exit 0. Conflict, cross-batch, duplicate year, rollback, apply, provenance and rerun checks passed without warnings. No production changes.
+
+## 2026-12-19 19:09:50 UTC — Create a fresh local test database for the downloadable copy
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `fc0266e`.
+- Command `docker exec catalog16 createdb -U postgres rennes_full_check`
+- SUCCESS, exit 0.
+
+## 2026-12-19 19:09:51 UTC — Restore the byte-verified Rennes download
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `fc0266e`.
+- Command `docker exec -i catalog16 pg_restore -U postgres -d rennes_full_check --single-transaction --exit-on-error < /workspace/shared/downloads/agregation-bibliography-2509-rennes.dump`
+- SUCCESS, exit 0.
+
+## 2026-12-19 19:09:52 UTC — Rehearse the upstream publisher corrections on the complete Rennes backup
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `fc0266e`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d rennes_full_check -f - < sql/data/06_resolve_missing_titles.sql`
+- FAILURE, exit 3. Report saved to `tmp/rennes_publisher_preflight.txt`.
+
+```text
+BEGIN
+SET
+LOCK TABLE
+psql:<stdin>:141: ERROR:  Another Formulaire de maths book or this ISBN already exists. Review the duplicate first. No changes made
+CONTEXT:  PL/pgSQL function inline_code_block line 81 at RAISE
+```
 
 ## 2026-12-19 19:08:57 UTC — Isolated PostgreSQL 17.12 catalog (2f7658d)
 

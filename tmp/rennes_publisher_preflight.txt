@@ -1,0 +1,5 @@
+BEGIN
+SET
+LOCK TABLE
+psql:<stdin>:141: ERROR:  Another Formulaire de maths book or this ISBN already exists. Review the duplicate first. No changes made
+CONTEXT:  PL/pgSQL function inline_code_block line 81 at RAISE
