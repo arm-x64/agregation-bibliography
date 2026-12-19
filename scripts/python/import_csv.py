@@ -88,7 +88,8 @@ def import_csv(
     database_url: str,
     encoding: str,
     delimiter: str | None,
-    description: str | None
+    description: str | None,
+    allow_duplicate: bool = False
 ) -> tuple[str, int]:
 
     raw_bytes = file_path.read_bytes()
@@ -102,6 +103,22 @@ def import_csv(
 
     with psycopg.connect(database_url) as connection:
         with connection.transaction():
+
+            if not allow_duplicate:
+                already = connection.execute(
+                    """
+                    SELECT source_filename
+                    FROM import_batch
+                    WHERE file_checksum = %s OR source_filename = %s
+                    LIMIT 1
+                    """,
+                    (checksum, file_path.name)
+                ).fetchone()
+                if already:
+                    raise ValueError(
+                        f"Already imported as '{already[0]}'. "
+                        "Use --allow-duplicate to import it again."
+                    )
 
             batch = connection.execute(
                 """
@@ -181,6 +198,12 @@ def main():
         help="Optional description of the source file."
     )
 
+    parser.add_argument(
+        "--allow-duplicate",
+        action="store_true",
+        help="Import even if a file with the same checksum or name was already imported."
+    )
+
     args = parser.parse_args()
 
     database_url = os.environ.get("DATABASE_URL")
@@ -205,7 +228,8 @@ def main():
             database_url=database_url,
             encoding=args.encoding,
             delimiter=args.delimiter,
-            description=args.description
+            description=args.description,
+            allow_duplicate=args.allow_duplicate
         )
 
         print("CSV import completed successfully.")

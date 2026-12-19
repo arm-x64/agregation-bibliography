@@ -21,6 +21,9 @@
 --   * publication years are accepted only as a four-digit year or a
 --     four-digit year range; other text is preserved in staging and
 --     produces a NULL publication_year.
+--   * the "notes" column of a CSV becomes book.notes of a newly created
+--     book. Other extra columns (source URL, shelf mark, ...) stay in
+--     import_row.raw_data and in the view import_book_candidate.
 -- To skip a row, set its processing_status to 'IGNORED' beforehand.
 -- Rows needing review: diagnostics/review_import_mismatches.sql
 -- ============================================================
@@ -138,7 +141,7 @@ BEGIN
             IF target_book_id IS NULL THEN
                 INSERT INTO book (
                     title, volume, authors, publisher, edition_label,
-                    publication_year, isbn, subject
+                    publication_year, isbn, subject, notes
                 )
                 VALUES (
                     parts[1],
@@ -148,7 +151,8 @@ BEGIN
                     NULLIF(btrim(rec.edition_raw), ''),
                     clean_year,
                     clean_isbn,
-                    NULLIF(btrim(rec.subject_raw), '')
+                    NULLIF(btrim(rec.subject_raw), ''),
+                    NULLIF(btrim(rec.notes_raw), '')
                 )
                 RETURNING book_id INTO target_book_id;
             END IF;

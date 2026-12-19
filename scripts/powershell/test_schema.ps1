@@ -53,6 +53,8 @@ $freshDb = "agreg_test_fresh_$suffix"
 $migrationDb = "agreg_test_migration_$suffix"
 $fixDb = "agreg_test_fix_$suffix"
 $completeDb = "agreg_test_complete_$suffix"
+$mappingDb = "agreg_test_mapping_$suffix"
+$skipMigrationRequested = $SkipMigration.IsPresent
 $dumpFile = Join-Path ([System.IO.Path]::GetTempPath()) "agreg_dump_$suffix.sql"
 
 # Runs SQL (from -Sql or -File) and returns the output. Throws on error.
@@ -238,6 +240,58 @@ WHERE l.name = 'Exam center library' AND b.title IN ('Set', 'Single', 'No count'
     $years = Invoke-Sql -Database $freshDb -Sql "SELECT coalesce((SELECT publication_year::text FROM book WHERE title = 'Ambiguous year'), 'NULL') || '/' || (SELECT publication_year::text FROM book WHERE title = 'Year range');"
     Assert-Equal $years 'NULL/2017' 'ambiguous year text ignored, year range parsed'
 
+    Write-Host '== Extra columns of the newer CSV layouts'
+    Invoke-Sql -Database $freshDb -Sql @'
+WITH batch AS (
+    INSERT INTO import_batch(source_filename, batch_status)
+    VALUES ('layout_extra.csv', 'IMPORTED') RETURNING batch_id
+)
+INSERT INTO import_row(batch_id, source_row_number, raw_data)
+SELECT batch.batch_id, v.n, v.d::jsonb
+FROM batch, (VALUES
+    (1, '{"title":"Layout notes","author":"A","publisher":"","notes":"verify the edition","source":"https://example.org/a","cote":"03.58 PER 26","reference_key":"k1","lessons":"101;102"}'),
+    (2, '{"title":"Layout url","source_url":"https://example.org/b"}'),
+    (3, '{"Titre":"Layout ref","URL / Référence":"https://example.org/c"}')
+) AS v(n, d);
+'@ | Out-Null
+    Invoke-Sql -Database $freshDb -File (Join-Path $sqlDir '09_load_books_from_import.sql') | Out-Null
+
+    $mapped = Invoke-Sql -Database $freshDb -Sql @'
+SELECT concat_ws('|', source_url_raw, shelf_mark_raw, reference_key_raw, lessons_raw, coalesce(publisher_raw, 'NULL'))
+FROM import_book_candidate WHERE source_filename = 'layout_extra.csv' AND source_row_number = 1;
+'@
+    Assert-Equal $mapped 'https://example.org/a|03.58 PER 26|k1|101;102|NULL' 'source, cote, reference_key, lessons mapped; empty cell is NULL'
+    $urls = Invoke-Sql -Database $freshDb -Sql "SELECT string_agg(source_url_raw, ',' ORDER BY source_row_number) FROM import_book_candidate WHERE source_filename = 'layout_extra.csv';"
+    Assert-Equal $urls 'https://example.org/a,https://example.org/b,https://example.org/c' 'source, source_url and URL / Référence all map to source_url_raw'
+    $note = Invoke-Sql -Database $freshDb -Sql "SELECT notes FROM book WHERE title = 'Layout notes';"
+    Assert-Equal $note 'verify the edition' 'CSV notes copied to book.notes'
+
+    Write-Host '== Duplicate guard of scripts/python/import_csv.py'
+    if (-not (Get-Command uv -ErrorAction SilentlyContinue)) {
+        Write-Warning 'uv not found; duplicate guard test skipped.'
+    }
+    else {
+        $guardCsv = Join-Path $env:TEMP "agreg_guard_$suffix.csv"
+        "title,author`nGuard book,Someone" | Set-Content -Encoding UTF8 $guardCsv
+        $savedUrl = $env:DATABASE_URL
+        $env:DATABASE_URL = if ($PgHost.StartsWith('/')) { "postgresql://$User@/${freshDb}?host=$PgHost" } else { "postgresql://$User@$PgHost/$freshDb" }
+        try {
+            $importer = Join-Path $projectRoot 'scripts\python\import_csv.py'
+            $first = uv run python $importer $guardCsv 2>&1 | Out-String
+            if ($LASTEXITCODE -ne 0) { throw "FAIL: first import failed: $first" }
+            $second = uv run python $importer $guardCsv 2>&1 | Out-String
+            if ($LASTEXITCODE -eq 0 -or $second -notmatch 'Already imported') { throw "FAIL: second import was not refused: $second" }
+            Write-Host '  ok, rejected: importing the same file twice'
+            $third = uv run python $importer $guardCsv --allow-duplicate 2>&1 | Out-String
+            if ($LASTEXITCODE -ne 0) { throw "FAIL: --allow-duplicate import failed: $third" }
+            Write-Host '  ok: --allow-duplicate imports it again'
+        }
+        finally {
+            $env:DATABASE_URL = $savedUrl
+            Remove-Item $guardCsv -ErrorAction SilentlyContinue
+        }
+    }
+
     Write-Host '== Cycle detection in sql/10_validate_database.sql'
     Invoke-Sql -Database $freshDb -Sql @'
 ALTER TABLE dependency DISABLE TRIGGER trg_prevent_dependency_cycles;
@@ -299,6 +353,24 @@ SELECT (SELECT COUNT(*) FROM book) || ' books, '
 '@
             Write-Host "  $summary"
         }
+    }
+
+    $mappingNeeded = Invoke-Sql -Database $SourceDatabase -Sql "SELECT to_regclass('public.import_book_candidate') IS NOT NULL AND NOT EXISTS (SELECT 1 FROM information_schema.columns WHERE table_name = 'import_book_candidate' AND column_name = 'notes_raw');"
+    if (-not $skipMigrationRequested -and $mappingNeeded -eq 't') {
+        Write-Host "== Migration 005 (extended CSV mapping) on a copy of '$SourceDatabase'"
+        & $pgDump @connectionArgs -f $dumpFile $SourceDatabase 2>&1 | Out-Null
+        if ($LASTEXITCODE -ne 0) { throw "Could not dump '$SourceDatabase'." }
+        New-ScratchDatabase $mappingDb
+        Invoke-Sql -Database $mappingDb -File $dumpFile | Out-Null
+        $before = Invoke-Sql -Database $mappingDb -Sql 'SELECT COUNT(*) FROM import_book_candidate;'
+        Invoke-Sql -Database $mappingDb -File (Join-Path (Join-Path $sqlDir 'migrations') '005_extend_import_mapping.sql') | Out-Null
+        $after = Invoke-Sql -Database $mappingDb -Sql 'SELECT COUNT(*) FROM import_book_candidate;'
+        Assert-Equal $after $before 'view still returns every imported row'
+        $cols = Invoke-Sql -Database $mappingDb -Sql "SELECT COUNT(*) FROM information_schema.columns WHERE table_name = 'import_book_candidate' AND column_name IN ('notes_raw', 'source_url_raw', 'shelf_mark_raw', 'reference_key_raw', 'lessons_raw');"
+        Assert-Equal $cols 5 'five new mapped columns'
+        Invoke-Sql -Database $mappingDb -File (Join-Path $sqlDir '09_load_books_from_import.sql') | Out-Null
+        Invoke-Sql -Database $mappingDb -File (Join-Path (Join-Path $sqlDir 'migrations') '005_extend_import_mapping.sql') | Out-Null
+        Write-Host '  ok: migration is safe to re-run, loader still works'
     }
 
     if ($state -eq 'current') {
@@ -363,5 +435,6 @@ finally {
     Remove-ScratchDatabase $migrationDb
     Remove-ScratchDatabase $fixDb
     Remove-ScratchDatabase $completeDb
+    Remove-ScratchDatabase $mappingDb
     Remove-Item $dumpFile -ErrorAction SilentlyContinue
 }

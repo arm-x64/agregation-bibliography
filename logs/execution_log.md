@@ -601,3 +601,42 @@ all entries: `68a0db10d6ee2e5096fafbd939d79b5827ccf849` (all changes uncommitted
 - **Environment:** production (the real database); backup taken just before.
 - **Result:** SUCCESS, exit 0. `UPDATE 4` (import_batch), `UPDATE 1` (location), `COMMIT`. Rows per batch unchanged (444, 36, 449, 30); the exam center is linked to `agreg.org__data__uploads__rapports__rapport_2026.csv`. Validation clean; summary `1086|0|0|1086|959|0`; Mathematics AVAILABLE 563, COUNT_UNKNOWN 13, MUST_BUY 510.
 - **Git commit (HEAD):** `4ffe3d9068e41eaa24ad4d029a059813d1923db9` (changes uncommitted).
+
+---
+
+## 2026-12-19 06:41 +01:00 — Dry run of the batch CSV import (no database access)
+
+- **Script:** `scripts/powershell/import_all_csv.ps1` (new); **command:** `$env:DATABASE_URL='postgresql://postgres@localhost:5432/agregation-bibliography'; .\scripts\powershell\import_all_csv.ps1 -DryRun` (no password in the URL; nothing is connected to in a dry run).
+- **Environment:** development.
+- **Result:** SUCCESS, exit 0. Lists the 44 files; 1 excluded (`…InformationsRentree2.csv`, exam subjects, not books). The 4 already-imported files are listed too; the importer's new duplicate guard skips them in a real run.
+- **Git commit (HEAD):** `22e335c03df662ffc31bddda5d34341e7bd1a8e5` (changes uncommitted).
+
+---
+
+## 2026-12-19 06:42–06:43 +01:00 — `test_schema.ps1` with the extended mapping, the duplicate guard and migration 005 (three runs)
+
+- **Script:** `scripts/powershell/test_schema.ps1` (updated: new-column mapping, `notes`, duplicate guard of `import_csv.py` through a real run against a scratch database, migration `005` on a copy of the real database). Files changed before these runs: `sql/06_create_import_book_candidate_view.sql`, `sql/09_load_books_from_import.sql`, `sql/migrations/005_extend_import_mapping.sql`, `scripts/python/import_csv.py`.
+- **Command:** `$env:PGPASSWORD='...'; .\scripts\powershell\test_schema.ps1 -User postgres -SourceDatabase agregation-bibliography -PsqlPath '<pg>\psql.exe' -PgDumpPath '<pg>\pg_dump.exe'`
+- **Environment:** test (scratch databases, dropped by the script; none left over). The real database was only read (state query and `pg_dump`).
+- **Result:** run 1 FAILURE (my bug: wrong project root for `import_csv.py` in the test); run 2 FAILURE (my test CSV had a blank trailing row, which the importer correctly rejects); run 3 SUCCESS, "All checks passed". Migration test of 003 skipped (already up to date); migration 005 on the copy: view returns every row, 5 new columns, safe to re-run.
+- **Git commit (HEAD):** `22e335c03df662ffc31bddda5d34341e7bd1a8e5` (changes uncommitted).
+
+---
+
+## 2026-12-19 06:44 +01:00 — Backup, then migration 005 (extended CSV mapping) on the real database
+
+- **Scripts:** `scripts/powershell/backup_database.ps1`, then `sql/migrations/005_extend_import_mapping.sql` (which includes `sql/06_create_import_book_candidate_view.sql`), via `scripts/powershell/run_sql.ps1`; saved, reviewed and tested on a copy before execution.
+- **Commands:** `$env:PGPASSWORD='...'; .\scripts\powershell\backup_database.ps1 -Database agregation-bibliography -User postgres -PgDumpPath '<pg>\pg_dump.exe'`; `.\scripts\powershell\run_sql.ps1 sql\migrations\005_extend_import_mapping.sql -Database agregation-bibliography -User postgres -PsqlPath '<pg>\psql.exe'`
+- **Environment:** production (the real database).
+- **Result:** SUCCESS, exit 0 for both. Backup `backups/agregation-bibliography_20261219_064420.sql` (497176 bytes, git-ignored). Migration: `DROP VIEW`, `CREATE VIEW`, `COMMIT` (only the view `import_book_candidate` changed; no data touched).
+- **Git commit (HEAD):** `22e335c03df662ffc31bddda5d34341e7bd1a8e5` (changes uncommitted).
+
+---
+
+## 2026-12-19 06:46 +01:00 — Import of the new CSV files into staging (real database)
+
+- **Script:** `scripts/powershell/import_all_csv.ps1` (runs `scripts/python/import_csv.py` per file).
+- **Command:** `$env:PGPASSWORD='...'; $env:DATABASE_URL='postgresql://postgres@localhost:5432/agregation-bibliography'; .\scripts\powershell\import_all_csv.ps1`
+- **Environment:** production (the real database); backup taken just before (06:44).
+- **Result:** PARTIAL, exit 1. 33 files imported (one batch each, rows kept as JSONB); 4 already imported and skipped by the duplicate guard; 1 excluded (`…InformationsRentree2.csv`, exam subjects); 6 FAILED, each rejected before any write (the importer validates a file fully first), so nothing partial: `animathor.fr__…` (row 19: 10 columns instead of 7), `megamathsblog.blogspot.com__…` (row 32: 4 instead of 5), `perso.ens-rennes.fr__…` (row 27: 2 instead of 3), `sites.google.com__site__lauragaymath__…` (row 2: 8 instead of 7), `sites.google.com__view__newmegamaths__…` (row 2: 4 instead of 5), `www.agregorio.net__…` (row 14: 6 instead of 5). Cause: unquoted commas or missing fields in the source CSV. To be fixed, then re-imported.
+- **Git commit (HEAD):** `22e335c03df662ffc31bddda5d34341e7bd1a8e5` (changes uncommitted).
