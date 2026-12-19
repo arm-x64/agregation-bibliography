@@ -2018,3 +2018,35 @@ book_id,title,authors,publisher,publication_year,edition_label,isbn,links
 3158,Introduction to Algorithms,"Cormen, Thomas H., Charles Leiserson et Ronald Rivest",MIT Press,2001,2nd ed.,,1
 3159,Introduction à l’algorithmique,"Cormen, Thomas H., Charles Leiserson et Ronald Rivest",Dunod,1994,"Traduction française, 1ère éd.",,2
 ```
+
+## 2026-12-19 10:19:08 UTC — Rehearse the three confirmed source links on the 2,509-book backup
+
+- Test environment, PostgreSQL 16 in catalog16, HEAD `b51889c`.
+- Command `docker exec -i catalog16 psql -X -U postgres -v ON_ERROR_STOP=1 -d restored_2509 -f - < sql/data/05_link_rennes_references.sql`
+- SUCCESS, exit 0. Report saved to `tmp/rennes_references_dry_run.txt`.
+
+```text
+BEGIN
+SET
+LOCK TABLE
+CREATE TABLE
+INSERT 0 3
+CREATE TABLE
+INSERT 0 3
+DO
+INSERT 0 3
+UPDATE 3
+ row_no | citation | processing_status | book_id |                     title
+--------+----------+-------------------+---------+-----------------------------------------------
+     21 | CAR14    | REVIEWED          |     188 | Langages formels, Calculabilité et Complexité
+     22 | CLRS10   | REVIEWED          |    1550 | Algorithmique. 3ème
+     23 | LDR93    | REVIEWED          |     229 | Logique et fondements de l'informatique
+(3 rows)
+
+ books | source_links | unresolved
+-------+--------------+------------
+  2509 |         3207 |          2
+(1 row)
+
+ROLLBACK
+```

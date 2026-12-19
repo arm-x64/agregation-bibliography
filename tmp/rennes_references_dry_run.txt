@@ -1,0 +1,23 @@
+BEGIN
+SET
+LOCK TABLE
+CREATE TABLE
+INSERT 0 3
+CREATE TABLE
+INSERT 0 3
+DO
+INSERT 0 3
+UPDATE 3
+ row_no | citation | processing_status | book_id |                     title
+--------+----------+-------------------+---------+-----------------------------------------------
+     21 | CAR14    | REVIEWED          |     188 | Langages formels, Calculabilité et Complexité
+     22 | CLRS10   | REVIEWED          |    1550 | Algorithmique. 3ème
+     23 | LDR93    | REVIEWED          |     229 | Logique et fondements de l'informatique
+(3 rows)
+
+ books | source_links | unresolved
+-------+--------------+------------
+  2509 |         3207 |          2
+(1 row)
+
+ROLLBACK
