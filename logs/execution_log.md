@@ -3145,3 +3145,46 @@ Mathematics|MUST_BUY|1933
 waiting for server to shut down.... done
 server stopped
 ```
+
+## Repair jury fragment 530 in PostgreSQL 17 development clone
+Sun Dec 20 13:01:59 UTC 2026
+ab1af64
+
+sql/data/fragments/530.sql with repair.inc and check.inc
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/fragments.sh ../names 530`
+
+FAILURE (books, links, holdings)
+
+```
+waiting for server to start.... done
+server started
+psql:sql/data/fragments/repair.inc:34: ERROR:  Source or holdings changed for 530
+CONTEXT:  PL/pgSQL function inline_code_block line 20 at RAISE
+waiting for server to shut down.... done
+server stopped
+
+```
+
+## 2026-12-20 13:02:10 UTC ab1af64 PostgreSQL 17 development
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/inspect_fragments.sh ../names` ran sql/diagnostics/fragments.sql successfully. All 12 have one link and one location 1 placeholder with all other fields null. 1033 has one copy.
+
+## Repair jury fragment 530 in PostgreSQL 17 development clone
+Sun Dec 20 13:02:22 UTC 2026
+ab1af64
+
+sql/data/fragments/530.sql with repair.inc and check.inc
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/fragments.sh ../names 530`
+
+SUCCESS (books, links, holdings)
+
+```
+waiting for server to start.... done
+server started
+fragments|postgres|UTF8|libc|C.UTF-8|C.UTF-8|||
+2508|3209|575
+waiting for server to shut down.... done
+server stopped
+
+```
