@@ -3558,3 +3558,45 @@ waiting for server to shut down.... done
 server stopped
 
 ```
+
+## Review 8 credits on PostgreSQL 17 development clone
+Sun Dec 20 13:22:52 UTC 2026
+3325f5c
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/credits08.sh ../names apply credits08`
+
+sql/data/14_credits08.sql, credits08.tsv, dump and restore, compare_rennes_sources.sql, 10_validate_database.sql, people.sql and open_credit_evidence.sql
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+BEGIN
+LOCK TABLE
+CREATE TABLE
+COPY 8
+ALTER TABLE
+UPDATE 5
+ALTER TABLE
+UPDATE 8
+ALTER TABLE
+COMMENT
+DO
+COMMIT
+2497|0|0|2497|3082|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1933
+57|Alan|BAKER|58|Andrew J.|BAKER
+802|Arthur Wayne|ROBERTS|803|Aaron|ROBERTSON
+730|Daniel|PERRIN|731|Dominique|PERRIN
+939|Jean-Marie|THOMAS|940|Joy A.|THOMAS
+358|Jacques|FRANCHI|359|Jean|FRANCHINI
+811|Jean-Louis|ROQUE|1066|Julien|ROQUES
+1089
+9 /workspace/names/credits08-open.csv
+waiting for server to shut down.... done
+server stopped
+
+```
