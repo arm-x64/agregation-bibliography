@@ -2673,3 +2673,47 @@ SUCCESS, exit 0. Wrote data/review/authors/01.tsv and crosscheck/batch_01_previe
 ```
 
 Remaining: preview then apply with `bash scripts/bash/author_catalog.sh ../names 01` on the private cluster that holds the resolved dump.
+
+## 2026-12-20 10:31:45 UTC — Check author consistency draft (84aeca0)
+
+Isolated PostgreSQL 17 development copy. Local Node.js review of baseline and TSV decisions. Diagnostic flags for manual review saved to check-draft.txt.
+
+`node scripts/review/check_author_decisions.cjs 00 01 02 03 04 05 06 > ../names/check-draft.txt`
+
+SUCCESS, exit 0. Output excerpt
+
+```text
+
+```
+
+## 2026-12-20 10:33:25 UTC — Check author consistency interim (84aeca0)
+
+Isolated PostgreSQL 17 development copy. Local Node.js review of baseline and TSV decisions. Diagnostic flags for manual review saved to check-interim.txt.
+
+`node scripts/review/check_author_decisions.cjs 00 01 02 03 04 05 06 > ../names/check-interim.txt`
+
+SUCCESS, exit 0. Output excerpt
+
+```text
+
+```
+
+## 2026-12-20 11:45:26 UTC — Rehearse, apply and back up upstream review 01 (e156ea9)
+
+Development copy, PostgreSQL 17. Author batches use sql/diagnostics/author_evidence.sql and sql/data/07_reviewed_authors.sql with baseline.tsv and matching decision TSV.
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/author_catalog.sh ../names 01`
+
+SUCCESS, exit 0.
+
+```text
+ reviewed | deferred | changed 
+----------+----------+---------
+      143 |        8 |     135
+(1 row)
+
+COMMIT
+9ab8980ea8d3a5ac5244401ca912ed34340c035a68622e55e011210dd978b447  /workspace/names/authors-01.dump
+waiting for server to shut down.... done
+server stopped
+```
