@@ -3510,3 +3510,51 @@ waiting for server to shut down.... done
 server stopped
 
 ```
+
+## Review 11 credits on PostgreSQL 17 development clone
+Sun Dec 20 13:15:41 UTC 2026
+73cffe7
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/credits11.sh ../names apply credits11`
+
+sql/data/13_credits11.sql, credits11.tsv, dump and restore, compare_rennes_sources.sql, 10_validate_database.sql, people.sql and remaining.sql
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+BEGIN
+SET
+LOCK TABLE
+CREATE TABLE
+COPY 11
+ALTER TABLE
+UPDATE 11
+ALTER TABLE
+ALTER TABLE
+DO
+ book_id |                         title                         |       authors        | publisher 
+---------+-------------------------------------------------------+----------------------+-----------
+    1335 | Autres ouvrages de la collection (L1, L2, L3 Analyse) |                      | 
+    2090 | Exercices de mathématiques                            |                      | Bréal
+    2141 | Le théorème de Kakeya (partie 1 et partie 2)          | Qazi Ghulam MOHAMMAD | 
+(3 rows)
+
+COMMIT
+2497|0|0|2497|3082|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1933
+57|Alan|BAKER|58|Andrew J.|BAKER
+802|Arthur Wayne|ROBERTS|803|Aaron|ROBERTSON
+730|Daniel|PERRIN|731|Dominique|PERRIN
+939|Jean-Marie|THOMAS|940|Joy A.|THOMAS
+358|Jacques|FRANCHI|359|Jean|FRANCHINI
+811|Jean-Louis|ROQUE|1066|Julien|ROQUES
+1089
+9 /workspace/names/credits11-open.csv
+waiting for server to shut down.... done
+server stopped
+
+```
