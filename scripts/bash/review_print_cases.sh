@@ -12,6 +12,7 @@ case "$mode" in
  files) "${PSQL[@]}" -At -f sql/diagnostics/citation_files.sql ;;
  caldero129) "${PSQL[@]}" -At -f sql/diagnostics/inspect_129_caldero_series.sql ;;
  inspect) "${PSQL[@]}" -At -f sql/diagnostics/inspect_print_cases.sql ;;
+ final134) "${PSQL[@]}" -f sql/diagnostics/check_after_dantzer.sql -f sql/10_validate_database.sql ;;
  final111) "${PSQL[@]}" -f sql/diagnostics/check_after_reinhardt.sql -f sql/10_validate_database.sql ;;
  final108) "${PSQL[@]}" -f sql/diagnostics/check_after_demazure.sql -f sql/10_validate_database.sql ;;
  final107) "${PSQL[@]}" -f sql/diagnostics/check_after_gourdon.sql -f sql/10_validate_database.sql ;;

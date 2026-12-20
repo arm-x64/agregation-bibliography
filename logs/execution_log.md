@@ -5331,3 +5331,444 @@ candidate_pairs=126 candidate_groups=93 distinct_records=205 equivalent_isbn_pai
 
 - Commande : `bash scripts/bash/audit_tauvel_checkpoint.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 /tmp/biblio-end130-audit > /tmp/biblio-end130-audit.stdout 2>&1`. PostgreSQL 17 isolé : diagnostic en lecture seule. Sortie 0.
 - Audit : 113 paires, 84 groupes, 185 fiches distinctes ; aucun ISBN équivalent. Les deux regroupements conservent 10 citations et 4 exemplaires recensés.
+
+## Sun Dec 20 23:17:21 UTC 2026 @ 0ea9c43 — start131 (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inspect > /workspace/start131.txt 2>&1`
+
+sql/diagnostics/inspect_print_cases.sql, état avant reprise. SUCCESS exit 0.
+
+```
+volume": null, "authors": "Bertrand HAUCHECORNE", "book_id": 3149, "subject": null, "language": null, "subtitle": null, "publisher": "Ellipses", "edition_label": null, "publication_year": 1988}|[{"book_id": 3149, "position": 1, "author_id": 453}]||[["a86b26cf-d3cb-4834-9b07-8215e1cc0305", {"year": "1988", "title": "Les Contre-exemples en mathématiques", "author": "Hauchecorne, Bernard", "edition": "", "publisher": "Ellipses"}]]
+ROLLBACK
+```
+
+## Sun Dec 20 23:17:26 UTC 2026 @ 0ea9c43 — resume_114_rideau (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 114_rideau > /workspace/resume_114_rideau.txt 2>&1`
+
+Reprise sql/data/114_rideau_{preview,apply}.sql et inclusions, sql/diagnostics/verify_114_rideau.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+1063 | Exercices de calcul différentiel | 9782705658625 |                  |         3 |      2
+ROLLBACK
+    1063 | Exercices de calcul différentiel | 9782705658625 |                  |         3 |      2
+COMMIT
+  2398 |            0 |         0 |           2398 |        3082 |              0
+```
+
+## Sun Dec 20 23:17:28 UTC 2026 @ 0ea9c43 — resume_115_warusfel (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 115_warusfel > /workspace/resume_115_warusfel.txt 2>&1`
+
+Reprise sql/data/115_warusfel_{preview,apply}.sql et inclusions, sql/diagnostics/verify_115_warusfel.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+943 | Structures algébriques finies |      |             1971 |         2 |      2
+ROLLBACK
+     943 | Structures algébriques finies |      |             1971 |         2 |      2
+COMMIT
+  2397 |            0 |         0 |           2397 |        3082 |              0
+```
+
+## Sun Dec 20 23:17:29 UTC 2026 @ 0ea9c43 — resume_116_lelong_ferrand (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 116_lelong_ferrand > /workspace/resume_116_lelong_ferrand.txt 2>&1`
+
+Reprise sql/data/116_lelong_ferrand_{preview,apply}.sql et inclusions, sql/diagnostics/verify_116_lelong_ferrand.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+776 | Géométrie différentielle | 9782225539886 |             1963 |         2 |      3
+ROLLBACK
+     776 | Géométrie différentielle | 9782225539886 |             1963 |         2 |      3
+COMMIT
+  2396 |            0 |         0 |           2396 |        3082 |              0
+```
+
+## Sun Dec 20 23:17:31 UTC 2026 @ 0ea9c43 — resume_117_perrin_ensjf (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 117_perrin_ensjf > /workspace/resume_117_perrin_ensjf.txt 2>&1`
+
+Reprise sql/data/117_perrin_ensjf_{preview,apply}.sql et inclusions, sql/diagnostics/verify_117_perrin_ensjf.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+840 | Cours d’Algèbre |      |             1981 |         2 |      2
+ROLLBACK
+     840 | Cours d’Algèbre |      |             1981 |         2 |      2
+COMMIT
+  2395 |            0 |         0 |           2395 |        3082 |              0
+```
+
+## Sun Dec 20 23:17:32 UTC 2026 @ 0ea9c43 — resume_118_calais_groupes (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 118_calais_groupes > /workspace/resume_118_calais_groupes.txt 2>&1`
+
+Reprise sql/data/118_calais_groupes_{preview,apply}.sql et inclusions, sql/diagnostics/verify_118_calais_groupes.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+1035 | Éléments de théorie des groupes | 9782130384656 |                  |         2 |      1
+ROLLBACK
+    1035 | Éléments de théorie des groupes | 9782130384656 |                  |         2 |      1
+COMMIT
+  2394 |            0 |         0 |           2394 |        3082 |              0
+```
+
+## Sun Dec 20 23:17:34 UTC 2026 @ 0ea9c43 — resume_119_choquet_enseignement (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 119_choquet_enseignement > /workspace/resume_119_choquet_enseignement.txt 2>&1`
+
+Reprise sql/data/119_choquet_enseignement_{preview,apply}.sql et inclusions, sql/diagnostics/verify_119_choquet_enseignement.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+579 | L’enseignement de la géométrie |      |             1964 |         2 |      4
+ROLLBACK
+     579 | L’enseignement de la géométrie |      |             1964 |         2 |      4
+COMMIT
+  2393 |            0 |         0 |           2393 |        3082 |              0
+```
+
+## Sun Dec 20 23:17:35 UTC 2026 @ 0ea9c43 — resume_120_lebosse_hemery (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 120_lebosse_hemery > /workspace/resume_120_lebosse_hemery.txt 2>&1`
+
+Reprise sql/data/120_lebosse_hemery_{preview,apply}.sql et inclusions, sql/diagnostics/verify_120_lebosse_hemery.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+765 | Géométrie. Classe de Mathématiques | 9782876470774 |                  |         2 |      1
+ROLLBACK
+     765 | Géométrie. Classe de Mathématiques | 9782876470774 |                  |         2 |      1
+COMMIT
+  2392 |            0 |         0 |           2392 |        3082 |              0
+```
+
+## Sun Dec 20 23:17:37 UTC 2026 @ 0ea9c43 — resume_121_dacunha_duflo_cours (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 121_dacunha_duflo_cours > /workspace/resume_121_dacunha_duflo_cours.txt 2>&1`
+
+Reprise sql/data/121_dacunha_duflo_cours_{preview,apply}.sql et inclusions, sql/diagnostics/verify_121_dacunha_duflo_cours.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+1038 | Probabilités et Statistiques 1. Problèmes à temps fixe | 9782225745478 |             1982 |         2 |      2
+ROLLBACK
+    1038 | Probabilités et Statistiques 1. Problèmes à temps fixe | 9782225745478 |             1982 |         2 |      2
+COMMIT
+  2391 |            0 |         0 |           2391 |        3082 |              0
+```
+
+## Sun Dec 20 23:17:38 UTC 2026 @ 0ea9c43 — resume_122_dacunha_duflo_exercices (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 122_dacunha_duflo_exercices > /workspace/resume_122_dacunha_duflo_exercices.txt 2>&1`
+
+Reprise sql/data/122_dacunha_duflo_exercices_{preview,apply}.sql et inclusions, sql/diagnostics/verify_122_dacunha_duflo_exercices.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+1039 | Exercices de Probabilités et Statistiques 1. Problèmes à temps fixe | 9782225779022 |             1982 |         2 |      1
+ROLLBACK
+    1039 | Exercices de Probabilités et Statistiques 1. Problèmes à temps fixe | 9782225779022 |             1982 |         2 |      1
+COMMIT
+  2390 |            0 |         0 |           2390 |        3082 |              0
+```
+
+## Sun Dec 20 23:17:40 UTC 2026 @ 0ea9c43 — resume_123_bremaud_introduction (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 123_bremaud_introduction > /workspace/resume_123_bremaud_introduction.txt 2>&1`
+
+Reprise sql/data/123_bremaud_introduction_{preview,apply}.sql et inclusions, sql/diagnostics/verify_123_bremaud_introduction.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+537 | Introduction aux probabilités | 9783540136125 |             1984 |         2 |      1
+ROLLBACK
+     537 | Introduction aux probabilités | 9783540136125 |             1984 |         2 |      1
+COMMIT
+  2389 |            0 |         0 |           2389 |        3082 |              0
+```
+
+## Sun Dec 20 23:17:41 UTC 2026 @ 0ea9c43 — resume_124_faddeev_sominskii (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 124_faddeev_sominskii > /workspace/resume_124_faddeev_sominskii.txt 2>&1`
+
+Reprise sql/data/124_faddeev_sominskii_{preview,apply}.sql et inclusions, sql/diagnostics/verify_124_faddeev_sominskii.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+644 | Recueil d’exercices d’Algèbre Supérieure |      |                  |         2 |      3
+ROLLBACK
+     644 | Recueil d’exercices d’Algèbre Supérieure |      |                  |         2 |      3
+COMMIT
+  2388 |            0 |         0 |           2388 |        3082 |              0
+```
+
+## Sun Dec 20 23:17:42 UTC 2026 @ 0ea9c43 — resume_125_lelong_fondements (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 125_lelong_fondements > /workspace/resume_125_lelong_fondements.txt 2>&1`
+
+Reprise sql/data/125_lelong_fondements_{preview,apply}.sql et inclusions, sql/diagnostics/verify_125_lelong_fondements.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+777 | Les fondements de la géométrie | 9782130388517 |             1985 |         2 |      2
+ROLLBACK
+     777 | Les fondements de la géométrie | 9782130388517 |             1985 |         2 |      2
+COMMIT
+  2387 |            0 |         0 |           2387 |        3082 |              0
+```
+
+## Sun Dec 20 23:17:44 UTC 2026 @ 0ea9c43 — resume_126_arnaudies_exercices_analyse (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 126_arnaudies_exercices_analyse > /workspace/resume_126_arnaudies_exercices_analyse.txt 2>&1`
+
+Reprise sql/data/126_arnaudies_exercices_analyse_{preview,apply}.sql et inclusions, sql/diagnostics/verify_126_arnaudies_exercices_analyse.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+467 | Exercices résolus d’analyse | 9782100014712 |             1993 |         2 |      9
+ROLLBACK
+     467 | Exercices résolus d’analyse | 9782100014712 |             1993 |         2 |      9
+COMMIT
+  2386 |            0 |         0 |           2386 |        3082 |              0
+```
+
+## Sun Dec 20 23:17:45 UTC 2026 @ 0ea9c43 — resume_127_avez (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 127_avez > /workspace/resume_127_avez.txt 2>&1`
+
+Reprise sql/data/127_avez_{preview,apply}.sql et inclusions, sql/diagnostics/verify_127_avez.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+1028 | Calcul différentiel | 9782225790799 |             1983 |        10 |      2
+ROLLBACK
+    1028 | Calcul différentiel | 9782225790799 |             1983 |        10 |      2
+COMMIT
+  2383 |            0 |         0 |           2383 |        3082 |              0
+```
+
+## Sun Dec 20 23:17:47 UTC 2026 @ 0ea9c43 — resume_128_ciarlet_introduction (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 128_ciarlet_introduction > /workspace/resume_128_ciarlet_introduction.txt 2>&1`
+
+Reprise sql/data/128_ciarlet_introduction_{preview,apply}.sql et inclusions, sql/diagnostics/verify_128_ciarlet_introduction.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+581 | Introduction à l’analyse numérique matricielle et à l’optimisation | 9782225688935 |             1982 |         2 |      2
+ROLLBACK
+     581 | Introduction à l’analyse numérique matricielle et à l’optimisation | 9782225688935 |             1982 |         2 |      2
+COMMIT
+  2382 |            0 |         0 |           2382 |        3082 |              0
+```
+
+## Sun Dec 20 23:17:48 UTC 2026 @ 0ea9c43 — resume_129_caldero_tome2 (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 129_caldero_tome2 > /workspace/resume_129_caldero_tome2.txt 2>&1`
+
+Reprise sql/data/129_caldero_tome2_{preview,apply}.sql et inclusions, sql/diagnostics/verify_129_caldero_tome2.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+et de géométries          |               |                  |         1 |      3
+    1102 | Nouvelles histoires hédonistes de groupes et de géométries — Tome 1 | 9782916352619 |             2017 |         3 |
+    2237 | Nouvelles histoires hédonistes de groupes et de géométries, tome 2  |               |                  |         1 |
+COMMIT
+  2378 |            0 |         0 |           2378 |        3082 |              0
+```
+
+## Sun Dec 20 23:17:50 UTC 2026 @ 0ea9c43 — resume_130_caldero_series (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 130_caldero_series > /workspace/resume_130_caldero_series.txt 2>&1`
+
+Reprise sql/data/130_caldero_series_{preview,apply}.sql et inclusions, sql/diagnostics/verify_130_caldero_series.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+et de géométries — Tome 1 | 9782916352619 |             2017 |         3 |
+    2237 | Nouvelles histoires hédonistes de groupes et de géométries, tome 2  | 9782916352671 |             2018 |         2 |
+    2936 | Nouvelles histoires hédonistes de groupes et de géométries, 1 et 2  |               |                  |         1 |
+COMMIT
+  2373 |            0 |         0 |           2373 |        3082 |              0
+```
+
+## Sun Dec 20 23:17:55 UTC 2026 @ 0ea9c43 — baseline130stats (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/baseline130 > /workspace/baseline130stats.txt 2>&1`
+
+audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. SUCCESS exit 0.
+
+```
+candidate_pairs=113 candidate_groups=84 distinct_records=185 equivalent_isbn_pairs=0
+```
+
+## Sun Dec 20 23:18:06 UTC 2026 @ 0ea9c43 — inspect131 (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inspect > /workspace/inspect131.txt 2>&1`
+
+sql/diagnostics/inspect_print_cases.sql, extraction de contrôle. SUCCESS exit 0.
+
+```
+volume": null, "authors": "Bertrand HAUCHECORNE", "book_id": 3149, "subject": null, "language": null, "subtitle": null, "publisher": "Ellipses", "edition_label": null, "publication_year": 1988}|[{"book_id": 3149, "position": 1, "author_id": 453}]||[["a86b26cf-d3cb-4834-9b07-8215e1cc0305", {"year": "1988", "title": "Les Contre-exemples en mathématiques", "author": "Hauchecorne, Bernard", "edition": "", "publisher": "Ellipses"}]]
+ROLLBACK
+```
+
+## Sun Dec 20 23:18:07 UTC 2026 @ 0ea9c43 — files131 (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest files > /workspace/files131.txt 2>&1`
+
+sql/diagnostics/citation_files.sql, fichiers des citations. SUCCESS exit 0.
+
+```
+ROLLBACK
+```
+
+## Sun Dec 20 23:18:11 UTC 2026 @ 0ea9c43 — pdf131 (PostgreSQL 17 test)
+
+`python3 scripts/python/locate_duplicate_citations.py /workspace/baseline130/inventory.txt /workspace/files131.txt > /workspace/pdf131.txt 2>&1`
+
+pdftotext -layout, citations des 113 paires. SUCCESS exit 0.
+
+```
+ en herbe ou confirmés. Calvage & Mounet, 2013."]
+[3149, "a86b26cf-d3cb-4834-9b07-8215e1cc0305", "www.scribd.com__document__916078441__Bibliographie-Pour-l-Agregation.pdf", 62, 8, 3, "nements divins. Une source riche et variée de développements élégants et originaux. B. Hauchecorne, Les Contre-exemples en mathématiques, Ellipses 1988. Une source intéressante d’exemples et de contre-exemples (ne pas oublier que presque toutes les leçons ont le mot « exemple » dans le titre !)."]
+
+```
+
+Reprise de la copie isolée après Tauvel. Les 17 étapes 114 à 130 ont chacune terminé avec aperçu annulé, application et contrôle. Les inspections avant et après donnent 2 399 puis 2 373 fiches, 3 082 imports, 3 211 liens, 564 lignes de stock, aucune dépendance. Audit baseline130 conforme. Repérage PDF sur 270 citations, sans écriture dans le catalogue.
+
+## Sun Dec 20 23:19:27 UTC 2026 @ fac8a00 — 131_ralston (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 131_ralston > /workspace/131_ralston.txt 2>&1`
+
+sql/data/131_ralston_{preview,apply}.sql et _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_131_ralston.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+857 | A first course in numerical analysis |      |                  |         2 |      3
+ROLLBACK
+     857 | A first course in numerical analysis |      |                  |         2 |      3
+COMMIT
+  2372 |            0 |         0 |           2372 |        3082 |              0
+```
+
+## Sun Dec 20 23:20:01 UTC 2026 @ 59f850e — 132_lang (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 132_lang > /workspace/132_lang.txt 2>&1`
+
+sql/data/132_lang_{preview,apply}.sql et _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_132_lang.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+756 | Linear Algebra |      |             1971 |         2 |      3
+ROLLBACK
+     756 | Linear Algebra |      |             1971 |         2 |      3
+COMMIT
+  2371 |            0 |         0 |           2371 |        3082 |              0
+```
+
+## Sun Dec 20 23:20:17 UTC 2026 @ 6465305 — 133_tenenbaum (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 133_tenenbaum > /workspace/133_tenenbaum.txt 2>&1`
+
+sql/data/133_tenenbaum_{preview,apply}.sql et _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_133_tenenbaum.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+920 | Introduction à la théorie analytique et probabiliste des nombres T 1 | 2856290329 |             1995 |         2 |      1
+ROLLBACK
+     920 | Introduction à la théorie analytique et probabiliste des nombres T 1 | 2856290329 |             1995 |         2 |      1
+COMMIT
+  2370 |            0 |         0 |           2370 |        3082 |              0
+```
+
+## Sun Dec 20 23:21:22 UTC 2026 @ 6a1aab9 — pdf133 (PostgreSQL 17 test)
+
+`python3 scripts/python/locate_duplicate_citations.py /workspace/baseline130/inventory.txt /workspace/files131.txt > /workspace/pdf133.txt 2>&1`
+
+pdftotext -layout, contrôle des titres et numéros de tomes dans les 113 paires initiales. SUCCESS exit 0.
+
+```
+ en herbe ou confirmés. Calvage & Mounet, 2013."]
+[3149, "a86b26cf-d3cb-4834-9b07-8215e1cc0305", "www.scribd.com__document__916078441__Bibliographie-Pour-l-Agregation.pdf", 62, 8, 3, "nements divins. Une source riche et variée de développements élégants et originaux. B. Hauchecorne, Les Contre-exemples en mathématiques, Ellipses 1988. Une source intéressante d’exemples et de contre-exemples (ne pas oublier que presque toutes les leçons ont le mot « exemple » dans le titre !)."]
+
+```
+
+Contrôle du repérage PDF sur les 270 citations de départ. Le rapport 2026 donne Algèbre 1 et Analyse 1 chez Cassini p. 167, Analyse 2 p. 168. Vérifié par lecture de la liste imprimée. Quatre passages sans correspondance automatique sur les fiches 981, 1129, 1130 et 2496.
+
+## Sun Dec 20 23:22:12 UTC 2026 @ 98bed08 — 134_dantzer (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 134_dantzer > /workspace/134_dantzer.txt 2>&1`
+
+sql/data/134_dantzer_{preview,apply}.sql et _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_134_dantzer.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+597 | Mathématiques pour l’agrégation interne | 9782711740260 |             2007 |         2 |      3
+ROLLBACK
+     597 | Mathématiques pour l’agrégation interne | 9782711740260 |             2007 |         2 |      3
+COMMIT
+  2369 |            0 |         0 |           2369 |        3082 |              0
+```
+
+## Sun Dec 20 23:22:26 UTC 2026 @ 457fceb — check134 (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest final134 > /workspace/check134.txt 2>&1`
+
+sql/diagnostics/check_after_dantzer.sql et sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+ROLLBACK
+  2369 |            0 |         0 |           2369 |        3082 |              0
+```
+
+## Sun Dec 20 23:22:27 UTC 2026 @ 457fceb — end134stats (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end134 > /workspace/end134stats.txt 2>&1`
+
+audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. SUCCESS exit 0.
+
+```
+candidate_pairs=109 candidate_groups=80 distinct_records=177 equivalent_isbn_pairs=0
+```
+
+Mode final134 après 457fceb, PostgreSQL 17.12. Contrôle de Dumas réussi, 4 retraits archivés, zéro fiche retirée encore active, 4 fiches conservées avec 8 liens et 10 exemplaires. Catalogue de 2 369 fiches, 1 236 exemplaires quantifiés, une quantité inconnue. Audit end134, 109 paires, 80 groupes, 177 fiches, aucune équivalence ISBN.
+
+## Sun Dec 20 23:27:07 UTC 2026 @ 3bd11ec — resume135 (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest final134 > /workspace/resume135.txt 2>&1`
+
+sql/diagnostics/check_after_dantzer.sql et sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+ROLLBACK
+  2369 |            0 |         0 |           2369 |        3082 |              0
+```
+
+## Sun Dec 20 23:27:08 UTC 2026 @ 3bd11ec — start135stats (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/start135 > /workspace/start135stats.txt 2>&1`
+
+audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. SUCCESS exit 0.
+
+```
+candidate_pairs=109 candidate_groups=80 distinct_records=177 equivalent_isbn_pairs=0
+```
+
+## Sun Dec 20 23:28:44 UTC 2026 @ 3bd11ec — files135 (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest files > /workspace/files135.txt 2>&1`
+
+sql/diagnostics/citation_files.sql. SUCCESS exit 0.
+
+```
+ROLLBACK
+```
+
+## Sun Dec 20 23:28:45 UTC 2026 @ 3bd11ec — pdf135 (PostgreSQL 17 test)
+
+`python3 scripts/python/locate_duplicate_citations.py /workspace/start135/inventory.txt /workspace/files135.txt > /workspace/pdf135.txt 2>&1`
+
+pdftotext -layout, pages des références originales. SUCCESS exit 0.
+
+```
+ en herbe ou confirmés. Calvage & Mounet, 2013."]
+[3149, "a86b26cf-d3cb-4834-9b07-8215e1cc0305", "www.scribd.com__document__916078441__Bibliographie-Pour-l-Agregation.pdf", 62, 8, 3, "nements divins. Une source riche et variée de développements élégants et originaux. B. Hauchecorne, Les Contre-exemples en mathématiques, Ellipses 1988. Une source intéressante d’exemples et de contre-exemples (ne pas oublier que presque toutes les leçons ont le mot « exemple » dans le titre !)."]
+
+```
+
+## Sun Dec 20 23:29:35 UTC 2026 @ 3bd11ec — sources135 (PostgreSQL 17 test)
+
+`python3 scripts/python/check_pair_sources.py /workspace/start135/inventory.txt /workspace/files135.txt /workspace/pdf135.txt > /workspace/sources135.txt 2>&1`
+
+Réconciliation par paire des identifiants de citation, pages PDF et extraits HTML archivés. SUCCESS exit 0.
+
+```
+ Analyse. Dunod, 1993. [LM99] G. Lacombe and P. Massat. Analyse fonctionnelle - Exercices corrigés. Dunod, 1999. [Mar02] J.P. Marco. Analyse pour la licence, 2e édition. Dunod, 2002.", "year": "1993", "edition": "4e édition", "isbn": null}, {"uid": "c6ee44d8-b5f9-4a1b-8583-8dea78b518cd", "file": "agreg-maths.fr__livres.pdf", "page": 27, "passage": "Cours de mathématiques tome 2 : Analyse Lelong-Ferrand et Arnaudiès Marches aléatoires Delmas", "year": "", "edition": null, "isbn": ""}]}
+
+```

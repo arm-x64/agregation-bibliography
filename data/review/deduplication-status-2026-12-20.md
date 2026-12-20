@@ -1,4 +1,11 @@
 # Statut du dédoublonnage — 20 décembre 2026
+
+Contrôle sur `3bd11ec` avec PostgreSQL 17.12. Les [109 paires réexaminées](holds-after-dantzer.md) restent ouvertes. Sur 262 liens, le repérage propose 258 pages PDF, deux passages HTML et deux citations à retrouver dans une version complète d’AgregMaster. Aucun changement de données.
+
+> **État après Dantzer, work à 457fceb.** PostgreSQL 17.12, 2 369 fiches, 3 082 imports, 3 211 liens, 564 lignes de stock, 1 236 exemplaires quantifiés et une quantité inconnue. Zéro dépendance. [109 paires ouvertes, 80 groupes, 177 fiches](holds-after-dantzer.md), aucune paire à ISBN équivalents. Les étapes 131 à 134 conservent huit liens et dix exemplaires. Depuis le bilan Caldero, exécuter review_print_cases.sh en mode verify pour 131_ralston, 132_lang, 133_tenenbaum et 134_dantzer, puis final134 et audit_tauvel_checkpoint.sh.
+
+## Bilans antérieurs
+
 > **Après Reinhardt, work à d7faffe.** 2 401 fiches sur PostgreSQL 17.12. Les trois fusions 109 à 111 conservent huit liens et deux exemplaires. Les groupes Berger et Rombaldi passent chacun de trois paires à une. Catalogue complet avec 3 082 imports, 3 211 liens, 564 lignes de stock, 1 236 exemplaires quantifiés, une quantité inconnue et zéro dépendance. Pour reproduire après Demazure, utiliser verify pour 109_rombaldi, 110_berger et 111_reinhardt dans cet ordre, puis final111 et les audits.
 >
 > [135 paires restantes](holds-after-reinhardt.md), 102 groupes, 223 fiches et zéro paire à ISBN équivalents.
