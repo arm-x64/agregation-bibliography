@@ -1,10 +1,14 @@
-# Book 138: keep the course and exercise book separate
+# Book 138: one citation interpreted as referring to two books
 
-A read-only check on the reconstructed PostgreSQL 17 catalog confirmed two existing records:
+## Editorial decision (2026-12-20)
 
-| Catalog ID | Record | Publisher and year in the catalog |
+Francis decided to treat the abbreviated citation as referring to **both** the algebra course and the exercise book. This is a catalogue decision, not a claim that the source explicitly names both titles.
+
+A read-only check on the reconstructed PostgreSQL 17 catalogue confirmed two separate existing records:
+
+| Catalogue ID | Record | Publisher and year in the catalogue |
 |---:|---|---|
 | 2389 | Cours de mathématiques spéciales : Volume 1 : Algèbre | Masson, 1989 |
 | 2396 | Exercices avec solutions : CPGE : tome 3 : Algèbre | Masson, 1988 |
 
-The [Agreg-maths citation](https://agreg-maths.fr/livres/137) contains only “Ramis” and “Algèbre”. It names neither one of these two books nor both. Preserve it as unresolved rather than converting it into a duplicate book or marking both candidate links as proven. Do not copy the catalog years into the citation; these are properties of the candidate records. The course and the exercise book are separate works and already have separate entries.
+The [Agreg-maths citation](https://agreg-maths.fr/livres/137) reads only “Ramis” and “Algèbre”. Retain that wording unchanged. The two books remain distinct; do not create a third bibliographic record from the abbreviated reference, or infer editions or ISBNs from it. This commit documents the decision; it does not change database links.
