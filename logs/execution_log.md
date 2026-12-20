@@ -3088,3 +3088,19 @@ server started
 waiting for server to shut down.... done
 server stopped
 ```
+
+## OCR review Sun Dec 20 12:55:27 UTC 2026 at 8709855
+
+PostgreSQL 17 development restore, sql/diagnostics/ocr.sql 
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/ocr.sh ../names`
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+153 /workspace/names/ocr2.txt
+waiting for server to shut down.... done
+server stopped
+```

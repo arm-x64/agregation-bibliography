@@ -6,5 +6,5 @@ unset PGHOSTADDR PGSERVICE
 pg_ctl -l "$PGHOST/server.log" -o "-k '$PGHOST' -h '' -c jit=off" -w start
 trap 'pg_ctl -m fast -w stop' EXIT
 export PGDATABASE=reviewed83_check
-psql -X -At -v ON_ERROR_STOP=1 -f sql/diagnostics/ocr.sql > "$PGHOST/ocr.txt"
-wc -l "$PGHOST/ocr.txt"
+psql -X -At -v ON_ERROR_STOP=1 -f sql/diagnostics/ocr.sql > "$PGHOST/ocr2.txt"
+wc -l "$PGHOST/ocr2.txt"
