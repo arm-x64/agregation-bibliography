@@ -3,3 +3,11 @@ pgdata/*
 *.log
 .vscode/*
 backups/
+__pycache__/
+/tmp/catalog*/
+/tmp/catalog*.txt
+/tmp/replay/
+/tmp/replay.txt
+/tmp/sorted.txt
+/tmp/verified.txt
+/tmp/0[239]_*.sql

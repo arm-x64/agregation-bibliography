@@ -1,0 +1,251 @@
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+CREATE INDEX
+CREATE FUNCTION
+CREATE TRIGGER
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE TABLE
+CREATE INDEX
+INSERT 0 1
+INSERT 0 1
+INSERT 0 2
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+CREATE INDEX
+DROP VIEW
+psql:/tmp/sql/06_create_import_book_candidate_view.sql:22: NOTICE:  view "import_book_candidate" does not exist, skipping
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+UPDATE 1
+ location_id |        name         |    kind     | exam_id |        address         |     phone      
+-------------+---------------------+-------------+---------+------------------------+----------------
+           1 | Exam center library | EXAM_CENTER |       1 | Lycée Kléber          +| 03 88 14 31 00
+             |                     |             |         | 25, place de Bordeaux +| 
+             |                     |             |         | 67082 Strasbourg Cedex+| 
+             |                     |             |         | France                 | 
+(1 row)
+
+CSV import completed successfully.
+File: 5livres.fr__livres-agregation-mathematiques.csv
+Rows imported: 9
+Batch ID: cb11a454-d7e0-4220-a339-61993fc901ef
+CSV import completed successfully.
+File: agreg-maths.fr__livres.csv
+Rows imported: 444
+Batch ID: 45c963e4-c580-4562-97da-a1adff514c9b
+CSV import completed successfully.
+File: agreg.math.univ-toulouse.fr__conseils-bibliographiques.csv
+Rows imported: 10
+Batch ID: 8224e985-1a14-4f45-910c-03885e5e1c6a
+CSV import completed successfully.
+File: agreg.math.upmc.fr__optionC2027.csv
+Rows imported: 5
+Batch ID: 1f8a8388-67eb-4206-aaf3-ea3b37a2cecf
+CSV import completed successfully.
+File: agreg.org__data__uploads__rapports__rapport_2026-online.csv
+Rows imported: 36
+Batch ID: 5f70defe-be28-44ea-a836-547d6a777694
+CSV import completed successfully.
+File: agreg.org__data__uploads__rapports__rapport_2026.csv
+Rows imported: 449
+Batch ID: 98b7929b-fe65-42f4-93e4-24abe7bae74c
+CSV import completed successfully.
+File: agreg.skyhost.eu__bibliographie.csv
+Rows imported: 30
+Batch ID: 8e156ef3-91ca-4a83-9b23-d547c80a71de
+CSV import completed successfully.
+File: agregmaster.fr__blog__bibliographie-ideale-agregation.csv
+Rows imported: 27
+Batch ID: e9a40fce-bb74-4bf5-8b3c-85edcfb563d8
+CSV import completed successfully.
+File: agregmaths.free.fr__doc__divers__malle-lyon.csv
+Rows imported: 193
+Batch ID: b34e93d3-40d5-4117-9085-06545dc328cf
+CSV import completed successfully.
+File: agregmaths.free.fr__page=livres.csv
+Rows imported: 46
+Batch ID: a703239b-4e71-4f61-9079-c03980d07141
+CSV import completed successfully.
+File: animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv
+Rows imported: 68
+Batch ID: d4b3d9e3-4a26-4c7b-a1c4-1704b3c02846
+CSV import completed successfully.
+File: antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_devs.csv
+Rows imported: 34
+Batch ID: 16682251-5649-49cb-a253-7282c58655e0
+CSV import completed successfully.
+File: antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_lecons.csv
+Rows imported: 60
+Batch ID: ddcd8864-1bc1-4db3-a495-ef28df353993
+CSV import completed successfully.
+File: benjamin.dadoun.free.fr__couplages.csv
+Rows imported: 51
+Batch ID: 49ebc396-1ce2-46b6-8b79-fe74e669be43
+CSV import completed successfully.
+File: coindesmaths.fr__files__agreg__livre.csv
+Rows imported: 51
+Batch ID: 8262b246-2488-4eb5-8edd-ed0b3beb651a
+CSV import completed successfully.
+File: cytech.cyu.fr__acteurs__departement-mathematiques__preparation-a-lagregation-externe-en-mathematiques.csv
+Rows imported: 9
+Batch ID: cb77736f-fbb3-4780-af58-15c614511537
+CSV import completed successfully.
+File: cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv
+Rows imported: 74
+Batch ID: 41409cc8-30da-414f-82a4-6f57dbc4217d
+CSV import completed successfully.
+File: formations.univ-brest.fr__fr__master-XB_INR9ACG9_INR9AFHK__INR9AICJ.csv
+Rows imported: 7
+Batch ID: 66f3bc3b-bed6-4d57-8e25-6759fbaf310b
+CSV import completed successfully.
+File: github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv
+Rows imported: 150
+Batch ID: 71584092-aa43-47a8-a1ef-e23f2e15a4ac
+CSV import completed successfully.
+File: h-k.fr__antoine.barrier.csv
+Rows imported: 5
+Batch ID: 1cacfb1e-0c91-4170-8190-ef397a710454
+CSV import completed successfully.
+File: imo.universite-paris-saclay.fr__damien.thomine__fr__archives__Enseignement2223__AgregationInterne__InformationsRentree.csv
+Rows imported: 42
+Batch ID: b64cd317-3d9e-415b-9be0-0a75b7a6d4c6
+CSV import completed successfully.
+File: irems.u-paris.fr__bibliographie-pour-lagregation-de-mathematiques-annales-et-corriges.csv
+Rows imported: 12
+Batch ID: a18e492c-224b-4ad5-b6f5-9b55c8d47ae8
+CSV import completed successfully.
+File: irems.u-paris.fr__bibliographie-pour-lagregation-de-mathematiques-preparation-a-loral.csv
+Rows imported: 28
+Batch ID: df1aaf23-e4da-4259-a5b3-10adfe3caa43
+CSV import completed successfully.
+File: jill-jenn.net___static__dog.csv
+Rows imported: 24
+Batch ID: d8cf9fe8-5f20-4ef9-8ca4-1a69c1f87b04
+CSV import completed successfully.
+File: les-livres.net__lagregation-de-mathematiques.csv
+Rows imported: 13
+Batch ID: a9759558-9a89-4079-a311-12c0f58ed7e2
+CSV import completed successfully.
+File: maths.ac-noumea.nc__IMG__pdf__bibliographie-agreg-int-maths.csv
+Rows imported: 28
+Batch ID: 52be64d0-ab89-4678-9ddf-ea6be7d486ac
+CSV import completed successfully.
+File: mdupuy.pages.math.cnrs.fr__agreg-option-B-website.csv
+Rows imported: 11
+Batch ID: fe015f26-c0ce-44fa-88dd-0e74bf7f87bf
+CSV import completed successfully.
+File: megamathsblog.blogspot.com__2018__05__ils-ont-reussi-lagregation-interne-2018.csv
+Rows imported: 51
+Batch ID: 90a85bfb-033a-43e0-a676-348da4007327
+CSV import completed successfully.
+File: nicolas.patrois.free.fr__maths__agregation__index.csv
+Rows imported: 79
+Batch ID: e0dcb606-f5be-4de4-8ec4-5813395b053b
+CSV import completed successfully.
+File: nthiery.github.io__agregation.csv
+Rows imported: 22
+Batch ID: fb1e88e9-59b4-4a97-96b5-608e7120c7a7
+CSV import completed successfully.
+File: perso.ens-rennes.fr__pierre.le-barbenchon__ref.csv
+Rows imported: 27
+Batch ID: 8c034a58-25a5-4b5f-9bcd-7bf443fa1bc6
+CSV import completed successfully.
+File: perso.lpsm.paris__~ozindy__Agregation_optionA_2017.csv
+Rows imported: 15
+Batch ID: c8585eed-d4d6-4ad9-845c-3a77b4be3c1c
+CSV import completed successfully.
+File: riche.perso.math.cnrs.fr__livres.csv
+Rows imported: 24
+Batch ID: 085d2e6e-54f4-493a-ad88-d7e20215b747
+CSV import completed successfully.
+File: sites.google.com__site__lauragaymath__agregation__bibliographie.csv
+Rows imported: 124
+Batch ID: f5e7734a-0325-46aa-9fdd-827c557582f8
+CSV import completed successfully.
+File: sites.google.com__view__newmegamaths__agregation.csv
+Rows imported: 153
+Batch ID: 2e115db1-c088-4862-89a8-6de107bd269b
+CSV import completed successfully.
+File: web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv
+Rows imported: 108
+Batch ID: eacd77ea-7b4a-439f-b790-5075e08ee9f6
+CSV import completed successfully.
+File: web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv
+Rows imported: 86
+Batch ID: 6d599439-436a-4e0b-80e8-c76603a8b887
+CSV import completed successfully.
+File: web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv
+Rows imported: 109
+Batch ID: 29aff5ee-af77-4fc7-a272-404fba32b2df
+CSV import completed successfully.
+File: web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv
+Rows imported: 96
+Batch ID: 76f6fb68-1195-4cd4-84b3-c1942d6d99ea
+CSV import completed successfully.
+File: web.archive.org__web__20221024215927__https__minerve.bretagne.ens-cachan.fr__images__Biblioagreg.csv
+Rows imported: 61
+Batch ID: 989a9760-2336-47b1-b7fc-23599344369c
+CSV import completed successfully.
+File: webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.csv
+Rows imported: 77
+Batch ID: 867d0b22-a059-4728-9749-0fcd1045aace
+CSV import completed successfully.
+File: www.agregorio.net__biblio.php.csv
+Rows imported: 20
+Batch ID: 4e743c42-496f-4857-a583-f9de9e7cc107
+CSV import completed successfully.
+File: www.scribd.com__document__916078441__Bibliographie-Pour-l-Agregation.csv
+Rows imported: 114
+Batch ID: 68456a4f-b492-4b70-a4b1-d42dd9f849e6
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 100 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 200 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 300 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 400 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 500 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 600 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 700 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 800 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 900 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 1000 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 1100 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 1200 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 1300 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 1400 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 1500 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 1600 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 1700 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 1800 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 1900 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 2000 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 2100 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 2200 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 2300 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 2400 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 2500 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 2600 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 2700 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 2800 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 2900 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 3000 pending import rows
+psql:/tmp/sql/09_load_books_from_import.sql:182: NOTICE:  Processed 3082 pending import rows
+DO
+ processing_status | rows 
+-------------------+------
+ IMPORTED          | 3055
+ REVIEW_REQUIRED   |   27
+(2 rows)
+

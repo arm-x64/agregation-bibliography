@@ -1,0 +1,310 @@
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+CREATE INDEX
+CREATE FUNCTION
+CREATE TRIGGER
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE TABLE
+CREATE INDEX
+INSERT 0 1
+INSERT 0 1
+INSERT 0 2
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+CREATE INDEX
+DROP VIEW
+psql:/tmp/replay/06_create_import_book_candidate_view.sql:22: NOTICE:  view "import_book_candidate" does not exist, skipping
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+UPDATE 1
+ location_id |        name         |    kind     | exam_id |        address         |     phone      
+-------------+---------------------+-------------+---------+------------------------+----------------
+           1 | Exam center library | EXAM_CENTER |       1 | Lycée Kléber          +| 03 88 14 31 00
+             |                     |             |         | 25, place de Bordeaux +| 
+             |                     |             |         | 67082 Strasbourg Cedex+| 
+             |                     |             |         | France                 | 
+(1 row)
+
+CSV import completed successfully.
+File: agreg-maths.fr__livres.csv
+Rows imported: 444
+Batch ID: 9a661b45-cf92-47da-9828-37442cdda13b
+CSV import completed successfully.
+File: agreg.skyhost.eu__bibliographie.csv
+Rows imported: 30
+Batch ID: 5f5f4095-8343-4ee6-aa0d-6810ba00034b
+CSV import completed successfully.
+File: agreg.org__data__uploads__rapports__rapport_2026-online.csv
+Rows imported: 36
+Batch ID: eaea8764-a152-4e91-a335-033e1983fb21
+CSV import completed successfully.
+File: agreg.org__data__uploads__rapports__rapport_2026.csv
+Rows imported: 449
+Batch ID: cfa74116-0216-44f7-aa33-7f7b3b424de3
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 100 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 200 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 300 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 400 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 500 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 600 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 700 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 800 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 900 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 959 pending import rows
+DO
+ processing_status | rows 
+-------------------+------
+ IMPORTED          |  937
+ REVIEW_REQUIRED   |   22
+(2 rows)
+
+BEGIN
+CREATE TABLE
+INSERT 0 59
+DO
+COMMIT
+ processing_status | rows 
+-------------------+------
+ IMPORTED          |  937
+ REVIEWED          |   22
+(2 rows)
+
+ books_to_check_in_the_pdf 
+---------------------------
+                        14
+(1 row)
+
+BEGIN
+CREATE TABLE
+INSERT 0 14
+DO
+psql:/tmp/replay/data/03_complete_book_details_from_pdf.sql:85: NOTICE:  14 books completed.
+COMMIT
+ books_still_to_check_in_the_pdf 
+---------------------------------
+                               0
+(1 row)
+
+ book_id |                title                |                authors                |          publisher          
+---------+-------------------------------------+---------------------------------------+-----------------------------
+    1031 | Discrete mathematics                | BIGGS N.L.                            | Oxford Science Publications
+    1033 | Mathématique L1                     | BROUZET J.C.; ELSNER B.; KACZMAREK L. | Pearson Education
+    1035 | Éléments de théorie des groupes     | CALAIS J.                             | PUF
+    1043 | Théorie des groupes                 | DELCOURT J.                           | Dunod
+    1047 | Fourier series and integrals        | DYM H.; McKEAN H.P.                   | Academic Press
+    1049 | Modern computer algebra             | GATHEN (von zur) J.; GERHARD J.       | Cambridge University Press
+    1051 | Cours de probabilités               | HAMMAD P.                             | Cujas
+    1053 | Fourier analysis                    | KÖRNER T.W.                           | Cambridge
+    1055 | Mathématiques pour le calcul formel | MIGNOTTE M.                           | PUF
+    1059 | Algèbre, arithmétique et MAPLE      | PERRIN-RIOU B.                        | Cassini
+    1061 | Analyse complexe et applications    | QUEFFÉLEC H.; QUEFFÉLEC M.            | Calvage & Mounet
+    1063 | Exercices de calcul différentiel    | RIDEAU F.                             | Hermann
+    1067 | Théorie algébrique des nombres      | SAMUEL P.                             | Hermann
+    1086 | Generatingfunctionology             | WILF H.                               | Academic Press
+(14 rows)
+
+CSV import completed successfully.
+File: 5livres.fr__livres-agregation-mathematiques.csv
+Rows imported: 9
+Batch ID: 21bf8d37-b092-4b07-9aa5-36c48ec9c6c9
+CSV import completed successfully.
+File: agreg.math.univ-toulouse.fr__conseils-bibliographiques.csv
+Rows imported: 10
+Batch ID: 5c2fbb9d-872d-4d12-9905-11ef80425ac9
+CSV import completed successfully.
+File: agreg.math.upmc.fr__optionC2027.csv
+Rows imported: 5
+Batch ID: 8d046f5c-594a-45da-aa82-9af9bf994423
+CSV import completed successfully.
+File: agregmaster.fr__blog__bibliographie-ideale-agregation.csv
+Rows imported: 27
+Batch ID: 4e227b5d-d943-481c-8698-732497248f66
+CSV import completed successfully.
+File: agregmaths.free.fr__doc__divers__malle-lyon.csv
+Rows imported: 193
+Batch ID: bbf43834-7b01-4c99-834c-438d00e82598
+CSV import completed successfully.
+File: agregmaths.free.fr__page=livres.csv
+Rows imported: 46
+Batch ID: b6dfbdd0-c6b1-451c-be56-4281f3e8dd8a
+CSV import completed successfully.
+File: animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv
+Rows imported: 68
+Batch ID: c7968136-d63a-416c-893b-92a1a838df10
+CSV import completed successfully.
+File: antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_devs.csv
+Rows imported: 34
+Batch ID: d57a93b7-0970-4370-8dab-b6eb30583e9a
+CSV import completed successfully.
+File: antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_lecons.csv
+Rows imported: 60
+Batch ID: 7c6f78b8-04cc-4b6c-89a3-474b9236856e
+CSV import completed successfully.
+File: benjamin.dadoun.free.fr__couplages.csv
+Rows imported: 51
+Batch ID: 0203b418-4531-4958-8eb5-218ba40ddb0d
+CSV import completed successfully.
+File: coindesmaths.fr__files__agreg__livre.csv
+Rows imported: 51
+Batch ID: 126fe86b-73f3-4081-950a-cd201214e7b0
+CSV import completed successfully.
+File: cytech.cyu.fr__acteurs__departement-mathematiques__preparation-a-lagregation-externe-en-mathematiques.csv
+Rows imported: 9
+Batch ID: 2061db15-3139-457b-982f-adbbb61c67af
+CSV import completed successfully.
+File: cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv
+Rows imported: 74
+Batch ID: d38a6e8f-236f-44c2-9bb1-c6cc1c0f1040
+CSV import completed successfully.
+File: formations.univ-brest.fr__fr__master-XB_INR9ACG9_INR9AFHK__INR9AICJ.csv
+Rows imported: 7
+Batch ID: 04d9a33e-7dee-4f7b-b3b7-78a8eaef7680
+CSV import completed successfully.
+File: github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv
+Rows imported: 150
+Batch ID: 0da599d2-c913-4b55-b696-2f5b0fc75d69
+CSV import completed successfully.
+File: h-k.fr__antoine.barrier.csv
+Rows imported: 5
+Batch ID: 9e0dcdcd-43ed-4cc5-96c1-ef34f8773718
+CSV import completed successfully.
+File: imo.universite-paris-saclay.fr__damien.thomine__fr__archives__Enseignement2223__AgregationInterne__InformationsRentree.csv
+Rows imported: 42
+Batch ID: 00d0c6a9-307f-4314-b5ad-6f421bc10101
+CSV import completed successfully.
+File: irems.u-paris.fr__bibliographie-pour-lagregation-de-mathematiques-annales-et-corriges.csv
+Rows imported: 12
+Batch ID: 9fbf7bf1-d7e1-43d4-999d-62dba966d57b
+CSV import completed successfully.
+File: irems.u-paris.fr__bibliographie-pour-lagregation-de-mathematiques-preparation-a-loral.csv
+Rows imported: 28
+Batch ID: 86bbbc16-3797-44f2-a8de-933648113bb7
+CSV import completed successfully.
+File: jill-jenn.net___static__dog.csv
+Rows imported: 24
+Batch ID: 9068c222-faf6-419b-a202-a54208935692
+CSV import completed successfully.
+File: les-livres.net__lagregation-de-mathematiques.csv
+Rows imported: 13
+Batch ID: 0b4d381a-0609-4a9a-adae-af57d1143b25
+CSV import completed successfully.
+File: maths.ac-noumea.nc__IMG__pdf__bibliographie-agreg-int-maths.csv
+Rows imported: 28
+Batch ID: 8f5e8c2c-a9c6-472e-adcd-199140400a79
+CSV import completed successfully.
+File: mdupuy.pages.math.cnrs.fr__agreg-option-B-website.csv
+Rows imported: 11
+Batch ID: 8943e26f-295d-4078-8f04-e9b53835e792
+CSV import completed successfully.
+File: megamathsblog.blogspot.com__2018__05__ils-ont-reussi-lagregation-interne-2018.csv
+Rows imported: 51
+Batch ID: 608e8621-f6c2-42e7-9fe7-58865a5c709a
+CSV import completed successfully.
+File: nicolas.patrois.free.fr__maths__agregation__index.csv
+Rows imported: 79
+Batch ID: 2377e643-9edf-4152-9d80-b72b9bb7c816
+CSV import completed successfully.
+File: nthiery.github.io__agregation.csv
+Rows imported: 22
+Batch ID: 9509326e-f019-43a9-a5f5-1230818f5de6
+CSV import completed successfully.
+File: perso.ens-rennes.fr__pierre.le-barbenchon__ref.csv
+Rows imported: 27
+Batch ID: 63f0411e-176c-46aa-9bf7-906b9a80b051
+CSV import completed successfully.
+File: perso.lpsm.paris__~ozindy__Agregation_optionA_2017.csv
+Rows imported: 15
+Batch ID: 9a4dd89b-af03-4b5a-97f9-8bac30380d4d
+CSV import completed successfully.
+File: riche.perso.math.cnrs.fr__livres.csv
+Rows imported: 24
+Batch ID: d759e3c6-5ceb-42b5-8f3e-1a8c93bfb070
+CSV import completed successfully.
+File: sites.google.com__site__lauragaymath__agregation__bibliographie.csv
+Rows imported: 124
+Batch ID: 3727804f-5c14-4021-a8b1-07b0d1eda6cd
+CSV import completed successfully.
+File: sites.google.com__view__newmegamaths__agregation.csv
+Rows imported: 153
+Batch ID: ff14491c-281d-4aee-9df1-ce8a1eb55c96
+CSV import completed successfully.
+File: web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv
+Rows imported: 108
+Batch ID: 76336af9-088b-4d56-829e-653fcaa3345e
+CSV import completed successfully.
+File: web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv
+Rows imported: 86
+Batch ID: a537836b-e582-4bf8-923e-d98373c6b2f5
+CSV import completed successfully.
+File: web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv
+Rows imported: 109
+Batch ID: 37d57980-6fa5-4f42-a88a-e8201fce3d74
+CSV import completed successfully.
+File: web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv
+Rows imported: 96
+Batch ID: 2d1d57ef-adf0-416a-8aff-d24bc741b1eb
+CSV import completed successfully.
+File: web.archive.org__web__20221024215927__https__minerve.bretagne.ens-cachan.fr__images__Biblioagreg.csv
+Rows imported: 61
+Batch ID: 2cc3a3a1-407d-44da-8aac-94c2cd49a287
+CSV import completed successfully.
+File: webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.csv
+Rows imported: 77
+Batch ID: 6957f328-a517-4e24-ad7c-57811e7cab5d
+CSV import completed successfully.
+File: www.agregorio.net__biblio.php.csv
+Rows imported: 20
+Batch ID: 7410bf91-003f-4ac4-bb6b-05291fcc289f
+CSV import completed successfully.
+File: www.scribd.com__document__916078441__Bibliographie-Pour-l-Agregation.csv
+Rows imported: 114
+Batch ID: c1c12b10-6dcf-4663-9a8b-bdd250b790ac
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 100 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 200 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 300 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 400 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 500 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 600 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 700 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 800 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 900 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 1000 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 1100 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 1200 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 1300 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 1400 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 1500 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 1600 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 1700 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 1800 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 1900 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 2000 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 2100 pending import rows
+psql:/tmp/replay/09_load_books_from_import.sql:182: NOTICE:  Processed 2123 pending import rows
+DO
+ processing_status | rows 
+-------------------+------
+ IMPORTED          | 3055
+ REVIEWED          |   22
+ REVIEW_REQUIRED   |    5
+(3 rows)
+
+books: 3201
+proposed merges: 949 (books that would disappear: 949; books left: 2252)
+pairs to review (author missing on one side): 75
+written: tmp/replay/duplicate_merges.csv
+written: tmp/replay/duplicate_review.csv

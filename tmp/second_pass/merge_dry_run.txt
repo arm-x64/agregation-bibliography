@@ -1,0 +1,27 @@
+BEGIN
+SET
+SET
+LOCK TABLE
+CREATE TABLE
+INSERT 0 8
+DO
+SELECT 3204
+SELECT 576
+UPDATE 4
+UPDATE 5
+DELETE 4
+DO
+ duplicate_id | survivor_id | links_moved | links_after
+--------------+-------------+-------------+-------------
+         2601 |         540 |           1 |           2
+         2793 |         782 |           1 |           2
+         1350 |        1014 |           2 |          10
+         1004 |        1105 |           1 |          11
+(4 rows)
+
+ books | source_links | holdings
+-------+--------------+----------
+  2509 |         3204 |      576
+(1 row)
+
+ROLLBACK

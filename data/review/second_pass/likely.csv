@@ -1,0 +1,128 @@
+origin,match,authors,shared,missing_on_one_side,conflicts,cautions,a_id,a_title,a_authors,a_publisher,a_year,a_edition,a_volume,a_isbn,a_subtitle,a_language,a_sources,b_id,b_title,b_authors,b_publisher,b_year,b_edition,b_volume,b_isbn,b_subtitle,b_language,b_sources
+additional,ISBN,same tokens,"year, edition, isbn, publisher",,,,1004,Analyse numérique et équations différentielles,Jean-Pierre Demailly,Éditions EDP Sciences,2016,4e édition,,2759819264,,,1,1105,Analyse numérique et équations différentielles,Jean-Pierre Demailly,EDP Sciences,2016,4e édition,,9782759819263,,,10
+additional,ISBN,same tokens,"year, edition, isbn, publisher",,,,1014,Les contre-exemples en mathématiques,Bertrand Hauchecorne,Éditions Ellipses,2007,2e édition,,2729834184,,,8,1350,Les contre-exemples en mathématiques,Bertrand Hauchecorne,Ellipses,2007,2,,9782729834180,,,2
+proposal,title,same tokens,publisher,,,,575,A concrete introduction to Higher Algebra,CHILDS L.,Springer Verlag,,,,,,,1,2620,A concrete introduction to Higher Algebra,CHILDS L.,Springer-Verlag,,,,,,,1
+proposal,title,same tokens,publisher,,,,1085,A course of modern analysis,WHITTAKER E.T.; WATSON G.N.,Cambridge,,,,,,,1,2922,A course of modern analysis,WHITTAKER E.T. & WATSON G.N.,Cambridge,,,,,,,1
+proposal,title,same tokens,publisher,,,,483,Algebra,ARTIN M.,Prentice Hall,,,,,,,1,2560,Algebra,ARTIN M.,Prentice Hall,,,,,,,1
+proposal,title,same tokens,publisher,,,,755,Algebra,LANG S.,Addison Wesley,,,,,,,1,2770,Algebra,LANG S.,Addison-Wesley,,,,,,,1
+proposal,title,same tokens,publisher,,,,583,Algebra Volume 1,COHN P.M.,John Wiley,,,,,,,1,2627,Algebra Volume 1,COHN P.M.,John Wiley,,,,,,,1
+proposal,title,same tokens,publisher,,,,785,Algebraic combinatorics on words,LOTHAIRE M.,Cambridge,,,,,,,1,2795,Algebraic combinatorics on words,LOTHAIRE M.,Cambridge,,,,,,,1
+proposal,title,same tokens,publisher,,,,1059,"Algèbre, arithmétique et MAPLE",PERRIN-RIOU B.,Cassini,,,,,,,1,2846,"Algèbre, arithmétique et Maple",PERRIN-RIOU B.,Cassini,,,,,,,1
+proposal,title,same tokens,publisher,,,,682,Algèbre commutative,GOBLOT R.,Masson,,,,,,,1,2705,Algèbre commutative,GOBLOT R.,Masson,,,,,,,1
+proposal,title,same tokens,publisher,,,,904,"Algèbre linéaire, cours et exercices",SAVIOZ J.C.,Vuibert,,,,,,,1,2880,"Algèbre linéaire, cours et exercices",SAVIOZ J.C.,Vuibert,,,,,,,1
+proposal,title,same tokens,publisher,,,,615,Algèbre linéaire et géométrie élémentaire,DIEUDONNÉ J.,Hermann,,,,,,,1,2660,Algèbre linéaire et géométrie élémentaire,DIEUDONNE J.,Hermann,,,,,,,1
+proposal,title,same tokens,publisher,,,,782,Algèbre pour la licence Cours et exercices (2ème édition),LION G.,Vuibert,,,,,,,1,2793,Algèbre pour la licence. Cours et exercices (2ème édition),LION G.,Vuibert,,,,,,,1
+proposal,title,same tokens,publisher,,,,827,Algorithmique algébrique avec exercices corrigés,NAUDIN P.; QUITTE C.,Masson,,,,,,,1,2835,Algorithmique algébrique avec exercices corrigés,NAUDIN P. & QUITTE C.,Masson,,,,,,,1
+proposal,title,same tokens,publisher,,,,714,An introduction to the theory of numbers,HARDY G.H.; WRIGHT E.M.,Oxford,,,,,,,1,2736,An introduction to the theory of numbers,HARDY G.H. & WRIGHT E.M.,Oxford,,,,,,,1
+proposal,title,same tokens,publisher,,,,950,Analyse fonctionnelle élémentaire,WILLEM M.,Cassini,,,,,,,1,2924,Analyse fonctionnelle élémentaire,WILLEM M.,Cassini,,,,,,,1
+proposal,title,same tokens,publisher,,,,538,"Analyse fonctionnelle, théorie et applications",BRÉZIS H.,Masson,,,,,,,1,2600,"Analyse fonctionnelle, théorie et applications",BREZIS H.,Masson,,,,,,,1
+proposal,title,same tokens,publisher,,,,892,Analyse réelle et complexe,RUDIN W.,Masson,,,,,,,1,2871,Analyse réelle et complexe,RUDIN W.,Masson,,,,,,,1
+proposal,title,same tokens,publisher,,,,646,Analyse sur les groupes de Lie,FARAUT J.,Calvage & Mounet,,,,,,,1,2679,Analyse sur les groupes de Lie,FARAUT J.,Calvage et Mounet,,,,,,,1
+proposal,title,same tokens,publisher,,,,647,"Arithmétique Cours, Exercices et Travaux Pratiques sur Micro-Ordinateur",FARAUT J.; KHALILI E.,Ellipses,,,,,,,1,2680,"Arithmétique Cours, Exercices et Travaux Pratiques sur Micro-Ordinateur",FARAUT J. & KHALILI E.,Ellipses,,,,,,,1
+proposal,title,same tokens,publisher,,,,828,Base mathématique du calcul des probabilités,NEVEU J.,Masson,,,,,,,1,2836,Base mathématique du calcul des probabilités,NEVEU J.,Masson,,,,,,,1
+proposal,title,same tokens,publisher,,,,928,Calcul des probabilités et introduction aux processus aléatoires,TORTRAT A.,Masson,,,,,,,1,2906,Calcul des probabilités et introduction aux processus aléatoires,TORTRAT A.,Masson,,,,,,,1
+proposal,title,same tokens,publisher,,,,556,Calcul différentiel (1971),CARTAN H.,Hermann,,,,,,,1,2611,Calcul différentiel (1971),CARTAN H.,Hermann,,,,,,,1
+proposal,title,same tokens,publisher,,,,764,Calcul différentiel et géométrie,LEBORGNE D.,PUF,,,,,,,1,2774,Calcul différentiel et géométrie,LEBORGNE D.,PUF,,,,,,,1
+proposal,title,same tokens,publisher,,,,616,Calcul infinitésimal,DIEUDONNÉ J.,Hermann,,,,,,,5,2658,Calcul infinitésimal,DIEUDONNE J.,Hermann,,,,,,,1
+proposal,title,same tokens,publisher,,,,478,Chapitre supplémentaire de la théorie des équations différentielles ordinaires,ARNOLD V.,MIR,,,,,,,1,2558,Chapitre supplémentaire de la théorie des équations différentielles ordinaires,ARNOLD V.,MIR,,,,,,,1
+proposal,title,same tokens,publisher,,,,930,Constructions géométriques et courbes remarquables,TRIGNAN J.,Vuibert,,,,,,,1,2907,Constructions géométriques et courbes remarquables,TRIGNAN J.,Vuibert,,,,,,,1
+proposal,title,same tokens,publisher,,,,877,Contes et décomptes de la statistique- Une initiation par l’exemple,ROBERT C.,Vuibert,,,,,,,1,2865,Contes et décomptes de la statistique - Une initiation par l’exemple,ROBERT C.,Vuibert,,,,,,,1
+proposal,title,same tokens,publisher,,,,759,Courbes et surfaces,LAVILLE G.,Ellipses,,,,,,,1,2771,Courbes et surfaces,LAVILLE G.,Ellipses,,,,,,,1
+proposal,title,same tokens,publisher,,,,937,Cours d’Analyse Mathématique de l’Agrégation,VAUTHIER J.; PRAT J-J.,Masson,,,,,,,1,2913,Cours d'Analyse Mathématique de l'Agrégation,VAUTHIER J. et PRAT J-J.,Masson,,,,,,,1
+proposal,title,same tokens,publisher,,,,544,Cours de Mécanique générale,CABANNES H.,Dunod,,,,,,,1,2606,Cours de Mécanique générale,CABANNES H.,Dunod,,,,,,,1
+proposal,title,same tokens,publisher,,,,1051,Cours de probabilités,HAMMAD P.,Cujas,,,,,,,1,2733,Cours de probabilités,HAMMAD P.,Cujas,,,,,,,1
+proposal,title,same tokens,publisher,,,,494,Decrypted secrets. Methods and maxims of cryptology,BAUER F. L.,Springer,,,,,,,1,2577,Decrypted secrets. Methods and maxims of cryptology,BAUER F. L.,Springer,,,,,,,1
+proposal,title,same tokens,publisher,,,,833,Differential geometry,OPREA J.,Prentice hall,,,,,,,1,2839,Differential Geometry,OPREA J.,Prentice Hall,,,,,,,1
+proposal,title,same tokens,publisher,,,,722,Éléments d’analyse fonctionnelle,HIRSCH F.; LACOMBE G.,Masson,,,,,,,1,2744,Eléments d'analyse fonctionnelle,HIRSCH F. & LACOMBE G.,Masson,,,,,,,1
+proposal,title,same tokens,publisher,,,,743,Éléments de la théorie des fonctions et de l’analyse fonctionnelle,KOLMOGOROV A.; FOMINE S.,Ellipses,,,,,,,1,2758,Éléments de la théorie des fonctions et de l'analyse fonctionnelle,KOLMOGOROV A. & FOMINE S.,Ellipses,,,,,,,1
+proposal,title,same tokens,publisher,,,,1034,Éléments de théorie des anneaux,CALAIS J.,PUF,,,,,,,1,2607,Éléments de théorie des anneaux,CALAIS J.,PUF,,,,,,,1
+proposal,title,same tokens,publisher,,,,611,Éléments de théorie des nombres,DESCOMBES R.,PUF,,,,,,,1,2654,Éléments de théorie des nombres,DESCOMBES R.,PUF,,,,,,,1
+proposal,title,same tokens,publisher,,,,479,Équations différentielles ordinaires,ARNOLD V.,MIR,,,,,,,1,2557,Equations différentielles ordinaires,ARNOLD V.,MIR,,,,,,,1
+proposal,title,same tokens,publisher,,,,814,Exercices corrigés de mathématiques spéciales Analyse : topologie et séries,MOISAN J.; VERNOTTE A.,Ellipses,,,,,,,1,2821,Exercices corrigés de Mathématiques Spéciales : Analyse: Topologie et séries,MOISAN J. et VERNOTTE A.,Ellipses,,,,,,,1
+proposal,title,same tokens,publisher,,,,1080,Exercices d’algèbre,SZPIRGLAS A.,Cassini,,,,,,,1,2895,Exercices d'Algèbre,SZPIRGLAS A.,Cassini,,,,,,,1
+proposal,title,same tokens,publisher,,,,1063,Exercices de calcul différentiel,RIDEAU F.,Hermann,,,,,,,1,2863,Exercices de calcul différentiel,RIDEAU F.,Hermann,,,,,,,1
+proposal,title,same tokens,publisher,,,,918,Exercices de mathématiques pour l’agrégation Algèbre 2,TAUVEL P.,Masson,,,,,,,1,2897,Exercices de Mathématiques pour l'Agrégation Algèbre 2,TAUVEL P.,Masson,,,,,,,1
+proposal,title,same tokens,publisher,,,,748,Exercices de Mathématiques pour physiciens,KRIVINE H.,Cassini,,,,,,,1,2764,Exercices de Mathématiques pour physiciens,KRIVINE H.,Cassini,,,,,,,1
+proposal,title,same tokens,publisher,,,,713,Exercices de probabilités,HAMMAD P.; TARANCO A.,Cujas,,,,,,,1,2734,Exercices de probabilités,HAMMAD P. & TARANCO A.,Cujas,,,,,,,1
+proposal,title,same tokens,publisher,,,,1039,Exercices de Probabilités et Statistiques 1. Problèmes à temps fixe,DACUNHA-CASTELLE D.; DUFLO M.,Masson,,,,,,,1,2641,Exercices de Probabilités et Statistiques 1. Problèmes à temps fixe,DACUNHA-CASTELLE D. & DUFLO M.,Masson,,,,,,,1
+proposal,title,same tokens,publisher,,,,899,Fonctions analytiques,SAKS S.; ZYGMUND A.,Masson,,,,,,,1,2874,Fonctions analytiques,SAKS S. & ZYGMUND A.,Masson,,,,,,,1
+proposal,title,same tokens,publisher,,,,557,Formes différentielles,CARTAN H.,Hermann,,,,,,,1,2610,Formes différentielles,CARTAN H.,Hermann,,,,,,,1
+proposal,title,same tokens,publisher,,,,1086,Generatingfunctionology,WILF H.,Academic Press,,,,,,,1,2923,Generatingfunctionology,WILF H.,Academic Press,,,,,,,1
+proposal,title,same tokens,publisher,,,,485,Géométrie de la licence à l’agrégation,AUDIN M.,Belin,,,,,,,1,2563,Géométrie. De la licence à l'agrégation,AUDIN M.,Belin,,,,,,,1
+proposal,title,same tokens,publisher,,,,736,Géométrie des courbes et des surfaces,KERBRAT Y.; BRAEMER J.-M.,Hermann,,,,,,,1,2754,Géométrie des courbes et des surfaces,KERBRAT Y. & BRAEMER J-M.,Hermann,,,,,,,1
+proposal,title,same tokens,publisher,,,,512,Géométrie différentielle,BERGER M.; GOSTIAUX B.,Armand Colin,,,,,,,1,2586,Géométrie différentielle,BERGER M. & GOSTIAUX B.,Armand Colin,,,,,,,1
+proposal,title,same tokens,publisher,,,,776,Géométrie différentielle,LELONG-FERRAND J.,Masson,,,,,,,1,2786,Géométrie différentielle,LELONG-FERRAND J.,Masson,,,,,,,1
+proposal,title,same tokens,publisher,,,,792,Géométrie différentielle intrinsèque,MALLIAVIN P.,Hermann,,,,,,,1,2799,Géométrie différentielle intrinsèque,MALLIAVIN P.,Hermann,,,,,,,1
+proposal,title,same tokens,publisher,,,,628,Géométrie plane,DUBUC S.,PUF,,,,,,,1,2665,Géométrie plane,DUBUC S.,PUF,,,,,,,1
+proposal,title,same tokens,publisher,,,,1069,Géométrie Projective,SIDLER J.C.,Dunod,,,,,,,1,2891,Géométrie projective,SIDLER J-C.,Dunod,,,,,,,1
+proposal,title,same tokens,publisher,,,,536,Groupes,BOUVIER A.; RICHARD D.,Hermann,,,,,,,1,2598,Groupes,BOUVIER A. & RICHARD D.,Hermann,,,,,,,1
+proposal,title,same tokens,publisher,,,,1044,Histoire de l’analyse. Autour de la notion de limite et de ses voisinages,DUGAC P.,Vuibert,,,,,,,1,2667,Histoire de l’analyse. Autour de la notion de limite et de ses voisinages,DUGAC P.,Vuibert,,,,,,,1
+proposal,title,same tokens,publisher,,,,548,Histoires hédonistes de groupes et de géométries : Tome 2,CALDERO P.; GERMONI J.,Calvage & Mounet,,,,,,,1,2235,"Histoires hédonistes de groupes et de géométries, tome 2",P. Caldero; J. Germoni,Calvage & Mounet,,,,,,,1
+proposal,title,same tokens,publisher,,,,581,Introduction à l’analyse numérique matricielle et à l’optimisation,CIARLET P.G.,Masson,,,,,,,1,2625,Introduction à l'analyse numérique matricielle et à l'optimisation,CIARLET P.G.,Masson,,,,,,,1
+proposal,title,same tokens,publisher,,,,747,Introduction aux Mathématiques et à leurs applications fondamentales M.P.2,KREE P.,Dunod,,,,,,,1,2762,Introduction aux Mathématiques et à leurs applications fondamentales M.P.2,KREE P.,Dunod,,,,,,,1
+proposal,title,same tokens,publisher,,,,537,Introduction aux probabilités,BRÉMAUD P.,Springer,,,,,,,1,2599,Introduction aux probabilités,BREMAUD P.,Springer,,,,,,,1
+proposal,title,same tokens,publisher,,,,595,Introduction to Geometry,COXETER H.S.M.,John Wiley,,,,,,,1,2637,Introduction to Geometry,COXETER H.S.M.,John Wiley,,,,,,,1
+proposal,title,same tokens,publisher,,,,788,Introduction to optimal control theory,MACKI J.; STRAUSS A.,Springer,,,,,,,1,2798,Introduction to Optimal Control Theory,MACKI J. & STRAUSS A.,Springer,,,,,,,1
+proposal,title,same tokens,publisher,,,,579,L’enseignement de la géométrie,CHOQUET G.,Hermann,,,,,,,1,2621,L'enseignement de la géométrie,CHOQUET G.,Hermann,,,,,,,1
+proposal,title,same tokens,publisher,,,,601,L’intégrale,DEHEUVELS P.,PUF,,,,,,,1,2644,L'intégrale,DEHEUVELS P.,PUF,,,,,,,1
+proposal,title,same tokens,publisher,,,,521,Les corps non commutatifs,BLANCHARD A.,PUF,,,,,,,1,2590,Les corps non commutatifs,BLANCHARD A.,PUF,,,,,,,1
+proposal,title,same tokens,publisher,,,,720,Les fonctions analytiques,HERVÉ M.,PUF,,,,,,,1,2743,Les fonctions analytiques,HERVE M.,PUF,,,,,,,1
+proposal,title,same tokens,publisher,,,,777,Les fondements de la géométrie,LELONG-FERRAND J.,PUF,,,,,,,1,2785,Les fondements de la géométrie,LELONG-FERRAND J.,PUF,,,,,,,1
+proposal,title,same tokens,publisher,,,,756,Linear Algebra,LANG S.,Addison Wesley,,,,,,,1,2769,Linear Algebra,LANG S.,Addison-Wesley,,,,,,,1
+proposal,title,same tokens,publisher,,,,762,Linear Algebra,LAX P. D.,Wiley,,,,,,,1,2773,Linear Algebra,LAX P.D.,Wiley,,,,,,,1
+proposal,title,same tokens,publisher,,,,926,Mathématiques générales : exercices avec solutions,TISSIER A.,Bréal,,,,,,,1,2904,Mathématiques générales: exercices avec solutions,TISSIER A.,Bréal,,,,,,,1
+proposal,title,same tokens,publisher,,,,650,Mathématiques pour la licence,FERRIER J.P.,Masson,,,,,,,1,2683,Mathématiques pour la licence,FERRIER J.P.,Masson,,,,,,,1
+proposal,title,same tokens,publisher,,,,1055,Mathématiques pour le calcul formel,MIGNOTTE M.,PUF,,,,,,,1,2816,Mathématiques pour le calcul formel,MIGNOTTE M.,PUF,,,,,,,1
+proposal,title,same tokens,publisher,,,,464,Mathématiques. Première année de DEUG,ARIBAUD F.; VAUTHIER J.,ESKA,,,,,,,1,2548,Mathématiques. Première année de DEUG,ARIBAUD F. & VAUTHIER J.,ESKA,,,,,,,1
+proposal,title,same tokens,publisher,,,,671,"Matrices, géométrie, algèbre linéaire",GABRIEL P.,Cassini,,,,,,,1,2700,"Matrices, géométrie, algèbre linéaire",GABRIEL P.,Cassini,,,,,,,1
+proposal,title,same tokens,publisher,,,,541,Mécanique MP- PC.- Spéciales A. A’. B. B’.,BROUSSE P.,Armand Colin,,,,,,,1,2602,Mécanique MP - PC.- Spéciales A. A'. B. B'.,BROUSSE P.,Armand Colin,,,,,,,1
+proposal,title,same tokens,publisher,,,,679,Mesure et intégration. Théorie élémentaire. Cours et exercices résolus,GENET J.,Vuibert,,,,,,,1,2703,Mesure et intégration. Théorie élémentaire. Cours et exercices résolus,GENET J.,Vuibert,,,,,,,1
+proposal,title,same tokens,publisher,,,,487,Méthodes numériques,BAKHVALOV N.,MIR,,,,,,,1,2570,Méthodes numériques,BAKHVALOV N.,MIR,,,,,,,1
+proposal,title,same tokens,publisher,,,,680,Petits problèmes d’analyse,GHIDAGLIA J.M.,Springer,,,,,,,1,2704,Petits problèmes d'analyse,GHIDAGLIA J.M.,Springer,,,,,,,1
+proposal,title,same tokens,publisher,,,,589,Probabilités et statistiques,COMBROUZE A.,PUF,,,,,,,1,2629,Probabilités et statistiques,COMBROUZE A.,PUF,,,,,,,1
+proposal,title,same tokens,publisher,,,,1038,Probabilités et Statistiques 1. Problèmes à temps fixe,DACUNHA-CASTELLE D.; DUFLO M.,Masson,,,,,,,1,2640,Probabilités et Statistiques 1. Problèmes à temps fixe,DACUNHA-CASTELLE D. & DUFLO M.,Masson,,,,,,,1
+proposal,title,same tokens,publisher,,,,644,Recueil d’exercices d’Algèbre Supérieure,FADDEEV D.; SOMINSKI I.,MIR,,,,,,,1,2677,Recueil d'exercices d'Algèbre Supérieure,FADDEEV D. & SOMINSKI I.,MIR,,,,,,,1
+proposal,title,same tokens,publisher,,,,735,Séries de Fourier et ondelettes,KAHANE J.P.; GILLES P.,Cassini,,,,,,,1,2752,Séries de Fourier et ondelettes,KAHANE J-P. et GILLES P.,Cassini,,,,,,,1
+proposal,title,same tokens,publisher,,,,943,Structures algébriques finies,WARUSFEL A.,Classiques Hachette,,,,,,,1,2916,Structures algébriques finies,WARUSFEL A.,Classiques Hachette,,,,,,,1
+proposal,title,same tokens,publisher,,,,617,Sur les groupes classiques,DIEUDONNÉ J.,Hermann,,,,,,,1,2659,Sur les groupes classiques,DIEUDONNE J.,Hermann,,,,,,,1
+proposal,title,same tokens,publisher,,,,683,Thèmes de géométrie,GOBLOT R.,Masson,,,,,,,1,2706,Thèmes de géométrie,GOBLOT R.,Masson,,,,,,,1
+proposal,title,same tokens,publisher,,,,749,Théorie axiomatique des ensembles,KRIVINE J.-L.,PUF,,,,,,,1,2763,Théorie axiomatique des ensembles,KRIVINE J.L.,PUF,,,,,,,1
+proposal,title,same tokens,publisher,,,,553,Théorie des corps,CARREGA J.C.,Hermann,,,,,,,1,2609,Théorie des corps,CARREGA J-C.,Hermann,,,,,,,1
+proposal,title,same tokens,publisher,,,,716,Théorie des probabilités et quelques applications,HENNEQUIN P.L.; TORTRAT A.,Masson,,,,,,,1,2739,Théorie des probabilités et quelques applications,HENNEQUIN P.L. & TORTRAT A.,Masson,,,,,,,1
+proposal,title,same tokens,publisher,,,,878,Théorie des séries 2- Séries entières,ROLLAND R.,Cédic/Nathan,,,,,,,1,2866,Théorie des séries : 2 - Séries entières,ROLLAND R.,Cédic/Nathan,,,,,,,1
+proposal,title,same tokens,publisher,,,,1071,Topologie et analyse,SKANDALIS G.,Dunod,,,,,,,1,2893,Topologie et analyse,SKANDALIS G.,Dunod,,,,,,,1
+proposal,title,same tokens,publisher,,,,729,Une initiation aux probabilités (Trad. R. Mansuy),ISAAC R.,Vuibert Springer,,,,,,,1,2748,Une initiation aux probabilités (Trad. R. Mansuy),ISAAC R.,Vuibert-Springer,,,,,,,1
+within proposal group,title,same tokens,publisher,,,,847,Agrégation de Mathématiques. Cours d’Analyse,POMMELLET A.,Ellipses,,,,,,,1,2850,Agrégation de Mathématiques. Cours d'Analyse,POMMELLET A.,Ellipses,,,,,,,1
+additional,title,same tokens,publisher,,,,836,Algèbre discrète et codes correcteurs,PAPINI O.; WOLFMANN J.,Springer,,,,,,,1,2842,Algèbre discrète et codes correcteurs,"PAPINI O., WOLFMANN J.",Springer,,,,,,,1
+additional,title,same tokens,publisher,,,,791,Algèbre linéaire et géométrie classique. Exercices,MALLIAVIN M. P.; WARUSFEL A.,Masson,,,,,,,1,2801,Algèbre linéaire et géométrie classique. Exercices,"MALLIAVIN M. P., WARUSFEL A.",Masson,,,,,,,1
+additional,title,same tokens,publisher,,,,779,"Algèbre linéaire, géométrie",LESIEUR L.; MEYER Y.; JOULAIN C.; LEFEBVRE J.,Armand Colin,,,,,,,1,2792,"Algèbre linéaire, géométrie","LESIEUR L., MEYER Y., JOULAIN C. & LEFEBVRE J.",Armand Colin,,,,,,,1
+additional,title,same tokens,publisher,,,,453,Analyse complexe,AMAR E.; MATHERON É.,Cassini,,,,,,,1,2536,Analyse complexe,"AMAR E., MATHERON É.",Cassini,,,,,,,1
+within proposal group,title,same tokens,publisher,,,,882,Analyse matricielle,ROMBALDI J.-E.,EDP Sciences,,,,,,,1,2868,Analyse matricielle,ROMBALDI J.E.,EDP Sciences,,,,,,,1
+additional,title,same tokens,publisher,,,,871,Atlas des mathématiques,REINHARDT F.; SOEDER H.,Livre de Poche,,,,,,,1,2862,Atlas des mathématiques,"REINHARDT F., SOEDER H.",Livre de Poche,,,,,,,1
+additional,title,same tokens,publisher,,,,582,"Au-delà des ponts de Königsberg. Théorie des graphes. Problèmes, théorie, algorithmes",COGIS O.; ROBERT C.,Vuibert,,,,,,,1,2626,"Au-delà des ponts de Königsberg. Théorie des graphes. Problèmes, théorie, algorithmes","COGIS O., ROBERT C.",Vuibert,,,,,,,1
+additional,title,same tokens,publisher,,,,452,"Automatic sequences theory, applications, generalizations",ALLOUCHE J. P.; SHALLIT J.,Cambridge,,,,,,,1,2535,"Automatic sequences theory, applications, generalizations","ALLOUCHE J. P., SHALLIT J.",Cambridge,,,,,,,1
+within proposal group,title,same tokens,publisher,,,,687,Cours d’Algèbre,GODEMENT R.,Hermann,,,,,,,1,2707,Cours d'Algèbre,GODEMENT R.,Hermann,,,,,,,1
+within proposal group,title,same tokens,publisher,,,,607,"Cours d’algèbre : primalité, divisibilité, codes",DEMAZURE M.,Cassini,,,,,,,1,2652,"Cours d'algèbre : primalité, divisibilité, codes",DEMAZURE M.,Cassini,,,,,,,1
+within proposal group,title,same tokens,publisher,,,,915,Cours d’arithmétique,SERRE J.P.,PUF,,,,,,,1,2888,Cours d'arithmétique,SERRE J.P.,PUF,,,,,,,1
+within proposal group,title,same tokens,publisher,,,,1035,Éléments de théorie des groupes,CALAIS J.,PUF,,,,,,,1,2608,Éléments de théorie des groupes,CALAIS J.,PUF,,,,,,,1
+additional,title,same tokens,publisher,,,,815,Exercices corrigés de mathématiques spéciales Analyse : suites et séries de fonctions,MOISAN J.; VERNOTTE A.; TOSEL N.,Ellipses,,,,,,,1,2822,Exercices corrigés de Mathématiques Spéciales : Analyse: Suites et séries de fonctions,"MOISAN J., VERNOTTE A. et TOSEL N.",Ellipses,,,,,,,1
+additional,title,same tokens,publisher,,,,666,Exercices de Mathématiques Algèbre 1,FRANCINOU S.; GIANELLA H.,Masson,,,,,,,1,2692,Exercices de Mathématiques Algèbre 1,"FRANCINOU S., GIANELLA H.",Masson,,,,,,,1
+additional,title,same tokens,publisher,,,,659,Exercices de mathématiques Oraux X-ens Algèbre 1,FRANCINOU S.; GIANELLA H.; NICOLAS S.,Cassini,,,,,,,1,2691,"Exercices de Mathématiques, Oraux X-ENS Algèbre 1","FRANCINOU S., GIANELLA H. & NICOLAS S.",Cassini,,,,,,,1
+additional,title,same tokens,publisher,,,,468,Exercices résolus d’algèbre bilinéaire et géométrie du cours de Mathématiques tome 4,ARNAUDIÈS J-M.; DELEZOIDE P.; FRAYSSE H.,Dunod,,,,,,,1,2552,Exercices résolus d'algèbre bilinéaire et géométrie du cours de mathématiques tome 4,"ARNAUDIES J-M., DELEZOIDE P. & FRAYSSE H.",Dunod,,,,,,,1
+additional,title,same tokens,publisher,,,,467,Exercices résolus d’analyse,ARNAUDIÈS J-M.; DELEZOIDE P.; FRAYSSE H.,Dunod,,,,,,,1,2551,Exercices résolus d'analyse,"ARNAUDIES J-M., DELEZOIDE P. & FRAYSSE H.",Dunod,,,,,,,1
+within proposal group,title,same tokens,publisher,,,,703,Géométrie élémentaire,GRAMAIN A.,Hermann,,,,,,,1,2721,Géométrie élémentaire,GRAMAIN A.,Hermann,,,,,,,1
+additional,title,same tokens,publisher,,,,604,Géométrie et compléments,DELTHEIL R.; CAIRE D.,Jacques Gabay,,,,,,,1,2649,Géométrie et compléments,"DELTHEIL R., CAIRE D.",Jacques Gabay,,,,,,,1
+within proposal group,title,same tokens,publisher,,,,1066,Géométrie projective,SAMUEL P.,PUF,,,,,,,1,2876,Géométrie projective,SAMUEL P.,PUF,,,,,,,1
+within proposal group,title,same tokens,publisher,,,,509,Géométrie tome 2,BERGER M.,Nathan,,,,,,,1,2584,Géométrie tome 2,BERGER M.,Nathan,,,,,,,1
+within proposal group,title,same tokens,publisher,,,,925,"Géométries affine, projective et euclidienne",TISSERON C.,Hermann,,,,,,,1,2903,"Géométries affine, projective et euclidienne",TISSERON C.,Hermann,,,,,,,1
+additional,title,same tokens,publisher,,,,1042,Introduction à la théorie des nombres,DE KONNINCK J.M.; MERCIER A.,Modulo,,,,,,,1,2759,Introduction à la théorie des nombres,"de KONNINCK J.M., MERCIER A.",Modulo,,,,,,,1
+additional,title,same tokens,publisher,,,,826,Le théorème de Gödel,NAGEL E.; NEWMAN J. R.; GÖDEL K.; GIRARD J. Y.,Seuil,,,,,,,1,2834,Le théorème de Gödel,"NAGEL E., NEWMAN J. R., GÖDEL K., GIRARD J. Y.",Seuil,,,,,,,1
+within proposal group,title,same tokens,publisher,,,,667,Méthodes modernes en géométrie,FRESNEL J.,Hermann,,,,,,,1,2696,Méthodes modernes en géométrie,FRESNEL J.,Hermann,,,,,,,1
+additional,title,same tokens,publisher,,,,511,Problèmes de géométrie commentés et rédigés,BERGER M.; BERRY J-P.; PANSU P.; SAINT RAYMOND X.,Cédic/Nathan,,,,,,,1,2585,Problèmes de géométrie commentés et rédigés,"BERGER M., BERRY J-P., PANSU P. & SAINT RAYMOND X.",Cédic/Nathan,,,,,,,1
+additional,title,same tokens,publisher,,,,634,Quelques aspects des mathématiques actuelles,EL KACIMI ALAOUI A.; QUEFFÉLEC H.; SACRÉ C.; VASSALLO V.,Ellipses,,,,,,,1,2671,Quelques aspects des mathématiques actuelles,"EL KACIMI ALAOUI A., QUEFFELEC H., SACRE C., VASSALLO V.",Ellipses,,,,,,,1
+additional,title,same tokens,publisher,,,,596,Recueil de problèmes de calcul des probabilités,DACUNHA-CASTELLE D.; REVUZ D.; SCHREIBER M.,Masson,,,,,,,1,2639,Recueil de problèmes de calcul des probabilités,"DACUNHA-CASTELLE D., REVUZ D. & SCHREIBER M.",Masson,,,,,,,1
+within proposal group,title,same tokens,publisher,,,,449,Thèmes de géométrie,ALESSANDRI M.,Dunod,,,,,,,1,2534,Thèmes de géométrie,ALESSANDRI M.,Dunod,,,,,,,1
+within proposal group,title,same tokens,publisher,,,,885,Thèmes pour l’Agrégation de mathématiques,ROMBALDI J.E.,EDP Sciences,,,,,,,1,2867,Thèmes pour l'agrégation de mathématiques,ROMBALDI J.E.,EDP Sciences,,,,,,,1
+within proposal group,title,same tokens,publisher,,,,1067,Théorie algébrique des nombres,SAMUEL P.,Hermann,,,,,,,1,2875,Théorie algébrique des nombres,SAMUEL P.,Hermann,,,,,,,1
+additional,title,same tokens,publisher,,,,540,"Théorie de l’intégration Cours et exercices, 3ème édition",BRIANE M.; PAGÈS G.,Vuibert,,,,,,,1,2601,"Théorie de l’intégration. Cours et exercices, 3ème édition","BRIANE M., PAGES G.",Vuibert,,,,,,,1
+within proposal group,title,same tokens,publisher,,,,558,Théorie élémentaire des fonctions analytiques,CARTAN H.,Hermann,,,,,,,1,2613,Théorie élémentaire des fonctions analytiques,CARTAN H.,Hermann,,,,,,,1
