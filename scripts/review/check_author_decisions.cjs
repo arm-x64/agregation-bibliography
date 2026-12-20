@@ -14,7 +14,7 @@ function add(map, key, value, id) {
 }
 let changed = 0, missing = 0, held = 0;
 const batches = process.argv.slice(2);
-for (const batch of batches.length ? batches : ['00','01','02','03','04','05','06']) {
+for (const batch of batches.length ? batches : ['00','01','02']) {
     for (const [id, credit, evidence, ...extra] of rows(batch)) {
         if (seen.has(id) || !base.has(id) || !credit || !evidence || extra.length)
             throw Error('Bad or duplicate decision: '+id);

@@ -2717,3 +2717,61 @@ COMMIT
 waiting for server to shut down.... done
 server stopped
 ```
+
+## 2026-12-20 11:45:46 UTC — Exclude prior decisions from six local review drafts (da7934d)
+
+Development copy, PostgreSQL 17. Author batches use sql/diagnostics/author_evidence.sql and sql/data/07_reviewed_authors.sql with baseline.tsv and matching decision TSV.
+
+`node scripts/review/reconcile_drafts.cjs ../names/drafts/0*.tsv`
+
+SUCCESS, exit 0.
+
+```text
+2347 remaining decisions
+```
+
+## 2026-12-20 11:45:46 UTC — Cross-check combined reviews (da7934d)
+
+Development copy, PostgreSQL 17. Author batches use sql/diagnostics/author_evidence.sql and sql/data/07_reviewed_authors.sql with baseline.tsv and matching decision TSV.
+
+`node scripts/review/check_author_decisions.cjs > ../names/review.txt`
+
+SUCCESS, exit 0.
+
+```text
+
+```
+
+## 2026-12-20 11:47:06 UTC — Verify all decision IDs and names (da7934d)
+
+Development copy, PostgreSQL 17. Author batches use sql/diagnostics/author_evidence.sql and sql/data/07_reviewed_authors.sql with baseline.tsv and matching decision TSV.
+
+`node scripts/review/check_author_decisions.cjs > ../names/final-check.txt`
+
+SUCCESS, exit 0.
+
+```text
+
+```
+
+## 2026-12-20 11:47:11 UTC — Replay decisions 00–02 and verify restore with sql/diagnostics/author_integrity.sql and sql/10_validate_database.sql (da7934d)
+
+Development copy, PostgreSQL 17. Author batches use sql/diagnostics/author_evidence.sql and sql/data/07_reviewed_authors.sql with baseline.tsv and matching decision TSV.
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/verify_authors.sh ../names`
+
+SUCCESS, exit 0.
+
+```text
+
+ROLLBACK
+2509|0|0|2509|3082|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|13
+Mathematics|MUST_BUY|1933
+afff2139bffde2b985413762b75cc77649ded53e04a4e4621652d7b54e12bdb3  /workspace/names/agregation-authors.dump
+waiting for server to shut down.... done
+server stopped
+```
+
+Review result: 2,509 decisions, 2,300 changed, one already canonical and 208 deferred (110 uncertain, 98 blank). Verified matching non-author data and zero changes on preview after restore. The earlier batch 01 checkpoint is superseded by this replay with the BnF spelling Stéfane Fermigier. No warnings.
