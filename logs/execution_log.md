@@ -2942,3 +2942,81 @@ server started
 waiting for server to shut down.... done
 server stopped
 ```
+
+## Person review Sun Dec 20 12:26:12 UTC 2026 at b935e94
+
+PostgreSQL 17 development restore, sql/diagnostics/people.sql and sql/data/08_people.sql with restore verification
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/people.sh ../names apply people`
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+57|Alan|BAKER|58|Andrew J.|BAKER
+802|Arthur Wayne|ROBERTS|803|Aaron|ROBERTSON
+730|Daniel|PERRIN|731|Dominique|PERRIN
+939|Jean-Marie|THOMAS|940|Joy A.|THOMAS
+841|Jean|SAINT RAYMOND|842|Jean|SAINT-RAYMOND
+358|Jacques|FRANCHI|359|Jean|FRANCHINI
+203|Laurent|CLAESSENS|204|Laurent|CLAESSENS-DONADELLO
+319|Mohammed|EL AMRANI|324|Mohammed|EL-AMRANI
+751|Victor V.|PRASOLOV|752|Viktor V.|PRASOLOV
+1017
+BEGIN
+LOCK TABLE
+CREATE TABLE
+INSERT 0 4
+CREATE VIEW
+DO
+CREATE TABLE
+INSERT 0 18
+UPDATE 18
+INSERT 0 9
+INSERT 0 5
+CREATE TABLE
+COPY 2509
+DO
+256|Jean-Pierre RAMIS; André WARUSFEL et al.
+403|Claude DESCHAMPS; François MOULIN et al.
+586|David COLLETT
+606|Michel DEMAZURE
+634|Aziz EL KACIMI ALAOUI; Hervé QUEFFÉLEC; Carlos SACRÉ; Valerio VASSALLO
+831|James R. NORRIS
+888|Christiane ROUSSEAU; Yvan SAINT-AUBIN
+1043|Jean DELCOURT
+1432|Mark Anthony ARMSTRONG
+2533|Luc ALBERT et al.
+2585|Marcel BERGER; Jean-Pic BERRY; Pierre PANSU; Xavier SAINT-RAYMOND
+2614|Pierre CARTIER; Jean-Pierre KAHANE; Vladimir ARNOLD et al.
+2628|David COLLETT
+2657|Christian DEVANZ; M'Hamed ELHODAÏBI
+2759|Jean-Marie DE KONINCK; Armel MERCIER
+2811|David R. MERKIN
+2821|Jacques MOISAN; André VERNOTTE
+2822|Jacques MOISAN; André VERNOTTE; Nicolas TOSEL
+2887|Siegfried SELBERHERR; Hannes STIPPEL; Ernst STRASSER
+2904|Alain TISSIER
+2917|André WARUSFEL; Paul ATTALI; Michel COLLET; Christian GAUTIER; Serge NICOLAS
+2918|André WARUSFEL; Paul ATTALI; Michel COLLET; Christian GAUTIER; Serge NICOLAS
+2919|André WARUSFEL; Paul ATTALI; Michel COLLET; Christian GAUTIER; Serge NICOLAS
+2920|André WARUSFEL; Paul ATTALI; Michel COLLET; Christian GAUTIER; Serge NICOLAS
+3037|Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS
+3167|Brigitte LUCQUIN; Olivier PIRONNEAU
+3178|Geoffrey GRIMMETT; Dominic WELSH
+DROP VIEW
+COMMIT
+57|Alan|BAKER|58|Andrew J.|BAKER
+802|Arthur Wayne|ROBERTS|803|Aaron|ROBERTSON
+730|Daniel|PERRIN|731|Dominique|PERRIN
+358|Jacques|FRANCHI|359|Jean|FRANCHINI
+939|Jean-Marie|THOMAS|940|Joy A.|THOMAS
+1018
+2509|0|0|2509|3082|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|13
+Mathematics|MUST_BUY|1933
+waiting for server to shut down.... done
+server stopped
+```
