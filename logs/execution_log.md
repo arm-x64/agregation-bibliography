@@ -3414,3 +3414,52 @@ server stopped
 ## 2026-12-20 13:03:08 UTC c6260c5 PostgreSQL 17 development restore
 `PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/fragments.sh ../names verify`
 SUCCESS. 948 had committed in PostgreSQL and restored before diff printed a CREATE VIEW status line. Quiet psql removed the status line. archive_inventory.sql and compare_rennes_sources.sql matched all 576 reconstructed holdings and 3082 raw rows. sql/10_validate_database.sql passed for 2497 books. remaining.sql exported 35 credits.
+
+## Review 35 credits on PostgreSQL 17 development clone
+Sun Dec 20 13:07:45 UTC 2026
+39ec4d5
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/credits35.sh ../names apply credits35`
+
+sql/data/11_credits35.sql, credits35.tsv, baseline.tsv, dump and restore, compare_rennes_sources.sql, 10_validate_database.sql, people.sql and remaining.sql
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+BEGIN
+SET
+LOCK TABLE
+CREATE TABLE
+COPY 35
+CREATE TABLE
+COPY 2509
+UPDATE 1
+SELECT 35
+ALTER TABLE
+ALTER TABLE
+CREATE VIEW
+DO
+ personal | collective | deferred 
+----------+------------+----------
+       12 |          6 |       17
+(1 row)
+
+COMMIT
+2497|0|0|2497|3082|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1933
+802|Arthur Wayne|ROBERTS|803|Aaron|ROBERTSON
+57|Alan|BAKER|58|Andrew J.|BAKER
+730|Daniel|PERRIN|731|Dominique|PERRIN
+939|Jean-Marie|THOMAS|940|Joy A.|THOMAS
+358|Jacques|FRANCHI|359|Jean|FRANCHINI
+811|Jean-Louis|ROQUE|1066|Julien|ROQUES
+1080
+18 /workspace/names/credits35-open.csv
+waiting for server to shut down.... done
+server stopped
+
+```
