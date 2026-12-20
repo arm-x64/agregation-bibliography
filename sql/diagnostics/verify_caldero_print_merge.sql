@@ -1,0 +1,18 @@
+DO $$
+BEGIN
+ IF EXISTS (SELECT 1 FROM book_record WHERE book_id=1002 OR isbn='2916352619')
+ OR NOT EXISTS (SELECT 1 FROM book WHERE book_id=1102 AND isbn='9782916352619'
+                AND publication_year=2017 AND edition_label='2e édition (2017)')
+ OR NOT EXISTS (SELECT 1 FROM editorial_book_merge_archive WHERE retired_book_id=1002 AND survivor_book_id=1102
+                AND original_book->>'isbn'='2916352619' AND jsonb_array_length(source_links)=1)
+ OR (SELECT count(*) FROM book_source WHERE book_id=1102)<>3
+ OR EXISTS (SELECT 1 FROM book_availability WHERE book_id=1102)
+ OR (SELECT count(*) FROM book_record)<>2494
+ OR (SELECT count(*) FROM import_row)<>3082
+ OR (SELECT count(*) FROM book_source)<>3211
+ OR (SELECT count(*) FROM book_availability)<>564
+ THEN RAISE EXCEPTION 'Caldero–Germoni final state or catalogue totals did not verify'; END IF;
+END $$;
+SELECT b.book_id,b.title,b.isbn,
+ (SELECT count(*) FROM book_source s WHERE s.book_id=b.book_id) AS source_links
+FROM book b WHERE b.book_id=1102;
