@@ -3072,3 +3072,19 @@ server stopped
 ```
 
 The fresh restore passed sql/10_validate_database.sql. sql/diagnostics/author_integrity.sql matched the pre-update snapshot, excluding displayed author credits. sql/diagnostics/people.sql returned the same five distinct pairs. No warnings.
+
+## OCR review Sun Dec 20 12:54:06 UTC 2026 at 4070641
+
+PostgreSQL 17 development restore, sql/diagnostics/ocr.sql 
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/ocr.sh ../names`
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+60 /workspace/names/ocr.txt
+waiting for server to shut down.... done
+server stopped
+```
