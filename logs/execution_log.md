@@ -3020,3 +3020,16 @@ Mathematics|MUST_BUY|1933
 waiting for server to shut down.... done
 server stopped
 ```
+
+## Review remaining credits Sun Dec 20 12:47:10 UTC 2026 at 0606b4a
+
+PostgreSQL 17 development restore, sql/diagnostics/remaining.sql 
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/remaining.sh ../names > ../names/list.txt`
+
+SUCCESS exit 0
+
+```
+
+```
+Export confirmed 83 nonempty unresolved credits. No database changes.
