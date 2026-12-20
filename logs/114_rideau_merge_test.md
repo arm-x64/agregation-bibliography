@@ -1,0 +1,5 @@
+# Exercices de calcul différentiel — François Rideau
+
+Les citations de Rideau et de Remmert sont distinctes dans le [rapport du jury 2026](https://agreg.org/data/uploads/rapports/rapport_2026.pdf#page=181), malgré une ligne OCR commune. Le [catalogue universitaire](https://bib.univ-bba.dz/opac_css/index.php?id=579&lvl=coll_see) donne 1979 et [Hermann](https://www.editions-hermann.fr/livre/exercices-de-calcul-differentiel-francois-rideau) donne 1997 pour le même ISBN 9782705658625. Faute de preuve d'une édition distincte dans les citations, elles sont regroupées sous l'ISBN commun. Les deux dates sont gardées en note, sans attribuer un tirage aux exemplaires.
+
+Sur PostgreSQL 17 isolé : aperçu annulé, application protégée et contrôles globaux réussis. La fiche 1063 conserve trois liens et deux exemplaires. Le lien Remmert est vérifié séparément ; aucune autre fiche ni ligne de stock n’a changé. Catalogue : 2 399 → 2 398 fiches ; 3 082 imports, 3 211 liens et 564 lignes d’inventaire conservés, aucune dépendance.

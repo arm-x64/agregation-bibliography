@@ -44,3 +44,23 @@ python3 scripts/python/summarize_duplicate_inventory.py /tmp/remaining-dedup-cur
 ```
 
 Résultat vérifié : `candidate_pairs=181 candidate_groups=134 distinct_records=294 equivalent_isbn_pairs=0`.
+
+## Reprise après Tauvel (`3f5d8c3`)
+
+La copie PostgreSQL 17 a été reconstruite depuis l’archive vérifiée à 2 496 fiches en rejouant les scripts publiés 19 à 113. Les contrôles Tauvel et la validation globale passent : **2 399 fiches**, 3 082 lignes d’import, 3 211 liens de citation, 564 lignes d’inventaire et zéro dépendance. Par rapport à l’archive de départ, 97 fiches ont été retirées. Cette reprise ne réalise aucune nouvelle fusion.
+
+Le recomptage donne **133 paires candidates**, **100 groupes** et **219 fiches distinctes**. Aucune paire à ISBN équivalents. Ces chiffres remplacent le précédent instantané mais ne sont pas un nombre de fusions confirmées.
+
+Les étapes sont reproductibles avec `scripts/bash/rebuild_dedup_checkpoint.sh` (binaires PostgreSQL 17, archive vérifiée de 2 496 fiches, nouveau chemin de cluster), puis `scripts/bash/audit_tauvel_checkpoint.sh` (binaires, cluster reconstruit, dossier de sortie).
+
+## Après le fac-similé Lebossé–Hémery (étape 120)
+
+Le catalogue de test compte **2 392 fiches**, soit 104 de moins que l’archive de référence. Les 3 082 imports, 3 211 liens de citation et 564 lignes d’inventaire sont inchangés.
+
+Audit : `candidate_pairs=126 candidate_groups=93 distinct_records=205 equivalent_isbn_pairs=0`. Les paires candidates ne sont pas des doublons confirmés.
+
+## Bilan après les vérifications Caldero–Germoni
+
+Le catalogue de test contient **2 373 fiches**, soit 123 de moins que les 2 496 fiches de l’archive de départ. Le dernier audit conserve **113 paires candidates**, **84 groupes** et **185 fiches distinctes**, sans paire à ISBN équivalent. Les chiffres comptent les rapprochements du détecteur, pas des doublons confirmés. Le dernier lot a retiré cinq fiches qui n’y figuraient pas.
+
+Les dernières preuves et les contrôles sont dans les [rapports sur Encores](../../logs/129_caldero_tome2_merge_test.md) et [sur les deux autres tomes](../../logs/130_caldero_series_merge_test.md). Les exemplaires déclarés pour *Encores* sont conservés sur leurs deux lignes tant que leur recoupement n’est pas confirmé. Pour les autres réserves, reprendre en priorité les cas où une page de titre, un ISBN, une pagination ou un inventaire permet d’attribuer l’édition ou le support à la citation. Aucune fusion n’est déduite des seules ressemblances de titre.

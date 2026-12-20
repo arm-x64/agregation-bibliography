@@ -1,0 +1,7 @@
+# Les fondements de la géométrie — Jacqueline Lelong-Ferrand
+
+Les deux citations 777 et 2785 donnent sans variante le titre, l’autrice et PUF. Le [NII](https://ci.nii.ac.jp/ncid/BA00518090) indique ©1985, 287 pages et l’ISBN 2-13-038851-5, et la [SMF](https://smf.emath.fr/smf-dossiers-et-ressources/bibliographie-p-pansu-bnf-2025) donne 1985 et 287 pages. La fiche de librairie datée 1986 identifie le même ISBN, sans mention de nouvelle édition. Date de l’édition : 1985 ; tirage des deux exemplaires indéterminé. Ne pas confondre avec les livres de géométrie de l’autrice publiés chez Masson.
+
+Aperçu annulé, application et contrôle indépendant réussis sous PostgreSQL 17 isolé. Fiche 777 conservée, 2785 archivée ; deux citations et deux exemplaires sur 777. Le catalogue est passé à 2 387 fiches ; 3 082 lignes sources, 3 211 liens, 564 lignes d’inventaire et zéro dépendance inchangés.
+
+Audit préalable, au commit f82d6b4 : 122 paires candidates, 89 groupes, 197 fiches distinctes, aucun ISBN équivalent. Le titre Tisseron de 1983/1988 est bien Géométries affine, projective et euclidienne, et non Notions de topologie (1997) ; [Publimath](https://publimath.fr/MCS98008/) qualifie 1988 de nouvelle présentation. Les citations Tisseron sans date ne suffisent donc pas. Le cours de Cabannes reste sans mention d’édition sur les deux citations ; la seconde édition Dunod de 1966 est distincte de celle de 1962.

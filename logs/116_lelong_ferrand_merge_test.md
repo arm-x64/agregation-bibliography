@@ -1,0 +1,5 @@
+# Géométrie différentielle — Jacqueline Lelong-Ferrand
+
+Les deux citations originales donnent le même titre court, le même auteur et Masson. Le [rapport du jury interne 2020](https://interne.agreg.org/data/uploads/rapports/ai2020.pdf#page=58) emploie la même forme. Les catalogues de l’[ISAE-ENSMA](https://bibliotheque.ensma.fr/index.php?id=109&lvl=author_see) et de l’[USTO](https://maktabati.univ-usto.dz/pmb_centrale/index.php?id=1663&lvl=notice_display) identifient le volume *Tenseurs, formes différentielles*, Masson 1963. L’ISAE-ENSMA fournit l’ISBN 2-225-53988-X (équivalent à 9782225539886). L’année retenue identifie la publication de référence, pas la date d’impression de chaque exemplaire.
+
+PostgreSQL 17 isolé : aperçu annulé, application protégée et vérifications indépendantes réussies. La fiche 776 conserve les deux citations et trois exemplaires ; 2786 est archivée. Le catalogue passe de 2 397 à 2 396 fiches ; 3 082 lignes d’import, 3 211 liens et 564 lignes d’inventaire conservés.

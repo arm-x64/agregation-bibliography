@@ -1,0 +1,5 @@
+# Éléments de théorie des groupes — Josette Calais
+
+Les deux citations originales donnent le même titre, Josette Calais et PUF. La [BnF](https://catalogue.bnf.fr/ark:/12148/cb347677109) et [FerMI](https://fermi-doc.univ-tlse3.fr/index.php?id=119&lvl=publisher_see) identifient le volume de 1984 et le même ISBN 9782130384656 sous ses deux formes. Une [notice de Mostaganem](https://catalogue.univ-mosta.dz/fst/index.php?id=1013&lvl=coll_see) ajoute 1998 et une mention de troisième édition sous le même ISBN, sans notice séparée corroborée. Décision : une référence PUF pour les deux citations, sans fixer de date de tirage ni de révision. Le volume sur les anneaux et son lien au texte d’origine restent distincts et vérifiés.
+
+PostgreSQL 17 isolé : aperçu annulé, application protégée et vérifications indépendantes réussies. La fiche 1035 conserve deux citations et un exemplaire ; 2608 est archivée. Le catalogue passe de 2 395 à 2 394 fiches ; 3 082 lignes d’import, 3 211 liens et 564 lignes d’inventaire conservés.

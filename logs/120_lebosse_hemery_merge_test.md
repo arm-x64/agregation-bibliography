@@ -1,0 +1,5 @@
+# Géométrie. Classe de mathématiques — Lebossé et Hémery
+
+Les deux citations originales donnent les mêmes titre et éditeur Jacques Gabay, avec une erreur d’initiale dans la citation ancienne. Le [rapport du jury interne](https://www.devenirenseignant.gouv.fr/media/7064/download#page=58) confirme Camille Lebossé et Corentin Hémery. [Gabay](https://www.gabay-editeur.com/AUTEURS/L/LEBOSSE) identifie le fac-similé du Nathan de 1961 et l’ISBN 9782876470774. L’[IREM](https://bibnum.publimath.fr/IWR/IWR18003.pdf#page=21) cite la réédition de 1990 ; le site Gabay et un [autre IREM](https://www-irem.univ-paris13.fr/site_spip/IMG/pdf/astrolabe.pdf#page=33) indiquent 1997. Aucun tirage n’est assigné aux citations sans date ; le Nathan original n’est pas fusionné.
+
+PostgreSQL 17 isolé : aperçu annulé, application protégée et vérifications indépendantes réussies. La fiche 765 conserve deux citations et un exemplaire ; 2775 est archivée. Le catalogue passe de 2 393 à 2 392 fiches ; 3 082 lignes d’import, 3 211 liens et 564 lignes d’inventaire conservés.

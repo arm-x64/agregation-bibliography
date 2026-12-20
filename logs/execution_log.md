@@ -5021,3 +5021,313 @@ sql/data/113_tauvel_{preview,apply}.sql and _merge.inc, verified_print_pair.inc,
 waiting for server to shut down.... done
 server stopped
 ```
+
+## 2026-12-20T20:30:10+01:00 — Reconstruction du point Tauvel
+
+- Commande : `bash scripts/bash/rebuild_dedup_checkpoint.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/delivery/bibliographie-agregation-postgresql17-2496.dump /tmp/biblio-replay-live`.
+- PostgreSQL 17 isolé ; scripts d’application 19–113, `verify_113_tauvel.sql` et `10_validate_database.sql`. Git : `3f5d8c3`.
+- Sortie 1.
+
+```text
+selecting default "shared_buffers" ... 128MB
+selecting default time zone ... Europe/Paris
+creating configuration files ... ok
+running bootstrap script ... ok
+performing post-bootstrap initialization ... ok
+syncing data to disk ... ok
+
+Success. You can now start the database server using:
+
+    /tmp/biblio-pg17/usr/lib/postgresql/17/bin/pg_ctl -D /tmp/biblio-replay-live -l logfile start
+
+waiting for server to start.... done
+server started
+pg_restore: error: COPY failed for table "authors": ERROR:  new row for relation "authors" violates check constraint "authors_last_name_check"
+DETAIL:  Failing row contains (10, Mario, AHUÉS, null, null).
+CONTEXT:  COPY authors, line 10: "10	Mario	AHUÉS	\N	\N"
+waiting for server to shut down.... done
+server stopped
+
+```
+
+## 2026-12-20T20:30:24+01:00 — Reconstruction Tauvel en locale C.UTF-8
+
+- Commande : `bash scripts/bash/rebuild_dedup_checkpoint.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/delivery/bibliographie-agregation-postgresql17-2496.dump /tmp/biblio-replay-utf8`.
+- PostgreSQL 17 isolé ; même liste de scripts que le premier essai. Git : `3f5d8c3`. Sortie 0.
+
+```text
+ books | dependencies | essential | isolated_books | staged_rows | rows_to_handle
+-------+--------------+-----------+----------------+-------------+----------------
+  2399 |            0 |         0 |           2399 |        3082 |              0
+(1 row)
+
+    exam     | exam_day_status | books
+-------------+-----------------+-------
+ Mathematics | AVAILABLE       |   563
+ Mathematics | COUNT_UNKNOWN   |     1
+ Mathematics | MUST_BUY        |  1835
+(3 rows)
+
+ exam_without_center
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+
+```
+
+## 2026-12-20T20:30:35+01:00 — Audit après Tauvel
+
+- Commande : `bash scripts/bash/audit_tauvel_checkpoint.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 /tmp/biblio-end113`.
+- PostgreSQL 17 isolé : inventaire, paires à ISBN équivalents, agrégation Python. Git : `3f5d8c3`. Sortie 0.
+
+```text
+candidate_pairs=133 candidate_groups=100 distinct_records=219 equivalent_isbn_pairs=0
+
+```
+
+## 2026-12-20T20:33:17+01:00 — Citations des cas Rideau et Tauvel
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 inspect > /tmp/print-cases-113.txt`.
+- PostgreSQL 17 isolé, `sql/diagnostics/inspect_print_cases.sql`, lecture seule. Sortie 0.
+
+## 2026-12-20T20:33:42+01:00 — Préparation de Rideau
+
+- Commande : `python3 scripts/tmp/prepare_114_rideau.py /tmp/print-cases-113.txt`. Entrée : export du diagnostic en lecture seule. Sortie 0.
+
+## 2026-12-20T20:33:43+01:00 — Rideau, exercices de calcul différentiel
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 verify 114_rideau > /tmp/114_rideau.txt 2>&1`. PostgreSQL 17 isolé ; scripts SQL 114 et vérification globale. Sortie 0.
+- Aperçu annulé, application et contrôle indépendants réussis ; 2 398 fiches, trois citations et deux exemplaires sur 1063, lien Remmert préservé.
+
+## 2026-12-20T20:38:00+01:00 — Citations de Warusfel
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 inspect > /tmp/print-cases-114.txt`. PostgreSQL 17 isolé ; diagnostic des citations, lecture seule. Sortie 0.
+
+## 2026-12-20T20:38:12+01:00 — Préparation de Warusfel
+
+- Commande : `python3 scripts/tmp/prepare_115_warusfel.py /tmp/print-cases-114.txt`. Entrée : export du diagnostic en lecture seule. Sortie 0.
+
+## 2026-12-20T20:38:13+01:00 — Warusfel, Structures algébriques finies
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 verify 115_warusfel > /tmp/115_warusfel.txt 2>&1`. PostgreSQL 17 isolé ; scripts SQL 115 et vérification globale. Sortie 0.
+- Aperçu annulé, application et contrôle indépendants réussis ; 2 397 fiches, deux citations et deux exemplaires sur 943, sans autre modification.
+
+## 2026-12-20T20:42:42+01:00 — Citations de Lelong-Ferrand et Neveu
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 inspect > /tmp/print-cases-115.txt`. PostgreSQL 17 isolé ; diagnostic des citations, lecture seule. Sortie 0.
+
+## 2026-12-20T20:43:00+01:00 — Préparation de Lelong-Ferrand
+
+- Commande : `python3 scripts/tmp/prepare_116_lelong_ferrand.py /tmp/print-cases-115.txt`. Entrée : export du diagnostic en lecture seule. Sortie 0.
+
+## 2026-12-20T20:43:00+01:00 — Lelong-Ferrand, Géométrie différentielle
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 verify 116_lelong_ferrand > /tmp/116_lelong_ferrand.txt 2>&1`. PostgreSQL 17 isolé ; scripts SQL 116 et vérification globale. Sortie 0.
+- Aperçu annulé, application et contrôle indépendants réussis ; 2 396 fiches, deux citations et trois exemplaires sur 776, sans autre modification.
+
+## 2026-12-20T20:49:12+01:00 — Citations de Perrin (polycopié ENSJF)
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 inspect > /tmp/print-cases-116.txt`. PostgreSQL 17 isolé ; diagnostic des citations, lecture seule. Sortie 0.
+
+## 2026-12-20T20:49:34+01:00 — Préparation de Perrin ENSJF
+
+- Commande : `python3 scripts/tmp/prepare_117_perrin_ensjf.py /tmp/print-cases-116.txt`. Entrée : export du diagnostic en lecture seule. Sortie 0.
+
+## 2026-12-20T20:49:34+01:00 — Perrin, polycopié ENSJF
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 verify 117_perrin_ensjf > /tmp/117_perrin_ensjf.txt 2>&1`. PostgreSQL 17 isolé ; scripts SQL 117 et vérification globale. Sortie 0.
+- Aperçu annulé, application et contrôle indépendants réussis ; 2 395 fiches, deux citations et deux exemplaires sur 840, sans autre modification.
+
+## 2026-12-20T20:51:08+01:00 — Citations des candidats (dont Calais)
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 inspect > /tmp/print-cases-117.txt`. PostgreSQL 17 isolé ; diagnostic des citations, lecture seule. Sortie 0.
+
+## 2026-12-20T20:51:55+01:00 — Préparation de Calais (groupes)
+
+- Commande : `python3 scripts/tmp/prepare_118_calais_groupes.py /tmp/print-cases-117.txt`. Entrée : export du diagnostic en lecture seule. Sortie 0.
+
+## 2026-12-20T20:51:55+01:00 — Calais, théorie des groupes
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 verify 118_calais_groupes > /tmp/118_calais_groupes.txt 2>&1`. PostgreSQL 17 isolé ; scripts SQL 118 et vérification globale. Sortie 0.
+- Aperçu annulé, application et contrôle indépendants réussis ; 2 394 fiches, deux citations et un exemplaire sur 1035 ; volume des anneaux préservé.
+
+## 2026-12-20T21:04:02+01:00 — Citations de Choquet
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 inspect > /tmp/print-cases-118.txt`. PostgreSQL 17 isolé ; diagnostic des citations, lecture seule. Sortie 0.
+
+## 2026-12-20T21:04:26+01:00 — Préparation de Choquet
+
+- Commande : `python3 scripts/tmp/prepare_119_choquet_enseignement.py /tmp/print-cases-118.txt`. Entrée : export du diagnostic en lecture seule. Sortie 0.
+
+## 2026-12-20T21:04:27+01:00 — Choquet, L’enseignement de la géométrie
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 verify 119_choquet_enseignement > /tmp/119_choquet_enseignement.txt 2>&1`. PostgreSQL 17 isolé ; scripts SQL 119 et vérification globale. Sortie 0.
+- Aperçu annulé, application et contrôle indépendants réussis ; 2 393 fiches, deux citations et quatre exemplaires sur 579 ; autres éditions intactes.
+
+## 2026-12-20T21:07:06+01:00 — Audit après Choquet
+
+- Commande : `bash scripts/bash/audit_tauvel_checkpoint.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 /tmp/biblio-end119-audit > /tmp/119-audit.txt`. PostgreSQL 17 isolé ; inventaire, paires à ISBN équivalents, agrégation Python. Sortie 0.
+candidate_pairs=127 candidate_groups=94 distinct_records=207 equivalent_isbn_pairs=0
+
+## 2026-12-20T21:07:07+01:00 — Inspection de nouvelles paires
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 inspect > /tmp/print-cases-119.txt`. PostgreSQL 17 isolé, lecture seule. Sortie 0.
+
+## 2026-12-20T21:07:42+01:00 — Préparation de Lebossé–Hémery
+
+- Commande : `python3 scripts/tmp/prepare_120_lebosse_hemery.py /tmp/print-cases-119.txt`. Entrée : export du diagnostic en lecture seule. Sortie 0.
+
+## 2026-12-20T21:07:42+01:00 — Lebossé–Hémery, fac-similé Gabay
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 verify 120_lebosse_hemery > /tmp/120_lebosse_hemery.txt 2>&1`. PostgreSQL 17 isolé ; scripts SQL 120 et vérification globale. Sortie 0.
+- Aperçu annulé, application et contrôle indépendants réussis ; 2 392 fiches, deux citations et un exemplaire sur 765 ; autres éditions intactes.
+
+## 2026-12-20T21:07:56+01:00 — Audit après Lebossé–Hémery
+
+- Commande : `bash scripts/bash/audit_tauvel_checkpoint.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 /tmp/biblio-end120-audit > /tmp/120-audit.txt`. PostgreSQL 17 isolé ; inventaire, paires à ISBN équivalents, agrégation Python. Sortie 0.
+
+candidate_pairs=126 candidate_groups=93 distinct_records=205 equivalent_isbn_pairs=0
+
+## 2026-12-20T21:16:24+01:00 — Citations de Dacunha-Castelle et Duflo
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 inspect > /tmp/print-cases-120.txt`. PostgreSQL 17 isolé ; diagnostic des citations, lecture seule. Sortie 0.
+
+## 2026-12-20T21:17:06+01:00 — Préparation des deux volumes Dacunha-Castelle–Duflo
+
+- Commande : `python3 scripts/tmp/prepare_121_122_dacunha_duflo.py /tmp/print-cases-120.txt`. Entrée : export du diagnostic en lecture seule. Sortie 0.
+
+## 2026-12-20T21:17:06+01:00 — 121_dacunha_duflo_cours
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 verify 121_dacunha_duflo_cours > /tmp/121_dacunha_duflo_cours.txt 2>&1`. PostgreSQL 17 isolé ; aperçu, application, assertion indépendante et vérification globale. Sortie 0.
+  2391 |            0 |         0 |           2391 |        3082 |              0
+
+## 2026-12-20T21:17:07+01:00 — 122_dacunha_duflo_exercices
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 verify 122_dacunha_duflo_exercices > /tmp/122_dacunha_duflo_exercices.txt 2>&1`. PostgreSQL 17 isolé ; aperçu, application, assertion indépendante et vérification globale. Sortie 0.
+  2390 |            0 |         0 |           2390 |        3082 |              0
+
+## 2026-12-20T21:20:23+01:00 — Citations de Brémaud
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 inspect > /tmp/print-cases-122.txt`. PostgreSQL 17 isolé ; diagnostic des citations, lecture seule. Sortie 0.
+
+## 2026-12-20T21:20:42+01:00 — Préparation de Brémaud
+
+- Commande : `python3 scripts/tmp/prepare_123_bremaud_introduction.py /tmp/print-cases-122.txt`. Entrée : export du diagnostic en lecture seule. Sortie 0.
+
+## 2026-12-20T21:20:43+01:00 — Brémaud, Introduction aux probabilités
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 verify 123_bremaud_introduction > /tmp/123_bremaud_introduction.txt 2>&1`. PostgreSQL 17 isolé ; scripts SQL 123 et vérification globale. Sortie 0.
+- Aperçu annulé, application et contrôle indépendants réussis ; 2 389 fiches, deux citations et un exemplaire sur 537 ; autres éditions intactes.
+
+## 2026-12-20T21:34:56+01:00 — Citations de Faddéev–Sominski
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 inspect > /tmp/print-cases-123.txt`. PostgreSQL 17 isolé, lecture seule. Sortie 0.
+
+## 2026-12-20T21:35:12+01:00 — Préparation Faddéev–Sominski
+
+- Commande : `python3 scripts/tmp/prepare_124_faddeev_sominskii.py /tmp/print-cases-123.txt`. Génération du SQL à partir du diagnostic, sans écriture PostgreSQL. Sortie 0.
+
+## 2026-12-20T21:35:15+01:00 — Fusion Faddéev–Sominski
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 verify 124_faddeev_sominskii > /tmp/124_faddeev_sominskii.txt 2>&1`. PostgreSQL 17 isolé : aperçu, application, vérification ciblée et contrôles globaux. Sortie 0.
+- Aperçu annulé, application et contrôle indépendants réussis ; 2 388 fiches, deux citations et trois exemplaires sur 644.
+
+## 2026-12-20T21:39:37+01:00 — Audit après Faddéev–Sominski
+
+- Commande : `bash scripts/bash/audit_tauvel_checkpoint.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 /tmp/biblio-end124-audit > /tmp/biblio-end124-audit.stdout 2>&1`. PostgreSQL 17 isolé ; diagnostic en lecture seule. Sortie 0.
+
+## 2026-12-20T21:39:58+01:00 — Citations de Lelong-Ferrand et Arnaudiès–Delezoide–Fraysse
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 inspect > /tmp/print-cases-124.txt`. PostgreSQL 17 isolé, lecture seule. Sortie 0.
+
+## 2026-12-20T21:40:10+01:00 — Préparation Les fondements de la géométrie
+
+- Commande : `python3 scripts/tmp/prepare_125_lelong_fondements.py /tmp/print-cases-124.txt`. Génération du SQL sans écriture PostgreSQL. Sortie 0.
+
+## 2026-12-20T21:40:13+01:00 — Fusion Les fondements de la géométrie
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 verify 125_lelong_fondements > /tmp/125_lelong_fondements.txt 2>&1`. PostgreSQL 17 isolé : aperçu, application, vérification ciblée et contrôles globaux. Sortie 0.
+- Aperçu annulé, application et contrôle indépendants réussis ; 2 387 fiches, deux citations et deux exemplaires sur 777.
+
+## 2026-12-20T21:41:01+01:00 — Préparation des Exercices résolus d’analyse
+
+- Commande : `python3 scripts/tmp/prepare_126_arnaudies_exercices_analyse.py /tmp/print-cases-124.txt`. Génération SQL, sans écriture PostgreSQL. Sortie 0.
+
+## 2026-12-20T21:41:04+01:00 — Fusion des Exercices résolus d’analyse
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 verify 126_arnaudies_exercices_analyse > /tmp/126_arnaudies_exercices_analyse.txt 2>&1`. PostgreSQL 17 isolé : aperçu, application, vérification ciblée et contrôles globaux. Sortie 0.
+
+## 2026-12-20T21:41:08+01:00 — Audit après les deux fusions
+
+- Commande : `bash scripts/bash/audit_tauvel_checkpoint.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 /tmp/biblio-end126-audit > /tmp/biblio-end126-audit.stdout 2>&1`. PostgreSQL 17 isolé ; diagnostic en lecture seule. Sortie 0.
+- Audit : 120 paires, 87 groupes, 193 fiches distinctes ; aucun ISBN équivalent. Les contrôles de la fusion ont conservé deux citations et neuf exemplaires sur 467.
+
+## 2026-12-20T21:47:57+01:00 — Citations d’André Avez
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 inspect > /tmp/print-cases-126.txt`. PostgreSQL 17 isolé, lecture seule. Sortie 0.
+
+## 2026-12-20T21:48:16+01:00 — Préparation André Avez
+
+- Commande : `python3 scripts/tmp/prepare_127_avez.py /tmp/print-cases-126.txt`. Génération SQL, sans écriture PostgreSQL. Sortie 0.
+
+## 2026-12-20T21:48:19+01:00 — Fusion André Avez
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 verify 127_avez > /tmp/127_avez.txt 2>&1`. PostgreSQL 17 isolé : aperçu, contrôles indépendants avant validation, application et contrôle global. Sortie 0.
+
+## 2026-12-20T21:48:24+01:00 — Audit après André Avez
+
+- Commande : `bash scripts/bash/audit_tauvel_checkpoint.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 /tmp/biblio-end127-audit > /tmp/biblio-end127-audit.stdout 2>&1`. PostgreSQL 17 isolé ; diagnostic en lecture seule. Sortie 0.
+- Audit : 115 paires, 86 groupes, 189 fiches distinctes ; aucun ISBN équivalent. Dix citations et deux exemplaires sur 1028 ; lien Bages préservé.
+
+## 2026-12-20T21:54:09+01:00 — Citations de Philippe Ciarlet
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 inspect > /tmp/print-cases-127.txt`. PostgreSQL 17 isolé, lecture seule. Sortie 0.
+
+## 2026-12-20T21:54:17+01:00 — Préparation Philippe Ciarlet
+
+- Commande : `python3 scripts/tmp/prepare_128_ciarlet_introduction.py /tmp/print-cases-127.txt`. Génération SQL, sans écriture PostgreSQL. Sortie 0.
+
+## 2026-12-20T21:54:21+01:00 — Fusion Philippe Ciarlet
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 verify 128_ciarlet_introduction > /tmp/128_ciarlet_introduction.txt 2>&1`. PostgreSQL 17 isolé : aperçu, application, contrôle indépendant et vérification globale. Sortie 0.
+
+## 2026-12-20T21:54:25+01:00 — Audit après Philippe Ciarlet
+
+- Commande : `bash scripts/bash/audit_tauvel_checkpoint.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 /tmp/biblio-end128-audit > /tmp/biblio-end128-audit.stdout 2>&1`. PostgreSQL 17 isolé ; diagnostic en lecture seule. Sortie 0.
+- Audit : 114 paires, 85 groupes, 187 fiches distinctes ; aucun ISBN équivalent. Les contrôles de la fusion ont conservé deux citations et deux exemplaires sur 581.
+
+## 2026-12-20T22:03:10+01:00 — Citations et exemplaires Caldero–Germoni
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 caldero129 > /tmp/print-cases-caldero129.txt`. PostgreSQL 17 isolé : diagnostic de la série en lecture seule. Sortie 0.
+
+## 2026-12-20T22:03:26+01:00 — Préparation Caldero–Germoni
+
+- Commande : `python3 scripts/tmp/prepare_129_caldero_tome2.py /tmp/print-cases-caldero129.txt`. Génération SQL, sans écriture PostgreSQL. Sortie 0.
+
+## 2026-12-20T22:03:30+01:00 — Fusion Caldero–Germoni
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 verify 129_caldero_tome2 > /tmp/129_caldero_tome2.txt 2>&1`. PostgreSQL 17 isolé : aperçu, application, contrôle avant validation et vérification globale. Sortie 0.
+
+## 2026-12-20T22:03:34+01:00 — Audit après Caldero–Germoni
+
+- Commande : `bash scripts/bash/audit_tauvel_checkpoint.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 /tmp/biblio-end129-audit > /tmp/biblio-end129-audit.stdout 2>&1`. PostgreSQL 17 isolé ; diagnostic en lecture seule. Sortie 0.
+- Audit : 113 paires, 84 groupes, 185 fiches distinctes ; aucun ISBN équivalent. Cinq citations sur 548 ; les déclarations de 547 et 548 sont inchangées.
+
+## 2026-12-20T22:13:30+01:00 — Citations des autres tomes Caldero–Germoni
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 caldero129 > /tmp/print-cases-caldero130.txt`. PostgreSQL 17 isolé : diagnostic de la série en lecture seule. Sortie 0.
+
+## 2026-12-20T22:13:47+01:00 — Préparation du lot Caldero–Germoni
+
+- Commande : `python3 scripts/tmp/prepare_130_caldero_series.py /tmp/print-cases-caldero130.txt`. Génération SQL, sans écriture PostgreSQL. Sortie 0.
+
+## 2026-12-20T22:13:50+01:00 — Fusion des deux groupes Caldero–Germoni
+
+- Commande : `bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 verify 130_caldero_series > /tmp/130_caldero_series.txt 2>&1`. PostgreSQL 17 isolé : aperçu annulé, application atomique des deux regroupements, contrôle indépendant et diagnostic global. Sortie 0.
+
+## 2026-12-20T22:13:54+01:00 — Audit après les autres tomes Caldero–Germoni
+
+- Commande : `bash scripts/bash/audit_tauvel_checkpoint.sh /tmp/biblio-pg17/usr/lib/postgresql/17/bin /tmp/biblio-replay-utf8 /tmp/biblio-end130-audit > /tmp/biblio-end130-audit.stdout 2>&1`. PostgreSQL 17 isolé : diagnostic en lecture seule. Sortie 0.
+- Audit : 113 paires, 84 groupes, 185 fiches distinctes ; aucun ISBN équivalent. Les deux regroupements conservent 10 citations et 4 exemplaires recensés.

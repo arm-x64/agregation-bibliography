@@ -1,0 +1,5 @@
+# L’enseignement de la géométrie — Gustave Choquet
+
+Les deux citations originales donnent Gustave Choquet, le titre français et Hermann. La [BnF](https://catalogue.bnf.fr/ark:/12148/cb32950422n) et le [catalogue de Mostaganem](https://catalogue.univ-mosta.dz/fst/index.php?dcote=&id=11&lcote=3&location=7&lvl=section_see&main=&nb_per_page_custom=200&nbr_lignes=3380&nc=0&page=6&plettreaut=&ssub=) décrivent le volume Hermann de 1964. La [notice abrégée de Mostaganem](https://catalogue.univ-mosta.dz/bc/index.php?lvl=more_results&mode=keyword&tags=ok&user_query=orientation+-+trigonom%C3%A9taire++le+cercle) associe 1971 au champ éditeur, mais laisse la date de publication indéterminée et décrit également 168 pages. En l’absence d’une nouvelle édition identifiée, la date 1964 est retenue pour la référence, sans assigner de tirage aux exemplaires. Aucun ISBN n’est ajouté.
+
+PostgreSQL 17 isolé : aperçu annulé, application protégée et vérifications indépendantes réussies. La fiche 579 conserve deux citations et quatre exemplaires ; 2621 est archivée. Le catalogue passe de 2 394 à 2 393 fiches ; 3 082 lignes d’import, 3 211 liens et 564 lignes d’inventaire conservés.
