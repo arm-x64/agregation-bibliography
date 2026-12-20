@@ -3104,3 +3104,44 @@ server started
 waiting for server to shut down.... done
 server stopped
 ```
+
+## OCR review Sun Dec 20 12:59:13 UTC 2026 at eb4994f
+
+PostgreSQL 17 development restore, sql/diagnostics/ocr.sql and sql/data/10_ocr.sql with restore verification
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/ocr.sh ../names apply reviewed57`
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+153 /workspace/names/ocr2.txt
+BEGIN
+SET
+LOCK TABLE
+CREATE TABLE
+COPY 57
+CREATE TABLE
+COPY 2509
+DO
+ resolved | deferred | fragments 
+----------+----------+-----------
+       10 |       35 |        12
+(1 row)
+
+COMMIT
+2509|0|0|2509|3082|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|13
+Mathematics|MUST_BUY|1933
+57|Alan|BAKER|58|Andrew J.|BAKER
+802|Arthur Wayne|ROBERTS|803|Aaron|ROBERTSON
+730|Daniel|PERRIN|731|Dominique|PERRIN
+939|Jean-Marie|THOMAS|940|Joy A.|THOMAS
+358|Jacques|FRANCHI|359|Jean|FRANCHINI
+1045
+48 /workspace/names/reviewed57-open.csv
+waiting for server to shut down.... done
+server stopped
+```
