@@ -2637,3 +2637,39 @@ aa2c9e702a63c51a8ac371e921a0adac1d5098e4781da4e542199bc85fedbc94  /workspace/nam
 waiting for server to shut down.... done
 server stopped
 ```
+
+## 2026-12-20 10:41:44 UTC — Exploratory surname clustering of the author baseline (84aeca0)
+
+Read-only, no PostgreSQL. Deviation from AGENTS.md: this first pass was run as an inline Python heredoc before its code was saved; it only read data/review/authors/baseline.tsv and 00.tsv and wrote nothing. Its logic was then saved and extended as scripts/python/author_cross_check.py, whose run is logged next.
+
+SUCCESS (exploratory output only, not used as a result).
+
+## 2026-12-20 10:41:44 UTC — Cross-check author spellings, initials and coauthors (84aeca0)
+
+Development container without a catalog database; works on data/review/authors/baseline.tsv with batch 00 applied.
+
+`python3 scripts/python/author_cross_check.py`
+
+SUCCESS, exit 0. Wrote data/review/authors/crosscheck/surname_clusters.tsv, coauthor_gaps.tsv and odd_strings.tsv. Output excerpt
+
+```text
+Counter({'SINGLE': 694, 'FORM_ONLY': 182, 'INITIALS_DIFFER': 37, 'FIRSTNAME_VARIANTS': 18})
+coauthor_gaps 1045 lines
+odd_strings 414 lines
+```
+
+Note: coauthor_gaps and the INITIALS_DIFFER flag are heuristic candidate lists (many false positives from surname-prefix parsing, e.g. J-C./J-M. initials), not decisions.
+
+## 2026-12-20 10:41:44 UTC — Generate proposed author batch 01 (84aeca0)
+
+Development container without a catalog database. Proposal only: nothing was previewed or applied to PostgreSQL; sql/data/07_reviewed_authors.sql has NOT been run for this batch.
+
+`python3 scripts/python/author_batch_01.py`
+
+SUCCESS, exit 0. Wrote data/review/authors/01.tsv and crosscheck/batch_01_preview.tsv. Output
+
+```text
+143 rows; 8 deferred; 135 changed
+```
+
+Remaining: preview then apply with `bash scripts/bash/author_catalog.sh ../names 01` on the private cluster that holds the resolved dump.
