@@ -1,4 +1,7 @@
 # Duplicate review: cases held for evidence
+[État courant après Reinhardt, 135 paires](holds-after-reinhardt.md).
+
+[Après Demazure, 140 paires](holds-after-demazure.md).
 
 These records or credits are not automatically merged or changed. The two large source series are the 2026 jury holdings and a Rennes bibliography archived in 2010, not two imports of one inventory.
 

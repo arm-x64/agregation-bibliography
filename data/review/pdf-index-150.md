@@ -2,7 +2,7 @@
 
 Les numéros de page sont ceux du lecteur PDF. Repérage par nom et proximité du titre avec `scripts/python/locate_duplicate_citations.py`. Les pages sont des pistes à vérifier, en particulier pour les titres multiples et les homonymes. Un point d’interrogation signale une citation sans correspondance automatique. La dernière colonne donne un résultat de recherche à examiner, sans garantir que la notice est celle de l’exemplaire. Les décisions figurent dans les rapports individuels et le [registre des réserves](holds-after-perrin.md).
 
-J = jury 2026, section imprimée avant la page 188, bibliothèque numérique à partir de la page 188. R = Rennes, liste de la session **2007** archivée en 2010. Les autres numéros renvoient à la liste de fichiers ci-dessous.
+J = jury 2026, section imprimée avant la page 188, bibliothèque numérique à partir de la page 188. R = Rennes, liste de la session **2007** archivée sur le Web. Les autres numéros renvoient à la liste de fichiers ci-dessous.
 
 | Paire | Titre | Première fiche | Seconde fiche | Recherche |
 |---|---|---|---|---|
@@ -34,14 +34,14 @@ J = jury 2026, section imprimée avant la page 188, bibliothèque numérique à 
 | 558–2613 | Théorie élémentaire des fonctions analytiques | J 160 | RA 4 | [catalogue1.biblio.enp.edu.dz](<https://catalogue1.biblio.enp.edu.dz/index.php?id=41797&lvl=notice_display>) |
 | 558–3008 | Théorie élémentaire des fonctions analytiques | J 160 | F6 535 | [catalogue1.biblio.enp.edu.dz](<https://catalogue1.biblio.enp.edu.dz/index.php?id=41797&lvl=notice_display>) |
 | 559–972 | Calcul mathématique avec SAGE | J 160 | J 188, F2 26 | [www.decitre.fr](<https://www.decitre.fr/livres/calcul-mathematique-avec-sage-9781481191043.html>) |
-| 560–971 | Programmation en Python pour les mathématiques | J 188 | J 188 | [www.dunod.com](<https://www.dunod.com/sciences-techniques/programmation-en-python-pour-mathematiques-0>) |
+| 560–971 | Programmation en Python pour les mathématiques | J 160 | J 188 | [www.dunod.com](<https://www.dunod.com/sciences-techniques/programmation-en-python-pour-mathematiques-0>) |
 | 563–2615 | Digital image processing | J 161 | RA 4 | [search.worldcat.org](<https://search.worldcat.org/title/32510100?tab=details>) |
 | 575–2620 | A concrete introduction to Higher Algebra | J 161 | RA 4 | [link.springer.com](<https://link.springer.com/book/10.1007/978-0-387-74725-5>) |
 | 579–2621 | L’enseignement de la géométrie | J 162 | RA 4 | [catalogue.univ-mosta.dz](<https://catalogue.univ-mosta.dz/fst/index.php?dcote=&id=11&lcote=3&location=7&lvl=section_see&main=0&nb_per_page_custom=200&nbr_lignes=3380&nc=0&page=6&plettreaut=&ssub=0>) |
 | 581–2625 | Introduction à l’analyse numérique matricielle et à l’optimisation | J 162 | RA 4 | [bu.univ-chlef.dz](<https://bu.univ-chlef.dz/index.php?dcote=&id=53&lcote=3&location=1&lvl=section_see&main=0&nb_per_page_custom=100&nbr_lignes=1277&nc=0&page=6&plettreaut=&ssub=0>) |
 | 583–2627 | Algebra Volume 1 | J 162 | RA 5 | [www.devenirenseignant.gouv.fr](<https://www.devenirenseignant.gouv.fr/media/8945/download#page=75>) |
 | 589–2629 | Probabilités et statistiques | J 162 | RA 5 | [www.mollat.com](<https://www.mollat.com/livres/1420271/alain-combrouze-probabilites-et-statistiques-vol-1-probabilites-et-statistiques-cours-exercices-et-corriges>) |
-| 591–2633 | Exercices de probabilités | J ? | RA 5 | [store.cassini.fr](<https://store.cassini.fr/fr/enseignement-des-mathematiques/23-exercices-de-probabilites.html>) |
+| 591–2633 | Exercices de probabilités | J 162 | RA 5 | [store.cassini.fr](<https://store.cassini.fr/fr/enseignement-des-mathematiques/23-exercices-de-probabilites.html>) |
 | 595–2637 | Introduction to Geometry | J 163 | RA 5 | [www.wiley.com](<https://www.wiley.com/en-us/introduction-to-geometry-2nd-edition-p-9780471504580>) |
 | 596–2639 | Recueil de problèmes de calcul des probabilités | J 163 | RD 1 | [dacunha-castelle.fr](<https://dacunha-castelle.fr/mathematiques/livres-de-mathematiques/>) |
 | 597–2056 | Mathématiques pour l’agrégation interne | J 163 | F16 3 | [www.apmep.fr](<https://www.apmep.fr/Mathematiques-pour-l-agregation-9198>) |
@@ -187,3 +187,9 @@ J = jury 2026, section imprimée avant la page 188, bibliothèque numérique à 
 - F28 · `web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.pdf`
 - F29 · `web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.pdf`
 - F30 · `web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.pdf`
+
+## Vérifications complémentaires
+
+Lecture directe du rapport p. 160 pour Casamayou (560, forme courte du nom) et p. 162 pour COTRELL (591). Les pages imprimées et numériques ont été distinguées manuellement pour ces entrées. Quatre correspondances restent sans passage vérifié. Le fichier F20 d’une seule page ne contient ni Berger ni Fresnel (1129 et 1130), la source CyTech de Filbet manque parmi les PDF (981) et la référence Samuel de Laura Gay n’a pas été localisée dans F15 (2496). Les autres citations d’une même fiche ne remplacent pas ces preuves.
+
+Le PDF de Rennes D porte une capture de 2011 mais son en-tête indique la session 2007. Le PDF Scribd 916078441 est daté du 3 octobre 2005 dans ses métadonnées. Ces repères ont servi à exclure des éditions postérieures.

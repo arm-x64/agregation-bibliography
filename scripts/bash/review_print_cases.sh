@@ -11,6 +11,9 @@ PSQL=("$pg/psql" -X -v ON_ERROR_STOP=1)
 case "$mode" in
  files) "${PSQL[@]}" -At -f sql/diagnostics/citation_files.sql ;;
  inspect) "${PSQL[@]}" -At -f sql/diagnostics/inspect_print_cases.sql ;;
+ final111) "${PSQL[@]}" -f sql/diagnostics/check_after_reinhardt.sql -f sql/10_validate_database.sql ;;
+ final108) "${PSQL[@]}" -f sql/diagnostics/check_after_demazure.sql -f sql/10_validate_database.sql ;;
+ final107) "${PSQL[@]}" -f sql/diagnostics/check_after_gourdon.sql -f sql/10_validate_database.sql ;;
  final100) "${PSQL[@]}" -f sql/diagnostics/check_after_perrin_isbn.sql -f sql/10_validate_database.sql ;;
  final99) "${PSQL[@]}" -f sql/diagnostics/check_after_perrin.sql -f sql/10_validate_database.sql ;;
  final98) "${PSQL[@]}" -f sql/diagnostics/check_after_samuel.sql -f sql/10_validate_database.sql ;;

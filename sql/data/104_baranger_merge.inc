@@ -1,0 +1,7 @@
+CREATE TEMP TABLE decision ON COMMIT DROP AS SELECT 2407 AS keep, 2571 AS retire, 2409 AS total,
+ 1991::integer AS yr, '2705660933'::text AS code, 'Merged 2571. Laura Gay p. 43, référence 11, donne Baranger, Analyse numérique, Hermann 1991. Rennes A p. 2 reproduit le titre sans Introduction, dans la liste de 2007. La BnF cb35502777x identifie explicitement 2023 comme réimpression et donne l’ISBN rectifié 2-7056-6093-3. Le livre de 1977 s’intitule Introduction à l’analyse numérique. Aucun crédit de collaborateur ajouté.' AS reason;
+CREATE TEMP TABLE reviewed(book_id bigint PRIMARY KEY,snapshot jsonb NOT NULL) ON COMMIT DROP;
+INSERT INTO reviewed VALUES
+(2407, '[{"isbn":null,"notes":null,"title":"Analyse numérique","volume":null,"authors":"Jacques BARANGER","book_id":2407,"subject":null,"language":null,"subtitle":null,"publisher":"Hermann","edition_label":null,"publication_year":1991},[{"book_id":2407,"position":1,"author_id":62}],null,[["6ca04688-f233-45b8-8321-612ab4ac1f91",{"year":"1991","title":"Analyse numérique","author":"J. Baranger","edition":"","publisher":"Hermann"}]]]'::jsonb),
+(2571, '[{"isbn":null,"notes":null,"title":"Analyse numérique","volume":null,"authors":"Jacques BARANGER","book_id":2571,"subject":null,"language":null,"subtitle":null,"publisher":"Hermann","edition_label":null,"publication_year":null},[{"book_id":2571,"position":1,"author_id":62}],null,[["6b3e0bc0-efd6-4521-a298-c5c83ca51798",{"title":"Analyse numérique","author":"BARANGER J.","publisher":"Hermann"}]]]'::jsonb);
+\ir verified_print_pair.inc

@@ -1,4 +1,11 @@
 # Statut du dédoublonnage — 20 décembre 2026
+> **Après Reinhardt, work à d7faffe.** 2 401 fiches sur PostgreSQL 17.12. Les trois fusions 109 à 111 conservent huit liens et deux exemplaires. Les groupes Berger et Rombaldi passent chacun de trois paires à une. Catalogue complet avec 3 082 imports, 3 211 liens, 564 lignes de stock, 1 236 exemplaires quantifiés, une quantité inconnue et zéro dépendance. Pour reproduire après Demazure, utiliser verify pour 109_rombaldi, 110_berger et 111_reinhardt dans cet ordre, puis final111 et les audits.
+>
+> [135 paires restantes](holds-after-reinhardt.md), 102 groupes, 223 fiches et zéro paire à ISBN équivalents.
+
+> **Après Demazure, work à df8a35b.** 2 404 fiches sur PostgreSQL 17.12. Les huit fusions 101 à 108 conservent 25 liens et deux exemplaires. Le catalogue garde 3 082 imports, 3 211 liens, 564 lignes de stock, 1 236 exemplaires quantifiés, une quantité inconnue et zéro dépendance. Le contrôle final108 confirme les 38 retraits depuis Dugac et la stabilité de Dumas.
+>
+> [140 paires ouvertes](holds-after-demazure.md), 103 groupes, 227 fiches et aucune paire à ISBN équivalents. [Index PDF des 150 paires de départ](pdf-index-150.md). Deux paires supplémentaires disparaissent parce que les trois fiches de chacun des groupes Amar et Demazure sont désormais réduites à deux. Rejouer après Perrin les cas 101 à 108 dans l’ordre numérique en mode verify, puis final108 et les audits.
 
 > **Actualisation après Perrin, work à 0fc54e4.** Les scripts 71 à 100 ont retiré 30 fiches sur la copie PostgreSQL 17, soit **2 412 fiches**. Les 25 fiches conservées réunissent 88 liens et 46 exemplaires. Catalogue entier inchangé pour les 3 082 imports, 3 211 liens, 564 lignes d’inventaire (1 236 exemplaires quantifiés et une quantité inconnue) et zéro dépendance. Le contrôle final confirme aussi la fiche 1045 de Dumas, son crédit, son lien, sa citation brute et son exemplaire.
 >
