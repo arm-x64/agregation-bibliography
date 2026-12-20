@@ -3661,3 +3661,10 @@ server stopped
 
 - Command: `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/delcourt" sql/data/16_delcourt_jury_preview.sql sql/data/16_delcourt_jury_apply.sql sql/diagnostics/verify_delcourt_jury_provenance.sql sql/10_validate_database.sql`.
 - SUCCESS on the reconstructed test copy. Preview rolled back, apply committed exactly the two provenance notes, and independent verification plus catalog validation passed. Existing source relations were already correct and were preserved. Availability remained one copy for 1042 and two for 1043. Raw fields unchanged.
+
+## 2026-12-20 14:38 UTC — Rehearse Arnaudiès–Fraysse source relink (7aa45fc)
+
+- Command: `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/fraysse" sql/data/17_relink_arnaudies_fraysse_preview.sql sql/data/17_relink_arnaudies_fraysse_apply.sql sql/diagnostics/verify_arnaudies_fraysse_relink.sql sql/10_validate_database.sql`.
+- First preview FAILED safely: `source_row_number` was ambiguous in the joined lookup. The standalone runner detected the PostgreSQL error and stopped before the apply. Qualified the field with the candidate alias.
+- Retry command: `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/fraysse-retry" sql/data/17_relink_arnaudies_fraysse_preview.sql sql/data/17_relink_arnaudies_fraysse_apply.sql sql/diagnostics/verify_arnaudies_fraysse_relink.sql sql/10_validate_database.sql`.
+- SUCCESS on the reconstructed test copy. The preview rolled back; the apply moved the exact source row 364 from book 3037 to undated book 1143 (Arnaudiès–Fraysse). The independent verification retained 3037's two other links. Validation passed with 2,497 books, 3,082 raw rows, 3,210 source links and 564 holdings; inventory and dependencies are unchanged. No edition or ISBN was assigned from the terse citation.
