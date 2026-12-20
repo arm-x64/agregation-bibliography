@@ -2800,3 +2800,81 @@ CREATE VIEW
 waiting for server to shut down.... done
 server stopped
 ```
+
+## Credit audit Sun Dec 20 12:04:26 UTC 2026 at e1dcc51
+
+PostgreSQL 17 development restore, sql/diagnostics/audit_credits.sql and sql/migrations/006_authors.sql with restore verification
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/credits.sh ../names migrate`
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+CREATE TABLE
+COPY 19
+COPY 143
+COPY 2347
+CREATE VIEW
+missing|98
+named|2280
+partial list|21
+unresolved|110
+CREATE VIEW
+BEGIN
+SET
+LOCK TABLE
+CREATE TABLE
+COPY 19
+COPY 143
+COPY 2347
+CREATE VIEW
+    status    | count 
+--------------+-------
+ missing      |    98
+ named        |  2280
+ partial list |    21
+ unresolved   |   110
+(4 rows)
+
+CREATE VIEW
+ name 
+------
+(0 rows)
+
+SELECT 2509
+DO
+CREATE TABLE
+CREATE INDEX
+CREATE TABLE
+CREATE INDEX
+INSERT 0 1017
+INSERT 0 3370
+DROP VIEW
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+UPDATE 2301
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+DO
+ authors | links 
+---------+-------
+    1017 |  3370
+(1 row)
+
+COMMIT
+2509|0|0|2509|3082|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|13
+Mathematics|MUST_BUY|1933
+waiting for server to shut down.... done
+server stopped
+```
