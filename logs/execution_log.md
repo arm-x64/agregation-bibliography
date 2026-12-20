@@ -2775,3 +2775,28 @@ server stopped
 ```
 
 Review result: 2,509 decisions, 2,300 changed, one already canonical and 208 deferred (110 uncertain, 98 blank). Verified matching non-author data and zero changes on preview after restore. The earlier batch 01 checkpoint is superseded by this replay with the BnF spelling Stéfane Fermigier. No warnings.
+
+## Credit audit Sun Dec 20 12:03:31 UTC 2026 at c020d6c
+
+PostgreSQL 17 development restore, sql/diagnostics/audit_credits.sql 
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/credits.sh ../names`
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+CREATE TABLE
+COPY 19
+COPY 143
+COPY 2347
+CREATE VIEW
+missing|98
+named|2280
+partial list|21
+unresolved|110
+CREATE VIEW
+waiting for server to shut down.... done
+server stopped
+```
