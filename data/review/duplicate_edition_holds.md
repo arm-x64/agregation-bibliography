@@ -1,4 +1,7 @@
 # Duplicate review: cases held for evidence
+
+**Allaire 450–962, décision prise.** Conserver les deux supports séparément. Ne plus proposer cette paire à la fusion.
+
 [109 paires après Dantzer, pages PDF, passages HTML et recoupements avec le jury interne 2020](holds-after-dantzer.md).
 
 [Après Reinhardt, 135 paires](holds-after-reinhardt.md).

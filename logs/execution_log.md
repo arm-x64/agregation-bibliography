@@ -5772,3 +5772,189 @@ Réconciliation par paire des identifiants de citation, pages PDF et extraits HT
  Analyse. Dunod, 1993. [LM99] G. Lacombe and P. Massat. Analyse fonctionnelle - Exercices corrigés. Dunod, 1999. [Mar02] J.P. Marco. Analyse pour la licence, 2e édition. Dunod, 2002.", "year": "1993", "edition": "4e édition", "isbn": null}, {"uid": "c6ee44d8-b5f9-4a1b-8583-8dea78b518cd", "file": "agreg-maths.fr__livres.pdf", "page": 27, "passage": "Cours de mathématiques tome 2 : Analyse Lelong-Ferrand et Arnaudiès Marches aléatoires Delmas", "year": "", "edition": null, "isbn": ""}]}
 
 ```
+
+## Sun Dec 20 23:39:02 UTC 2026 @ fcc0800 — amar135test (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 135_amar > /workspace/amar135test.txt 2>&1`
+
+sql/data/135_amar_{preview,apply}.sql, 135_amar.inc, sql/diagnostics/verify_135_amar.sql, check_135_amar.inc, check_after_dantzer.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+2994 |             2004 | 9782842250522
+    2994 |             2004 | 9782842250522
+     453 |             2020 | 9782842252670
+COMMIT
+    2994 |             2004 | 9782842250522
+     453 |             2020 | 9782842252670
+ROLLBACK
+  2369 |            0 |         0 |           2369 |        3082 |              0
+```
+
+## Sun Dec 20 23:42:38 UTC 2026 @ c96bd62 — berger136test (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 136_berger > /workspace/berger136test.txt 2>&1`
+
+sql/data/136_berger_{preview,apply}.sql, 136_berger.inc, sql/diagnostics/verify_136_berger.sql, check_136_berger.inc, verify_135_amar.sql, check_135_amar.inc, check_after_dantzer.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+509 |             1990
+COMMIT
+    1129 |             1977
+     509 |             1990
+    2994 |             2004 | 9782842250522
+     453 |             2020 | 9782842252670
+ROLLBACK
+  2369 |            0 |         0 |           2369 |        3082 |              0
+```
+
+## Sun Dec 20 23:44:30 UTC 2026 @ c234509 — demazure137test (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 137_demazure > /workspace/demazure137test.txt 2>&1`
+
+sql/data/137_demazure_{preview,apply}.sql, 137_demazure.inc, sql/diagnostics/verify_137_demazure.sql, check_137_demazure.inc, verify_136_berger.sql and its dependencies, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+607 |             2008 | 9782842251277
+    1970 |             1997 | 2842250001
+    1129 |             1977
+     509 |             1990
+    2994 |             2004 | 9782842250522
+     453 |             2020 | 9782842252670
+ROLLBACK
+  2369 |            0 |         0 |           2369 |        3082 |              0
+```
+
+## Sun Dec 20 23:46:32 UTC 2026 @ 1951705 — hauche138test (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 138_hauchecorne > /workspace/hauche138test.txt 2>&1`
+
+sql/data/138_hauchecorne_{preview,apply}.sql, 138_hauchecorne.inc, verified_print_pair.inc, sql/diagnostics/verify_138_hauchecorne.sql, checks 135–138, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+607 |             2008 | 9782842251277
+    1970 |             1997 | 2842250001
+    1129 |             1977
+     509 |             1990
+    2994 |             2004 | 9782842250522
+     453 |             2020 | 9782842252670
+ROLLBACK
+  2368 |            0 |         0 |           2368 |        3082 |              0
+```
+
+## Sun Dec 20 23:46:34 UTC 2026 @ 1951705 — end138stats (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end138 > /workspace/end138stats.txt 2>&1`
+
+audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. SUCCESS exit 0.
+
+```
+candidate_pairs=104 candidate_groups=76 distinct_records=168 equivalent_isbn_pairs=0
+```
+
+## Sun Dec 20 23:48:16 UTC 2026 @ ffe701b — rombaldi139test (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 139_rombaldi > /workspace/rombaldi139test.txt 2>&1`
+
+sql/data/139_rombaldi_{preview,apply}.sql, 139_rombaldi.inc, verified_print_pair.inc, sql/diagnostics/verify_139_rombaldi.sql, checks 135–137 and 139, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+607 |             2008 | 9782842251277
+    1970 |             1997 | 2842250001
+    1129 |             1977
+     509 |             1990
+    2994 |             2004 | 9782842250522
+     453 |             2020 | 9782842252670
+ROLLBACK
+  2367 |            0 |         0 |           2367 |        3082 |              0
+```
+
+## Sun Dec 20 23:48:17 UTC 2026 @ ffe701b — end139stats (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end139 > /workspace/end139stats.txt 2>&1`
+
+audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. SUCCESS exit 0.
+
+```
+candidate_pairs=103 candidate_groups=75 distinct_records=166 equivalent_isbn_pairs=0
+```
+
+## Sun Dec 20 23:52:07 UTC 2026 @ 7a5ad19 — aribaud140test (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 140_aribaud > /workspace/aribaud140test.txt 2>&1`
+
+sql/data/140_aribaud_{preview,apply}.sql, 140_aribaud.inc, sql/diagnostics/verify_140_aribaud.sql, check_140_aribaud.inc, verify_139_rombaldi.sql and dependencies, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+607 |             2008 | 9782842251277
+    1970 |             1997 | 2842250001
+    1129 |             1977
+     509 |             1990
+    2994 |             2004 | 9782842250522
+     453 |             2020 | 9782842252670
+ROLLBACK
+  2367 |            0 |         0 |           2367 |        3082 |              0
+```
+
+## Sun Dec 20 23:52:08 UTC 2026 @ 7a5ad19 — end140stats (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end140 > /workspace/end140stats.txt 2>&1`
+
+audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. SUCCESS exit 0.
+
+```
+candidate_pairs=102 candidate_groups=74 distinct_records=164 equivalent_isbn_pairs=0
+```
+
+## Sun Dec 20 23:54:21 UTC 2026 @ 9e6680b — artin141test (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 141_artin > /workspace/artin141test.txt 2>&1`
+
+sql/data/141_artin_{preview,apply}.sql, 141_artin.inc, sql/diagnostics/verify_141_artin.sql, check_141_artin.inc, verify_140_aribaud.sql and dependencies, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+607 |             2008 | 9782842251277
+    1970 |             1997 | 2842250001
+    1129 |             1977
+     509 |             1990
+    2994 |             2004 | 9782842250522
+     453 |             2020 | 9782842252670
+ROLLBACK
+  2367 |            0 |         0 |           2367 |        3082 |              0
+```
+
+## Sun Dec 20 23:54:23 UTC 2026 @ 9e6680b — end141stats (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end141 > /workspace/end141stats.txt 2>&1`
+
+audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. SUCCESS exit 0.
+
+```
+candidate_pairs=101 candidate_groups=73 distinct_records=162 equivalent_isbn_pairs=0
+```
+
+## Sun Dec 20 23:56:56 UTC 2026 @ c816dc2 — bailly142test (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 142_bailly > /workspace/bailly142test.txt 2>&1`
+
+sql/data/142_bailly_{preview,apply}.sql, 142_bailly.inc, sql/diagnostics/verify_142_bailly.sql, check_142_bailly.inc, verify_141_artin.sql and dependencies, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+607 |             2008 | 9782842251277
+    1970 |             1997 | 2842250001
+    1129 |             1977
+     509 |             1990
+    2994 |             2004 | 9782842250522
+     453 |             2020 | 9782842252670
+ROLLBACK
+  2367 |            0 |         0 |           2367 |        3082 |              0
+```
+
+## Sun Dec 20 23:56:57 UTC 2026 @ c816dc2 — end142stats (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end142 > /workspace/end142stats.txt 2>&1`
+
+audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. SUCCESS exit 0.
+
+```
+candidate_pairs=100 candidate_groups=72 distinct_records=160 equivalent_isbn_pairs=0
+```

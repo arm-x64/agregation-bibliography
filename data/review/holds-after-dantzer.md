@@ -1,4 +1,4 @@
-# Après Dantzer — 109 paires ouvertes
+# Après Dantzer — 100 paires détectées après Bailly-Maître, 99 à examiner hors Allaire
 
 Copie PostgreSQL 17.12 après `457fceb`. Les 113 paires de départ ont été recherchées séparément. Les quatre décisions positives sont documentées dans les rapports [Ralston](../../logs/131_ralston_merge_test.md), [Lang](../../logs/132_lang_merge_test.md), [Tenenbaum](../../logs/133_tenenbaum_merge_test.md) et [Dantzer](../../logs/134_dantzer_merge_test.md). Les réserves précédentes restent applicables en l’absence de preuve nouvelle.
 
@@ -14,15 +14,15 @@ Le [rapport du jury interne 2020](https://interne.agreg.org/data/uploads/rapport
 
 | Paire | Titre | Pages A | Pages B | Preuve manquante |
 |---|---|---|---|---|
-| 453–2994 | Analyse complexe | J 153 | RA 1, F25 2, F16 4, F3 1, F4 1, F7 535, F6 3, F14 14 | I20 p. 44 donne 9782842250522. Lamboley p. 535 cite 2004 mais J ne date pas ses deux exemplaires. Comparer les ISBN Cassini de 2004 et 2020, malgré la même pagination XIII-470. [cb391312486](https://catalogue.bnf.fr/ark:/12148/cb391312486) [cb45790038x](https://catalogue.bnf.fr/ark:/12148/cb45790038x) |
-| 509–1129 | Géométrie tome 2 | J 157, RA 3 | F21 ?, F22 25, F4 1 | 509 correspond au tome Nathan de 541 pages. La citation de 1977 de 1129 peut désigner l’ancien découpage Cédic/Nathan. Vérifier le sommaire. |
-| 607–1970 | Cours d’algèbre : primalité, divisibilité, codes | J 164 | F6 3, RD 1, F16 4, F22 25 | I20 p. 51 associe le même 9782842251277 au titre court et au titre long. Le sous-titre ne suffit donc pas à identifier la première édition. La fiche 1970 réunit les références à la première édition de 1997. Identifier le tirage du jury 2026 avant de le rapprocher de 1997 ou de 2008. |
-| 715–1014 | Les contre-exemples en mathématiques | J 171 | F12 3, F11 12, F13 2, F14 3, F4 9, F15 242, F3 6, F16 4, F17 3, F18 361 | Le PDF de 2005 p. 3 indique B. Hauchecorne, et non le prénom Bernard développé dans le CSV. Le jury p. 171 ne départage pas 1988 et 2007. |
-| 883–1020 | Éléments d’analyse réelle | J 181 | F18 361, F16 5, F3 9, F11 15, F17 3 | La 2e de 2019 est identifiée pour 1020 seulement. Vérifier si 883 renvoie à 2004. |
-| 450–962 | Analyse numérique et optimisation | J 153 | J 188 | La fiche 962 contient une référence numérique du jury 2026 (section 5.2). Garder séparé du papier. Départager 2005 et 2012 sur chaque volume, voir Allaire. |
-| 464–2548 | Mathématiques. Première année de DEUG | J 154 | RA 1 | Le numéro du jury interne ne correspond ni à Eska 1989 ni à Eska 1995. [cb35287898h](https://catalogue.bnf.fr/ark:/12148/cb35287898h) [cb35737373m](https://catalogue.bnf.fr/ark:/12148/cb35737373m) |
-| 483–2560 | Algebra | J 155 | RA 2 | Vérifier ISBN et édition américaine ou internationale de Prentice Hall. |
-| 486–963 | Arithmétique et cryptologie | J 155 | J 188 | La fiche 963 contient une référence numérique du jury 2026 (section 5.2). Garder séparé du papier. Retrouver la mention de deuxième édition sur 486. Comparer 2012 et 2020. |
+| 453–2994 | Analyse complexe | J 153 | RA 1, F25 2, F16 4, F3 1, F4 1, F7 535, F6 3, F14 14 | **Décision 135, conserver séparément.** 453 est attribuée à 2020 sur décision éditoriale. J ne date pas les deux exemplaires. 2994 reste en 2004 (Lamboley p. 535). [Contrôle](../../logs/135_amar_test.md) |
+| 509–1129 | Géométrie tome 2 | J 157, RA 3 | F21 ?, F22 25, F4 1 | **Décision 136, conserver séparément.** F22 p. 25 donne 1977 pour 1129. 509 reste le tome Nathan de 1990. [Contrôle](../../logs/136_berger_test.md) |
+| 607–1970 | Cours d’algèbre : primalité, divisibilité, codes | J 164 | F6 3, RD 1, F16 4, F22 25 | **Décision 137, conserver séparément.** 607 est attribuée à 2008 (ISBN dans I20 p. 51). 1970 reste en 1997. [Contrôle](../../logs/137_demazure_test.md) |
+| 715–1014 | Les contre-exemples en mathématiques | J 171 | F12 3, F11 12, F13 2, F14 3, F4 9, F15 242, F3 6, F16 4, F17 3, F18 361 | [Décision 138](../../logs/138_hauchecorne_test.md). 715 fusionnée dans 1014 (2007). |
+| 883–1020 | Éléments d’analyse réelle | J 181 | F18 361, F16 5, F3 9, F11 15, F17 3 | [Décision 139](../../logs/139_rombaldi_test.md). 883 fusionnée dans 1020 (2e édition, 2019). |
+| 450–962 | Analyse numérique et optimisation | J 153 | J 188 | **Décision éditoriale définitive pour cette paire, conserver deux fiches.** 450 décrit les [deux exemplaires papier](https://agreg.org/data/uploads/rapports/rapport_2026.pdf#page=153), 962 la [bibliothèque numérique, section 5.2](https://agreg.org/data/uploads/rapports/rapport_2026.pdf#page=188). Aucun millésime attribué. Exclure cette paire des prochaines décisions même si l’audit la signale. |
+| 464–2548 | Mathématiques. Première année de DEUG | J 154 | RA 1 | [Décision 140](../../logs/140_aribaud_test.md). Conserver séparément 464 (1995) et 2548 (1989). |
+| 483–2560 | Algebra | J 155 | RA 2 | [Décision 141](../../logs/141_artin_test.md). Conserver séparément 483 (2011) et 2560 (1991). |
+| 486–963 | Arithmétique et cryptologie | J 155 | J 188 | [Décision 142](../../logs/142_bailly_test.md). Conserver séparément 486 (papier, 2012) et 963 (numérique, 2020). |
 | 487–2570 | Méthodes numériques | J 155 | RA 2 | Dater les éditions Mir de 1973 et 1976, voir Bakhvalov. |
 | 494–2577 | Decrypted secrets. Methods and maxims of cryptology | J 156 | RA 2 | La troisième édition de 2002 est révisée. La notice de 2007 identifie une ressource en ligne. Vérifier la révision imprimée. [cb37533073r](https://catalogue.bnf.fr/ark:/12148/cb37533073r) [cb388536217](https://catalogue.bnf.fr/ark:/12148/cb388536217) [cb446926242](https://catalogue.bnf.fr/ark:/12148/cb446926242) |
 | 501–965 | Calcul différentiel et équations différentielles | J 156 | J 188, F7 535, F3 26 | La fiche 965 contient une référence numérique du jury 2026 (section 5.2). Garder séparé du papier. Rattacher 501 à la deuxième édition de 965 par une page de titre et contrôler le millésime. |
@@ -69,7 +69,7 @@ Le [rapport du jury interne 2020](https://interne.agreg.org/data/uploads/rapport
 | 687–2707 | Cours d’Algèbre | J 169 | RD 4 | Plusieurs éditions Hermann du cours. Rattacher chaque citation au tirage de 1966 ou à une autre édition. |
 | 688–2711 | Matrix computations | J 169 | RD 4 | I20 p. 55 indique Wiley et 9780801854149. Ni J ni RD ne donnent cet identifiant. Contrôler la véritable maison et le numéro d’édition de Matrix Computations, Wiley seul ne précise pas le format. |
 | 714–2736 | An introduction to the theory of numbers | J 171 | RH 1 | Identifier la révision Oxford et les crédits additionnels de l’édition considérée. |
-| 715–3149 | Les contre-exemples en mathématiques | J 171 | F6 3 | Le PDF de 2005 p. 3 indique B. Hauchecorne, et non le prénom Bernard développé dans le CSV. Le jury p. 171 ne départage pas 1988 et 2007. |
+| 715–3149 | Les contre-exemples en mathématiques | J 171 | F6 3 | [Décision 138](../../logs/138_hauchecorne_test.md). 3149 (1988) reste distincte. |
 | 735–2752 | Séries de Fourier et ondelettes | J 172 | RH 2 | Les PDF abrègent le second crédit en GILLES P. Comparer l’édition de 1998 et la deuxième de 2016, sans modifier le crédit. [cb36991714g](https://catalogue.bnf.fr/ark:/12148/cb36991714g) [cb438237219](https://catalogue.bnf.fr/ark:/12148/cb438237219) |
 | 737–2388 | Épreuve orale d’exemples et d’exercices : Agrégation interne/CAERPA mathématiques | J 172 | F5 44, F5 44 | Le sous-titre interne et CAERPA figure dans les deux références. Les parutions de 2016 et 2019 portent des ISBN différents. [cb451125263](https://catalogue.bnf.fr/ark:/12148/cb451125263) [cb457896763](https://catalogue.bnf.fr/ark:/12148/cb457896763) |
 | 749–2763 | Théorie axiomatique des ensembles | J 173 | RH 2 | Les deux éditions PUF ne sont pas interchangeables, 120 pages en 1969 et 148 en 1972. [cb33066132c](https://catalogue.bnf.fr/ark:/12148/cb33066132c) [cb35199933q](https://catalogue.bnf.fr/ark:/12148/cb35199933q) |

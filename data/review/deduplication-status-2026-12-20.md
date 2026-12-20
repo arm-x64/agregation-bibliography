@@ -1,5 +1,23 @@
 # Statut du dédoublonnage — 20 décembre 2026
 
+Étape 142 — [Bailly-Maître](../../logs/142_bailly_test.md). Exécuter `verify 142_bailly` après 141. L’audit compte 100 paires, 72 groupes et 160 fiches distinctes. Hors Allaire, 99 paires restent à examiner à partir de 487–2570.
+
+Étape 141 — [Artin](../../logs/141_artin_test.md). Exécuter `verify 141_artin` après 140. L’audit compte 101 paires, 73 groupes et 162 fiches distinctes. Hors Allaire, 100 paires restent à examiner à partir de 486–963.
+
+Étape 140 — [Aribaud et Vauthier](../../logs/140_aribaud_test.md). Exécuter `verify 140_aribaud` après 139. L’audit compte 102 paires, 74 groupes et 164 fiches distinctes. Hors Allaire, 101 paires restent à examiner à partir de 483–2560.
+
+Décision après 139 — [Allaire](holds-after-dantzer.md). Conserver séparément 450 (papier) et 962 (numérique). Aucun changement en base. Sur les 103 paires détectées, 102 restent à examiner, à partir de 464–2548.
+
+Étape 139 — [Rombaldi](../../logs/139_rombaldi_test.md). Exécuter `verify 139_rombaldi` après 138. Le catalogue contient 2 367 fiches. Le nouvel audit trouve 103 paires, 75 groupes et 166 fiches distinctes, sans paire à ISBN équivalents.
+
+Étape 138 — [Hauchecorne](../../logs/138_hauchecorne_test.md). Exécuter `verify 138_hauchecorne` après 137. Le catalogue contient 2 368 fiches. Le nouvel audit trouve 104 paires, 76 groupes et 168 fiches distinctes, sans paire à ISBN équivalents.
+
+Étape 137 — [Demazure](../../logs/137_demazure_test.md). Exécuter `verify 137_demazure` après 136. Les fiches 607 (2008) et 1970 (1997) restent séparées. Il reste 106 paires à examiner sur les 109 initiales.
+
+Étape 136 — [Berger](../../logs/136_berger_test.md). Exécuter `verify 136_berger` après 135. Les fiches 1129 (1977) et 509 (1990) restent séparées. Il reste 107 décisions sur les 109 paires initiales.
+
+Étape 135 après Dantzer — [Amar et Matheron](../../logs/135_amar_test.md). Conserver 453 et 2994 séparément. Une décision sur les 109 rapprochements du contrôle précédent, 108 autres paires. Pour reproduire, utiliser le mode `verify 135_amar` après final134.
+
 Contrôle sur `3bd11ec` avec PostgreSQL 17.12. Les [109 paires réexaminées](holds-after-dantzer.md) restent ouvertes. Sur 262 liens, le repérage propose 258 pages PDF, deux passages HTML et deux citations à retrouver dans une version complète d’AgregMaster. Aucun changement de données.
 
 > **État après Dantzer, work à 457fceb.** PostgreSQL 17.12, 2 369 fiches, 3 082 imports, 3 211 liens, 564 lignes de stock, 1 236 exemplaires quantifiés et une quantité inconnue. Zéro dépendance. [109 paires ouvertes, 80 groupes, 177 fiches](holds-after-dantzer.md), aucune paire à ISBN équivalents. Les étapes 131 à 134 conservent huit liens et dix exemplaires. Depuis le bilan Caldero, exécuter review_print_cases.sh en mode verify pour 131_ralston, 132_lang, 133_tenenbaum et 134_dantzer, puis final134 et audit_tauvel_checkpoint.sh.
