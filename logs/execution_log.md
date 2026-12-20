@@ -3673,3 +3673,9 @@ server stopped
 
 - Command: `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/ramis-existing" sql/diagnostics/inspect_ramis_course_and_exercises.sql`.
 - SUCCESS, read-only on the reconstructed copy. The Masson 1989 course and Masson 1988 exercise book already exist as 2389 and 2396. No new books or source links were needed.
+
+## 2026-12-20 14:57:24 UTC — Apply Ramis editorial source links on the test replay (23c0668)
+
+- Ran `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/ramis-links-before" sql/diagnostics/inspect_ramis_source_links.sql`. SUCCESS; exact short credit is import source row 138, not source row 137 (which is the separate Algèbre et géométrie citation). Placeholder has no linked authors, holdings, or dependencies.
+- Command: `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/ramis-links" sql/data/18_ramis_two_editorial_links_preview.sql sql/data/18_ramis_two_editorial_links_apply.sql sql/diagnostics/verify_ramis_editorial_links.sql sql/10_validate_database.sql`.
+- SUCCESS on the reconstructed test copy. Preview rolled back; apply archived the old placeholder with its former metadata and processing notes and linked the unchanged original citation exclusively to 2389 and 2396. Independent verification and catalog validation passed: 2,496 books, 3,082 raw rows, 3,211 source links, 564 holdings, and no change to dependencies or inventory.
