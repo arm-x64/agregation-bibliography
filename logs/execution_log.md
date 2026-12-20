@@ -3668,3 +3668,8 @@ server stopped
 - First preview FAILED safely: `source_row_number` was ambiguous in the joined lookup. The standalone runner detected the PostgreSQL error and stopped before the apply. Qualified the field with the candidate alias.
 - Retry command: `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/fraysse-retry" sql/data/17_relink_arnaudies_fraysse_preview.sql sql/data/17_relink_arnaudies_fraysse_apply.sql sql/diagnostics/verify_arnaudies_fraysse_relink.sql sql/10_validate_database.sql`.
 - SUCCESS on the reconstructed test copy. The preview rolled back; the apply moved the exact source row 364 from book 3037 to undated book 1143 (Arnaudiès–Fraysse). The independent verification retained 3037's two other links. Validation passed with 2,497 books, 3,082 raw rows, 3,210 source links and 564 holdings; inventory and dependencies are unchanged. No edition or ISBN was assigned from the terse citation.
+
+## 2026-12-20 14:48:42 UTC — Check separate Ramis algebra records (678a0f6)
+
+- Command: `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/ramis-existing" sql/diagnostics/inspect_ramis_course_and_exercises.sql`.
+- SUCCESS, read-only on the reconstructed copy. The Masson 1989 course and Masson 1988 exercise book already exist as 2389 and 2396. No new books or source links were needed.
