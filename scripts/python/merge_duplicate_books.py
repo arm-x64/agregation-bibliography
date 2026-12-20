@@ -64,6 +64,9 @@ def merge(url: str, pairs: list[tuple[int, int]], apply: bool) -> tuple[int, int
     try:
         with psycopg.connect(url) as connection:
             with connection.transaction():
+                linked = connection.execute("SELECT to_regclass('book_author') IS NOT NULL").fetchone()[0]
+                if linked:
+                    assignments = ", ".join(f"{f} = COALESCE(s.{f}, d.{f})" for f in FILL_FIELDS if f != "authors")
                 existing = {r[0] for r in connection.execute(
                     "SELECT book_id FROM book WHERE book_id = ANY(%s)", (list(survivors | duplicates),))}
                 missing = (survivors | duplicates) - existing
@@ -72,6 +75,12 @@ def merge(url: str, pairs: list[tuple[int, int]], apply: bool) -> tuple[int, int
 
                 for survivor, dups in by_survivor.items():
                     for duplicate in dups:
+                        if linked and connection.execute(
+                            "SELECT 1 FROM book s, book d WHERE s.book_id=%s AND d.book_id=%s "
+                            "AND (s.authors IS DISTINCT FROM d.authors OR "
+                            "ARRAY(SELECT author_id FROM book_author WHERE book_id=s.book_id ORDER BY position) <> "
+                            "ARRAY(SELECT author_id FROM book_author WHERE book_id=d.book_id ORDER BY position))", (survivor, duplicate)).fetchone():
+                            sys.exit(f"Review differing author links before merging {survivor}/{duplicate}.")
                         in_graph = connection.execute(
                             "SELECT 1 FROM dependency WHERE book_id = ANY(%s) OR prerequisite_id = ANY(%s) LIMIT 1",
                             ([survivor, duplicate], [survivor, duplicate])).fetchone()

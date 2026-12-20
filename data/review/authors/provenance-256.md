@@ -1,0 +1,5 @@
+# Book 256: François Moulin is credited on the exact volume
+
+The [Agreg-maths citation](https://www.agreg-maths.fr/ressources/references/256) gives Jean-Pierre Ramis and André Warusfel for *Cours de mathématiques pures et appliquées, volume 1 : Algèbre et géométrie*. The [University of Laghouat catalogue](https://lib.lagh-univ.dz/pmb/opac_css/index.php?id=52768&lvl=notice_display) adds **François MOULIN** on that exact printed De Boeck volume, ISBN 9782804116422. An [independent catalogue](https://bu.univ-chlef.dz/index.php/index.php?dcote=5&id=53&lcote=3&location=18&lvl=section_see&main=&nbr_lignes=733&nc=0&page=3&plettreaut=&ssub=0) also names the three but describes editorial roles.
+
+These catalogues confirm Moulin's credit but do not establish an exhaustive chapter-author roster or uniform roles. Preserve the existing source credit; retain Moulin as a verified additional named contributor. Check the actual title and contributors pages before marking a three-name list complete or assigning specific roles. The shorter Agreg-maths record 137 is not a verified duplicate or edition indication. No database changes in this step.

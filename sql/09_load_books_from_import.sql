@@ -140,13 +140,12 @@ BEGIN
 
             IF target_book_id IS NULL THEN
                 INSERT INTO book (
-                    title, volume, authors, publisher, edition_label,
+                    title, volume, publisher, edition_label,
                     publication_year, isbn, subject, notes
                 )
                 VALUES (
                     parts[1],
                     CASE WHEN array_length(parts, 1) > 1 THEN parts[i + 1] END,
-                    NULLIF(btrim(rec.author_raw), ''),
                     NULLIF(btrim(rec.publisher_raw), ''),
                     NULLIF(btrim(rec.edition_raw), ''),
                     clean_year,
@@ -155,6 +154,14 @@ BEGIN
                     NULLIF(btrim(rec.notes_raw), '')
                 )
                 RETURNING book_id INTO target_book_id;
+                -- Keep unreviewed source strings out of the author directory.
+                IF to_regclass('book_author') IS NOT NULL THEN
+                    UPDATE book_record SET unresolved_authors = NULLIF(btrim(rec.author_raw), '')
+                    WHERE book_id = target_book_id;
+                ELSE
+                    UPDATE book SET authors = NULLIF(btrim(rec.author_raw), '')
+                    WHERE book_id = target_book_id;
+                END IF;
             END IF;
 
             INSERT INTO book_source (book_id, import_row_id)

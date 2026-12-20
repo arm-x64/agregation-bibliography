@@ -1,0 +1,1046 @@
+title	volume	book_id	authors	surnames	missing_vs_union
+a classical introduction to modern number theory		2747	IRELAND K. & ROSEN M.	k,m	ireland,kenneth,rosen
+a classical introduction to modern number theory		3097	Ireland, Kenneth et Michael Rosen	ireland,kenneth,rosen	k,m
+a polynomial approach to linear algebra		669	FUHRMANN P.	p	a
+a polynomial approach to linear algebra		2699	FUHRMANN P. A.	a	p
+agregation de mathematiques		1344	Alain Pommellet	pommellet	alessandri,ivan,massicot,michel,paugam,rouyer,warusfel
+agregation de mathematiques		1926	J. Rouyer, V. Massicot	massicot,rouyer	alessandri,ivan,michel,paugam,pommellet,warusfel
+agregation de mathematiques		1934	A. Warusfel	warusfel	alessandri,ivan,massicot,michel,paugam,pommellet,rouyer
+agregation de mathematiques		1989	Valentin Massicot; Julien Rouyer	massicot,rouyer	alessandri,ivan,michel,paugam,pommellet,warusfel
+agregation de mathematiques		2447	N. Ivan	ivan	alessandri,massicot,michel,paugam,pommellet,rouyer,warusfel
+agregation de mathematiques		2934	Paugam	paugam	alessandri,ivan,massicot,michel,pommellet,rouyer,warusfel
+agregation de mathematiques		3110	Alessandri, Michel	alessandri,michel	ivan,massicot,paugam,pommellet,rouyer,warusfel
+agregation interne		297	Georges Skandalis	skandalis	g,meunier
+agregation interne		1072	SKANDALIS G.	g	meunier,skandalis
+agregation interne		1681	Georges Skandalis	skandalis	g,meunier
+agregation interne		1953	P. Meunier	meunier	g,skandalis
+algebra		483	ARTIN M.	m	lang,s,serge
+algebra		755	LANG S.	s	lang,m,serge
+algebra		2560	ARTIN M.	m	lang,s,serge
+algebra		2770	LANG S.	s	lang,m,serge
+algebra		3089	Lang, Serge	lang,serge	m,s
+algebraic number theory		47	Cohen	cohen	mollin
+algebraic number theory		380	Richard Mollin	mollin	cohen
+algebre		138	Ramis	ramis	b,berhuy,c,chambert-loir,d,f,fermigier,g,gourdon,lang,pearson,perrin,queysanne,s,tauvel,xavier
+algebre		298	Grégory Berhuy	berhuy	b,c,chambert-loir,d,f,fermigier,g,gourdon,lang,pearson,perrin,queysanne,ramis,s,tauvel,xavier
+algebre		373	Pearson	pearson	b,berhuy,c,chambert-loir,d,f,fermigier,g,gourdon,lang,perrin,queysanne,ramis,s,tauvel,xavier
+algebre		490	BASILI B.; PESKINE C.	b,c	berhuy,chambert-loir,d,f,fermigier,g,gourdon,lang,pearson,perrin,queysanne,ramis,s,tauvel,xavier
+algebre		784	LIRET F.; MARTINAIS D.	d,f	b,berhuy,c,chambert-loir,fermigier,g,gourdon,lang,pearson,perrin,queysanne,ramis,s,tauvel,xavier
+algebre		1111	Daniel PERRIN	perrin	b,berhuy,c,chambert-loir,d,f,fermigier,g,gourdon,lang,pearson,queysanne,ramis,s,tauvel,xavier
+algebre		1321	Tauvel	tauvel	b,berhuy,c,chambert-loir,d,f,fermigier,g,gourdon,lang,pearson,perrin,queysanne,ramis,s,xavier
+algebre		1332	Xavier Gourdon	gourdon	b,berhuy,c,chambert-loir,d,f,fermigier,g,lang,pearson,perrin,queysanne,ramis,s,tauvel,xavier
+algebre		1513	S. Lang	lang	b,berhuy,c,chambert-loir,d,f,fermigier,g,gourdon,pearson,perrin,queysanne,ramis,s,tauvel,xavier
+algebre		1741	Chambert-Loir; Fermigier	chambert-loir,fermigier	b,berhuy,c,d,f,g,gourdon,lang,pearson,perrin,queysanne,ramis,s,tauvel,xavier
+algebre		1742	Chambert-Loir; Fermigier	chambert-loir,fermigier	b,berhuy,c,d,f,g,gourdon,lang,pearson,perrin,queysanne,ramis,s,tauvel,xavier
+algebre		1743	Chambert-Loir; Fermigier	chambert-loir,fermigier	b,berhuy,c,d,f,g,gourdon,lang,pearson,perrin,queysanne,ramis,s,tauvel,xavier
+algebre		1976	Gourdon, Xavier	gourdon,xavier	b,berhuy,c,chambert-loir,d,f,fermigier,g,lang,pearson,perrin,queysanne,ramis,s,tauvel
+algebre		2300	Tauvel	tauvel	b,berhuy,c,chambert-loir,d,f,fermigier,g,gourdon,lang,pearson,perrin,queysanne,ramis,s,xavier
+algebre		2334	Chambert-Loir	chambert-loir	b,berhuy,c,d,f,fermigier,g,gourdon,lang,pearson,perrin,queysanne,ramis,s,tauvel,xavier
+algebre		2335	Chambert-Loir	chambert-loir	b,berhuy,c,d,f,fermigier,g,gourdon,lang,pearson,perrin,queysanne,ramis,s,tauvel,xavier
+algebre		2336	Chambert-Loir	chambert-loir	b,berhuy,c,d,f,fermigier,g,gourdon,lang,pearson,perrin,queysanne,ramis,s,tauvel,xavier
+algebre		2476	M. Queysanne	queysanne	b,berhuy,c,chambert-loir,d,f,fermigier,g,gourdon,lang,pearson,perrin,ramis,s,tauvel,xavier
+algebre		2574	BASILI B. & PESKINE C.	b,c	berhuy,chambert-loir,d,f,fermigier,g,gourdon,lang,pearson,perrin,queysanne,ramis,s,tauvel,xavier
+algebre		2796	Mac LANE S. & BIRKHOFF G.	g,s	b,berhuy,c,chambert-loir,d,f,fermigier,gourdon,lang,pearson,perrin,queysanne,ramis,tauvel,xavier
+algebre		2797	Mac LANE S. & BIRKHOFF G.	g,s	b,berhuy,c,chambert-loir,d,f,fermigier,gourdon,lang,pearson,perrin,queysanne,ramis,tauvel,xavier
+algebre avec applications a lalgorithmique et a la cryptographie		808	MEUNIER P.	p	meunier
+algebre avec applications a lalgorithmique et a la cryptographie		1809	Meunier	meunier	p
+algebre commutative		682	GOBLOT R.	r	goblot
+algebre commutative		2273	Goblot	goblot	r
+algebre commutative		2705	GOBLOT R.	r	goblot
+algebre corporelle		566	CHAMBERT-LOIR A.	a	chambert-loir
+algebre corporelle		1785	Chambert-Loir	chambert-loir	a
+algebre discrete et codes correcteurs		126	Papini	papini	j,o
+algebre discrete et codes correcteurs		836	PAPINI O.; WOLFMANN J.	j,o	papini
+algebre discrete et codes correcteurs		2842	PAPINI O., WOLFMANN J.	j,o	papini
+algebre et calcul formel		308	Loïc Foissy, Alain Ninet	foissy,ninet	a,l
+algebre et calcul formel		656	FOISSY L.; NINET A.	a,l	foissy,ninet
+algebre et calcul formel		982	Loïc Foissy et Alain Ninet	foissy,ninet	a,l
+algebre et geometrie		79	Fresnel, Matignon	fresnel,matignon	-e,combes,f,francois,j,m,ramis
+algebre et geometrie		137	Ramis	ramis	-e,combes,f,francois,fresnel,j,m,matignon
+algebre et geometrie		588	COMBES F	f	-e,combes,francois,fresnel,j,m,matignon,ramis
+algebre et geometrie		668	FRESNEL J.; MATIGNON M.	j,m	-e,combes,f,francois,fresnel,matignon,ramis
+algebre et geometrie		1493	F. Combes	combes	-e,f,francois,fresnel,j,m,matignon,ramis
+algebre et geometrie		1627	J.-E. Rombaldi	-e	combes,f,francois,fresnel,j,m,matignon,ramis
+algebre et geometrie		1668			-e,combes,f,francois,fresnel,j,m,matignon,ramis
+algebre et geometrie		1687			-e,combes,f,francois,fresnel,j,m,matignon,ramis
+algebre et geometrie		3092	Combes, François	combes,francois	-e,f,fresnel,j,m,matignon,ramis
+algebre et geometrie pour le capes et l agregation		1270	Mazet	mazet	p
+algebre et geometrie pour le capes et l agregation		2810	MAZET P.	p	mazet
+algebre geometrique		234	Artin	artin	e
+algebre geometrique		481	ARTIN E.	e	artin
+algebre geometrique		482	ARTIN E.	e	artin
+algebre geometrique		2559	ARTIN E.	e	artin
+algebre lineaire		404	Tauvel	tauvel	c,cognet,goblot,grifone,j,lang,mansuy,meimne,mneimne,r
+algebre lineaire		417	Mansuy et Meimné	mansuy,meimne	c,cognet,goblot,grifone,j,lang,mneimne,r,tauvel
+algebre lineaire		706	GRIFONE J.	j	c,cognet,goblot,grifone,lang,mansuy,meimne,mneimne,r,tauvel
+algebre lineaire		1013	Joseph Grifone	grifone	c,cognet,goblot,j,lang,mansuy,meimne,mneimne,r,tauvel
+algebre lineaire		1255	Lang	lang	c,cognet,goblot,grifone,j,mansuy,meimne,mneimne,r,tauvel
+algebre lineaire		1256	Lang	lang	c,cognet,goblot,grifone,j,mansuy,meimne,mneimne,r,tauvel
+algebre lineaire		1463	M. Cognet	cognet	c,goblot,grifone,j,lang,mansuy,meimne,mneimne,r,tauvel
+algebre lineaire		1470	R. Mansuy; R. Mneimné	mansuy,mneimne	c,cognet,goblot,grifone,j,lang,meimne,r,tauvel
+algebre lineaire		1509	J. Grifone	grifone	c,cognet,goblot,j,lang,mansuy,meimne,mneimne,r,tauvel
+algebre lineaire		1615	J. Grifone	grifone	c,cognet,goblot,j,lang,mansuy,meimne,mneimne,r,tauvel
+algebre lineaire		2274	Goblot	goblot	c,cognet,grifone,j,lang,mansuy,meimne,mneimne,r,tauvel
+algebre lineaire		2604	CABANE R. & LEBOEUF C.	c,r	cognet,goblot,grifone,j,lang,mansuy,meimne,mneimne,tauvel
+algebre lineaire		2605	CABANE R. & LEBOEUF C.	c,r	cognet,goblot,grifone,j,lang,mansuy,meimne,mneimne,tauvel
+algebre lineaire		2948	Goblot	goblot	c,cognet,grifone,j,lang,mansuy,meimne,mneimne,r,tauvel
+algebre lineaire cours et exercices		887	ROUDIER H.	h	c
+algebre lineaire cours et exercices		904	SAVIOZ J.C.	c	h
+algebre lineaire cours et exercices		2880	SAVIOZ J.C.	c	h
+algebre lineaire et geometrie elementaire		615	DIEUDONNÉ J.	dieudonne	j
+algebre lineaire et geometrie elementaire		2660	DIEUDONNE J.	j	dieudonne
+algebre lineaire numerique		1442	G. Allaire; S.-M. Kaber	-m,allaire	kaber
+algebre lineaire numerique		2030	Gilbert Allaire; Sidi Mahmoud Kaber	allaire,kaber	-m
+algebre lineaire reduction des endomorphismes		267	R. Mansuy, R. Mneimné	mansuy,mneimne	r
+algebre lineaire reduction des endomorphismes		794	MANSUY R.; MNEIMNÉ R.	mneimne,r	mansuy
+algebre mpsi		235	Monier	monier	
+algebre mpsi		1662			monier
+algebre mpsi		2003	Jean-Marie Monier	monier	
+algebre pour la licence		1064	BOYER P.	p	boyer,jean-jacques,pascal,risler
+algebre pour la licence		1543	BOYER, Pascal et Jean-Jacques RISLER	boyer,pascal,risler	jean-jacques,p
+algebre pour la licence		1981	Risler, Jean-Jacques et Pascal Boyer	boyer,jean-jacques,risler	p,pascal
+algebre pour la licence		2293	Risler; Boyer	boyer,risler	jean-jacques,p,pascal
+algebre tome		875	RIVAUD J.	j	deschamps,odoux,ramis
+algebre tome		1295	Ramis; Deschamps; Odoux	deschamps,odoux,ramis	j
+algorithmes efficaces en calcul formel		968	Alin Bostan et al.	al,bostan	a,b,chyzak,e,f,g,giusti,lebreton,lecerf,m,r,salvy,schost
+algorithmes efficaces en calcul formel		1032	BOSTAN A.; CHYZAK F.; GIUSTI M.; LEBTRETON R.; LECERF G.; SALVY B.; SCHOST E.	a,b,e,f,g,m,r	al,bostan,chyzak,giusti,lebreton,lecerf,salvy,schost
+algorithmes efficaces en calcul formel		1110	Alin Bostan; Frédéric Chyzak; Marc Giusti; Rémi Lebreton; Grégoire Lecerf; Bruno Salvy; Éric Schost	bostan,chyzak,giusti,lebreton,lecerf,salvy,schost	a,al,b,e,f,g,m,r
+algorithms		195	Dasgupta	dasgupta	r
+algorithms		2884	SEDGEWICK R.	r	dasgupta
+algorithms and complexity		221	Wilf	wilf	h
+algorithms and complexity		949	WILF H.	h	wilf
+an introduction to harmonic analysis		2753	KATZNELSON Y.	y	katznelson
+an introduction to harmonic analysis		3034	Y. Katznelson	katznelson	y
+an introduction to the theory of groups		886	ROTMAN J. J.	j	rotman
+an introduction to the theory of groups		3102	Rotman, Joseph J.	j,rotman	
+analyse		623	DOUCHET J.	j	aebischer,antoine,briane,c,chambert-loir,costantini,dufetel,fermigier,gourdon,l,moisan,pages,ph,pommelet,rodot,s,t,tosel,vernotte,xavier
+analyse		624	DOUCHET J.	j	aebischer,antoine,briane,c,chambert-loir,costantini,dufetel,fermigier,gourdon,l,moisan,pages,ph,pommelet,rodot,s,t,tosel,vernotte,xavier
+analyse		801	MAWHIN J.	j	aebischer,antoine,briane,c,chambert-loir,costantini,dufetel,fermigier,gourdon,l,moisan,pages,ph,pommelet,rodot,s,t,tosel,vernotte,xavier
+analyse		902	YAMMINE S.	s	aebischer,antoine,briane,c,chambert-loir,costantini,dufetel,fermigier,gourdon,j,l,moisan,pages,ph,pommelet,rodot,t,tosel,vernotte,xavier
+analyse		1202	Dufetel	dufetel	aebischer,antoine,briane,c,chambert-loir,costantini,fermigier,gourdon,j,l,moisan,pages,ph,pommelet,rodot,s,t,tosel,vernotte,xavier
+analyse		1545	CHAMBERT-LOIR, Antoine et Stefane FERMIGIER	antoine,chambert-loir,fermigier	aebischer,briane,c,costantini,dufetel,gourdon,j,l,moisan,pages,ph,pommelet,rodot,s,t,tosel,vernotte,xavier
+analyse		1641	X. Gourdon	gourdon	aebischer,antoine,briane,c,chambert-loir,costantini,dufetel,fermigier,j,l,moisan,pages,ph,pommelet,rodot,s,t,tosel,vernotte,xavier
+analyse		1670			aebischer,antoine,briane,c,chambert-loir,costantini,dufetel,fermigier,gourdon,j,l,moisan,pages,ph,pommelet,rodot,s,t,tosel,vernotte,xavier
+analyse		1675	Gilles Costantini	costantini	aebischer,antoine,briane,c,chambert-loir,dufetel,fermigier,gourdon,j,l,moisan,pages,ph,pommelet,rodot,s,t,tosel,vernotte,xavier
+analyse		1676	Olivier Rodot	rodot	aebischer,antoine,briane,c,chambert-loir,costantini,dufetel,fermigier,gourdon,j,l,moisan,pages,ph,pommelet,s,t,tosel,vernotte,xavier
+analyse		1738	Chambert-Loir; Fermigier	chambert-loir,fermigier	aebischer,antoine,briane,c,costantini,dufetel,gourdon,j,l,moisan,pages,ph,pommelet,rodot,s,t,tosel,vernotte,xavier
+analyse		1739	Chambert-Loir; Fermigier	chambert-loir,fermigier	aebischer,antoine,briane,c,costantini,dufetel,gourdon,j,l,moisan,pages,ph,pommelet,rodot,s,t,tosel,vernotte,xavier
+analyse		1740	Chambert-Loir; Fermigier	chambert-loir,fermigier	aebischer,antoine,briane,c,costantini,dufetel,gourdon,j,l,moisan,pages,ph,pommelet,rodot,s,t,tosel,vernotte,xavier
+analyse		1913	Moisan; Vernotte; Tosel	moisan,tosel,vernotte	aebischer,antoine,briane,c,chambert-loir,costantini,dufetel,fermigier,gourdon,j,l,pages,ph,pommelet,rodot,s,t,xavier
+analyse		1914	Moisan; Vernotte; Tosel	moisan,tosel,vernotte	aebischer,antoine,briane,c,chambert-loir,costantini,dufetel,fermigier,gourdon,j,l,pages,ph,pommelet,rodot,s,t,xavier
+analyse		1977	Gourdon, Xavier	gourdon,xavier	aebischer,antoine,briane,c,chambert-loir,costantini,dufetel,fermigier,j,l,moisan,pages,ph,pommelet,rodot,s,t,tosel,vernotte
+analyse		2091	Pommelet	pommelet	aebischer,antoine,briane,c,chambert-loir,costantini,dufetel,fermigier,gourdon,j,l,moisan,pages,ph,rodot,s,t,tosel,vernotte,xavier
+analyse		2398	B. Aebischer	aebischer	antoine,briane,c,chambert-loir,costantini,dufetel,fermigier,gourdon,j,l,moisan,pages,ph,pommelet,rodot,s,t,tosel,vernotte,xavier
+analyse		2400	B. Aebischer	aebischer	antoine,briane,c,chambert-loir,costantini,dufetel,fermigier,gourdon,j,l,moisan,pages,ph,pommelet,rodot,s,t,tosel,vernotte,xavier
+analyse		2426	A. Dufetel	dufetel	aebischer,antoine,briane,c,chambert-loir,costantini,fermigier,gourdon,j,l,moisan,pages,ph,pommelet,rodot,s,t,tosel,vernotte,xavier
+analyse		2809	MAWHIN J.	j	aebischer,antoine,briane,c,chambert-loir,costantini,dufetel,fermigier,gourdon,l,moisan,pages,ph,pommelet,rodot,s,t,tosel,vernotte,xavier
+analyse		2877	SARMANT M.C., MERLIER T., PILIBOSSIAN Ph., YAMMINE S.	c,ph,s,t	aebischer,antoine,briane,chambert-loir,costantini,dufetel,fermigier,gourdon,j,l,moisan,pages,pommelet,rodot,tosel,vernotte,xavier
+analyse		2882	SCHWARTZ L.	l	aebischer,antoine,briane,c,chambert-loir,costantini,dufetel,fermigier,gourdon,j,moisan,pages,ph,pommelet,rodot,s,t,tosel,vernotte,xavier
+analyse		2883	SCHWARTZ L.	l	aebischer,antoine,briane,c,chambert-loir,costantini,dufetel,fermigier,gourdon,j,moisan,pages,ph,pommelet,rodot,s,t,tosel,vernotte,xavier
+analyse		2889	SERVIEN C.	c	aebischer,antoine,briane,chambert-loir,costantini,dufetel,fermigier,gourdon,j,l,moisan,pages,ph,pommelet,rodot,s,t,tosel,vernotte,xavier
+analyse		2890	SERVIEN C.	c	aebischer,antoine,briane,chambert-loir,costantini,dufetel,fermigier,gourdon,j,l,moisan,pages,ph,pommelet,rodot,s,t,tosel,vernotte,xavier
+analyse		3006	M. Briane; G. Pagès	briane,pages	aebischer,antoine,c,chambert-loir,costantini,dufetel,fermigier,gourdon,j,l,moisan,ph,pommelet,rodot,s,t,tosel,vernotte,xavier
+analyse complexe		241	Dolbeault	dolbeault	a,amar,choulli,e,j,matheron,minerbe,queffelec,tauvel
+analyse complexe		453	AMAR E.; MATHERON É.	e	a,amar,choulli,dolbeault,j,matheron,minerbe,queffelec,tauvel
+analyse complexe		622	DOUCHET J.	j	a,amar,choulli,dolbeault,e,matheron,minerbe,queffelec,tauvel
+analyse complexe		953	YGER A.	a	amar,choulli,dolbeault,e,j,matheron,minerbe,queffelec,tauvel
+analyse complexe		1599	M. Choulli	choulli	a,amar,dolbeault,e,j,matheron,minerbe,queffelec,tauvel
+analyse complexe		2365	Tauvel	tauvel	a,amar,choulli,dolbeault,e,j,matheron,minerbe,queffelec
+analyse complexe		2536	AMAR E., MATHERON É.	e	a,amar,choulli,dolbeault,j,matheron,minerbe,queffelec,tauvel
+analyse complexe		2964	Queffélec et Queffélec	queffelec	a,amar,choulli,dolbeault,e,j,matheron,minerbe,tauvel
+analyse complexe		2994	E. Amar; E. Matheron	amar,matheron	a,choulli,dolbeault,e,j,minerbe,queffelec,tauvel
+analyse complexe		3042	V. Minerbe	minerbe	a,amar,choulli,dolbeault,e,j,matheron,queffelec,tauvel
+analyse complexe pour la licence		919	TAUVEL P.	p	tauvel
+analyse complexe pour la licence		1411	Patrice Tauvel	tauvel	p
+analyse complexe pour la licence		1460	P. Tauvel	tauvel	p
+analyse de fourier dans les espaces fonctionnels niveau m		998	Mohammed El-Amrani	el-amrani	amrani
+analyse de fourier dans les espaces fonctionnels niveau m		2995	M. El Amrani	amrani	el-amrani
+analyse fonctionnelle		150	Rduin	rduin	-j,brezis,lacombe,lacombes,lazzarini,li,massat,rudin
+analyse fonctionnelle		378	Gilles Lacombes, Pascal Massat	lacombes,massat	-j,brezis,lacombe,lazzarini,li,rduin,rudin
+analyse fonctionnelle		1358	Haïm Brézis	brezis	-j,lacombe,lacombes,lazzarini,li,massat,rduin,rudin
+analyse fonctionnelle		1446	H. Brézis	brezis	-j,lacombe,lacombes,lazzarini,li,massat,rduin,rudin
+analyse fonctionnelle		1594	H. Brézis	brezis	-j,lacombe,lacombes,lazzarini,li,massat,rduin,rudin
+analyse fonctionnelle		2068	Li	li	-j,brezis,lacombe,lacombes,lazzarini,massat,rduin,rudin
+analyse fonctionnelle		2512	J.-J. Vienne	-j	brezis,lacombe,lacombes,lazzarini,li,massat,rduin,rudin
+analyse fonctionnelle		3007	H. Brézis	brezis	-j,lacombe,lacombes,lazzarini,li,massat,rduin,rudin
+analyse fonctionnelle		3036	L. Lazzarini	lazzarini	-j,brezis,lacombe,lacombes,li,massat,rduin,rudin
+analyse fonctionnelle		3038	G. Lacombe; P. Massat	lacombe,massat	-j,brezis,lacombes,lazzarini,li,rduin,rudin
+analyse fonctionnelle		3054	W. Rudin	rudin	-j,brezis,lacombe,lacombes,lazzarini,li,massat,rduin
+analyse fonctionnelle elementaire		950	WILLEM M.	m	willem
+analyse fonctionnelle elementaire		2368	Willem	willem	m
+analyse fonctionnelle elementaire		2924	WILLEM M.	m	willem
+analyse fonctionnelle theorie et applications		538	BRÉZIS H.	brezis	h
+analyse fonctionnelle theorie et applications		2600	BREZIS H.	h	brezis
+analyse l		796	MARCO J.P. et al.	al,p	aebischer
+analyse l		2397	B. Aebischer	aebischer	al,p
+analyse mathematique		171	Testard	testard	c,choimet,d,f,queffelec,schwartz
+analyse mathematique		348	Choimet, Queffelec	choimet,queffelec	c,d,f,schwartz,testard
+analyse mathematique		385	Schwartz	schwartz	c,choimet,d,f,queffelec,testard
+analyse mathematique		577	CHOIMET D.; QUEFFÉLEC H.	d,queffelec	c,choimet,f,schwartz,testard
+analyse mathematique		724	HOUZEL C.	c	choimet,d,f,queffelec,schwartz,testard
+analyse mathematique		923	TESTARD F.	f	c,choimet,d,queffelec,schwartz,testard
+analyse mathematique		1399	Denis Choimet; Hervé Queffélec	choimet,queffelec	c,d,f,schwartz,testard
+analyse mathematique		2746	HOUZEL C.	c	choimet,d,f,queffelec,schwartz,testard
+analyse mathematique		2941	Testard	testard	c,choimet,d,f,queffelec,schwartz
+analyse matricielle		882	ROMBALDI J.-E.	-e	e,rombaldi
+analyse matricielle		994	Jean-Étienne Rombaldi	rombaldi	-e,e
+analyse matricielle		2489	J.-E. Rombaldi	-e	e,rombaldi
+analyse matricielle		2868	ROMBALDI J.E.	e	-e,rombaldi
+analyse mpsi		1689			monier
+analyse mpsi		2002	Jean-Marie Monier	monier	
+analyse numerique		96	Heron	heron	baranger,f,filbet,issard-roch,j,michelle,picard,quarteroni,schatzman
+analyse numerique		379	Bernard Héron, Colette Picard, Françoise Issard-Roch	heron,issard-roch,picard	baranger,f,filbet,j,michelle,quarteroni,schatzman
+analyse numerique		488	BARANGER J.	j	baranger,f,filbet,heron,issard-roch,michelle,picard,quarteroni,schatzman
+analyse numerique		651	FILBET F.	f	baranger,filbet,heron,issard-roch,j,michelle,picard,quarteroni,schatzman
+analyse numerique		981	Francis Filbet	filbet	baranger,f,heron,issard-roch,j,michelle,picard,quarteroni,schatzman
+analyse numerique		2036	François Filbet	filbet	baranger,f,heron,issard-roch,j,michelle,picard,quarteroni,schatzman
+analyse numerique		2211	Quarteroni	quarteroni	baranger,f,filbet,heron,issard-roch,j,michelle,picard,schatzman
+analyse numerique		2407	J. Baranger	baranger	f,filbet,heron,issard-roch,j,michelle,picard,quarteroni,schatzman
+analyse numerique		2571	BARANGER J.	j	baranger,f,filbet,heron,issard-roch,michelle,picard,quarteroni,schatzman
+analyse numerique		3169	Schatzman, Michelle	michelle,schatzman	baranger,f,filbet,heron,issard-roch,j,picard,quarteroni
+analyse numerique des edp		60	DiMenza	dimenza	menza
+analyse numerique des edp		1199	Di Menza	menza	dimenza
+analyse numerique des equations aux derivees partielles		614	DI MENZA L.	l	menza
+analyse numerique des equations aux derivees partielles		2039	Laurent Di Menza	menza	l
+analyse numerique et equations differentielles		605	DEMAILLY J.P.	p	-p,demailly
+analyse numerique et equations differentielles		1105	Jean-Pierre Demailly	demailly	-p,p
+analyse numerique et equations differentielles		1448	J.-P. Demailly	-p	demailly,p
+analyse numerique et equations differentielles		1604	J.-P. Demailly	-p	demailly,p
+analyse numerique et equations differentielles		2034	Jean-Pierre Demailly	demailly	-p,p
+analyse numerique et equations differentielles		2427	J.-P. Demailly	-p	demailly,p
+analyse numerique et equations differentielles		2650	DEMAILLY J.P.	p	-p,demailly
+analyse numerique et optimisation		5	Allaire	allaire	g
+analyse numerique et optimisation		450	ALLAIRE G.	g	allaire
+analyse numerique et optimisation		962	Grégoire Allaire	allaire	g
+analyse numerique et optimisation		1480	G. Allaire	allaire	g
+analyse numerique et optimisation		2993	G. Allaire	allaire	g
+analyse numerique matricielle		368	Luca Amodei, Jean-Pierre Dedieu	amodei,dedieu	ciarlet
+analyse numerique matricielle		2338	Ciarlet	ciarlet	amodei,dedieu
+analyse numerique une approche mathematique		905	SCHATZMAN M.	m	schatzman
+analyse numerique une approche mathematique		3057	M. Schatzman	schatzman	m
+analyse pour l agregation		2358	Pommellet	pommellet	c,h
+analyse pour l agregation		2929	ZUILY C., QUEFFELEC H.	c,h	pommellet
+analyse pour la licence		1718			marco
+analyse pour la licence		3039	J.P. Marco	marco	
+analyse reelle et complexe		892	RUDIN W.	w	rudin
+analyse reelle et complexe		1526	W. Rudin	rudin	w
+analyse reelle et complexe		1629	W. Rudin	rudin	w
+analyse reelle et complexe		2871	RUDIN W.	w	rudin
+analyse sur les groupes de lie		67	Faraut	faraut	j
+analyse sur les groupes de lie		646	FARAUT J.	j	faraut
+analyse sur les groupes de lie		2679	FARAUT J.	j	faraut
+analytic combinatorics		1555	FLAJOLET, Philippe et Robert SEDGEWICK	flajolet,philippe,sedgewick	
+analytic combinatorics		1775	Flajolet; Sedgewick	flajolet,sedgewick	philippe
+anneaux		399	Jean Fresnel	fresnel	j
+anneaux		2697	FRESNEL J.	j	fresnel
+arithmetique		293	François Liret	liret	hindry,m
+arithmetique		721	HINDRY M.	m	hindry,liret
+arithmetique		2953	Hindry	hindry	liret,m
+arithmetique et cryptologie		486	BAILLY-MAITRE G.	g	bailly-maitre
+arithmetique et cryptologie		963	Gilles Bailly-Maître	bailly-maitre	g
+bases de donnees		1862	Gardarin	gardarin	hainaut
+bases de donnees		1863	Hainaut	hainaut	gardarin
+calcul des probabilites		1304	Rényi	renyi	foata,foatta,franchi,fuchs
+calcul des probabilites		2430	D. Foatta; A. Fuchs	foatta,fuchs	foata,franchi,renyi
+calcul des probabilites		3017	D. Foata; A. Fuchs; J. Franchi	foata,franchi,fuchs	foatta,renyi
+calcul differentiel		405	El Amrani	amrani	a,avez,cartan,gonnord,h,serge,tosel
+calcul differentiel		556	CARTAN H.	h	a,amrani,avez,cartan,gonnord,serge,tosel
+calcul differentiel		1028	AVEZ A.	a	amrani,avez,cartan,gonnord,h,serge,tosel
+calcul differentiel		1482	A. Avez	avez	a,amrani,cartan,gonnord,h,serge,tosel
+calcul differentiel		1757	Gonnord; Tosel	gonnord,tosel	a,amrani,avez,cartan,h,serge
+calcul differentiel		2567	AVEZ A.	a	amrani,avez,cartan,gonnord,h,serge,tosel
+calcul differentiel		2611	CARTAN H.	h	a,amrani,avez,cartan,gonnord,serge,tosel
+calcul differentiel		2997	A. Avez	avez	a,amrani,cartan,gonnord,h,serge,tosel
+calcul differentiel		3009	H. Cartan	cartan	a,amrani,avez,gonnord,h,serge,tosel
+calcul differentiel		3118	Gonnord, Serge et Norbert Tosel	gonnord,serge,tosel	a,amrani,avez,cartan,h
+calcul differentiel et equations differentielles		501	BENZONI-GAVAGE S.	s	benzoni-gavage
+calcul differentiel et equations differentielles		965	Sylvie Benzoni-Gavage	benzoni-gavage	s
+calcul differentiel et integral		106	Laudenbach	laudenbach	b,j
+calcul differentiel et integral		625	DOUCHET J.; ZWALHEN B.	b,j	laudenbach
+calcul infinitesimal		616	DIEUDONNÉ J.	dieudonne	j
+calcul infinitesimal		2658	DIEUDONNE J.	j	dieudonne
+calcul integral		1165	Buchwalter	buchwalter	candelpergher,faraut
+calcul integral		1372	Bernard Candelpergher	candelpergher	buchwalter,faraut
+calcul integral		1449	J. Faraut	faraut	buchwalter,candelpergher
+calcul mathematique avec sage		559	CASAMAYOU A. et al.	a,al	casamayou
+calcul mathematique avec sage		972	Alexandre Casamayou et al.	al,casamayou	a
+calcul scientifique		153	Sainsaulier	sainsaulier	a,f,hubbard,hubert,l,p
+calcul scientifique		406	Hubert et Hubbard	hubbard,hubert	a,f,l,p,sainsaulier
+calcul scientifique		853	QUATERONI A.; SALERI F.; GERVASIO P.	a,f,p	hubbard,hubert,l,sainsaulier
+calcul scientifique		896	SAINSAULIEU L.	l	a,f,hubbard,hubert,p,sainsaulier
+calculabilite et decidabilite		184	Autebert	autebert	m
+calculabilite et decidabilite		1842	Autebert	autebert	m
+calculabilite et decidabilite		2564	AUTEBERT J. M.	m	autebert
+carnet de voyage en algebrie		316	Philippe Caldero, Marie Peronnier	caldero,peronnier	m,p
+carnet de voyage en algebrie		550	CALDERO P.; PERONNIER M.	m,p	caldero,peronnier
+carnet de voyage en analystan		371	Caldero	caldero	j,p
+carnet de voyage en analystan		545	CALAIS J.; CALDERO P.	j,p	caldero
+catastrophes et bifurcations		606	PU Grenoble; DEMAZURE M.	grenoble,m	
+catastrophes et bifurcations		2651	DEMAZURE M.	m	grenoble
+classical topics in complex function theory		398	Remmert	remmert	r
+classical topics in complex function theory		1062	REMMERT R.	r	remmert
+complex analysis		240	Ahlfors	ahlfors	e,shakarchi,stein
+complex analysis		1076	STEIN E.	e	ahlfors,shakarchi,stein
+complex analysis		1529	E. Stein; R. Shakarchi	shakarchi,stein	ahlfors,e
+complexite et decidabilite		1845	Dehornoy	dehornoy	p
+complexite et decidabilite		2647	DEHORNOY P.	p	dehornoy
+computational complexity		183	Sanjeev Arora, Boaz Barak	arora,barak	h,papadimitriou
+computational complexity		3160	Papadimitriou, Christos H.	h,papadimitriou	arora,barak
+coniques projectives affines et metriques		99	Ingrao	ingrao	b
+coniques projectives affines et metriques		727	INGRAO B.	b	ingrao
+constructions geometriques et courbes remarquables		930	TRIGNAN J.	j	trignan
+constructions geometriques et courbes remarquables		1327	Trignan	trignan	j
+constructions geometriques et courbes remarquables		2907	TRIGNAN J.	j	trignan
+convexite dans les espaces fonctionnels		58	Demerzel	demerzel	demangel
+convexite dans les espaces fonctionnels		401	DEMANGEL DEMANGEL	demangel	demerzel
+corps commutatifs et theorie de galois		1084	TAUVEL P.	p	tauvel
+corps commutatifs et theorie de galois		1634	P. Tauvel	tauvel	p
+corps commutatifs et theorie de galois		1786	Tauvel	tauvel	p
+cours d algebre		253	Elkik	elkik	demazure,godement,m,perrin,querre,r
+cours d algebre		1109	Michel Demazure	demazure	elkik,godement,m,perrin,querre,r
+cours d algebre		2434	R. Godement	godement	demazure,elkik,m,perrin,querre,r
+cours d algebre		2472	Daniel PERRIN	perrin	demazure,elkik,godement,m,querre,r
+cours d algebre		2475	J. Querré	querre	demazure,elkik,godement,m,perrin,r
+cours d algebre		2652	DEMAZURE M.	m	demazure,elkik,godement,perrin,querre,r
+cours d algebre		2707	GODEMENT R.	r	demazure,elkik,godement,m,perrin,querre
+cours d algebre		2845	Daniel PERRIN	perrin	demazure,elkik,godement,m,querre,r
+cours d analyse		244	Jean-Michel Bony	bony	l,pommellet
+cours d analyse		1291	Pommellet	pommellet	bony,l
+cours d analyse		1997	Alain Pommellet	pommellet	bony,l
+cours d analyse		2473	A. Pommellet	pommellet	bony,l
+cours d analyse		2881	SCHWARTZ L.	l	bony,pommellet
+cours dalgebre		607	DEMAZURE M.	m	demazure,michel,p,perrin,r
+cours dalgebre		687	GODEMENT R.	r	demazure,m,michel,p,perrin
+cours dalgebre		839	Daniel PERRIN	perrin	demazure,m,michel,p,r
+cours dalgebre		840	Daniel PERRIN	perrin	demazure,m,michel,p,r
+cours dalgebre		1083	TAUVEL P.	p	demazure,m,michel,perrin,r
+cours dalgebre		1471	Daniel PERRIN	perrin	demazure,m,michel,p,r
+cours dalgebre		1496	M. Demazure	demazure	m,michel,p,perrin,r
+cours dalgebre		1970	Demazure, Michel	demazure,michel	m,p,perrin,r
+cours dalgebre		3088	Daniel PERRIN	perrin	demazure,m,michel,p,r
+cours danalyse		527	BONY J.-M.	-m	bony,choquet,gustave,pommelet
+cours danalyse		1624	A. Pommelet	pommelet	-m,bony,choquet,gustave
+cours danalyse		3003	J-M. Bony	bony	-m,choquet,gustave,pommelet
+cours danalyse		3122	Choquet, Gustave	choquet,gustave	-m,bony,pommelet
+cours darithmetique		915	SERRE J.P.	p	-p,jean-pierre,serre
+cours darithmetique		1631	J.-P. Serre	-p	jean-pierre,p,serre
+cours darithmetique		1984	Serre, Jean-Pierre	jean-pierre,serre	-p,p
+cours de calcul differentiel		555	CARTAN H.	h	cartan
+cours de calcul differentiel		2417	H. Cartan	cartan	h
+cours de calcul differentiel		2612	CARTAN H.	h	cartan
+cours de calcul formel		903	SAUX PICARD P.	p	picart,rannou,saux
+cours de calcul formel		1373	Philippe Saux Picart	picart	p,rannou,saux
+cours de calcul formel		2297	Saux; Picart; Rannou	picart,rannou,saux	p
+cours de calcul formel		2879	SAUX-PICART P.	p	picart,rannou,saux
+cours de cryptographie		177	Zennor	zennor	g,zemor
+cours de cryptographie		1535	G. Zémor	zemor	g,zennor
+cours de cryptographie		2928	ZEMOR G.	g	zemor,zennor
+cours de geometrie		1082	TAUVEL P.	p	-j,tauvel
+cours de geometrie		1531	P. Tauvel	tauvel	-j,p
+cours de geometrie		1632	P. Tauvel	tauvel	-j,p
+cours de geometrie		2461	D.-J. Mercier	-j	p,tauvel
+cours de geometrie		2898	TAUVEL P.	p	-j,tauvel
+cours de mathematiques		330	Arnaudiès - Fraysse	arnaudies,fraysse	deschamps,h,j,j-m,m,odoux,ramis
+cours de mathematiques		1521	E. Ramis; C. Deschamps; J. Odoux	deschamps,odoux,ramis	arnaudies,fraysse,h,j,j-m,m
+cours de mathematiques		1522	E. Ramis; C. Deschamps; J. Odoux	deschamps,odoux,ramis	arnaudies,fraysse,h,j,j-m,m
+cours de mathematiques		1625	E. Ramis; C. Deschamps; J. Odoux	deschamps,odoux,ramis	arnaudies,fraysse,h,j,j-m,m
+cours de mathematiques		1734	Arnaudiès; Fraysse	arnaudies,fraysse	deschamps,h,j,j-m,m,odoux,ramis
+cours de mathematiques		1735	Arnaudiès; Fraysse	arnaudies,fraysse	deschamps,h,j,j-m,m,odoux,ramis
+cours de mathematiques		1736	Arnaudiès; Fraysse	arnaudies,fraysse	deschamps,h,j,j-m,m,odoux,ramis
+cours de mathematiques		1737	Arnaudiès; Fraysse	arnaudies,fraysse	deschamps,h,j,j-m,m,odoux,ramis
+cours de mathematiques		2553	ARNAUDIES J-M. & FRAYSSE H.	h,j-m	arnaudies,deschamps,fraysse,j,m,odoux,ramis
+cours de mathematiques		2554	ARNAUDIES J-M. & FRAYSSE H.	h,j-m	arnaudies,deschamps,fraysse,j,m,odoux,ramis
+cours de mathematiques		2555	ARNAUDIES J-M. & FRAYSSE H.	h,j-m	arnaudies,deschamps,fraysse,j,m,odoux,ramis
+cours de mathematiques		2556	ARNAUDIES J-M. & FRAYSSE H.	h,j-m	arnaudies,deschamps,fraysse,j,m,odoux,ramis
+cours de mathematiques		2787	LELONG-FERRAND J. & ARNAUDIES J.M.	j,m	arnaudies,deschamps,fraysse,h,j-m,odoux,ramis
+cours de mathematiques		2788	LELONG-FERRAND J. & ARNAUDIES J.M.	j,m	arnaudies,deschamps,fraysse,h,j-m,odoux,ramis
+cours de mathematiques		2789	LELONG-FERRAND J. & ARNAUDIES J.M.	j,m	arnaudies,deschamps,fraysse,h,j-m,odoux,ramis
+cours de mathematiques		2790	LELONG-FERRAND J. & ARNAUDIES J.M.	j,m	arnaudies,deschamps,fraysse,h,j-m,odoux,ramis
+cours de mathematiques		2791	LELONG-FERRAND J. & ARNAUDIES J.M.	j,m	arnaudies,deschamps,fraysse,h,j-m,odoux,ramis
+cours de mathematiques		2823	MONIER J-M.	j-m	arnaudies,deschamps,fraysse,h,j,m,odoux,ramis
+cours de mathematiques		2824	MONIER J-M.	j-m	arnaudies,deschamps,fraysse,h,j,m,odoux,ramis
+cours de mathematiques		2825	MONIER J-M.	j-m	arnaudies,deschamps,fraysse,h,j,m,odoux,ramis
+cours de mathematiques		2826	MONIER J-M.	j-m	arnaudies,deschamps,fraysse,h,j,m,odoux,ramis
+cours de mathematiques		2827	MONIER J-M.	j-m	arnaudies,deschamps,fraysse,h,j,m,odoux,ramis
+cours de mathematiques		2828	MONIER J-M.	j-m	arnaudies,deschamps,fraysse,h,j,m,odoux,ramis
+cours de mathematiques speciales		2389	E. Ramis; C. Deschamps; J. Odoux	deschamps,odoux,ramis	b,c,e,gostiaux,j
+cours de mathematiques speciales		2390	E. Ramis; C. Deschamps; J. Odoux	deschamps,odoux,ramis	b,c,e,gostiaux,j
+cours de mathematiques speciales		2391	E. Ramis; C. Deschamps; J. Odoux	deschamps,odoux,ramis	b,c,e,gostiaux,j
+cours de mathematiques speciales		2392	E. Ramis; C. Deschamps; J. Odoux	deschamps,odoux,ramis	b,c,e,gostiaux,j
+cours de mathematiques speciales		2393	E. Ramis; C. Deschamps; J. Odoux	deschamps,odoux,ramis	b,c,e,gostiaux,j
+cours de mathematiques speciales		2435	B. Gostiaux	gostiaux	b,c,deschamps,e,j,odoux,ramis
+cours de mathematiques speciales		2436	B. Gostiaux	gostiaux	b,c,deschamps,e,j,odoux,ramis
+cours de mathematiques speciales		2437	B. Gostiaux	gostiaux	b,c,deschamps,e,j,odoux,ramis
+cours de mathematiques speciales		2714	GOSTIAUX B.	b	c,deschamps,e,gostiaux,j,odoux,ramis
+cours de mathematiques speciales		2715	GOSTIAUX B.	b	c,deschamps,e,gostiaux,j,odoux,ramis
+cours de mathematiques speciales		2716	GOSTIAUX B.	b	c,deschamps,e,gostiaux,j,odoux,ramis
+cours de mathematiques speciales		2717	GOSTIAUX B.	b	c,deschamps,e,gostiaux,j,odoux,ramis
+cours de mathematiques speciales		2718	GOSTIAUX B.	b	c,deschamps,e,gostiaux,j,odoux,ramis
+cours de mathematiques speciales		2853	RAMIS E., DESCHAMPS C. & ODOUX J.	c,e,j	b,deschamps,gostiaux,odoux,ramis
+cours de mathematiques speciales		2854	RAMIS E., DESCHAMPS C. & ODOUX J.	c,e,j	b,deschamps,gostiaux,odoux,ramis
+cours de mathematiques speciales		2855	RAMIS E., DESCHAMPS C. & ODOUX J.	c,e,j	b,deschamps,gostiaux,odoux,ramis
+cours de mathematiques speciales		2856	RAMIS E., DESCHAMPS C. & ODOUX J.	c,e,j	b,deschamps,gostiaux,odoux,ramis
+cours de mathematiques speciales		2857	RAMIS E., DESCHAMPS C. & ODOUX J.	c,e,j	b,deschamps,gostiaux,odoux,ramis
+cours de mathematiques speciales tome		305	Ramis, Deschamps, Odoux	deschamps,odoux,ramis	gostiaux
+cours de mathematiques speciales tome		344	Ramis, Deschamps et Odoux	deschamps,odoux,ramis	gostiaux
+cours de mathematiques speciales tome		374	Gostiaux	gostiaux	deschamps,odoux,ramis
+cours de mathematiques speciales tome		3051	E. Ramis; C. Deschamps; J. Odoux	deschamps,odoux,ramis	gostiaux
+cours de mathematiques tome		12	Ramis, Deschamps, Odoux	deschamps,odoux,ramis	arnaudies,bertin,ferrand,fraysse,j,lelong,lelong-ferrand
+cours de mathematiques tome		362	Arnaudiès, Fraysse	arnaudies,fraysse	bertin,deschamps,ferrand,j,lelong,lelong-ferrand,odoux,ramis
+cours de mathematiques tome		418	Lelong-Ferrand et Arnaudiès	arnaudies,lelong-ferrand	bertin,deschamps,ferrand,fraysse,j,lelong,odoux,ramis
+cours de mathematiques tome		425	Lelong-Ferrand et Arnaudiès	arnaudies,lelong-ferrand	bertin,deschamps,ferrand,fraysse,j,lelong,odoux,ramis
+cours de mathematiques tome		1142	Arnaudiès; Bertin	arnaudies,bertin	deschamps,ferrand,fraysse,j,lelong,lelong-ferrand,odoux,ramis
+cours de mathematiques tome		1143	Arnaudiès; Bertin	arnaudies,bertin	deschamps,ferrand,fraysse,j,lelong,lelong-ferrand,odoux,ramis
+cours de mathematiques tome		1144	Arnaudiès; Bertin	arnaudies,bertin	deschamps,ferrand,fraysse,j,lelong,lelong-ferrand,odoux,ramis
+cours de mathematiques tome		1260	Lelong; Ferrand; Arnaudiès	arnaudies,ferrand,lelong	bertin,deschamps,fraysse,j,lelong-ferrand,odoux,ramis
+cours de mathematiques tome		1261	Lelong; Ferrand; Arnaudiès	arnaudies,ferrand,lelong	bertin,deschamps,fraysse,j,lelong-ferrand,odoux,ramis
+cours de mathematiques tome		1476	J.M. Arnaudiès; H. Fraysse	arnaudies,fraysse	bertin,deschamps,ferrand,j,lelong,lelong-ferrand,odoux,ramis
+cours de mathematiques tome		1477	J.M. Arnaudiès; H. Fraysse	arnaudies,fraysse	bertin,deschamps,ferrand,j,lelong,lelong-ferrand,odoux,ramis
+cours de mathematiques tome		2258	Arnaudiès; Fraysse	arnaudies,fraysse	bertin,deschamps,ferrand,j,lelong,lelong-ferrand,odoux,ramis
+cours de mathematiques tome		2278	Lelong-Ferrand; Arnaudiès	arnaudies,lelong-ferrand	bertin,deschamps,ferrand,fraysse,j,lelong,odoux,ramis
+cours de mathematiques tome		2575	BASS J.	j	arnaudies,bertin,deschamps,ferrand,fraysse,lelong,lelong-ferrand,odoux,ramis
+cours de mathematiques tome		2576	BASS J.	j	arnaudies,bertin,deschamps,ferrand,fraysse,lelong,lelong-ferrand,odoux,ramis
+cours de mathematiques tome		2992	J.M. Arnaudiès; H. Fraysse	arnaudies,fraysse	bertin,deschamps,ferrand,j,lelong,lelong-ferrand,odoux,ramis
+cours de mathematiques tome		3037	J. Lelong-Ferrand; J.M. Arnaudiès	arnaudies,lelong-ferrand	bertin,deschamps,ferrand,fraysse,j,lelong,odoux,ramis
+cours et exercices dinformatique		1818	Albert; Gastin	albert,gastin	collectif
+cours et exercices dinformatique		2533	ALBERT L. Collectif	collectif	albert,gastin
+de lalgebre		2093	Jean Cougnard	cougnard	moret-bailly
+de lalgebre		2094	Laurent Moret-Bailly	moret-bailly	cougnard
+de lintegration aux probabilites		676	GARET O.; KURTZMANN A.	a,o	garet,kurtzmann
+de lintegration aux probabilites		3023	O. Garet; A. Kurtzmann	garet,kurtzmann	a,o
+developpements		1728	Le Barbenchon; Lesevre; Pierron; Montagnon	barbenchon,lesevre,montagnon,pierron	madere
+developpements		2352	Madère	madere	barbenchon,lesevre,montagnon,pierron
+developpements d analyse		111	Madere	madere	
+developpements d analyse		1691			madere
+developpements danalyse		1771	Madère; DevAnalyse	devanalyse,madere	
+developpements danalyse		1960	K. Madère	madere	devanalyse
+developpements pour loral		341	D. Lesesvre, P. Montagnon, P. Le Barbenchon, T. Pierron	barbenchon,lesesvre,montagnon,pierron	
+developpements pour loral		1944	D. Lesesvre; P. Montagnon; P. Le Barbenchon	barbenchon,lesesvre,montagnon	pierron
+differential equations		3061	D. Tonon	tonon	hubbard,john,west
+differential equations		3144	Hubbard, John et Beverly West	hubbard,john,west	tonon
+differential geometry of curves and surfaces		37	Carmo (Do)	do	carmo
+differential geometry of curves and surfaces		1168	Carmo	carmo	do
+distributions		523	of America; BOCCARA N.	america,n	choquet-bruhat,lesfari
+distributions		2208	Lesfari	lesfari	america,choquet-bruhat,n
+distributions		2337	Choquet-Bruhat	choquet-bruhat	america,lesfari,n
+elements d analyse pour l agregation		178	Zuily	zuily	queffelec
+elements d analyse pour l agregation		1722	Cl. Zuily, H. Queffélec	queffelec,zuily	
+elements d analyse pour l agregation		2515	C. Zuily; H. Queffélec	queffelec,zuily	
+elements d analyse reelle		1020	Jean-Étienne Rombaldi	rombaldi	-e
+elements d analyse reelle		1693			-e,rombaldi
+elements d analyse reelle		1701			-e,rombaldi
+elements d analyse reelle		2491	J.-E. Rombaldi	-e	rombaldi
+elements d analyse tome		1197	Dieudonné	dieudonne	j
+elements d analyse tome		2662	DIEUDONNE J.	j	dieudonne
+elements danalyse complexe		835	PABION J.F.	f	gelinas,lambert
+elements danalyse complexe		1746	Gélinas; Lambert	gelinas,lambert	f
+elements danalyse et dalgebre		587	COLMEZ P.	p	colmez
+elements danalyse et dalgebre		1464	P. Colmez	colmez	p
+elements danalyse et dalgebre		1601	P. Colmez	colmez	p
+elements danalyse fonctionnelle		722	HIRSCH F.; LACOMBE G.	f,g	hirsch,hirsh,lacombe
+elements danalyse fonctionnelle		1455	F. Hirsch; G. Lacombe	hirsch,lacombe	f,g,hirsh
+elements danalyse fonctionnelle		1617	F. Hirsch; G. Lacombe	hirsch,lacombe	f,g,hirsh
+elements danalyse fonctionnelle		1758	Hirsh; Lacombe	hirsh,lacombe	f,g,hirsch
+elements de distributions et d equations aux derivees partielles		959	ZUILY C.	c	zuily
+elements de distributions et d equations aux derivees partielles		1679	Claude Zuily	zuily	c
+elements de geometrie actions de groupes		1276	Mneimé	mneime	mneimne,rached
+elements de geometrie actions de groupes		2819	MNEIMNÉ R.	mneimne	mneime,rached
+elements de geometrie actions de groupes		3105	Mneimné, Rached	mneimne,rached	mneime
+elements de la theorie des fonctions et de l analyse fonctionnelle		1250	Kolmogorov	kolmogorov	a,s
+elements de la theorie des fonctions et de l analyse fonctionnelle		2758	KOLMOGOROV A. & FOMINE S.	a,s	kolmogorov
+elements de mathematiques discretes		734	JAUME M.	m	jaume
+elements de mathematiques discretes		1828	Jaume	jaume	m
+elements de theorie des anneaux		33	Calais	calais	j
+elements de theorie des anneaux		1034	CALAIS J.	j	calais
+elements de theorie des anneaux		2607	CALAIS J.	j	calais
+elements de theorie des automates		898	SAKAROVITCH J.	j	sakarovitch
+elements de theorie des automates		1839	Sakarovitch	sakarovitch	j
+elements de theorie des groupes		1035	CALAIS J.	j	calais
+elements de theorie des groupes		1166	Calais	calais	j
+elements de theorie des groupes		2608	CALAIS J.	j	calais
+en passant par hasard les probabilites de tous les jours		1288	Pagès; Bouzitat	bouzitat,pages	c,g
+en passant par hasard les probabilites de tous les jours		2841	PAGES G., BOUZITAT C.	c,g	bouzitat,pages
+epreuve orale dexemples et dexercices		737	KETRANE H.; ELINEAU L.	h,l	elineau,ketrane
+epreuve orale dexemples et dexercices		1955	H. Ketrane; L. Elineau	elineau,ketrane	h,l
+equations differentielles		145	Roseau	roseau	benzoni-gavage,berthelin,c,f
+equations differentielles		515	BERTHELIN F.	f	benzoni-gavage,berthelin,c,roseau
+equations differentielles		1443	F. Berthelin	berthelin	benzoni-gavage,c,f,roseau
+equations differentielles		2207	Benzoni-Gavage	benzoni-gavage	berthelin,c,f,roseau
+equations differentielles		2915	WAGSCHAL C.	c	benzoni-gavage,berthelin,f,roseau
+equations differentielles ordinaires		479	ARNOLD V.	v	arnold,boyer
+equations differentielles ordinaires		1404	Vladimir Arnold	arnold	boyer,v
+equations differentielles ordinaires		2557	ARNOLD V.	v	arnold,boyer
+equations differentielles ordinaires		3005	F. Boyer	boyer	arnold,v
+exercices avec solutions		2394	E. Ramis; C. Deschamps; J. Odoux	deschamps,odoux,ramis	c,e,j
+exercices avec solutions		2395	E. Ramis; C. Deschamps; J. Odoux	deschamps,odoux,ramis	c,e,j
+exercices avec solutions		2396	E. Ramis; C. Deschamps; J. Odoux	deschamps,odoux,ramis	c,e,j
+exercices avec solutions		2858	RAMIS E., DESCHAMPS C. & ODOUX J.	c,e,j	deschamps,odoux,ramis
+exercices avec solutions		2859	RAMIS E., DESCHAMPS C. & ODOUX J.	c,e,j	deschamps,odoux,ramis
+exercices avec solutions		2860	RAMIS E., DESCHAMPS C. & ODOUX J.	c,e,j	deschamps,odoux,ramis
+exercices corriges de mathematiques		1915	Leichtnam; Schauer	leichtnam,schauer	l,v
+exercices corriges de mathematiques		1916	Leichtnam; Schauer	leichtnam,schauer	l,v
+exercices corriges de mathematiques		2725	HABSIEGER L., MARTEL V.	l,v	leichtnam,schauer
+exercices corriges de mathematiques		2726	HABSIEGER L., MARTEL V.	l,v	leichtnam,schauer
+exercices corriges de mathematiques		2727	HABSIEGER L., MARTEL V.	l,v	leichtnam,schauer
+exercices corriges de mathematiques		2728	HABSIEGER L., MARTEL V.	l,v	leichtnam,schauer
+exercices corriges de mathematiques		2729	HABSIEGER L., MARTEL V.	l,v	leichtnam,schauer
+exercices corriges de mathematiques		2730	HABSIEGER L., MARTEL V.	l,v	leichtnam,schauer
+exercices corriges de mathematiques		2731	HABSIEGER L., MARTEL V.	l,v	leichtnam,schauer
+exercices corriges de mathematiques speciales		2821	MOISAN J. et VERNOTTE A.	a,j	n
+exercices corriges de mathematiques speciales		2822	MOISAN J., VERNOTTE A. et TOSEL N.	a,j,n	
+exercices corriges de mathematiques speciales analyse		814	MOISAN J.; VERNOTTE A.	a,j	n
+exercices corriges de mathematiques speciales analyse		815	MOISAN J.; VERNOTTE A.; TOSEL N.	a,j,n	
+exercices d algebre		1284	Ortiz	ortiz	a
+exercices d algebre		2895	SZPIRGLAS A.	a	ortiz
+exercices de mathematiques		342	Dugardin, Rezzouk	dugardin,rezzouk	breal,chambert-loir,fermigier,francinou,gianella,nicolas
+exercices de mathematiques		1172	Chamb​​ert-Loir; Fermigier	chambert-loir,fermigier	breal,dugardin,francinou,gianella,nicolas,rezzouk
+exercices de mathematiques		1173	Chamb​​ert-Loir; Fermigier	chambert-loir,fermigier	breal,dugardin,francinou,gianella,nicolas,rezzouk
+exercices de mathematiques		1174	Chamb​​ert-Loir; Fermigier	chambert-loir,fermigier	breal,dugardin,francinou,gianella,nicolas,rezzouk
+exercices de mathematiques		2028	S. Francinou; H. Gianella; S. Nicolas	francinou,gianella,nicolas	breal,chambert-loir,dugardin,fermigier,rezzouk
+exercices de mathematiques		2090	Bréal	breal	chambert-loir,dugardin,fermigier,francinou,gianella,nicolas,rezzouk
+exercices de mathematiques algebre		666	FRANCINOU S.; GIANELLA H.	h,s	a,f
+exercices de mathematiques algebre		891	RUAUD J.F.; WARUSFEL A.	a,f	h,s
+exercices de mathematiques algebre		2692	FRANCINOU S., GIANELLA H.	h,s	a,f
+exercices de mathematiques des oraux de l ecole polytechnique et des ecoles normales superieures		1684	Serge Francinou	francinou	gianella,nicolas
+exercices de mathematiques des oraux de l ecole polytechnique et des ecoles normales superieures		1907	S. Francinou; H. Gianella; S. Nicolas	francinou,gianella,nicolas	
+exercices de mathematiques des oraux de l ecole polytechnique et des ecoles normales superieures		1908	S. Francinou; H. Gianella; S. Nicolas	francinou,gianella,nicolas	
+exercices de mathematiques des oraux de l ecole polytechnique et des ecoles normales superieures		1909	S. Francinou; H. Gianella; S. Nicolas	francinou,gianella,nicolas	
+exercices de mathematiques des oraux de l ecole polytechnique et des ecoles normales superieures		1910	S. Francinou; H. Gianella; S. Nicolas	francinou,gianella,nicolas	
+exercices de mathematiques oraux x-ens		1217	Francinou; Gianella; Nicolas	francinou,gianella,nicolas	
+exercices de mathematiques oraux x-ens		1219	Francinou; Gianella	francinou,gianella	nicolas
+exercices de mathematiques oraux x-ens algebre		659	FRANCINOU S.; GIANELLA H.; NICOLAS S.	h,s	francinou,gianella,nicolas
+exercices de mathematiques oraux x-ens algebre		660	FRANCINOU S.; GIANELLA H.; NICOLAS S.	h,s	francinou,gianella,nicolas
+exercices de mathematiques oraux x-ens algebre		661	FRANCINOU S.; GIANELLA H.; NICOLAS S.	h,s	francinou,gianella,nicolas
+exercices de mathematiques oraux x-ens algebre		2691	FRANCINOU S., GIANELLA H. & NICOLAS S.	h,s	francinou,gianella,nicolas
+exercices de mathematiques oraux x-ens algebre		3018	S. Francinou; H. Gianella; S. Nicolas	francinou,gianella,nicolas	h,s
+exercices de mathematiques oraux x-ens analyse		662	FRANCINOU S.; GIANELLA H.; NICOLAS S.	h,s	francinou,gianella,nicolas
+exercices de mathematiques oraux x-ens analyse		663	FRANCINOU S.; GIANELLA H.; NICOLAS S.	h,s	francinou,gianella,nicolas
+exercices de mathematiques oraux x-ens analyse		664	FRANCINOU S.; GIANELLA H.; NICOLAS S.	h,s	francinou,gianella,nicolas
+exercices de mathematiques oraux x-ens analyse		665	FRANCINOU S.; GIANELLA H.; NICOLAS S.	h,s	francinou,gianella,nicolas
+exercices de mathematiques oraux x-ens analyse		3019	S. Francinou; H. Gianella; S. Nicolas	francinou,gianella,nicolas	h,s
+exercices de mathematiques oraux x-ens analyse		3020	S. Francinou; H. Gianella; S. Nicolas	francinou,gianella,nicolas	h,s
+exercices de mathematiques pour l agregation algebre		2870	RUAUD J-F. et WARUSFEL A.	a,j-f	p
+exercices de mathematiques pour l agregation algebre		2897	TAUVEL P.	p	a,j-f
+exercices de mathematiques pour lagregation		1113	Francinou; Gianella; Nicolas	francinou,gianella,nicolas	chambert-loir
+exercices de mathematiques pour lagregation		1500	S. Francinou; H. Gianella	francinou,gianella	chambert-loir,nicolas
+exercices de mathematiques pour lagregation		3010	A. Chambert-Loir	chambert-loir	francinou,gianella,nicolas
+exercices de mathematiques pour lagregation algebre		918	TAUVEL P.	p	ruaud,warusfel
+exercices de mathematiques pour lagregation algebre		1806	Ruaud; Warusfel	ruaud,warusfel	p
+exercices de probabilites		273	M. Cottrell, V. Genon-Catalot, C.Duhamel et T. Meyre	cottrell,duhamel,genon-catalot,meyre	a,c,m,p,t,v
+exercices de probabilites		591	COTRELL M.; GENON-CATALOT V.; DUHAMEL C.; MEYRE T.	c,m,t,v	a,cottrell,duhamel,genon-catalot,meyre,p
+exercices de probabilites		713	HAMMAD P.; TARANCO A.	a,p	c,cottrell,duhamel,genon-catalot,m,meyre,t,v
+exercices de probabilites		1447	M. Cottrell; C. Duhamel; V. Genon-Catalot; T. Meyre	cottrell,duhamel,genon-catalot,meyre	a,c,m,p,t,v
+exercices de probabilites		2633	COTTRELL M., GENON-CATALOT V., DUHAMEL C. et MEYRE T.	c,m,t,v	a,cottrell,duhamel,genon-catalot,meyre,p
+exercices de probabilites		2734	HAMMAD P. & TARANCO A.	a,p	c,cottrell,duhamel,genon-catalot,m,meyre,t,v
+exercices et problemes de cryptographie		938	VERGNAUD D.	d	vergnaud
+exercices et problemes de cryptographie		997	Damien Vergnaud	vergnaud	d
+exercices resolus danalyse		467	ARNAUDIÈS J-M.; DELEZOIDE P.; FRAYSSE H.	arnaudies,h,p	j
+exercices resolus danalyse		778	LELONG-FERRAND J.	j	arnaudies,h,p
+fiabilite des systemes		525	BON J.-L.	-l	louis
+fiabilite des systemes		2592	BON Jean Louis.	louis	-l
+field theory		879	ROMAN S.	s	roman
+field theory		2962	Roman	roman	s
+formes quadratiques et groupes classiques		602	DEHEUVELS R.	r	p
+formes quadratiques et groupes classiques		2646	DEHEUVELS P.	p	r
+fourier analysis		357	Stein, Shakarchi	shakarchi,stein	e,korner
+fourier analysis		1053	KÖRNER T.W.	korner	e,shakarchi,stein
+fourier analysis		1077	STEIN E.	e	korner,shakarchi,stein
+fourier series and integrals		63	Dym Mc Kean	kean	dym,h,mckean,p
+fourier series and integrals		2668	DYM H. & KEAN Mac H.P.	h,p	dym,kean,mckean
+fourier series and integrals		3015	H. Dym; H.P. McKean	dym,mckean	h,kean,p
+functional analysis		761	LAX P. D.	d	e,rudin,w,walter
+functional analysis		893	RUDIN W.	w	d,e,rudin,walter
+functional analysis		1075	STEIN E.	e	d,rudin,w,walter
+functional analysis		2873	RUDIN W.	w	d,e,rudin,walter
+functional analysis		3133	Rudin, Walter	rudin,walter	d,e,w
+galois theory		594	COX D.A.	a	cox,david,i
+galois theory		1079	STEWART I.	i	a,cox,david
+galois theory		3090	Cox, David	cox,david	a,i
+geometrie		103	Ladegaillerie	ladegaillerie	aebischer,audin,berger,carral,combes,j,m,marcel,mercier,michele,tauvel,yebbou
+geometrie		168	Tauvel	tauvel	aebischer,audin,berger,carral,combes,j,ladegaillerie,m,marcel,mercier,michele,yebbou
+geometrie		1481	M. Audin	audin	aebischer,berger,carral,combes,j,ladegaillerie,m,marcel,mercier,michele,tauvel,yebbou
+geometrie		1799	Berger	berger	aebischer,audin,carral,combes,j,ladegaillerie,m,marcel,mercier,michele,tauvel,yebbou
+geometrie		1800	Berger	berger	aebischer,audin,carral,combes,j,ladegaillerie,m,marcel,mercier,michele,tauvel,yebbou
+geometrie		1902	Yves Ladegaillerie	ladegaillerie	aebischer,audin,berger,carral,combes,j,m,marcel,mercier,michele,tauvel,yebbou
+geometrie		2065	Mercier	mercier	aebischer,audin,berger,carral,combes,j,ladegaillerie,m,marcel,michele,tauvel,yebbou
+geometrie		2084	Combes	combes	aebischer,audin,berger,carral,j,ladegaillerie,m,marcel,mercier,michele,tauvel,yebbou
+geometrie		2301	Tauvel	tauvel	aebischer,audin,berger,carral,combes,j,ladegaillerie,m,marcel,mercier,michele,yebbou
+geometrie		2399	B. Aebischer	aebischer	audin,berger,carral,combes,j,ladegaillerie,m,marcel,mercier,michele,tauvel,yebbou
+geometrie		2409	M. Berger	berger	aebischer,audin,carral,combes,j,ladegaillerie,m,marcel,mercier,michele,tauvel,yebbou
+geometrie		2415	M. Carral	carral	aebischer,audin,berger,combes,j,ladegaillerie,m,marcel,mercier,michele,tauvel,yebbou
+geometrie		2451	Y. Ladegaillerie	ladegaillerie	aebischer,audin,berger,carral,combes,j,m,marcel,mercier,michele,tauvel,yebbou
+geometrie		2514	J. Yebbou	yebbou	aebischer,audin,berger,carral,combes,j,ladegaillerie,m,marcel,mercier,michele,tauvel
+geometrie		2579	BERGER M.	m	aebischer,audin,berger,carral,combes,j,ladegaillerie,marcel,mercier,michele,tauvel,yebbou
+geometrie		2580	BERGER M.	m	aebischer,audin,berger,carral,combes,j,ladegaillerie,marcel,mercier,michele,tauvel,yebbou
+geometrie		2581	BERGER M.	m	aebischer,audin,berger,carral,combes,j,ladegaillerie,marcel,mercier,michele,tauvel,yebbou
+geometrie		2582	BERGER M.	m	aebischer,audin,berger,carral,combes,j,ladegaillerie,marcel,mercier,michele,tauvel,yebbou
+geometrie		2583	BERGER M.	m	aebischer,audin,berger,carral,combes,j,ladegaillerie,marcel,mercier,michele,tauvel,yebbou
+geometrie		2694	FRESNEL J.	j	aebischer,audin,berger,carral,combes,ladegaillerie,m,marcel,mercier,michele,tauvel,yebbou
+geometrie		3107	Audin, Michèle	audin,michele	aebischer,berger,carral,combes,j,ladegaillerie,m,marcel,mercier,tauvel,yebbou
+geometrie		3109	Berger, Marcel	berger,marcel	aebischer,audin,carral,combes,j,ladegaillerie,m,mercier,michele,tauvel,yebbou
+geometrie algebrique		129	Daniel PERRIN	perrin	boissonnat,j,yvinec
+geometrie algebrique		1825	Boissonnat; Yvinec	boissonnat,yvinec	j,perrin
+geometrie algebrique		2695	FRESNEL J.	j	boissonnat,perrin,yvinec
+geometrie analytique classique		632	EIDEN J.D.	d	eiden
+geometrie analytique classique		1421	Jean-Denis Eiden	eiden	d
+geometrie classe de mathematiques		765	LEBOSSÉ C.; HÉMERY C.	hemery,lebosse	c,s
+geometrie classe de mathematiques		2775	LEBOSSE S. & HEMERY C.	c,s	hemery,lebosse
+geometrie des courbes et des surfaces		736	KERBRAT Y.; BRAEMER J.-M.	-m,y	braemer,j-m,kerbrat
+geometrie des courbes et des surfaces		1161	Braemer; Kerbrat	braemer,kerbrat	-m,j-m,y
+geometrie des courbes et des surfaces		2754	KERBRAT Y. & BRAEMER J-M.	j-m,y	-m,braemer,kerbrat
+geometrie differentielle		512	BERGER M.; GOSTIAUX B.	b,m	j
+geometrie differentielle		776	LELONG-FERRAND J.	j	b,m
+geometrie differentielle		2586	BERGER M. & GOSTIAUX B.	b,m	j
+geometrie differentielle		2786	LELONG-FERRAND J.	j	b,m
+geometrie elementaire		322	Bernard Truffault	truffault	a,gramain
+geometrie elementaire		703	GRAMAIN A.	a	gramain,truffault
+geometrie elementaire		2304	Truffault	truffault	a,gramain
+geometrie elementaire		2440	A. Gramain	gramain	a,truffault
+geometrie elementaire		2721	GRAMAIN A.	a	gramain,truffault
+geometrie et complements		604	DELTHEIL R.; CAIRE D.	d,r	caire,deltheil
+geometrie et complements		2517	Deltheil; Caire	caire,deltheil	d,r
+geometrie et complements		2649	DELTHEIL R., CAIRE D.	d,r	caire,deltheil
+geometrie pour le capes de mathematiques		1648			ladegaillerie
+geometrie pour le capes de mathematiques		2018	Yves Ladegaillerie	ladegaillerie	
+geometrie pour le capes et l agregation		1258	Laville	laville	ladegaillerie
+geometrie pour le capes et l agregation		2450	Y. Ladegaillerie	ladegaillerie	laville
+geometrie projective		1066	SAMUEL P.	p	c,j-c,samuel,sidler
+geometrie projective		1069	SIDLER J.C.	c	j-c,p,samuel,sidler
+geometrie projective		1796	Sidler	sidler	c,j-c,p,samuel
+geometrie projective		2497	P. Samuel	samuel	c,j-c,p,sidler
+geometrie projective		2876	SAMUEL P.	p	c,j-c,samuel,sidler
+geometrie projective		2891	SIDLER J-C.	j-c	c,p,samuel,sidler
+geometrie tome		509	BERGER M.	m	berger,gostiaux
+geometrie tome		1129	Berger	berger	gostiaux,m
+geometrie tome		1231	Gostiaux	gostiaux	berger,m
+geometrie tome		2584	BERGER M.	m	berger,gostiaux
+geometries affine projective et euclidienne		925	TISSERON C.	c	tisseron
+geometries affine projective et euclidienne		2508	C. Tisseron	tisseron	c
+geometries affine projective et euclidienne		2903	TISSERON C.	c	tisseron
+geometry		2843	PEDOE D.	d	audin,michele
+geometry		3108	Audin, Michèle	audin,michele	d
+graphes et combinatoire		529	BORIES-LONGUET F.	f	bories,longuet
+graphes et combinatoire		1834	Bories; Longuet	bories,longuet	f
+groupes		536	BOUVIER A.; RICHARD D.	a,d	bouvier,j,richard,ulmer
+groupes		1160	Bouvier; Richard	bouvier,richard	a,d,j,ulmer
+groupes		2070	Ulmer	ulmer	a,bouvier,d,j,richard
+groupes		2598	BOUVIER A. & RICHARD D.	a,d	bouvier,j,richard,ulmer
+groupes		2698	FRESNEL J.	j	a,bouvier,d,richard,ulmer
+handbook of applied cryptography		802	MENEZES A.J.; van OORSCHOT P.C.; VANSTONE S.A.	a,c,j	menezes
+handbook of applied cryptography		1810	Menezes	menezes	a,c,j
+hermann		872	RIDEAU F.	f	p
+hermann		900	SAMUEL P.	p	f
+histoires hedonistes de groupes et de geometries		548	CALDERO P.; GERMONI J.	j,p	caldero,germoni
+histoires hedonistes de groupes et de geometries		1331	Philippe Caldero; Jérôme Germoni	caldero,germoni	j,p
+histoires hedonistes de groupes et de geometries		1462	P. Caldero; J. Germoni	caldero,germoni	j,p
+histoires hedonistes de groupes et de geometries		1597	P. Caldero; J. Germoni	caldero,germoni	j,p
+histoires hedonistes de groupes et de geometries		1598	P. Caldero; J. Germoni	caldero,germoni	j,p
+initiation aux probabilites		1308	Roos	roos	ross
+initiation aux probabilites		1367	Sheldon M. Ross	ross	roos
+integration		422	Thierry Goudon	goudon	a,gramain,li,t
+integration		697	GOUDON T.	t	a,goudon,gramain,li
+integration		1235	Gramain	gramain	a,goudon,li,t
+integration		2069	Li	li	a,goudon,gramain,t
+integration		2722	GRAMAIN A.	a	goudon,gramain,li,t
+integration et probabilites		2347	Garet; Kurtzmann	garet,kurtzmann	fejoz
+integration et probabilites		3016	J. Fejoz	fejoz	garet,kurtzmann
+interpolation et approximation		143	Rombaldi	rombaldi	-e
+interpolation et approximation		2492	J.-E. Rombaldi	-e	rombaldi
+introduction a l analyse numerique		1149	Baranger	baranger	picasso,rappaz
+introduction a l analyse numerique		1302	Rappaz; Picasso	picasso,rappaz	baranger
+introduction a l analyse numerique matricielle et a l optimisation		1643	P. G. Ciarlet	ciarlet	g
+introduction a l analyse numerique matricielle et a l optimisation		2625	CIARLET P.G.	g	ciarlet
+introduction a la logique		196	René David, Karim Nour, Christophe Raffalli (DNR)	david,dnr,nour	raffali,rene
+introduction a la logique		1551	DAVID, René, Karim NOUR et Christophe RAFFALI	david,nour,raffali,rene	dnr
+introduction a la logique		1853			david,dnr,nour,raffali,rene
+introduction a la theorie analytique et probabiliste des nombres		170	Tennenbaum	tennenbaum	g
+introduction a la theorie analytique et probabiliste des nombres		921	TENENBAUM G.	g	tennenbaum
+introduction a la theorie analytique et probabiliste des nombres		2899	TENENBAUM G.	g	tennenbaum
+introduction a la theorie des groupes de lie classiques		813	MNEIMNÉ R.; TESTARD F.	f,mneimne	mneime,rached,testard
+introduction a la theorie des groupes de lie classiques		1275	Mneimé; Testard	mneime,testard	f,mneimne,rached
+introduction a la theorie des groupes de lie classiques		1571	MNEIMNÉ, Rached et Frédéric TESTARD	mneimne,rached,testard	f,mneime
+introduction a la theorie des nombres		55	De Koninek, Mercier	koninek,mercier	a,hardy,m
+introduction a la theorie des nombres		1042	DE KONNINCK J.M.; MERCIER A.	a,m	hardy,koninek,mercier
+introduction a la theorie des nombres		1241	Hardy	hardy	a,koninek,m,mercier
+introduction a la theorie des nombres		2759	de KONNINCK J.M., MERCIER A.	a,m	hardy,koninek,mercier
+introduction a lalgorithmique		2632	CORMEN T. H., LEISERSON C. E., RIVEST R. L., STEIN C.	c,e,h,l	cormen,leiserson,rivest
+introduction a lalgorithmique		3159	Cormen, Thomas H., Charles Leiserson et Ronald Rivest	cormen,h,leiserson,rivest	c,e,l
+introduction aux probabilites		537	BRÉMAUD P.	bremaud	berger,caravenna,p,pra
+introduction aux probabilites		2599	BREMAUD P.	p	berger,bremaud,caravenna,pra
+introduction aux probabilites		2999	Q. Berger; F. Caravenna; P. Dai Pra	berger,caravenna,pra	bremaud,p
+introduction aux varietes differentielles		752	LAFONTAINE J.	j	lafontaine
+introduction aux varietes differentielles		1254	Lafontaine	lafontaine	j
+introduction aux varietes differentielles		2765	LAFONTAINE J.	j	lafontaine
+introduction to automata theory languages and computation		1568	HOPCROFT, John, Rajeev MOTWANI et Jeffrey ULLMAN	hopcroft,john,motwani,ullman	d,e,r
+introduction to automata theory languages and computation		1838	Hopcroft; Ullman	hopcroft,ullman	d,e,john,motwani,r
+introduction to automata theory languages and computation		2745	HOPCROFT J.E., MOTWANI R., ULLMAN J. D.	d,e,r	hopcroft,john,motwani,ullman
+introduction to geometry		595	COXETER H.S.M.	m	coxeter
+introduction to geometry		1419	Coxeter	coxeter	m
+introduction to geometry		2637	COXETER H.S.M.	m	coxeter
+introduction to the theory of computation		1848	Sipser	sipser	m
+introduction to the theory of computation		2892	SIPSER M.	m	sipser
+introduction to the theory of stability		804	MERKIN D.	d	r
+introduction to the theory of stability		2811	MERKIN D.R.	r	d
+invitation aux formes quadratiques		155	Seguin	seguin	c,deseguin-spazzis,pazzis
+invitation aux formes quadratiques		1040	DE SEGUINS PAZZIS C.	c	deseguin-spazzis,pazzis,seguin
+invitation aux formes quadratiques		1494	C. Deseguin-Spazzis	deseguin-spazzis	c,pazzis,seguin
+invitation aux formes quadratiques		2955	de Seguins Pazzis	pazzis	c,deseguin-spazzis,seguin
+langages formels calculabilite et complexite		188	Carton	carton	perrin
+langages formels calculabilite et complexite		1837	Olivier CARTON; Dominique PERRIN	carton,perrin	
+le frido		1729	Laurent Claessens-Donadello et al.	al,claessens-donadello	claessens
+le frido		2386	Laurent Claessens	claessens	al,claessens-donadello
+lecons d algebre		1663			k,madere
+lecons d algebre		2280	Madère; K.	k,madere	
+lecons d algebre		2457	K. Madère	madere	k
+lecons danalyse		1772	Madère; LeconAnalyse	leconanalyse,madere	
+lecons danalyse		1961	K. Madère	madere	leconanalyse
+lecons pour la premiere epreuve orale d expose		1685			karmati,polteau
+lecons pour la premiere epreuve orale d expose		1992	Jamal Karmati; Sévan Polteau	karmati,polteau	
+lecons pour lagregation de mathematiques		1945	M. Dreveton; J. Lhabouz	dreveton,lhabouz	kieffer
+lecons pour lagregation de mathematiques		1954	M. Kieffer	kieffer	dreveton,lhabouz
+les contre-exemples en mathematiques		715	HAUCHECORNE B.	b	bernard,hauchecorne
+les contre-exemples en mathematiques		1014	Bertrand Hauchecorne	hauchecorne	b,bernard
+les contre-exemples en mathematiques		3149	Hauchecorne, Bernard	bernard,hauchecorne	b
+les fonctions analytiques		720	HERVÉ M.	herve	m
+les fonctions analytiques		2743	HERVE M.	m	herve
+les maths en tete		1613	X. Gourdon	gourdon	xavier
+les maths en tete		3028	X. Gourdon	gourdon	xavier
+les maths en tete		3029	X. Gourdon	gourdon	xavier
+les maths en tete		3091	Gourdon, Xavier	gourdon,xavier	
+les maths pour l agreg		172	Teytaud	teytaud	antonini,borgnat,chateau,lebeau
+les maths pour l agreg		2401	C. Antonini; P. Borgnat; A. Château; E. Lebeau; O. Teytaud	antonini,borgnat,chateau,lebeau,teytaud	
+les matrices theorie et pratique		914	SERRE D.	d	denis,serre
+les matrices theorie et pratique		1316	Serre, Denis	denis,serre	d
+les nombres		631	EBBINGHAUS H. et al.	al,h	ebbinghaus,hermes,hirzebruch,koecher,lamotke,mainzer,neukirch,prestel,remmert
+les nombres		2669	Ebbinghaus, Hermes, Hirzebruch, Koecher, Lamotke, Mainzer, Neukirch, Prestel, Remmert	ebbinghaus,hermes,hirzebruch,koecher,lamotke,mainzer,neukirch,prestel,remmert	al,h
+les nombres p-adiques		2149	Loïc Merel	merel	tatar
+les nombres p-adiques		2150	Ahmet Emin Tatar	tatar	merel
+les nombres premiers		730	ITARD J.	j	g,m,mendes-france
+les nombres premiers		922	TENENBAUM G.; MENDÈS-FRANCE M.	g,mendes-france	j,m
+les nombres premiers		2749	ITARD J.	j	g,m,mendes-france
+les nombres premiers		2902	TENENBAUM G. et MENDES FRANCE M.	g,m	j,mendes-france
+linear algebra		705	GREUB W.	w	d,s
+linear algebra		756	LANG S.	s	d,w
+linear algebra		762	LAX P. D.	d	s,w
+linear algebra		2769	LANG S.	s	d,w
+linear algebra		2773	LAX P.D.	d	s,w
+logique mathematique		1851			d,r
+logique mathematique		1852			d,r
+logique mathematique		2630	CORI R., LASCAR D.	d,r	
+logique mathematique		2631	CORI R., LASCAR D.	d,r	
+logique reduction resolution		224	Michel Demazure, René Lalement	demazure,lalement	r
+logique reduction resolution		1850	Lalement	lalement	demazure,r
+logique reduction resolution		2766	LALEMENT R.	r	demazure,lalement
+markov chains		121	Norris	norris	america,bremaud,r
+markov chains		831	of America; NORRIS J.R.	america,r	bremaud,norris
+markov chains		2228	Pierre Brémaud	bremaud	america,norris,r
+markov chains		2838	NORRIS.	norris	america,bremaud,r
+martingales a temps discret		829	NEVEU J.	j	jacques,neveu
+martingales a temps discret		3180	Neveu, Jacques	jacques,neveu	j
+mathematical statistics		1030	BICKEL P.J.; DOKSUM K.A.	a,j	bickel,doksum
+mathematical statistics		2587	BICKEL and DOKSUM.	bickel,doksum	a,j
+mathematical statistics		2984	Bickel et Doksum	bickel,doksum	a,j
+mathematiques		1081	SZPIRGLAS A. et al.	a,al	arnaudies,attali,auliac,biasi,collet,delcourt,gautier,goblot,nicolas,warusfel
+mathematiques		1802	Auliac; Delcourt; Goblot	auliac,delcourt,goblot	a,al,arnaudies,attali,biasi,collet,gautier,nicolas,warusfel
+mathematiques		1935	J. M. Arnaudiès	arnaudies	a,al,attali,auliac,biasi,collet,delcourt,gautier,goblot,nicolas,warusfel
+mathematiques		2086	De Biasi	biasi	a,al,arnaudies,attali,auliac,collet,delcourt,gautier,goblot,nicolas,warusfel
+mathematiques		2917	WARUSFEL, ATTALI, COLLET, GAUTIER, NICOLAS	attali,collet,gautier,nicolas,warusfel	a,al,arnaudies,auliac,biasi,delcourt,goblot
+mathematiques		2918	WARUSFEL, ATTALI, COLLET, GAUTIER, NICOLAS	attali,collet,gautier,nicolas,warusfel	a,al,arnaudies,auliac,biasi,delcourt,goblot
+mathematiques		2919	WARUSFEL, ATTALI, COLLET, GAUTIER, NICOLAS	attali,collet,gautier,nicolas,warusfel	a,al,arnaudies,auliac,biasi,delcourt,goblot
+mathematiques		2920	WARUSFEL, ATTALI, COLLET, GAUTIER, NICOLAS	attali,collet,gautier,nicolas,warusfel	a,al,arnaudies,auliac,biasi,delcourt,goblot
+mathematiques appliquees l		954	YGER A. et al.	a,al	abgrall,aussel,dedieu,deville,din,dossal,faugere,fisher,gaborit,khadra,marechal,pesneau,roux,thieullen,weil,yger
+mathematiques appliquees l		1098	Rémi Abgrall; Sophie Abgrall; Didier Aussel; Jean-Pierre Dedieu; Robert Deville; Charles Dossal; Jean-Charles Faugère; Patrick Fisher; Philippe Gaborit; Khodor Khadra; Alain-Yves Le Roux; Pierre Maréchal; Pierre Pesneau; Mohab Safey El Din; Philippe Thieullen; Jacques Arthur Weil; Alain Yger (direction: Alain Yger et Jacques-Arthur Weil)	abgrall,aussel,dedieu,deville,din,dossal,faugere,fisher,gaborit,khadra,marechal,pesneau,roux,thieullen,weil,yger	a,al
+mathematiques collection de boeck orange		2080	Rodot	rodot	antonini,basbois,costantini
+mathematiques collection de boeck orange		2081	Antonini	antonini	basbois,costantini,rodot
+mathematiques collection de boeck orange		2082	Costantini	costantini	antonini,basbois,rodot
+mathematiques collection de boeck orange		2083	Basbois	basbois	antonini,costantini,rodot
+mathematiques de l informatique		197	Dehornoy	dehornoy	p
+mathematiques de l informatique		2648	DEHORNOY P.	p	dehornoy
+mathematiques generales pour l agregation		1320	Tauvel	tauvel	p
+mathematiques generales pour l agregation		2505	P. Tauvel	tauvel	p
+mathematiques generales pour l agregation		2896	TAUVEL P.	p	tauvel
+mathematiques l		376	Pearson	pearson	al,arnault,aviva,boualem,brouzet,francois,jean-pierre,lazzarini,marco,szpirglas,thieullen,weil
+mathematiques l		1267	Marco; Lazzarini	lazzarini,marco	al,arnault,aviva,boualem,brouzet,francois,jean-pierre,pearson,szpirglas,thieullen,weil
+mathematiques l		1268	Marco; Thieullen; Weil	marco,thieullen,weil	al,arnault,aviva,boualem,brouzet,francois,jean-pierre,lazzarini,pearson,szpirglas
+mathematiques l		1538	ARNAULT, François et al.	al,arnault,francois	aviva,boualem,brouzet,jean-pierre,lazzarini,marco,pearson,szpirglas,thieullen,weil
+mathematiques l		1885	Marco; Lazzarini; Boualem; Brouzet	boualem,brouzet,lazzarini,marco	al,arnault,aviva,francois,jean-pierre,pearson,szpirglas,thieullen,weil
+mathematiques l		1985	Szpirglas, Aviva	aviva,szpirglas	al,arnault,boualem,brouzet,francois,jean-pierre,lazzarini,marco,pearson,thieullen,weil
+mathematiques l		2353	Marco	marco	al,arnault,aviva,boualem,brouzet,francois,jean-pierre,lazzarini,pearson,szpirglas,thieullen,weil
+mathematiques l		2354	Marco; Jean-Pierre	jean-pierre,marco	al,arnault,aviva,boualem,brouzet,francois,lazzarini,pearson,szpirglas,thieullen,weil
+mathematiques mp-mp		1884	G. Debeaumarché; F. Dorra; M. Hochart	debeaumarche,dorra,hochart	monier
+mathematiques mp-mp		2053	Jean-Marie Monier	monier	debeaumarche,dorra,hochart
+mathematiques pour l agregation		1686			-e,dantzer
+mathematiques pour l agregation		1715			-e,dantzer
+mathematiques pour l agregation		1719	Jean-François Dantzer	dantzer	-e
+mathematiques pour l agregation		2493	J.-E. Rombaldi	-e	dantzer
+mathematiques pour l agregation analyse et probabilites		412	Jean-Étienne Rombaldi	rombaldi	dantzer
+mathematiques pour l agregation analyse et probabilites		1003	Jean-François Dantzer	dantzer	rombaldi
+mathematiques pour l agregation interne		1692			-f,dantzer
+mathematiques pour l agregation interne		2056	Jean-François Dantzer	dantzer	-f
+mathematiques pour l agregation interne		2423	J.-F. Dantzer	-f	dantzer
+mathematiques pour la modelisation et le calcul scientifique		696	GOUDON T.	t	goudon
+mathematiques pour la modelisation et le calcul scientifique		984	Thierry Goudon	goudon	t
+mathematiques pour lagregation interne		597	DANTZER J.F.	f	dantzer
+mathematiques pour lagregation interne		3012	J.F. Dantzer	dantzer	f
+mathematiques pour le calcul formel		1055	MIGNOTTE M.	m	mignotte
+mathematiques pour le calcul formel		1274	Mignotte	mignotte	m
+mathematiques pour le calcul formel		2816	MIGNOTTE M.	m	mignotte
+mathematiques pour le capes et l agregation interne		300	Jean de Biaisi	biaisi	biasi,j
+mathematiques pour le capes et l agregation interne		1651			biaisi,biasi,j
+mathematiques pour le capes et l agregation interne		2261	de Biasi; J.	biasi,j	biaisi
+mathematiques pour le capes et l agregation interne		2410	J. de Biasi	biasi	biaisi,j
+mathematiques pour le capes et lagregation interne		517	BIASI J.	j	biasi
+mathematiques pour le capes et lagregation interne		1603	J. de Biasi	biasi	j
+mathematiques speciales		377	Jean Franchini, Jean-Claude Jacquens	franchini,jacquens	j,j-c
+mathematiques speciales		2688	FRANCHINI J. et JACQUENS J-C.	j,j-c	franchini,jacquens
+mathematiques speciales		2689	FRANCHINI J. et JACQUENS J-C.	j,j-c	franchini,jacquens
+mathematiques speciales		2690	FRANCHINI J. et JACQUENS J-C.	j,j-c	franchini,jacquens
+mathematiques superieures et speciales		2776	LEHNING H.	h	d
+mathematiques superieures et speciales		2777	LEHNING H.	h	d
+mathematiques superieures et speciales		2778	LEHNING H.	h	d
+mathematiques superieures et speciales		2779	LEHNING H.	h	d
+mathematiques superieures et speciales		2780	LEHNING H. & JAKUBOWICZ D.	d,h	
+mathematiques tout-en-un pour la licence		375	Jean-Pierre Ramis, André Warusfel	ramis,warusfel	rami
+mathematiques tout-en-un pour la licence		413	Jean-Pierre Rami	rami	ramis,warusfel
+mathematiques tout-en-un pour la licence		1700			rami,ramis,warusfel
+mathematiques tout-en-un pour la licence		2009	Jean-Pierre Ramis; André Warusfel	ramis,warusfel	rami
+mathematiques tout-en-un pour la licence		2010	Jean-Pierre Ramis; André Warusfel	ramis,warusfel	rami
+mathematiques tout-en-un pour la licence		2011	Jean-Pierre Ramis; André Warusfel	ramis,warusfel	rami
+matrix computations		688	GOLUB G.H.; VAN LOAN C.F.	f,h	golub,loan
+matrix computations		2711	GOLUB et VAN LOAN	golub,loan	f,h
+mesure integration probabilites		672	GALLOUET T.; HERBIN R.	r,t	gallouet,herbin
+mesure integration probabilites		3022	T. Gallouët; R. Herbin	gallouet,herbin	r,t
+mesures integration convolution et transformee de fourier des fonctions		2349	Laamri; El Haj	haj,laamri	
+mesures integration convolution et transformee de fourier des fonctions		3035	E. Laamri	laamri	haj
+methodes mathematiques pour les sciences physiques		528	BONY J.-M.	-m	l,laurent,schwartz
+methodes mathematiques pour les sciences physiques		911	SCHWARTZ L.	l	-m,laurent,schwartz
+methodes mathematiques pour les sciences physiques		3171	Schwartz, Laurent	laurent,schwartz	-m,l
+methodes modernes en geometrie		667	FRESNEL J.	j	fresnel
+methodes modernes en geometrie		1130	Fresnel	fresnel	j
+methodes modernes en geometrie		2696	FRESNEL J.	j	fresnel
+methodes numeriques		320	Quarteroni, Sacco, Saleri	quarteroni,sacco,saleri	a,f,n,r
+methodes numeriques		487	BAKHVALOV N.	n	a,f,quarteroni,r,sacco,saleri
+methodes numeriques		852	QUATERONI A.; SACCO R.; SALERI F.	a,f,r	n,quarteroni,sacco,saleri
+methodes numeriques		2570	BAKHVALOV N.	n	a,f,quarteroni,r,sacco,saleri
+methodes numeriques optimisation		3021	A. Frouvelle	frouvelle	gontier
+methodes numeriques optimisation		3027	D. Gontier	gontier	frouvelle
+modelisation mathematique		1932	A. Lichnewsky	lichnewsky	lichnevsky
+modelisation mathematique		2190	A. Lichnevsky	lichnevsky	lichnewsky
+modelisation stochastique et simulation		23	Berc	berc	b,bercu,chafai
+modelisation stochastique et simulation		502	BERCU B.; CHAFAÏ D.	b,chafai	berc,bercu
+modelisation stochastique et simulation		2227	Bernard Bercu; Djalil Chafaï	bercu,chafai	b,berc
+modern computer algebra		1049	GATHEN (von zur) J.; GERHARD J.	j	gathen,gerhard,joachim
+modern computer algebra		1108	Joachim von zur Gathen; Jürgen Gerhard	gathen,gerhard	j,joachim
+modern computer algebra		3150	von zur Gathen, Joachim et Jürgen Gerhard	gathen,gerhard,joachim	j
+nombres et algebre		803	MERINDOL J.-Y.	-y	merindol
+nombres et algebre		1271	Merindol	merindol	-y
+number theory		309	George E. Andrews	andrews	g
+number theory		462	ANDREWS G.	g	andrews
+number theory		2544	ANDREWS G.	g	andrews
+objectif agregation		1000	Vincent Beck, Jérome Malick, Gabriel Peyré	beck,malick,peyre	
+objectif agregation		1333	Vincent Beck; Jérôme Malick; Gabriel Peyré	beck,malick,peyre	
+objectif agregation		1445	V. Beck; J. Malick; G. Peyré	beck,malick,peyre	
+objectif agregation		1650			beck,malick,peyre
+objectif agregation		1994	Vincent Beck	beck	malick,peyre
+optimisation numerique		526	BONNANS J.-F.; GILBERT J.C.; LEMARÉCHAL C.; SAGASTIZABAL C.; PENNEQUIN D.	-f,c,d,lemarechal	f,j-c
+optimisation numerique		2593	BONNANS F., GILBERT J-C., LEMARECHAL C. et SAGASTIZABAL C.	c,f,j-c	-f,d,lemarechal
+oraux x-ens		1135	Collectif	collectif	francinou,gianella,nicolas
+oraux x-ens		1450	S. Francinou; H. Gianella; S. Nicolas	francinou,gianella,nicolas	collectif
+oraux x-ens		1451	S. Francinou; H. Gianella; S. Nicolas	francinou,gianella,nicolas	collectif
+oraux x-ens		1452	S. Francinou; H. Gianella; S. Nicolas	francinou,gianella,nicolas	collectif
+oraux x-ens		1465	S. Francinou; H. Gianella; S. Nicolas	francinou,gianella,nicolas	collectif
+oraux x-ens		1502	S. Francinou; H. Gianella; S. Nicolas	francinou,gianella,nicolas	collectif
+oraux x-ens		1504	S. Francinou; H. Gianella; S. Nicolas	francinou,gianella,nicolas	collectif
+oraux x-ens		1608	S. Francinou; H. Gianella; S. Nicolas	francinou,gianella,nicolas	collectif
+oraux x-ens		1609	S. Francinou; H. Gianella; S. Nicolas	francinou,gianella,nicolas	collectif
+oraux x-ens		1610	S. Francinou; H. Gianella; S. Nicolas	francinou,gianella,nicolas	collectif
+oraux x-ens		1611	S. Francinou; H. Gianella; S. Nicolas	francinou,gianella,nicolas	collectif
+oraux x-ens		1612	S. Francinou; H. Gianella; S. Nicolas	francinou,gianella,nicolas	collectif
+oraux x-ens		3071	Serge Francinou; Hervé Gianella; Serge Nicolas	francinou,gianella,nicolas	collectif
+oraux x-ens		3072	Serge Francinou; Hervé Gianella; Serge Nicolas	francinou,gianella,nicolas	collectif
+oraux x-ens		3073	Serge Francinou; Hervé Gianella; Serge Nicolas	francinou,gianella,nicolas	collectif
+oraux x-ens		3074	Serge Francinou; Hervé Gianella; Serge Nicolas	francinou,gianella,nicolas	collectif
+oraux x-ens		3075	Serge Francinou; Hervé Gianella; Serge Nicolas	francinou,gianella,nicolas	collectif
+oraux x-ens		3076	Serge Francinou; Hervé Gianella; Serge Nicolas	francinou,gianella,nicolas	collectif
+oraux x-ens		3077	Serge Francinou; Hervé Gianella; Serge Nicolas	francinou,gianella,nicolas	collectif
+oraux x-ens algebre		109	Leichtmann	leichtmann	francinou,gianela,nicolas
+oraux x-ens algebre		1751	Francinou; Gianela; Nicolas	francinou,gianela,nicolas	leichtmann
+oraux x-ens algebre		1752	Francinou; Gianela; Nicolas	francinou,gianela,nicolas	leichtmann
+oraux x-ens algebre		1753	Francinou; Gianela; Nicolas	francinou,gianela,nicolas	leichtmann
+oraux x-ens analyse		108	Leichtmann	leichtmann	francinou,gianela,nicolas
+oraux x-ens analyse		1747	Francinou; Gianela; Nicolas	francinou,gianela,nicolas	leichtmann
+oraux x-ens analyse		1748	Francinou; Gianela; Nicolas	francinou,gianela,nicolas	leichtmann
+oraux x-ens analyse		1749	Francinou; Gianela; Nicolas	francinou,gianela,nicolas	leichtmann
+oraux x-ens analyse		1750	Francinou; Gianela; Nicolas	francinou,gianela,nicolas	leichtmann
+ouvrage de preparation a l agregation interne		2087	Kieffer	kieffer	elineau,ketrane
+ouvrage de preparation a l agregation interne		2088	Ketrane; Elineau	elineau,ketrane	kieffer
+ouvrage s de probabilites		1368	Foata; Fuchs	foata,fuchs	ouvrard,toulouse
+ouvrage s de probabilites		1369	Toulouse	toulouse	foata,fuchs,ouvrard
+ouvrage s de probabilites		1370	Ouvrard	ouvrard	foata,fuchs,toulouse
+partial differential equations		339	Rauch	rauch	evans
+partial differential equations		1209	Evans	evans	rauch
+percolation		28	Bollobas	bollobas	grimmett
+percolation		93	Grimmett	grimmett	bollobas
+petit guide de calcul differentiel a lusage de la licence et de lagregation		3053	F. Rouvière	rouviere	francois
+petit guide de calcul differentiel a lusage de la licence et de lagregation		3125	Rouvière, François	francois,rouviere	
+polynomials		131	Prasolov	prasolov	v
+polynomials		848	PRASOLOV V.	v	prasolov
+probabilite		1444	P. Barbe; M. Ledoux	barbe,ledoux	jean-yves,ouvrard,philippe
+probabilite		1540	BARBE, Philippe et Michel LEDOUX	barbe,ledoux,philippe	jean-yves,ouvrard
+probabilite		2049	Philippe Barbe; Michel Ledoux	barbe,ledoux	jean-yves,ouvrard,philippe
+probabilite		3181	Ouvrard, Jean-Yves	jean-yves,ouvrard	barbe,ledoux,philippe
+probabilites		19	Barbe-Ledoux	barbe-ledoux	-y,barbe,candelpergher,carrieu,floch,h,lacroix,ledoux,mazliak,metivier,ouvrard,schneider,testard,y
+probabilites		408	Adrien Schneider	schneider	-y,barbe,barbe-ledoux,candelpergher,carrieu,floch,h,lacroix,ledoux,mazliak,metivier,ouvrard,testard,y
+probabilites		554	CARRIEU H.	h	-y,barbe,barbe-ledoux,candelpergher,carrieu,floch,lacroix,ledoux,mazliak,metivier,ouvrard,schneider,testard,y
+probabilites		805	MÉTIVIER M.	metivier	-y,barbe,barbe-ledoux,candelpergher,carrieu,floch,h,lacroix,ledoux,mazliak,ouvrard,schneider,testard,y
+probabilites		988	Laurent Le Floch et Frédéric Testard	floch,testard	-y,barbe,barbe-ledoux,candelpergher,carrieu,h,lacroix,ledoux,mazliak,metivier,ouvrard,schneider,y
+probabilites		1124	Barbe; Ledoux	barbe,ledoux	-y,barbe-ledoux,candelpergher,carrieu,floch,h,lacroix,mazliak,metivier,ouvrard,schneider,testard,y
+probabilites		1285	Ouvrard	ouvrard	-y,barbe,barbe-ledoux,candelpergher,carrieu,floch,h,lacroix,ledoux,mazliak,metivier,schneider,testard,y
+probabilites		1286	Ouvrard	ouvrard	-y,barbe,barbe-ledoux,candelpergher,carrieu,floch,h,lacroix,ledoux,mazliak,metivier,schneider,testard,y
+probabilites		1456	J.-Y. Ouvrard	-y	barbe,barbe-ledoux,candelpergher,carrieu,floch,h,lacroix,ledoux,mazliak,metivier,ouvrard,schneider,testard,y
+probabilites		1516	J.-Y. Ouvrard	-y	barbe,barbe-ledoux,candelpergher,carrieu,floch,h,lacroix,ledoux,mazliak,metivier,ouvrard,schneider,testard,y
+probabilites		2059	Ouvrard	ouvrard	-y,barbe,barbe-ledoux,candelpergher,carrieu,floch,h,lacroix,ledoux,mazliak,metivier,schneider,testard,y
+probabilites		2060	Candelpergher	candelpergher	-y,barbe,barbe-ledoux,carrieu,floch,h,lacroix,ledoux,mazliak,metivier,ouvrard,schneider,testard,y
+probabilites		2221	Yves Lacroix; Laurent Mazliak	lacroix,mazliak	-y,barbe,barbe-ledoux,candelpergher,carrieu,floch,h,ledoux,metivier,ouvrard,schneider,testard,y
+probabilites		2332	Carrieu	carrieu	-y,barbe,barbe-ledoux,candelpergher,floch,h,lacroix,ledoux,mazliak,metivier,ouvrard,schneider,testard,y
+probabilites		2460	M. Metivier	metivier	-y,barbe,barbe-ledoux,candelpergher,carrieu,floch,h,lacroix,ledoux,mazliak,ouvrard,schneider,testard,y
+probabilites		2470	J.-Y. Ouvrard	-y	barbe,barbe-ledoux,candelpergher,carrieu,floch,h,lacroix,ledoux,mazliak,metivier,ouvrard,schneider,testard,y
+probabilites		2471	J.-Y. Ouvrard	-y	barbe,barbe-ledoux,candelpergher,carrieu,floch,h,lacroix,ledoux,mazliak,metivier,ouvrard,schneider,testard,y
+probabilites		2840	OUVRARD J.Y.	y	-y,barbe,barbe-ledoux,candelpergher,carrieu,floch,h,lacroix,ledoux,mazliak,metivier,ouvrard,schneider,testard
+probabilites		3045	J-Y. Ouvrard	ouvrard	-y,barbe,barbe-ledoux,candelpergher,carrieu,floch,h,lacroix,ledoux,mazliak,metivier,schneider,testard,y
+probabilites		3046	J-Y. Ouvrard	ouvrard	-y,barbe,barbe-ledoux,candelpergher,carrieu,floch,h,lacroix,ledoux,mazliak,metivier,schneider,testard,y
+probabilites et processus stochastiques		340	Olivier Garet	garet	o
+probabilites et processus stochastiques		675	GARET O.	o	garet
+probabilites et statistiques		589	COMBROUZE A.	a	chabanol,dacunha-castelle,didier,duflo,escoffier,g,ruch
+probabilites et statistiques		973	Marie-Line Chabanol et Jean-Jacques Ruch	chabanol,ruch	a,dacunha-castelle,didier,duflo,escoffier,g
+probabilites et statistiques		980	Jérôme Escoffier	escoffier	a,chabanol,dacunha-castelle,didier,duflo,g,ruch
+probabilites et statistiques		1046	DUPONT G.	g	a,chabanol,dacunha-castelle,didier,duflo,escoffier,ruch
+probabilites et statistiques		2629	COMBROUZE A.	a	chabanol,dacunha-castelle,didier,duflo,escoffier,g,ruch
+probabilites et statistiques		3185	Dacunha-Castelle, Didier et Marie Duflo	dacunha-castelle,didier,duflo	a,chabanol,escoffier,g,ruch
+probabilites et statistiques pour le capes et l agregation interne		1696			escoffier
+probabilites et statistiques pour le capes et l agregation interne		2429	J. Escoffier	escoffier	
+probability		62	Durret	durret	durrett,geoffrey,grimett,grimmett,welsh
+probability		1204	Durrett	durrett	durret,geoffrey,grimett,grimmett,welsh
+probability		2219	Rick Durrett	durrett	durret,geoffrey,grimett,grimmett,welsh
+probability		2723	GRIMETT, WELSH.	grimett,welsh	durret,durrett,geoffrey,grimmett
+probability		3178	Grimmett, Geoffrey et David Welsh	geoffrey,grimmett,welsh	durret,durrett,grimett
+probability and measure		519	BILLINGSLEY P.	p	billingsley
+probability and measure		2220	Patrick Billingsley	billingsley	p
+probability and measure		3001	P. Billingsley	billingsley	p
+problemes de distributions		180	Zuily	zuily	c,queffelec
+problemes de distributions		961	ZUILY C.; QUEFFÉLEC H.	c,queffelec	zuily
+processus stochastiques		781	LESSARD S.	s	foata,fuchs
+processus stochastiques		2346	Foata; Fuchs	foata,fuchs	s
+programmation en python pour les mathematiques		560	CASAMAYOU A.; CHAUVIN P.; CONNAN G.	a,g,p	casamayou-boucau,chauvin,connan
+programmation en python pour les mathematiques		971	Alexandre Casamayou-Boucau, Pascal Chauvin et Guillaume Connan	casamayou-boucau,chauvin,connan	a,g,p
+proof theory and automated deduction		1561	GOUBAULT-LARRECQ, Jean et Ian MACKIE	goubault-larrecq,jean,mackie	goubault
+proof theory and automated deduction		1854	Goubault	goubault	goubault-larrecq,jean,mackie
+quelques aspects des mathematiques actuelles		634	EL KACIMI ALAOUI A.; QUEFFÉLEC H.; SACRÉ C.; VASSALLO V.	a,queffelec,sacre,v	c,h
+quelques aspects des mathematiques actuelles		2671	EL KACIMI ALAOUI A., QUEFFELEC H., SACRE C., VASSALLO V.	a,c,h,v	queffelec,sacre
+real analysis		148	Royden	royden	e
+real analysis		1078	STEIN E.	e	royden
+real and complex analysis		894	RUDIN W.	w	rudin
+real and complex analysis		2872	RUDIN W.	w	rudin
+real and complex analysis		2940	Rudin	rudin	w
+reduction des endomorphismes		812	MNEIMNÉ R.	mneimne	mneime
+reduction des endomorphismes		1277	Mneimé	mneime	mneimne
+series de fourier et ondelettes		735	KAHANE J.P.; GILLES P.	p	j-p
+series de fourier et ondelettes		2752	KAHANE J-P. et GILLES P.	j-p,p	
+simulation of semi-conductor devices and processes		912	SELBERHERR S.; STIPPEL H.; STRASSER E.	e,h,s	selberherr,stippel,strasser
+simulation of semi-conductor devices and processes		2887	SELBERHERR, STIPPEL, STRASSER	selberherr,stippel,strasser	e,h,s
+statistique		810	MIGNOTTE M.; MILHAUD X.	m,x	bertrand,maumy-bertrand
+statistique		2375	Bertrand; Maumy-Bertrand	bertrand,maumy-bertrand	m,x
+statistique et probabilites		1259	Lecoutre	lecoutre	lavieville,michel
+statistique et probabilites		3197	Laviéville, Michel	lavieville,michel	lecoutre
+statistique mathematique en action		876	RIVOIRARD V.; STOLTZ G.	g,v	rivoirard,stoltz
+statistique mathematique en action		1459	V. Rivoirard; G. Stoltz	rivoirard,stoltz	g,v
+structure and interpretation of computer programs		2531	AABELSON H., SUSSMAN G. J., SUSSMAN J.	h,j	abelson,harold,sussman
+structure and interpretation of computer programs		3161	Abelson, Harold et Gerald Jay Sussman	abelson,harold,sussman	h,j
+suites et series numeriques suites et series de fonctions		999	Mohammed El-Amrani	el-amrani	amrani
+suites et series numeriques suites et series de fonctions		1498	M. El Amrani	amrani	el-amrani
+sur les groupes classiques		617	DIEUDONNÉ J.	dieudonne	j
+sur les groupes classiques		2659	DIEUDONNE J.	j	dieudonne
+systeme d		1073	SOROSINA E.; METIER P.	e,p	sorosina
+systeme d		1911	Éric Sorosina	sorosina	e,p
+systeme d		1912	Éric Sorosina	sorosina	e,p
+systeme d		2074	Éric Sorosina	sorosina	e,p
+systeme d		2075	Éric Sorosina	sorosina	e,p
+term rewriting and all that		186	Franz Baader	baader	
+term rewriting and all that		1877			baader
+the art of computer programming		206	Knuth	knuth	e
+the art of computer programming		3154	Knuth, Donald E.	e,knuth	
+the art of computer programming		3155	Knuth, Donald E.	e,knuth	
+the art of computer programming		3156	Knuth, Donald E.	e,knuth	
+the design and analysis of algorithms		208	Levitin	levitin	kozen
+the design and analysis of algorithms		230	Kozen	kozen	levitin
+the formal semantics of programming languages		1860	Winskel	winskel	g
+the formal semantics of programming languages		2925	WINSKEL G.	g	winskel
+the theory of functions		416	E. C. Titchmarsh	titchmarsh	c
+the theory of functions		927	TITCHMARSH E.C.	c	titchmarsh
+the theory of functions		2905	TITCHMARSH E.C.	c	titchmarsh
+themes de geometrie		85	Goblot	goblot	alessandri,m,r
+themes de geometrie		449	ALESSANDRI M.	m	alessandri,goblot,r
+themes de geometrie		683	GOBLOT R.	r	alessandri,goblot,m
+themes de geometrie		1479	M. Alessandri	alessandri	goblot,m,r
+themes de geometrie		1792	Goblot	goblot	alessandri,m,r
+themes de geometrie		2534	ALESSANDRI M.	m	alessandri,goblot,r
+themes de geometrie		2706	GOBLOT R.	r	alessandri,goblot,m
+themes pour l agregation de mathematiques		372	Houkari	houkari	-e,e
+themes pour l agregation de mathematiques		1710			-e,e,houkari
+themes pour l agregation de mathematiques		2490	J.-E. Rombaldi	-e	e,houkari
+themes pour l agregation de mathematiques		2867	ROMBALDI J.E.	e	-e,houkari
+theorie algebrique des nombres		1067	SAMUEL P.	p	samuel,stewart,tall
+theorie algebrique des nombres		2212	Stewart et Tall	stewart,tall	p,samuel
+theorie algebrique des nombres		2496	P. Samuel	samuel	p,stewart,tall
+theorie algebrique des nombres		2875	SAMUEL P.	p	samuel,stewart,tall
+theorie axiomatique des ensembles		749	KRIVINE J.-L.	-l	l
+theorie axiomatique des ensembles		2763	KRIVINE J.L.	l	-l
+theorie de galois		91	Gozart	gozart	-p,escofier,gozard,i
+theorie de galois		393	Jean-Pierre Escofier	escofier	-p,gozard,gozart,i
+theorie de galois		639	ESCOFIER J.-P.	-p	escofier,gozard,gozart,i
+theorie de galois		701	GOZARD I.	i	-p,escofier,gozard,gozart
+theorie de galois		1234	Gozard	gozard	-p,escofier,gozart,i
+theorie des corps		553	CARREGA J.C.	c	-c,carrega,j-c
+theorie des corps		2263	Carrega	carrega	-c,c,j-c
+theorie des corps		2416	J.-C. Carrega	-c	c,carrega,j-c
+theorie des corps		2609	CARREGA J-C.	j-c	-c,c,carrega
+theorie des distributions		29	Bony	bony	schwartz
+theorie des distributions		3056	L. Schwartz	schwartz	bony
+theorie des groupes		590	CORTELLA A.	a	bouvier,calais,delcourt,f,j,richard,ulmer
+theorie des groupes		933	ULMER F.	f	a,bouvier,calais,delcourt,j,richard,ulmer
+theorie des groupes		1043	DELCOURT J.	j	a,bouvier,calais,delcourt,f,richard,ulmer
+theorie des groupes		1190	Delcourt	delcourt	a,bouvier,calais,f,j,richard,ulmer
+theorie des groupes		1360	Bouvier; Richard	bouvier,richard	a,calais,delcourt,f,j,ulmer
+theorie des groupes		1534	F. Ulmer	ulmer	a,bouvier,calais,delcourt,f,j,richard
+theorie des groupes		1649	Jean Delcourt	delcourt	a,bouvier,calais,f,j,richard,ulmer
+theorie des groupes		2262	Calais	calais	a,bouvier,delcourt,f,j,richard,ulmer
+theorie des langages et des automates		1840	Autebert	autebert	m
+theorie des langages et des automates		2565	AUTEBERT J. M.	m	autebert
+theorie des matrices tome		1226	Gantmacher	gantmacher	r
+theorie des matrices tome		2701	GANTMACHER F.R.	r	gantmacher
+theorie des matrices tome		2702	GANTMACHER F.R.	r	gantmacher
+theorie des probabilites		291	Bernard Candelpergher	candelpergher	b
+theorie des probabilites		552	CANDELPERGHER B.	b	candelpergher
+theorie des probabilites		1406	Bernard Candelpergher	candelpergher	b
+theorie elementaire des fonctions analytiques		558	CARTAN H.	h	cartan
+theorie elementaire des fonctions analytiques		2613	CARTAN H.	h	cartan
+theorie elementaire des fonctions analytiques		3008	H. Cartan	cartan	h
+topologie		854	QUEFFÉLEC H.	queffelec	albert
+topologie		1060	QUEFFÉLEC H.	queffelec	albert
+topologie		2324	Albert	albert	queffelec
+topologie calcul differentiel et variable complexe		897	SAINT RAYMOND J.	j	raymond,saint-raymond
+topologie calcul differentiel et variable complexe		1313	Saint Raymond	raymond	j,saint-raymond
+topologie calcul differentiel et variable complexe		3059	J. Saint-Raymond	saint-raymond	j,raymond
+topologie et analyse fonctionnelle		87	Gonnord	gonnord	c,skandalis,tosel,wagschal
+topologie et analyse fonctionnelle		941	WAGSCHAL C.	c	gonnord,skandalis,tosel,wagschal
+topologie et analyse fonctionnelle		1393	Georges Skandalis	skandalis	c,gonnord,tosel,wagschal
+topologie et analyse fonctionnelle		1975	Gonnord et Tosel	gonnord,tosel	c,skandalis,wagschal
+topologie et analyse fonctionnelle		3063	C. Wagschal	wagschal	c,gonnord,skandalis,tosel
+topology		220	Dugundji	dugundji	janich
+topology		1434	Klaus Jänich	janich	dugundji
+toute l algebre de la licence		1207	Escofier	escofier	-p
+toute l algebre de la licence		2428	J.-P. Escofier	-p	escofier
+types de donnees et algorithmes		201	Christine Froidevaux, Marie-Claude Gaudel, Michèle Soria	froidevaux,gaudel,soria	christine
+types de donnees et algorithmes		1560	FROIDEVAUX, Christine, Marie-Claude GAUDEL et Michèle SORIA	christine,froidevaux,gaudel,soria	
+un max de math		957	ZAVIDOVIQUE M.	m	zavidovique
+un max de math		1136	Zavidovique	zavidovique	m

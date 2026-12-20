@@ -2583,3 +2583,1063 @@ dataset,rows,sha256
 holdings,576,5c6d241e1bc653e4e6c43001ca9b75f87fef04a8514642675ceff2f365ed3f3d
 raw imports,3082,b842fff5e6c965b3af876555c186a90b5296fc9b81d7da1ac9ec9d2acc696e36
 ```
+
+## 2026-12-20 10:28:18 UTC — Prepare author baseline from the checked Rennes archive (d4a7b94)
+
+Isolated PostgreSQL 17 development copy. Uses sql/data/06_resolve_missing_titles.sql at pulled revision, sql/diagnostics/formulaire_editions.sql and sql/10_validate_database.sql.
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/finish_rennes.sh ../attachments/*/agregation-bibliography-2509-rennes.dump ../names`
+
+SUCCESS, exit 0. Output excerpt
+
+```text
+Mathematics|MUST_BUY|1933
+2509|0|0|2509|3082|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|13
+Mathematics|MUST_BUY|1933
+9aa38459ad689534048fb89d00c29b9af7d5e52cbd2cdb030e6a162ece346e7d  /workspace/names/agregation-bibliography-2509-resolved.dump
+waiting for server to shut down.... done
+server stopped
+```
+
+## 2026-12-20 10:28:34 UTC — Export author evidence (d4a7b94)
+
+Isolated PostgreSQL 17 development copy. sql/diagnostics/author_evidence.sql against catalog.
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/author_catalog.sh ../names`
+
+SUCCESS, exit 0. Output excerpt
+
+```text
+waiting for server to start.... done
+server started
+2510 /workspace/names/evidence.tsv
+waiting for server to shut down.... done
+server stopped
+```
+
+## 2026-12-20 10:30:53 UTC — Review and apply author batch 00 (d4a7b94)
+
+Isolated PostgreSQL 17 development copy. sql/diagnostics/author_evidence.sql and sql/data/07_reviewed_authors.sql, preview then apply with data/review/authors/baseline.tsv and 00.tsv. Export via pg_dump.
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/author_catalog.sh ../names 00`
+
+SUCCESS, exit 0. Output excerpt
+
+```text
+----------+----------+---------
+       19 |        1 |      18
+(1 row)
+
+COMMIT
+aa2c9e702a63c51a8ac371e921a0adac1d5098e4781da4e542199bc85fedbc94  /workspace/names/authors-00.dump
+waiting for server to shut down.... done
+server stopped
+```
+
+## 2026-12-20 10:41:44 UTC — Exploratory surname clustering of the author baseline (84aeca0)
+
+Read-only, no PostgreSQL. Deviation from AGENTS.md: this first pass was run as an inline Python heredoc before its code was saved; it only read data/review/authors/baseline.tsv and 00.tsv and wrote nothing. Its logic was then saved and extended as scripts/python/author_cross_check.py, whose run is logged next.
+
+SUCCESS (exploratory output only, not used as a result).
+
+## 2026-12-20 10:41:44 UTC — Cross-check author spellings, initials and coauthors (84aeca0)
+
+Development container without a catalog database; works on data/review/authors/baseline.tsv with batch 00 applied.
+
+`python3 scripts/python/author_cross_check.py`
+
+SUCCESS, exit 0. Wrote data/review/authors/crosscheck/surname_clusters.tsv, coauthor_gaps.tsv and odd_strings.tsv. Output excerpt
+
+```text
+Counter({'SINGLE': 694, 'FORM_ONLY': 182, 'INITIALS_DIFFER': 37, 'FIRSTNAME_VARIANTS': 18})
+coauthor_gaps 1045 lines
+odd_strings 414 lines
+```
+
+Note: coauthor_gaps and the INITIALS_DIFFER flag are heuristic candidate lists (many false positives from surname-prefix parsing, e.g. J-C./J-M. initials), not decisions.
+
+## 2026-12-20 10:41:44 UTC — Generate proposed author batch 01 (84aeca0)
+
+Development container without a catalog database. Proposal only: nothing was previewed or applied to PostgreSQL; sql/data/07_reviewed_authors.sql has NOT been run for this batch.
+
+`python3 scripts/python/author_batch_01.py`
+
+SUCCESS, exit 0. Wrote data/review/authors/01.tsv and crosscheck/batch_01_preview.tsv. Output
+
+```text
+143 rows; 8 deferred; 135 changed
+```
+
+Remaining: preview then apply with `bash scripts/bash/author_catalog.sh ../names 01` on the private cluster that holds the resolved dump.
+
+## 2026-12-20 10:31:45 UTC — Check author consistency draft (84aeca0)
+
+Isolated PostgreSQL 17 development copy. Local Node.js review of baseline and TSV decisions. Diagnostic flags for manual review saved to check-draft.txt.
+
+`node scripts/review/check_author_decisions.cjs 00 01 02 03 04 05 06 > ../names/check-draft.txt`
+
+SUCCESS, exit 0. Output excerpt
+
+```text
+
+```
+
+## 2026-12-20 10:33:25 UTC — Check author consistency interim (84aeca0)
+
+Isolated PostgreSQL 17 development copy. Local Node.js review of baseline and TSV decisions. Diagnostic flags for manual review saved to check-interim.txt.
+
+`node scripts/review/check_author_decisions.cjs 00 01 02 03 04 05 06 > ../names/check-interim.txt`
+
+SUCCESS, exit 0. Output excerpt
+
+```text
+
+```
+
+## 2026-12-20 11:45:26 UTC — Rehearse, apply and back up upstream review 01 (e156ea9)
+
+Development copy, PostgreSQL 17. Author batches use sql/diagnostics/author_evidence.sql and sql/data/07_reviewed_authors.sql with baseline.tsv and matching decision TSV.
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/author_catalog.sh ../names 01`
+
+SUCCESS, exit 0.
+
+```text
+ reviewed | deferred | changed 
+----------+----------+---------
+      143 |        8 |     135
+(1 row)
+
+COMMIT
+9ab8980ea8d3a5ac5244401ca912ed34340c035a68622e55e011210dd978b447  /workspace/names/authors-01.dump
+waiting for server to shut down.... done
+server stopped
+```
+
+## 2026-12-20 11:45:46 UTC — Exclude prior decisions from six local review drafts (da7934d)
+
+Development copy, PostgreSQL 17. Author batches use sql/diagnostics/author_evidence.sql and sql/data/07_reviewed_authors.sql with baseline.tsv and matching decision TSV.
+
+`node scripts/review/reconcile_drafts.cjs ../names/drafts/0*.tsv`
+
+SUCCESS, exit 0.
+
+```text
+2347 remaining decisions
+```
+
+## 2026-12-20 11:45:46 UTC — Cross-check combined reviews (da7934d)
+
+Development copy, PostgreSQL 17. Author batches use sql/diagnostics/author_evidence.sql and sql/data/07_reviewed_authors.sql with baseline.tsv and matching decision TSV.
+
+`node scripts/review/check_author_decisions.cjs > ../names/review.txt`
+
+SUCCESS, exit 0.
+
+```text
+
+```
+
+## 2026-12-20 11:47:06 UTC — Verify all decision IDs and names (da7934d)
+
+Development copy, PostgreSQL 17. Author batches use sql/diagnostics/author_evidence.sql and sql/data/07_reviewed_authors.sql with baseline.tsv and matching decision TSV.
+
+`node scripts/review/check_author_decisions.cjs > ../names/final-check.txt`
+
+SUCCESS, exit 0.
+
+```text
+
+```
+
+## 2026-12-20 11:47:11 UTC — Replay decisions 00–02 and verify restore with sql/diagnostics/author_integrity.sql and sql/10_validate_database.sql (da7934d)
+
+Development copy, PostgreSQL 17. Author batches use sql/diagnostics/author_evidence.sql and sql/data/07_reviewed_authors.sql with baseline.tsv and matching decision TSV.
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/verify_authors.sh ../names`
+
+SUCCESS, exit 0.
+
+```text
+
+ROLLBACK
+2509|0|0|2509|3082|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|13
+Mathematics|MUST_BUY|1933
+afff2139bffde2b985413762b75cc77649ded53e04a4e4621652d7b54e12bdb3  /workspace/names/agregation-authors.dump
+waiting for server to shut down.... done
+server stopped
+```
+
+Review result: 2,509 decisions, 2,300 changed, one already canonical and 208 deferred (110 uncertain, 98 blank). Verified matching non-author data and zero changes on preview after restore. The earlier batch 01 checkpoint is superseded by this replay with the BnF spelling Stéfane Fermigier. No warnings.
+
+## Credit audit Sun Dec 20 12:03:31 UTC 2026 at c020d6c
+
+PostgreSQL 17 development restore, sql/diagnostics/audit_credits.sql 
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/credits.sh ../names`
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+CREATE TABLE
+COPY 19
+COPY 143
+COPY 2347
+CREATE VIEW
+missing|98
+named|2280
+partial list|21
+unresolved|110
+CREATE VIEW
+waiting for server to shut down.... done
+server stopped
+```
+
+## Credit audit Sun Dec 20 12:04:26 UTC 2026 at e1dcc51
+
+PostgreSQL 17 development restore, sql/diagnostics/audit_credits.sql and sql/migrations/006_authors.sql with restore verification
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/credits.sh ../names migrate`
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+CREATE TABLE
+COPY 19
+COPY 143
+COPY 2347
+CREATE VIEW
+missing|98
+named|2280
+partial list|21
+unresolved|110
+CREATE VIEW
+BEGIN
+SET
+LOCK TABLE
+CREATE TABLE
+COPY 19
+COPY 143
+COPY 2347
+CREATE VIEW
+    status    | count 
+--------------+-------
+ missing      |    98
+ named        |  2280
+ partial list |    21
+ unresolved   |   110
+(4 rows)
+
+CREATE VIEW
+ name 
+------
+(0 rows)
+
+SELECT 2509
+DO
+CREATE TABLE
+CREATE INDEX
+CREATE TABLE
+CREATE INDEX
+INSERT 0 1017
+INSERT 0 3370
+DROP VIEW
+ALTER TABLE
+ALTER TABLE
+ALTER TABLE
+UPDATE 2301
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+DO
+ authors | links 
+---------+-------
+    1017 |  3370
+(1 row)
+
+COMMIT
+2509|0|0|2509|3082|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|13
+Mathematics|MUST_BUY|1933
+waiting for server to shut down.... done
+server stopped
+```
+
+## Credit audit Sun Dec 20 12:05:03 UTC 2026 at f2c1f7b
+
+PostgreSQL 17 development restore, sql/diagnostics/audit_credits.sql and sql/migrations/006_authors.sql with restore verification
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/credits.sh ../names test`
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+CREATE TABLE
+COPY 19
+COPY 143
+COPY 2347
+CREATE VIEW
+missing|98
+named|2280
+partial list|21
+unresolved|110
+CREATE VIEW
+BEGIN
+INSERT 0 1
+psql:sql/09_load_books_from_import.sql:189: NOTICE:  Processed 1 pending import rows
+DO
+ processing_status | rows 
+-------------------+------
+ IMPORTED          | 3056
+ REVIEWED          |   27
+(2 rows)
+
+DO
+ROLLBACK
+waiting for server to shut down.... done
+server stopped
+```
+
+Test mode used the already migrated restored_links database. sql/diagnostics/test_linked_books.sql ran sql/09_load_books_from_import.sql and checked a shared author edit under rollback. python3 -m py_compile scripts/python/merge_duplicate_books.py succeeded. The merge itself was not run.
+
+## Person review Sun Dec 20 12:24:54 UTC 2026 at 756f9a0
+
+PostgreSQL 17 development restore, sql/diagnostics/people.sql 
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/people.sh ../names`
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+57|Alan|BAKER|58|Andrew J.|BAKER
+802|Arthur Wayne|ROBERTS|803|Aaron|ROBERTSON
+730|Daniel|PERRIN|731|Dominique|PERRIN
+939|Jean-Marie|THOMAS|940|Joy A.|THOMAS
+841|Jean|SAINT RAYMOND|842|Jean|SAINT-RAYMOND
+358|Jacques|FRANCHI|359|Jean|FRANCHINI
+203|Laurent|CLAESSENS|204|Laurent|CLAESSENS-DONADELLO
+319|Mohammed|EL AMRANI|324|Mohammed|EL-AMRANI
+751|Victor V.|PRASOLOV|752|Viktor V.|PRASOLOV
+1017
+waiting for server to shut down.... done
+server stopped
+```
+
+## Person review Sun Dec 20 12:26:12 UTC 2026 at b935e94
+
+PostgreSQL 17 development restore, sql/diagnostics/people.sql and sql/data/08_people.sql with restore verification
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/people.sh ../names apply people`
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+57|Alan|BAKER|58|Andrew J.|BAKER
+802|Arthur Wayne|ROBERTS|803|Aaron|ROBERTSON
+730|Daniel|PERRIN|731|Dominique|PERRIN
+939|Jean-Marie|THOMAS|940|Joy A.|THOMAS
+841|Jean|SAINT RAYMOND|842|Jean|SAINT-RAYMOND
+358|Jacques|FRANCHI|359|Jean|FRANCHINI
+203|Laurent|CLAESSENS|204|Laurent|CLAESSENS-DONADELLO
+319|Mohammed|EL AMRANI|324|Mohammed|EL-AMRANI
+751|Victor V.|PRASOLOV|752|Viktor V.|PRASOLOV
+1017
+BEGIN
+LOCK TABLE
+CREATE TABLE
+INSERT 0 4
+CREATE VIEW
+DO
+CREATE TABLE
+INSERT 0 18
+UPDATE 18
+INSERT 0 9
+INSERT 0 5
+CREATE TABLE
+COPY 2509
+DO
+256|Jean-Pierre RAMIS; André WARUSFEL et al.
+403|Claude DESCHAMPS; François MOULIN et al.
+586|David COLLETT
+606|Michel DEMAZURE
+634|Aziz EL KACIMI ALAOUI; Hervé QUEFFÉLEC; Carlos SACRÉ; Valerio VASSALLO
+831|James R. NORRIS
+888|Christiane ROUSSEAU; Yvan SAINT-AUBIN
+1043|Jean DELCOURT
+1432|Mark Anthony ARMSTRONG
+2533|Luc ALBERT et al.
+2585|Marcel BERGER; Jean-Pic BERRY; Pierre PANSU; Xavier SAINT-RAYMOND
+2614|Pierre CARTIER; Jean-Pierre KAHANE; Vladimir ARNOLD et al.
+2628|David COLLETT
+2657|Christian DEVANZ; M'Hamed ELHODAÏBI
+2759|Jean-Marie DE KONINCK; Armel MERCIER
+2811|David R. MERKIN
+2821|Jacques MOISAN; André VERNOTTE
+2822|Jacques MOISAN; André VERNOTTE; Nicolas TOSEL
+2887|Siegfried SELBERHERR; Hannes STIPPEL; Ernst STRASSER
+2904|Alain TISSIER
+2917|André WARUSFEL; Paul ATTALI; Michel COLLET; Christian GAUTIER; Serge NICOLAS
+2918|André WARUSFEL; Paul ATTALI; Michel COLLET; Christian GAUTIER; Serge NICOLAS
+2919|André WARUSFEL; Paul ATTALI; Michel COLLET; Christian GAUTIER; Serge NICOLAS
+2920|André WARUSFEL; Paul ATTALI; Michel COLLET; Christian GAUTIER; Serge NICOLAS
+3037|Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS
+3167|Brigitte LUCQUIN; Olivier PIRONNEAU
+3178|Geoffrey GRIMMETT; Dominic WELSH
+DROP VIEW
+COMMIT
+57|Alan|BAKER|58|Andrew J.|BAKER
+802|Arthur Wayne|ROBERTS|803|Aaron|ROBERTSON
+730|Daniel|PERRIN|731|Dominique|PERRIN
+358|Jacques|FRANCHI|359|Jean|FRANCHINI
+939|Jean-Marie|THOMAS|940|Joy A.|THOMAS
+1018
+2509|0|0|2509|3082|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|13
+Mathematics|MUST_BUY|1933
+waiting for server to shut down.... done
+server stopped
+```
+
+## Review remaining credits Sun Dec 20 12:47:10 UTC 2026 at 0606b4a
+
+PostgreSQL 17 development restore, sql/diagnostics/remaining.sql 
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/remaining.sh ../names > ../names/list.txt`
+
+SUCCESS exit 0
+
+```
+
+```
+Export confirmed 83 nonempty unresolved credits. No database changes.
+
+## Review remaining credits Sun Dec 20 12:52:10 UTC 2026 at caad2c5
+
+PostgreSQL 17 development restore, sql/diagnostics/remaining.sql and sql/data/09_remaining.sql with restore verification
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/remaining.sh ../names apply reviewed83`
+
+SUCCESS exit 0
+
+```
+LOCK TABLE
+CREATE TABLE
+COPY 83
+CREATE TABLE
+COPY 2509
+DO
+ resolved | deferred 
+----------+----------
+       26 |       57
+(1 row)
+
+COMMIT
+2509|0|0|2509|3082|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|13
+Mathematics|MUST_BUY|1933
+57|Alan|BAKER|58|Andrew J.|BAKER
+802|Arthur Wayne|ROBERTS|803|Aaron|ROBERTSON
+730|Daniel|PERRIN|731|Dominique|PERRIN
+939|Jean-Marie|THOMAS|940|Joy A.|THOMAS
+358|Jacques|FRANCHI|359|Jean|FRANCHINI
+1040
+58 /workspace/names/reviewed83-open.csv
+7e132c1ea9f1ff6fd7f2e36bc7eb69e5943852c5d6c66ac01f5773e49c18c6ba  /workspace/names/reviewed83.dump
+waiting for server to shut down.... done
+server stopped
+```
+
+The fresh restore passed sql/10_validate_database.sql. sql/diagnostics/author_integrity.sql matched the pre-update snapshot, excluding displayed author credits. sql/diagnostics/people.sql returned the same five distinct pairs. No warnings.
+
+## OCR review Sun Dec 20 12:54:06 UTC 2026 at 4070641
+
+PostgreSQL 17 development restore, sql/diagnostics/ocr.sql 
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/ocr.sh ../names`
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+60 /workspace/names/ocr.txt
+waiting for server to shut down.... done
+server stopped
+```
+
+## OCR review Sun Dec 20 12:55:27 UTC 2026 at 8709855
+
+PostgreSQL 17 development restore, sql/diagnostics/ocr.sql 
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/ocr.sh ../names`
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+153 /workspace/names/ocr2.txt
+waiting for server to shut down.... done
+server stopped
+```
+
+## OCR review Sun Dec 20 12:59:13 UTC 2026 at eb4994f
+
+PostgreSQL 17 development restore, sql/diagnostics/ocr.sql and sql/data/10_ocr.sql with restore verification
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/ocr.sh ../names apply reviewed57`
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+153 /workspace/names/ocr2.txt
+BEGIN
+SET
+LOCK TABLE
+CREATE TABLE
+COPY 57
+CREATE TABLE
+COPY 2509
+DO
+ resolved | deferred | fragments 
+----------+----------+-----------
+       10 |       35 |        12
+(1 row)
+
+COMMIT
+2509|0|0|2509|3082|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|13
+Mathematics|MUST_BUY|1933
+57|Alan|BAKER|58|Andrew J.|BAKER
+802|Arthur Wayne|ROBERTS|803|Aaron|ROBERTSON
+730|Daniel|PERRIN|731|Dominique|PERRIN
+939|Jean-Marie|THOMAS|940|Joy A.|THOMAS
+358|Jacques|FRANCHI|359|Jean|FRANCHINI
+1045
+48 /workspace/names/reviewed57-open.csv
+waiting for server to shut down.... done
+server stopped
+```
+
+## Repair jury fragment 530 in PostgreSQL 17 development clone
+Sun Dec 20 13:01:59 UTC 2026
+ab1af64
+
+sql/data/fragments/530.sql with repair.inc and check.inc
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/fragments.sh ../names 530`
+
+FAILURE (books, links, holdings)
+
+```
+waiting for server to start.... done
+server started
+psql:sql/data/fragments/repair.inc:34: ERROR:  Source or holdings changed for 530
+CONTEXT:  PL/pgSQL function inline_code_block line 20 at RAISE
+waiting for server to shut down.... done
+server stopped
+
+```
+
+## 2026-12-20 13:02:10 UTC ab1af64 PostgreSQL 17 development
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/inspect_fragments.sh ../names` ran sql/diagnostics/fragments.sql successfully. All 12 have one link and one location 1 placeholder with all other fields null. 1033 has one copy.
+
+## Repair jury fragment 530 in PostgreSQL 17 development clone
+Sun Dec 20 13:02:22 UTC 2026
+ab1af64
+
+sql/data/fragments/530.sql with repair.inc and check.inc
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/fragments.sh ../names 530`
+
+SUCCESS (books, links, holdings)
+
+```
+waiting for server to start.... done
+server started
+fragments|postgres|UTF8|libc|C.UTF-8|C.UTF-8|||
+2508|3209|575
+waiting for server to shut down.... done
+server stopped
+
+```
+
+## Repair jury fragment 603 in PostgreSQL 17 development clone
+Sun Dec 20 13:02:30 UTC 2026
+2bb5292
+
+sql/data/fragments/603.sql with repair.inc and check.inc
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/fragments.sh ../names 603`
+
+SUCCESS (books, links, holdings)
+
+```
+waiting for server to start.... done
+server started
+psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+2507|3209|574
+waiting for server to shut down.... done
+server stopped
+
+```
+
+## Repair jury fragment 630 in PostgreSQL 17 development clone
+Sun Dec 20 13:02:33 UTC 2026
+ffdffec
+
+sql/data/fragments/630.sql with repair.inc and check.inc
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/fragments.sh ../names 630`
+
+SUCCESS (books, links, holdings)
+
+```
+waiting for server to start.... done
+server started
+psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+2506|3209|573
+waiting for server to shut down.... done
+server stopped
+
+```
+
+## Repair jury fragment 678 in PostgreSQL 17 development clone
+Sun Dec 20 13:02:35 UTC 2026
+93483c7
+
+sql/data/fragments/678.sql with repair.inc and check.inc
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/fragments.sh ../names 678`
+
+SUCCESS (books, links, holdings)
+
+```
+waiting for server to start.... done
+server started
+psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+2505|3209|572
+waiting for server to shut down.... done
+server stopped
+
+```
+
+## Repair jury fragment 712 in PostgreSQL 17 development clone
+Sun Dec 20 13:02:37 UTC 2026
+e8e1204
+
+sql/data/fragments/712.sql with repair.inc and check.inc
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/fragments.sh ../names 712`
+
+SUCCESS (books, links, holdings)
+
+```
+waiting for server to start.... done
+server started
+psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+2504|3209|571
+waiting for server to shut down.... done
+server stopped
+
+```
+
+## Repair jury fragment 744 in PostgreSQL 17 development clone
+Sun Dec 20 13:02:40 UTC 2026
+22e8b5f
+
+sql/data/fragments/744.sql with repair.inc and check.inc
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/fragments.sh ../names 744`
+
+SUCCESS (books, links, holdings)
+
+```
+waiting for server to start.... done
+server started
+psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+2503|3209|570
+waiting for server to shut down.... done
+server stopped
+
+```
+
+## Repair jury fragment 841 in PostgreSQL 17 development clone
+Sun Dec 20 13:02:42 UTC 2026
+73a2552
+
+sql/data/fragments/841.sql with repair.inc and check.inc
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/fragments.sh ../names 841`
+
+SUCCESS (books, links, holdings)
+
+```
+waiting for server to start.... done
+server started
+psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+2502|3210|569
+waiting for server to shut down.... done
+server stopped
+
+```
+
+## Repair jury fragment 855 in PostgreSQL 17 development clone
+Sun Dec 20 13:02:44 UTC 2026
+07a62f2
+
+sql/data/fragments/855.sql with repair.inc and check.inc
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/fragments.sh ../names 855`
+
+SUCCESS (books, links, holdings)
+
+```
+waiting for server to start.... done
+server started
+psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+2501|3210|568
+waiting for server to shut down.... done
+server stopped
+
+```
+
+## Repair jury fragment 872 in PostgreSQL 17 development clone
+Sun Dec 20 13:02:47 UTC 2026
+c826f47
+
+sql/data/fragments/872.sql with repair.inc and check.inc
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/fragments.sh ../names 872`
+
+SUCCESS (books, links, holdings)
+
+```
+waiting for server to start.... done
+server started
+psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+2500|3210|567
+waiting for server to shut down.... done
+server stopped
+
+```
+
+## Repair jury fragment 900 in PostgreSQL 17 development clone
+Sun Dec 20 13:02:49 UTC 2026
+3b42fca
+
+sql/data/fragments/900.sql with repair.inc and check.inc
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/fragments.sh ../names 900`
+
+SUCCESS (books, links, holdings)
+
+```
+waiting for server to start.... done
+server started
+psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+2499|3210|566
+waiting for server to shut down.... done
+server stopped
+
+```
+
+## Repair jury fragment 901 in PostgreSQL 17 development clone
+Sun Dec 20 13:02:51 UTC 2026
+613ac16
+
+sql/data/fragments/901.sql with repair.inc and check.inc
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/fragments.sh ../names 901`
+
+SUCCESS (books, links, holdings)
+
+```
+waiting for server to start.... done
+server started
+psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+2498|3210|565
+waiting for server to shut down.... done
+server stopped
+
+```
+
+## Repair jury fragment 948 in PostgreSQL 17 development clone
+Sun Dec 20 13:03:01 UTC 2026
+c6260c5
+
+sql/data/fragments/948.sql with repair.inc and check.inc, restore, archive_inventory.sql, compare_rennes_sources.sql, 10_validate_database.sql and remaining.sql
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/fragments.sh ../names 948`
+
+FAILURE (books, links, holdings)
+
+```
+waiting for server to start.... done
+server started
+psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+2497|3210|564
+0a1
+> CREATE VIEW
+waiting for server to shut down.... done
+server stopped
+
+```
+
+## 2026-12-20 13:03:08 UTC c6260c5 PostgreSQL 17 development restore
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/fragments.sh ../names verify`
+SUCCESS. 948 had committed in PostgreSQL and restored before diff printed a CREATE VIEW status line. Quiet psql removed the status line. archive_inventory.sql and compare_rennes_sources.sql matched all 576 reconstructed holdings and 3082 raw rows. sql/10_validate_database.sql passed for 2497 books. remaining.sql exported 35 credits.
+
+## Review 35 credits on PostgreSQL 17 development clone
+Sun Dec 20 13:07:45 UTC 2026
+39ec4d5
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/credits35.sh ../names apply credits35`
+
+sql/data/11_credits35.sql, credits35.tsv, baseline.tsv, dump and restore, compare_rennes_sources.sql, 10_validate_database.sql, people.sql and remaining.sql
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+BEGIN
+SET
+LOCK TABLE
+CREATE TABLE
+COPY 35
+CREATE TABLE
+COPY 2509
+UPDATE 1
+SELECT 35
+ALTER TABLE
+ALTER TABLE
+CREATE VIEW
+DO
+ personal | collective | deferred 
+----------+------------+----------
+       12 |          6 |       17
+(1 row)
+
+COMMIT
+2497|0|0|2497|3082|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1933
+802|Arthur Wayne|ROBERTS|803|Aaron|ROBERTSON
+57|Alan|BAKER|58|Andrew J.|BAKER
+730|Daniel|PERRIN|731|Dominique|PERRIN
+939|Jean-Marie|THOMAS|940|Joy A.|THOMAS
+358|Jacques|FRANCHI|359|Jean|FRANCHINI
+811|Jean-Louis|ROQUE|1066|Julien|ROQUES
+1080
+18 /workspace/names/credits35-open.csv
+waiting for server to shut down.... done
+server stopped
+
+```
+
+## Review 17 credits on PostgreSQL 17 development clone
+Sun Dec 20 13:11:28 UTC 2026
+5dd9fe3
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/credits17.sh ../names apply credits17`
+
+sql/data/12_credits17.sql, credits17.tsv, baseline.tsv, dump and restore, compare_rennes_sources.sql, 10_validate_database.sql, people.sql and remaining.sql
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+BEGIN
+SET
+LOCK TABLE
+CREATE TABLE
+COPY 17
+CREATE TABLE
+COPY 2509
+SELECT 17
+ALTER TABLE
+CREATE VIEW
+DO
+ personal | partial | collective | deferred 
+----------+---------+------------+----------
+        4 |       2 |          2 |        9
+(1 row)
+
+COMMIT
+2497|0|0|2497|3082|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1933
+57|Alan|BAKER|58|Andrew J.|BAKER
+802|Arthur Wayne|ROBERTS|803|Aaron|ROBERTSON
+730|Daniel|PERRIN|731|Dominique|PERRIN
+939|Jean-Marie|THOMAS|940|Joy A.|THOMAS
+358|Jacques|FRANCHI|359|Jean|FRANCHINI
+811|Jean-Louis|ROQUE|1066|Julien|ROQUES
+1088
+12 /workspace/names/credits17-open.csv
+waiting for server to shut down.... done
+server stopped
+
+```
+
+## Review 11 credits on PostgreSQL 17 development clone
+Sun Dec 20 13:15:41 UTC 2026
+73cffe7
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/credits11.sh ../names apply credits11`
+
+sql/data/13_credits11.sql, credits11.tsv, dump and restore, compare_rennes_sources.sql, 10_validate_database.sql, people.sql and remaining.sql
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+BEGIN
+SET
+LOCK TABLE
+CREATE TABLE
+COPY 11
+ALTER TABLE
+UPDATE 11
+ALTER TABLE
+ALTER TABLE
+DO
+ book_id |                         title                         |       authors        | publisher 
+---------+-------------------------------------------------------+----------------------+-----------
+    1335 | Autres ouvrages de la collection (L1, L2, L3 Analyse) |                      | 
+    2090 | Exercices de mathématiques                            |                      | Bréal
+    2141 | Le théorème de Kakeya (partie 1 et partie 2)          | Qazi Ghulam MOHAMMAD | 
+(3 rows)
+
+COMMIT
+2497|0|0|2497|3082|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1933
+57|Alan|BAKER|58|Andrew J.|BAKER
+802|Arthur Wayne|ROBERTS|803|Aaron|ROBERTSON
+730|Daniel|PERRIN|731|Dominique|PERRIN
+939|Jean-Marie|THOMAS|940|Joy A.|THOMAS
+358|Jacques|FRANCHI|359|Jean|FRANCHINI
+811|Jean-Louis|ROQUE|1066|Julien|ROQUES
+1089
+9 /workspace/names/credits11-open.csv
+waiting for server to shut down.... done
+server stopped
+
+```
+
+## Review 8 credits on PostgreSQL 17 development clone
+Sun Dec 20 13:22:52 UTC 2026
+3325f5c
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/credits08.sh ../names apply credits08`
+
+sql/data/14_credits08.sql, credits08.tsv, dump and restore, compare_rennes_sources.sql, 10_validate_database.sql, people.sql and open_credit_evidence.sql
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+BEGIN
+LOCK TABLE
+CREATE TABLE
+COPY 8
+ALTER TABLE
+UPDATE 5
+ALTER TABLE
+UPDATE 8
+ALTER TABLE
+COMMENT
+DO
+COMMIT
+2497|0|0|2497|3082|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1933
+57|Alan|BAKER|58|Andrew J.|BAKER
+802|Arthur Wayne|ROBERTS|803|Aaron|ROBERTSON
+730|Daniel|PERRIN|731|Dominique|PERRIN
+939|Jean-Marie|THOMAS|940|Joy A.|THOMAS
+358|Jacques|FRANCHI|359|Jean|FRANCHINI
+811|Jean-Louis|ROQUE|1066|Julien|ROQUES
+1089
+9 /workspace/names/credits08-open.csv
+waiting for server to shut down.... done
+server stopped
+
+```
+
+## Review 8 credits on PostgreSQL 17 development clone
+Sun Dec 20 13:28:04 UTC 2026
+ba7859f
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/authority_checks.sh ../names apply authority`
+
+sql/data/15_authority_checks.sql, authority_checks.tsv, dump and restore, compare_rennes_sources.sql, 10_validate_database.sql, people.sql and authority_queue.sql
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+BEGIN
+LOCK TABLE
+CREATE TABLE
+COPY 8
+COMMENT
+DO
+CREATE VIEW
+ credits | questions | leads 
+---------+-----------+-------
+       8 |         7 |     6
+(1 row)
+
+COMMIT
+2497|0|0|2497|3082|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1933
+57|Alan|BAKER|58|Andrew J.|BAKER
+802|Arthur Wayne|ROBERTS|803|Aaron|ROBERTSON
+730|Daniel|PERRIN|731|Dominique|PERRIN
+939|Jean-Marie|THOMAS|940|Joy A.|THOMAS
+358|Jacques|FRANCHI|359|Jean|FRANCHINI
+811|Jean-Louis|ROQUE|1066|Julien|ROQUES
+1089
+9 /workspace/names/authority-open.csv
+waiting for server to shut down.... done
+server stopped
+
+```
