@@ -2,6 +2,7 @@ pgdata
 pgdata/*
 *.log
 .vscode/*
+.venv/*
 backups/
 __pycache__/
 /tmp/catalog*/
