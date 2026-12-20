@@ -3033,3 +3033,42 @@ SUCCESS exit 0
 
 ```
 Export confirmed 83 nonempty unresolved credits. No database changes.
+
+## Review remaining credits Sun Dec 20 12:52:10 UTC 2026 at caad2c5
+
+PostgreSQL 17 development restore, sql/diagnostics/remaining.sql and sql/data/09_remaining.sql with restore verification
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/remaining.sh ../names apply reviewed83`
+
+SUCCESS exit 0
+
+```
+LOCK TABLE
+CREATE TABLE
+COPY 83
+CREATE TABLE
+COPY 2509
+DO
+ resolved | deferred 
+----------+----------
+       26 |       57
+(1 row)
+
+COMMIT
+2509|0|0|2509|3082|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|13
+Mathematics|MUST_BUY|1933
+57|Alan|BAKER|58|Andrew J.|BAKER
+802|Arthur Wayne|ROBERTS|803|Aaron|ROBERTSON
+730|Daniel|PERRIN|731|Dominique|PERRIN
+939|Jean-Marie|THOMAS|940|Joy A.|THOMAS
+358|Jacques|FRANCHI|359|Jean|FRANCHINI
+1040
+58 /workspace/names/reviewed83-open.csv
+7e132c1ea9f1ff6fd7f2e36bc7eb69e5943852c5d6c66ac01f5773e49c18c6ba  /workspace/names/reviewed83.dump
+waiting for server to shut down.... done
+server stopped
+```
+
+The fresh restore passed sql/10_validate_database.sql. sql/diagnostics/author_integrity.sql matched the pre-update snapshot, excluding displayed author credits. sql/diagnostics/people.sql returned the same five distinct pairs. No warnings.
