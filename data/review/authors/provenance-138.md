@@ -11,4 +11,4 @@ A read-only check on the reconstructed PostgreSQL 17 catalogue confirmed two sep
 | 2389 | Cours de mathématiques spéciales : Volume 1 : Algèbre | Masson, 1989 |
 | 2396 | Exercices avec solutions : CPGE : tome 3 : Algèbre | Masson, 1988 |
 
-The [Agreg-maths citation](https://agreg-maths.fr/livres/137) reads only “Ramis” and “Algèbre”. Retain that wording unchanged. The two books remain distinct; do not create a third bibliographic record from the abbreviated reference, or infer editions or ISBNs from it. This commit documents the decision; it does not change database links.
+The [Agreg-maths citation](https://agreg-maths.fr/livres/137) reads only “Ramis” and “Algèbre”. Retain that wording unchanged. The two books remain distinct; do not create a third bibliographic record from the abbreviated reference, or infer editions or ISBNs from it. The tested editorial migration archives placeholder 138 and links the one preserved raw source row to both existing books.
