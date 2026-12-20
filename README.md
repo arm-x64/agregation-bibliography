@@ -200,3 +200,19 @@ NB:
 * CSV import,
 * Develop graph analysis queries,
 * An minimal viable program to select, view, modify nodes and edges into the database.
+
+## Linked author catalog
+
+The linked dump already includes migration 006. To upgrade the reviewed
+2,509-book snapshot in dump/ instead, back it up and run
+`psql -X -d your_database -f sql/migrations/006_authors.sql` from the repository root.
+This one-time migration expects the reviewed credits from batches 00–02.
+Use the earlier schema for historical cleanup scripts that write book.authors.
+
+- Edit first_name, last_name and optional suffix or notes in **authors**.
+  One edit affects every linked book. Check for homonyms before sharing an ID.
+- Edit book metadata in **book_record**. Use **book_author** to connect book_id
+  and author_id with positions starting at 1. Set additional_authors for incomplete lists.
+- Browse **book** for the formatted credit. It is a view. New imports and ambiguous
+  credits stay in unresolved_authors until reviewed. Clear that field when linking the
+  reviewed people. Missing names stay null. Never add “et al.” as a person.

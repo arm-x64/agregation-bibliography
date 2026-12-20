@@ -2878,3 +2878,42 @@ Mathematics|MUST_BUY|1933
 waiting for server to shut down.... done
 server stopped
 ```
+
+## Credit audit Sun Dec 20 12:05:03 UTC 2026 at f2c1f7b
+
+PostgreSQL 17 development restore, sql/diagnostics/audit_credits.sql and sql/migrations/006_authors.sql with restore verification
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/credits.sh ../names test`
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+CREATE TABLE
+COPY 19
+COPY 143
+COPY 2347
+CREATE VIEW
+missing|98
+named|2280
+partial list|21
+unresolved|110
+CREATE VIEW
+BEGIN
+INSERT 0 1
+psql:sql/09_load_books_from_import.sql:189: NOTICE:  Processed 1 pending import rows
+DO
+ processing_status | rows 
+-------------------+------
+ IMPORTED          | 3056
+ REVIEWED          |   27
+(2 rows)
+
+DO
+ROLLBACK
+waiting for server to shut down.... done
+server stopped
+```
+
+Test mode used the already migrated restored_links database. sql/diagnostics/test_linked_books.sql ran sql/09_load_books_from_import.sql and checked a shared author edit under rollback. python3 -m py_compile scripts/python/merge_duplicate_books.py succeeded. The merge itself was not run.

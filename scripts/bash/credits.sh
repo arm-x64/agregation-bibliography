@@ -18,3 +18,7 @@ if [[ ${2:-} == migrate ]]; then
     cmp "$PGHOST/inspected.credits" "$PGHOST/restored_links.credits"
     psql -X -At -v ON_ERROR_STOP=1 -d restored_links -f sql/10_validate_database.sql
 fi
+if [[ ${2:-} == test ]]; then
+    psql -X -v ON_ERROR_STOP=1 -d restored_links -f sql/diagnostics/test_linked_books.sql
+    python3 -m py_compile scripts/python/merge_duplicate_books.py
+fi
