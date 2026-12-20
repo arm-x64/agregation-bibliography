@@ -3656,3 +3656,8 @@ server stopped
 - SUCCESS against the isolated PostgreSQL 17.12 copy. Restored the published archive, replayed migration 006, review scripts 08–15 and the twelve fragment corrections in order. All 23 inputs passed, including catalog validation. No socket or network listener was opened.
 - Ran `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/inspect" scripts/review/inspect_three_author_corrections.sql`. SUCCESS (SQL). A console-only filter accidentally excluded value lines and returned 1; reading the captured output directly verified 2,497 books, 3,082 raw rows, 3,210 source links, 564 holdings and 1,089 people.
 - Ran `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/verify599" sql/diagnostics/verify_credit_599.sql`. SUCCESS. All four people are already linked in order and displayed correctly for book 599. No corrective write was needed.
+
+## 2026-12-20 14:37:31 UTC — Verify and annotate the split Delcourt jury citation (fb472c4)
+
+- Command: `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/delcourt" sql/data/16_delcourt_jury_preview.sql sql/data/16_delcourt_jury_apply.sql sql/diagnostics/verify_delcourt_jury_provenance.sql sql/10_validate_database.sql`.
+- SUCCESS on the reconstructed test copy. Preview rolled back, apply committed exactly the two provenance notes, and independent verification plus catalog validation passed. Existing source relations were already correct and were preserved. Availability remained one copy for 1042 and two for 1043. Raw fields unchanged.
