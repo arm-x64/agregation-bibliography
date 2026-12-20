@@ -3248,3 +3248,23 @@ waiting for server to shut down.... done
 server stopped
 
 ```
+
+## Repair jury fragment 712 in PostgreSQL 17 development clone
+Sun Dec 20 13:02:37 UTC 2026
+e8e1204
+
+sql/data/fragments/712.sql with repair.inc and check.inc
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/fragments.sh ../names 712`
+
+SUCCESS (books, links, holdings)
+
+```
+waiting for server to start.... done
+server started
+psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+2504|3209|571
+waiting for server to shut down.... done
+server stopped
+
+```
