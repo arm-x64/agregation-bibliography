@@ -4563,3 +4563,51 @@ candidate_pairs=150 candidate_groups=109 distinct_records=241 equivalent_isbn_pa
 ```
 
 Mode final100 après 0fc54e4 sur PostgreSQL 17.12. Contrôle Dugac et Dumas réussi. 30 correspondances archivées, aucune retirée encore active, 25 fiches conservées avec 88 liens et 46 exemplaires. Somme du catalogue 1 236, une quantité inconnue. Audit end100, 150 paires, 109 groupes, 241 fiches et aucune paire à ISBN équivalents.
+
+## Sun Dec 20 18:03:14 UTC 2026 @ 45d94c1 — recheck100 (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest final100 > /workspace/recheck100.txt`
+
+sql/diagnostics/check_after_perrin_isbn.sql and sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 18:03:32 UTC 2026 @ 45d94c1 — files101 (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest files > /workspace/files101.txt`
+
+sql/diagnostics/citation_files.sql. SUCCESS exit 0.
+
+```
+, "publisher": ""}]
+[3203, "sites.google.com__site__lauragaymath__agregation__bibliographie.csv", 2, "bb124fee-e8f4-40fb-b65b-b37d76a96434", {"ISBN": "", "year": "", "title": "", "author": "Al Fakir", "edition": "", "subject": "Algèbre", "publisher": ""}]
+ROLLBACK
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 18:03:44 UTC 2026 @ 45d94c1 — pdf101 (PostgreSQL 17 test)
+
+`python3 scripts/python/locate_duplicate_citations.py /workspace/end100inventory.txt /workspace/files101.txt > /workspace/pdf101.txt`
+
+Poppler pdftotext -layout on data/original/pdf, source rows via citation_files.sql. SUCCESS exit 0.
+
+```
+f", 62, 8, 3, "nements divins. Une source riche et variée de développements élégants et originaux. B. Hauchecorne, Les Contre-exemples en mathématiques, Ellipses 1988. Une source intéressante d’exemples et de contre-exemples (ne pas oublier que presque toutes les leçons ont le mot « exemple » dans le titre !)."]
+```
+
+## Sun Dec 20 18:04:41 UTC 2026 @ 918a959 — pdf102 (PostgreSQL 17 test)
+
+`python3 scripts/python/locate_duplicate_citations.py /workspace/end100inventory.txt /workspace/files101.txt > /workspace/pdf102.txt`
+
+Poppler pdftotext -layout, 2026 print and digital sections separately. SUCCESS exit 0.
+
+```
+f", 62, 8, 3, "nements divins. Une source riche et variée de développements élégants et originaux. B. Hauchecorne, Les Contre-exemples en mathématiques, Ellipses 1988. Une source intéressante d’exemples et de contre-exemples (ne pas oublier que presque toutes les leçons ont le mot « exemple » dans le titre !)."]
+```

@@ -9,6 +9,7 @@ trap '"$pg/pg_ctl" -D "$cluster" -m fast -w stop' EXIT
 PSQL=("$pg/psql" -X -v ON_ERROR_STOP=1)
 [[ $(cat "$cluster/PG_VERSION") == 17 ]]
 case "$mode" in
+ files) "${PSQL[@]}" -At -f sql/diagnostics/citation_files.sql ;;
  inspect) "${PSQL[@]}" -At -f sql/diagnostics/inspect_print_cases.sql ;;
  final100) "${PSQL[@]}" -f sql/diagnostics/check_after_perrin_isbn.sql -f sql/10_validate_database.sql ;;
  final99) "${PSQL[@]}" -f sql/diagnostics/check_after_perrin.sql -f sql/10_validate_database.sql ;;
