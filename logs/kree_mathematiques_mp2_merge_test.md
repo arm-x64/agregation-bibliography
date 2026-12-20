@@ -1,0 +1,4 @@
+# Paul Krée: Introduction aux mathématiques et à leurs applications fondamentales, M.P.2
+The two original citations specify the distinctive title, M.P.2, Paul Krée and Dunod. The [Université de Bordeaux catalogue](https://bmi.math.u-bordeaux.fr/cgi-bin/ouvrages?collection=DUNU) and [Université de Mostaganem](https://catalogue.univ-mosta.dz/fst/index.php?dcote=&id=11&lcote=3&location=7&lvl=section_see&main=0&nb_per_page_custom=50&nbr_lignes=3747&nc=0&page=30&plettreaut=&ssub=) identify the 1969 edition. No ISBN was assigned and the author credit was left as recorded.
+
+PostgreSQL 17 rehearsal: rollback preview, guarded apply and catalogue validation passed. Book 747 retains two original citations and one copy; 2762 was archived. Totals: 2,446 books, 3,082 original import rows, 3,211 citation links and 564 holdings, zero dependencies.

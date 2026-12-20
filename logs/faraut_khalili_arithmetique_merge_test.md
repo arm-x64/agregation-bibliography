@@ -1,0 +1,4 @@
+# Faraut–Khalili: Arithmétique, cours, exercices et travaux pratiques sur micro-ordinateur
+Both original citations give the complete title, both authors and Ellipses. [Ellipses](https://www.editions-ellipses.fr/fr/accueil/11727-22378-arithmetique-cours-et-tp-sur-micro-9782729890124.html) and the [University of Guelma](https://pmb.univ-guelma.dz/opac_css/index.php?dcote=&id=28&lcote=0&location=1&lvl=section_see&main=&nb_per_page_custom=100&nbr_lignes=45531&nc=0&page=19&plettreaut=&ssub=) identify the 1990 print edition, ISBN 9782729890124.
+
+PostgreSQL 17 rehearsal: rollback preview, guarded apply and catalogue validation passed. Book 647 retains two original citations and one copy; 2680 was archived. Totals: 2,447 books, 3,082 original import rows, 3,211 citation links and 564 holdings, zero dependencies.

@@ -1,0 +1,4 @@
+# Selberherr–Stippel–Strasser: Simulation of Semiconductor Devices and Processes
+The two original citations use the same title, Springer, and the same three editors in the same order. [Springer](https://link.springer.com/book/10.1007/978-3-7091-6657-4) and [TU Wien](https://www.iue.tuwien.ac.at/sim-semi-dev-5) identify volume 5 (1993). Springer lists [a separate 1995 volume](https://link.springer.com/book/10.1007/978-3-7091-6619-2) with a different editor team. No other volume was merged and no binding-specific ISBN was assigned. The existing credit links were preserved.
+
+PostgreSQL 17 rehearsal: rollback preview, guarded apply and catalogue validation passed. Book 912 retains two original citations and one copy; 2887 was archived. Totals: 2,443 books, 3,082 original import rows, 3,211 citation links and 564 holdings, zero dependencies.

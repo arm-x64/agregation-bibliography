@@ -1,0 +1,4 @@
+# David R. Merkin: Introduction to the Theory of Stability
+Both citations use the same English title and Springer. [Springer](https://link.springer.com/book/10.1007/978-1-4612-4046-4), [CiNii Books](https://ci.nii.ac.jp/ncid/BA29220374) and [CIRM](https://bibli.cirm-math.fr/listRecord.htm?lang=EN&list=link&xRecord=19254391146910725739) identify the English edition, copyright 1997, first released in hardcover in November 1996. Its later paperback is a reprint, not a revised translation. Neither citation specifies the binding, so no ISBN was assigned and no format-specific record was changed.
+
+PostgreSQL 17 rehearsal: rollback preview, guarded apply and catalogue validation passed. Book 804 retains two original citations and one copy; 2811 was archived. Totals: 2,445 books, 3,082 original import rows, 3,211 citation links and 564 holdings, zero dependencies.
