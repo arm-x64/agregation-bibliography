@@ -4,7 +4,7 @@ An awesome agrégation bibliography and study-roadmap project for mathematics an
 
 See more at [wiki.invariant.fun/](https://wiki.invariant.fun/doku.php?)
 
-TL;DR : Some Artificial Intelligence (AI) is used to facilitate document processing while retaining human control over the graph's epistemic structure.
+TL;DR : Some Generative Artificial Intelligence (gAI) is used to facilitate document processing while retaining human supervision over the graph's epistemic structure.
 
 The repository combines:
 
