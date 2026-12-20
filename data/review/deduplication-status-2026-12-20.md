@@ -1,4 +1,11 @@
 # Statut du dédoublonnage — 20 décembre 2026
+
+> **Actualisation après Perrin, work à 0fc54e4.** Les scripts 71 à 100 ont retiré 30 fiches sur la copie PostgreSQL 17, soit **2 412 fiches**. Les 25 fiches conservées réunissent 88 liens et 46 exemplaires. Catalogue entier inchangé pour les 3 082 imports, 3 211 liens, 564 lignes d’inventaire (1 236 exemplaires quantifiés et une quantité inconnue) et zéro dépendance. Le contrôle final confirme aussi la fiche 1045 de Dumas, son crédit, son lien, sa citation brute et son exemplaire.
+>
+> [150 paires encore ouvertes, 109 groupes et 241 fiches](holds-after-perrin.md). Aucune paire à ISBN équivalents. Voir les [rapports individuels](../../logs/) et le [journal des exécutions](../../logs/execution_log.md). Pour reproduire cette étape, reprendre après Dubuc sur la copie de test et exécuter les cas 71 à 100 dans l’ordre numérique avec le mode verify de scripts/bash/review_print_cases.sh, puis final100 et les audits ci-dessous.
+
+## Point de départ historique après Dubuc
+
 Périmètre : catalogue de test PostgreSQL 17 après la fusion Dubuc (`2283873` sur `work`).
 
 | Mesure | Résultat |

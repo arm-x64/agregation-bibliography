@@ -17,7 +17,7 @@ WHERE a.pub<>'' AND a.authors IS NOT NULL AND a.k<>''
  AND (a.edition_label=b.edition_label OR a.edition_label IS NULL OR b.edition_label IS NULL)
  AND (a.isbn IS NULL OR b.isbn IS NULL)
 
-), ids AS (SELECT a AS book_id FROM pairs UNION SELECT b FROM pairs UNION SELECT 1045 UNION SELECT 538 UNION SELECT 1358)
+), ids AS (SELECT a AS book_id FROM pairs UNION SELECT b FROM pairs UNION SELECT 1045 UNION SELECT 538 UNION SELECT 1358 UNION SELECT 839 UNION SELECT 1017)
 SELECT b.book_id, to_jsonb(b),
  (SELECT jsonb_agg(to_jsonb(a) ORDER BY position) FROM book_author a WHERE a.book_id=b.book_id),
  (SELECT jsonb_agg(to_jsonb(h)) FROM book_availability h WHERE h.book_id=b.book_id),

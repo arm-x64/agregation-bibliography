@@ -1,0 +1,5 @@
+# Cours d’Algèbre — Daniel PERRIN
+
+Les mentions explicites concordent sur le titre, la signature et la maison Ellipses. Le jury distingue les deux publications. Ellipses confirme le 15 février 1996 et distingue le polycopié ENSJF. Quatre références de 1471 indiquent 1996, les mentions abrégées déjà rattachées restent telles quelles. Les fiches ENSJF 840 et 3088 restent séparées. [BnF](https://catalogue.bnf.fr/ark:/12148/cb35813966s), imprimé 1996, ISBN 9782729855529. [Jury 2020, p. 61](https://interne.agreg.org/data/uploads/rapports/ai2020.pdf#page=61). [Ellipses](https://www.editions-ellipses.fr/fr/accueil/7778-cours-d-algebre-agregation-9782729855529.html)
+
+PostgreSQL 17, 99_perrin. Aperçu annulé, application protégée et validation réussis. 1471 sans stock conservée dans editorial_book_merge_archive. 839 conserve 19 liens et un stock de 3. 2414 → 2413 fiches. Imports, inventaires, autres fiches et crédits contrôlés par comparaison intégrale. 3 082 imports, 3 211 liens, 564 lignes de stock, zéro dépendance.

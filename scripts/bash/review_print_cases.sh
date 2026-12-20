@@ -10,6 +10,8 @@ PSQL=("$pg/psql" -X -v ON_ERROR_STOP=1)
 [[ $(cat "$cluster/PG_VERSION") == 17 ]]
 case "$mode" in
  inspect) "${PSQL[@]}" -At -f sql/diagnostics/inspect_print_cases.sql ;;
+ final100) "${PSQL[@]}" -f sql/diagnostics/check_after_perrin_isbn.sql -f sql/10_validate_database.sql ;;
+ final99) "${PSQL[@]}" -f sql/diagnostics/check_after_perrin.sql -f sql/10_validate_database.sql ;;
  final98) "${PSQL[@]}" -f sql/diagnostics/check_after_samuel.sql -f sql/10_validate_database.sql ;;
  check96) "${PSQL[@]}" -f sql/diagnostics/verify_96_barbe.sql -f sql/10_validate_database.sql ;;
  verify)

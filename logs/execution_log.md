@@ -4414,3 +4414,152 @@ server stopped
 ```
 
 Mode final98, résultats détaillés sur PostgreSQL 17.12 après e07249e. 28 correspondances dans la table d’archivage, aucune fiche retirée encore active, 24 fiches conservées avec 68 liens et 43 exemplaires. 1 236 exemplaires quantifiés et une ligne de quantité inconnue dans le catalogue. Le contrôle de Dumas a réussi.
+
+## Sun Dec 20 17:50:29 UTC 2026 @ 6b9f957 — 99_perrin (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 99_perrin > /workspace/99_perrin.txt`
+
+sql/data/99_perrin_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_99_perrin.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:50:44 UTC 2026 @ 3c945f8 — checkend99 (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest final99 > /workspace/checkend99.txt`
+
+sql/diagnostics/check_after_perrin.sql and sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:50:45 UTC 2026 @ 3c945f8 — end99inventory (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_remaining_duplicates.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inventory > /workspace/end99inventory.txt`
+
+inventory_unresolved_duplicate_candidates.sql. SUCCESS exit 0.
+
+```
+                                     | Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS                           | Dunod                         |      | 1993 |            | 4e édition                    |    |               |                       150
+(150 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:50:46 UTC 2026 @ 3c945f8 — end99inspect (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_remaining_duplicates.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inspect > /workspace/end99inspect.txt`
+
+find_equivalent_isbn_pairs.sql. SUCCESS exit 0.
+
+```
+839 | 1017 | 9782729855529 | 2729855521 | Cours d’Algèbre | Cours d'algèbre pour l'agrégation | Daniel PERRIN | Daniel PERRIN |   1996 |   1996 |           | 
+(1 row)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:50:47 UTC 2026 @ 3c945f8 — end99counts (PostgreSQL 17 test)
+
+`python3 scripts/python/summarize_duplicate_inventory.py /workspace/end99inventory.txt /workspace/end99inspect.txt > /workspace/end99counts.txt`
+
+Candidate components and equivalent ISBNs. SUCCESS exit 0.
+
+```
+candidate_pairs=150 candidate_groups=109 distinct_records=241 equivalent_isbn_pairs=1
+```
+
+## Sun Dec 20 17:50:52 UTC 2026 @ 3c945f8 — inspect100 (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inspect > /workspace/inspect100.txt`
+
+sql/diagnostics/inspect_print_cases.sql Perrin ISBN. SUCCESS exit 0.
+
+```
+tion_year": 1988}|[{"book_id": 3149, "position": 1, "author_id": 453}]||[["a86b26cf-d3cb-4834-9b07-8215e1cc0305", {"year": "1988", "title": "Les Contre-exemples en mathématiques", "author": "Hauchecorne, Bernard", "edition": "", "publisher": "Ellipses"}]]
+ROLLBACK
+waiting for server to shut down.... done
+server stopped
+```
+
+Mode final99 après 3c945f8, 29 correspondances archivées, zéro retirée active, 25 fiches, 87 liens, 46 exemplaires. 1 236 exemplaires quantifiés et une ligne sans quantité. Contrôle de Dumas réussi. Inspection supplémentaire de 839 et 1017 après détection d’ISBN équivalents, 1017 sans stock.
+
+## Sun Dec 20 17:51:13 UTC 2026 @ f85f274 — 100_perrin (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 100_perrin > /workspace/100_perrin.txt`
+
+sql/data/100_perrin_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_100_perrin.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:51:26 UTC 2026 @ 0fc54e4 — checkend100 (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest final100 > /workspace/checkend100.txt`
+
+sql/diagnostics/check_after_perrin_isbn.sql and sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:51:27 UTC 2026 @ 0fc54e4 — end100inventory (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_remaining_duplicates.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inventory > /workspace/end100inventory.txt`
+
+inventory_unresolved_duplicate_candidates.sql. SUCCESS exit 0.
+
+```
+                                     | Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS                           | Dunod                         |      | 1993 |            | 4e édition                    |    |               |                       150
+(150 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:51:28 UTC 2026 @ 0fc54e4 — end100inspect (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_remaining_duplicates.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inspect > /workspace/end100inspect.txt`
+
+find_equivalent_isbn_pairs.sql. SUCCESS exit 0.
+
+```
+------+------+------+------+-------+-------+---------+---------+--------+--------+-----------+-----------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:51:29 UTC 2026 @ 0fc54e4 — end100counts (PostgreSQL 17 test)
+
+`python3 scripts/python/summarize_duplicate_inventory.py /workspace/end100inventory.txt /workspace/end100inspect.txt > /workspace/end100counts.txt`
+
+Candidate components and equivalent ISBNs. SUCCESS exit 0.
+
+```
+candidate_pairs=150 candidate_groups=109 distinct_records=241 equivalent_isbn_pairs=0
+```
+
+Mode final100 après 0fc54e4 sur PostgreSQL 17.12. Contrôle Dugac et Dumas réussi. 30 correspondances archivées, aucune retirée encore active, 25 fiches conservées avec 88 liens et 46 exemplaires. Somme du catalogue 1 236, une quantité inconnue. Audit end100, 150 paires, 109 groupes, 241 fiches et aucune paire à ISBN équivalents.
