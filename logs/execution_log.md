@@ -3388,3 +3388,29 @@ waiting for server to shut down.... done
 server stopped
 
 ```
+
+## Repair jury fragment 948 in PostgreSQL 17 development clone
+Sun Dec 20 13:03:01 UTC 2026
+c6260c5
+
+sql/data/fragments/948.sql with repair.inc and check.inc, restore, archive_inventory.sql, compare_rennes_sources.sql, 10_validate_database.sql and remaining.sql
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/fragments.sh ../names 948`
+
+FAILURE (books, links, holdings)
+
+```
+waiting for server to start.... done
+server started
+psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+2497|3210|564
+0a1
+> CREATE VIEW
+waiting for server to shut down.... done
+server stopped
+
+```
+
+## 2026-12-20 13:03:08 UTC c6260c5 PostgreSQL 17 development restore
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/fragments.sh ../names verify`
+SUCCESS. 948 had committed in PostgreSQL and restored before diff printed a CREATE VIEW status line. Quiet psql removed the status line. archive_inventory.sql and compare_rennes_sources.sql matched all 576 reconstructed holdings and 3082 raw rows. sql/10_validate_database.sql passed for 2497 books. remaining.sql exported 35 credits.
