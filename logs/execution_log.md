@@ -2583,3 +2583,57 @@ dataset,rows,sha256
 holdings,576,5c6d241e1bc653e4e6c43001ca9b75f87fef04a8514642675ceff2f365ed3f3d
 raw imports,3082,b842fff5e6c965b3af876555c186a90b5296fc9b81d7da1ac9ec9d2acc696e36
 ```
+
+## 2026-12-20 10:28:18 UTC — Prepare author baseline from the checked Rennes archive (d4a7b94)
+
+Isolated PostgreSQL 17 development copy. Uses sql/data/06_resolve_missing_titles.sql at pulled revision, sql/diagnostics/formulaire_editions.sql and sql/10_validate_database.sql.
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/finish_rennes.sh ../attachments/*/agregation-bibliography-2509-rennes.dump ../names`
+
+SUCCESS, exit 0. Output excerpt
+
+```text
+Mathematics|MUST_BUY|1933
+2509|0|0|2509|3082|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|13
+Mathematics|MUST_BUY|1933
+9aa38459ad689534048fb89d00c29b9af7d5e52cbd2cdb030e6a162ece346e7d  /workspace/names/agregation-bibliography-2509-resolved.dump
+waiting for server to shut down.... done
+server stopped
+```
+
+## 2026-12-20 10:28:34 UTC — Export author evidence (d4a7b94)
+
+Isolated PostgreSQL 17 development copy. sql/diagnostics/author_evidence.sql against catalog.
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/author_catalog.sh ../names`
+
+SUCCESS, exit 0. Output excerpt
+
+```text
+waiting for server to start.... done
+server started
+2510 /workspace/names/evidence.tsv
+waiting for server to shut down.... done
+server stopped
+```
+
+## 2026-12-20 10:30:53 UTC — Review and apply author batch 00 (d4a7b94)
+
+Isolated PostgreSQL 17 development copy. sql/diagnostics/author_evidence.sql and sql/data/07_reviewed_authors.sql, preview then apply with data/review/authors/baseline.tsv and 00.tsv. Export via pg_dump.
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/author_catalog.sh ../names 00`
+
+SUCCESS, exit 0. Output excerpt
+
+```text
+----------+----------+---------
+       19 |        1 |      18
+(1 row)
+
+COMMIT
+aa2c9e702a63c51a8ac371e921a0adac1d5098e4781da4e542199bc85fedbc94  /workspace/names/authors-00.dump
+waiting for server to shut down.... done
+server stopped
+```
