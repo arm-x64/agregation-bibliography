@@ -3643,3 +3643,16 @@ waiting for server to shut down.... done
 server stopped
 
 ```
+
+## 2026-12-20 14:34–14:35 UTC — Establish a private PostgreSQL 17 replay (17602be)
+
+- Installed Debian PostgreSQL 17.12 server and client binaries into a temporary directory, from the Debian pool; `postgres --version` succeeded. Refreshed `work` with `git pull --ff-only origin work`.
+- Ran `bash scripts/bash/restore_verified_author_review.sh "$p/usr/lib/postgresql/17/bin" dump/agregation-authors-1797767456.dump "$p/review"` and retried with `"$p/review-retry"`. Both test-only attempts initialized the cluster but failed at server start because Unix socket creation was not permitted. No archive restored by either run.
+- Ran `"$p/usr/lib/postgresql/17/bin/postgres" --single -j -D "$p/review/cluster" postgres <scripts/review/test_standalone_restore.sql`. SUCCESS: PostgreSQL 17.12 standalone ran the probe without a socket.
+
+## 2026-12-20 14:35 UTC — Replay archived review in stand-alone PostgreSQL 17 (17602be)
+
+- Command: `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/standalone" dump/agregation-authors-1797767456.dump sql/migrations/006_authors.sql sql/data/{08_people,09_remaining,10_ocr}.sql sql/data/fragments/[0-9]*.sql sql/data/{11_credits35,12_credits17,13_credits11,14_credits08,15_authority_checks}.sql sql/10_validate_database.sql`.
+- SUCCESS against the isolated PostgreSQL 17.12 copy. Restored the published archive, replayed migration 006, review scripts 08–15 and the twelve fragment corrections in order. All 23 inputs passed, including catalog validation. No socket or network listener was opened.
+- Ran `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/inspect" scripts/review/inspect_three_author_corrections.sql`. SUCCESS (SQL). A console-only filter accidentally excluded value lines and returned 1; reading the captured output directly verified 2,497 books, 3,082 raw rows, 3,210 source links, 564 holdings and 1,089 people.
+- Ran `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/verify599" sql/diagnostics/verify_credit_599.sql`. SUCCESS. All four people are already linked in order and displayed correctly for book 599. No corrective write was needed.
