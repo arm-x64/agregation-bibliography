@@ -3643,3 +3643,39 @@ waiting for server to shut down.... done
 server stopped
 
 ```
+
+## 2026-12-20 14:34–14:35 UTC — Establish a private PostgreSQL 17 replay (17602be)
+
+- Installed Debian PostgreSQL 17.12 server and client binaries into a temporary directory, from the Debian pool; `postgres --version` succeeded. Refreshed `work` with `git pull --ff-only origin work`.
+- Ran `bash scripts/bash/restore_verified_author_review.sh "$p/usr/lib/postgresql/17/bin" dump/agregation-authors-1797767456.dump "$p/review"` and retried with `"$p/review-retry"`. Both test-only attempts initialized the cluster but failed at server start because Unix socket creation was not permitted. No archive restored by either run.
+- Ran `"$p/usr/lib/postgresql/17/bin/postgres" --single -j -D "$p/review/cluster" postgres <scripts/review/test_standalone_restore.sql`. SUCCESS: PostgreSQL 17.12 standalone ran the probe without a socket.
+
+## 2026-12-20 14:35 UTC — Replay archived review in stand-alone PostgreSQL 17 (17602be)
+
+- Command: `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/standalone" dump/agregation-authors-1797767456.dump sql/migrations/006_authors.sql sql/data/{08_people,09_remaining,10_ocr}.sql sql/data/fragments/[0-9]*.sql sql/data/{11_credits35,12_credits17,13_credits11,14_credits08,15_authority_checks}.sql sql/10_validate_database.sql`.
+- SUCCESS against the isolated PostgreSQL 17.12 copy. Restored the published archive, replayed migration 006, review scripts 08–15 and the twelve fragment corrections in order. All 23 inputs passed, including catalog validation. No socket or network listener was opened.
+- Ran `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/inspect" scripts/review/inspect_three_author_corrections.sql`. SUCCESS (SQL). A console-only filter accidentally excluded value lines and returned 1; reading the captured output directly verified 2,497 books, 3,082 raw rows, 3,210 source links, 564 holdings and 1,089 people.
+- Ran `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/verify599" sql/diagnostics/verify_credit_599.sql`. SUCCESS. All four people are already linked in order and displayed correctly for book 599. No corrective write was needed.
+
+## 2026-12-20 14:37:31 UTC — Verify and annotate the split Delcourt jury citation (fb472c4)
+
+- Command: `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/delcourt" sql/data/16_delcourt_jury_preview.sql sql/data/16_delcourt_jury_apply.sql sql/diagnostics/verify_delcourt_jury_provenance.sql sql/10_validate_database.sql`.
+- SUCCESS on the reconstructed test copy. Preview rolled back, apply committed exactly the two provenance notes, and independent verification plus catalog validation passed. Existing source relations were already correct and were preserved. Availability remained one copy for 1042 and two for 1043. Raw fields unchanged.
+
+## 2026-12-20 14:38 UTC — Rehearse Arnaudiès–Fraysse source relink (7aa45fc)
+
+- Command: `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/fraysse" sql/data/17_relink_arnaudies_fraysse_preview.sql sql/data/17_relink_arnaudies_fraysse_apply.sql sql/diagnostics/verify_arnaudies_fraysse_relink.sql sql/10_validate_database.sql`.
+- First preview FAILED safely: `source_row_number` was ambiguous in the joined lookup. The standalone runner detected the PostgreSQL error and stopped before the apply. Qualified the field with the candidate alias.
+- Retry command: `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/fraysse-retry" sql/data/17_relink_arnaudies_fraysse_preview.sql sql/data/17_relink_arnaudies_fraysse_apply.sql sql/diagnostics/verify_arnaudies_fraysse_relink.sql sql/10_validate_database.sql`.
+- SUCCESS on the reconstructed test copy. The preview rolled back; the apply moved the exact source row 364 from book 3037 to undated book 1143 (Arnaudiès–Fraysse). The independent verification retained 3037's two other links. Validation passed with 2,497 books, 3,082 raw rows, 3,210 source links and 564 holdings; inventory and dependencies are unchanged. No edition or ISBN was assigned from the terse citation.
+
+## 2026-12-20 14:48:42 UTC — Check separate Ramis algebra records (678a0f6)
+
+- Command: `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/ramis-existing" sql/diagnostics/inspect_ramis_course_and_exercises.sql`.
+- SUCCESS, read-only on the reconstructed copy. The Masson 1989 course and Masson 1988 exercise book already exist as 2389 and 2396. No new books or source links were needed.
+
+## 2026-12-20 14:57:24 UTC — Apply Ramis editorial source links on the test replay (23c0668)
+
+- Ran `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/ramis-links-before" sql/diagnostics/inspect_ramis_source_links.sql`. SUCCESS; exact short credit is import source row 138, not source row 137 (which is the separate Algèbre et géométrie citation). Placeholder has no linked authors, holdings, or dependencies.
+- Command: `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/ramis-links" sql/data/18_ramis_two_editorial_links_preview.sql sql/data/18_ramis_two_editorial_links_apply.sql sql/diagnostics/verify_ramis_editorial_links.sql sql/10_validate_database.sql`.
+- SUCCESS on the reconstructed test copy. Preview rolled back; apply archived the old placeholder with its former metadata and processing notes and linked the unchanged original citation exclusively to 2389 and 2396. Independent verification and catalog validation passed: 2,496 books, 3,082 raw rows, 3,211 source links, 564 holdings, and no change to dependencies or inventory.
