@@ -53,7 +53,7 @@ GROUPS = [
      [389, 418, 425, 1260, 1261, 2278, 2519] + R(473, 477) + R(2787, 2791)),
     ('Jacqueline LELONG-FERRAND', 'Solo titles credited LELONG-FERRAND J.', [776, 777, 778, 2785, 2786]),
     ('Martine QUEFFÉLEC; Hervé QUEFFÉLEC', 'Analyse complexe et applications; full names in 296 (1019 typo Quefféllec, 3049 initials)', [296, 1019, 3049]),
-    ('Antoine CHAMBERT-LOIR; Stéphane FERMIGIER', 'Exercices de mathématiques pour l agrégation; Stefane is a typo, Stéphane per Le Boudec bibliography https://perso.uclouvain.be/adrien.le-boudec/developpements.pdf', [1545]),
+    ('Antoine CHAMBERT-LOIR; Stéfane FERMIGIER', 'Exercices de mathématiques pour l agrégation; BnF series credit https://catalogue.bnf.fr/ark%3A/12148/cb36163578n', [1545]),
     ('Martin AIGNER; Günter M. ZIEGLER', 'Proofs from THE BOOK; full credit in 3147 and 3148', [3, 3147, 3148]),
     ('Thomas H. CORMEN; Charles E. LEISERSON; Ronald L. RIVEST; Clifford STEIN', 'Introduction à l algorithmique: standard credit order Cormen, Leiserson, Rivest, Stein', [192]),
 ]
