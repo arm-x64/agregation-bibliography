@@ -2917,3 +2917,28 @@ server stopped
 ```
 
 Test mode used the already migrated restored_links database. sql/diagnostics/test_linked_books.sql ran sql/09_load_books_from_import.sql and checked a shared author edit under rollback. python3 -m py_compile scripts/python/merge_duplicate_books.py succeeded. The merge itself was not run.
+
+## Person review Sun Dec 20 12:24:54 UTC 2026 at 756f9a0
+
+PostgreSQL 17 development restore, sql/diagnostics/people.sql 
+
+`PATH=/workspace/scratch/pg/usr/lib/postgresql/17/bin:$PATH bash scripts/bash/people.sh ../names`
+
+SUCCESS exit 0
+
+```
+waiting for server to start.... done
+server started
+57|Alan|BAKER|58|Andrew J.|BAKER
+802|Arthur Wayne|ROBERTS|803|Aaron|ROBERTSON
+730|Daniel|PERRIN|731|Dominique|PERRIN
+939|Jean-Marie|THOMAS|940|Joy A.|THOMAS
+841|Jean|SAINT RAYMOND|842|Jean|SAINT-RAYMOND
+358|Jacques|FRANCHI|359|Jean|FRANCHINI
+203|Laurent|CLAESSENS|204|Laurent|CLAESSENS-DONADELLO
+319|Mohammed|EL AMRANI|324|Mohammed|EL-AMRANI
+751|Victor V.|PRASOLOV|752|Viktor V.|PRASOLOV
+1017
+waiting for server to shut down.... done
+server stopped
+```
