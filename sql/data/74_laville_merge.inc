@@ -1,0 +1,7 @@
+CREATE TEMP TABLE decision ON COMMIT DROP AS SELECT 759 AS keep, 2771 AS retire, 2439 AS total,
+ 2004::integer AS yr, '9782729818562'::text AS code, 'Merged 2771. Print 2004, BnF ark:/12148/cb39182645j and jury 2020 p. 57. La notice de 240 pages correspond au volume de Guy Laville paru le 15 mars 2004.' AS reason;
+CREATE TEMP TABLE reviewed(book_id bigint PRIMARY KEY,snapshot jsonb NOT NULL) ON COMMIT DROP;
+INSERT INTO reviewed VALUES
+(759, '[{"isbn":null,"notes":null,"title":"Courbes et surfaces","volume":null,"authors":"Guy LAVILLE","book_id":759,"subject":null,"language":null,"subtitle":null,"publisher":"Ellipses","edition_label":null,"publication_year":null},[{"book_id":759,"position":1,"author_id":553}],[{"url":null,"note":null,"copies":1,"book_id":759,"checked_on":null,"location_id":1}],[["9414b38e-3341-4e8a-8234-7a731d0141ba",{"Auteurs":"LAVILLE G.","Titre et tomes":"Courbes et surfaces","Nombre(s) d’exemplaires":"1ex.","Éditeur (extraction OCR)":"Ellipses","Transcription OCR complète":"Courbes et surfaces– 1 ex. Ellipses"}]]]'::jsonb),
+(2771, '[{"isbn":null,"notes":null,"title":"Courbes et surfaces","volume":null,"authors":"Guy LAVILLE","book_id":2771,"subject":null,"language":null,"subtitle":null,"publisher":"Ellipses","edition_label":null,"publication_year":null},[{"book_id":2771,"position":1,"author_id":553}],null,[["711a1368-0041-4393-b481-4851c6604e26",{"title":"Courbes et surfaces","author":"LAVILLE G.","publisher":"Ellipses"}]]]'::jsonb);
+\ir verified_print_pair.inc

@@ -1,0 +1,7 @@
+CREATE TEMP TABLE decision ON COMMIT DROP AS SELECT 683 AS keep, 2706 AS retire, 2441 AS total,
+ 1998::integer AS yr, '9782225831492'::text AS code, 'Merged 2706. Print 1998, BnF ark:/12148/cb37009337p and jury 2020 p. 55. Le jury identifie par ISBN le titre abrégé. Le complément Géométrie affine et euclidienne figure à la BnF.' AS reason;
+CREATE TEMP TABLE reviewed(book_id bigint PRIMARY KEY,snapshot jsonb NOT NULL) ON COMMIT DROP;
+INSERT INTO reviewed VALUES
+(683, '[{"isbn":null,"notes":null,"title":"Thèmes de géométrie","volume":null,"authors":"Rémi GOBLOT","book_id":683,"subject":null,"language":null,"subtitle":null,"publisher":"Masson","edition_label":null,"publication_year":null},[{"book_id":683,"position":1,"author_id":400}],[{"url":null,"note":null,"copies":1,"book_id":683,"checked_on":null,"location_id":1}],[["9275466c-dfdb-414f-a9f0-752d01340fc6",{"Auteurs":"GOBLOT R.","Titre et tomes":"Thèmes de géométrie","Nombre(s) d’exemplaires":"1ex.","Éditeur (extraction OCR)":"Masson","Transcription OCR complète":"Thèmes de géométrie– 1 ex. Masson"}]]]'::jsonb),
+(2706, '[{"isbn":null,"notes":null,"title":"Thèmes de géométrie","volume":null,"authors":"Rémi GOBLOT","book_id":2706,"subject":null,"language":null,"subtitle":null,"publisher":"Masson","edition_label":null,"publication_year":null},[{"book_id":2706,"position":1,"author_id":400}],null,[["7ce278e0-05e0-433e-bb5c-b59b0859431a",{"title":"Thèmes de géométrie","author":"GOBLOT R.","publisher":"Masson"}]]]'::jsonb);
+\ir verified_print_pair.inc

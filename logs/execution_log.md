@@ -3679,3 +3679,738 @@ server stopped
 - Ran `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/ramis-links-before" sql/diagnostics/inspect_ramis_source_links.sql`. SUCCESS; exact short credit is import source row 138, not source row 137 (which is the separate Algèbre et géométrie citation). Placeholder has no linked authors, holdings, or dependencies.
 - Command: `python3 scripts/review/run_standalone_author_review.py "$p/usr/lib/postgresql/17/bin" "$p/review/cluster" "$p/ramis-links" sql/data/18_ramis_two_editorial_links_preview.sql sql/data/18_ramis_two_editorial_links_apply.sql sql/diagnostics/verify_ramis_editorial_links.sql sql/10_validate_database.sql`.
 - SUCCESS on the reconstructed test copy. Preview rolled back; apply archived the old placeholder with its former metadata and processing notes and linked the unchanged original citation exclusively to 2389 and 2396. Independent verification and catalog validation passed: 2,496 books, 3,082 raw rows, 3,211 source links, 564 holdings, and no change to dependencies or inventory.
+
+## Sun Dec 20 17:35:53 UTC 2026 @ 7b9cf84 — dub-rebuild (PostgreSQL 17 test)
+
+`bash scripts/bash/rebuild_dubuc_test.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest > /workspace/dub-rebuild.txt`
+
+Reference dump, migration 006, SQL 08–70 including fragments, verify_dubuc_geometrie_plane_merge.sql and 10_validate_database.sql. SUCCESS exit 0.
+
+```
+already exists, skipping
+psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:36:13 UTC 2026 @ 7b9cf84 — dubinventory (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_remaining_duplicates.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inventory > /workspace/dubinventory.txt`
+
+inventory_unresolved_duplicate_candidates.sql. SUCCESS exit 0.
+
+```
+                               | Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS                                 | Dunod                         |      | 1993 |            | 4e édition                    |    |               |                       181
+(181 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:36:14 UTC 2026 @ 7b9cf84 — dubinspect (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_remaining_duplicates.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inspect > /workspace/dubinspect.txt`
+
+find_equivalent_isbn_pairs.sql. SUCCESS exit 0.
+
+```
+------+------+------+------+-------+-------+---------+---------+--------+--------+-----------+-----------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:36:15 UTC 2026 @ 7b9cf84 — dubcounts (PostgreSQL 17 test)
+
+`python3 scripts/python/summarize_duplicate_inventory.py /workspace/dubinventory.txt /workspace/dubinspect.txt > /workspace/dubcounts.txt`
+
+Candidate components and equivalent ISBNs. SUCCESS exit 0.
+
+```
+candidate_pairs=181 candidate_groups=134 distinct_records=294 equivalent_isbn_pairs=0
+```
+
+## Sun Dec 20 17:36:59 UTC 2026 @ f0bf2e4 — inspect71 (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inspect > /workspace/inspect71.txt`
+
+inspect_print_cases.sql, original citations and holdings. SUCCESS exit 0.
+
+```
+tion_year": 1988}|[{"book_id": 3149, "position": 1, "author_id": 453}]||[["a86b26cf-d3cb-4834-9b07-8215e1cc0305", {"year": "1988", "title": "Les Contre-exemples en mathématiques", "author": "Hauchecorne, Bernard", "edition": "", "publisher": "Ellipses"}]]
+ROLLBACK
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:38:06 UTC 2026 @ f0bf2e4 — 71_dugac (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 71_dugac > /workspace/71_dugac.txt`
+
+sql/data/71_dugac_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_71_dugac.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:38:49 UTC 2026 @ ca9057b — duginventory (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_remaining_duplicates.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inventory > /workspace/duginventory.txt`
+
+inventory_unresolved_duplicate_candidates.sql. SUCCESS exit 0.
+
+```
+                               | Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS                                 | Dunod                         |      | 1993 |            | 4e édition                    |    |               |                       180
+(180 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:38:50 UTC 2026 @ ca9057b — duginspect (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_remaining_duplicates.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inspect > /workspace/duginspect.txt`
+
+find_equivalent_isbn_pairs.sql. SUCCESS exit 0.
+
+```
+------+------+------+------+-------+-------+---------+---------+--------+--------+-----------+-----------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:38:51 UTC 2026 @ ca9057b — dugcounts (PostgreSQL 17 test)
+
+`python3 scripts/python/summarize_duplicate_inventory.py /workspace/duginventory.txt /workspace/duginspect.txt > /workspace/dugcounts.txt`
+
+Candidate components and equivalent ISBNs. SUCCESS exit 0.
+
+```
+candidate_pairs=180 candidate_groups=133 distinct_records=292 equivalent_isbn_pairs=0
+```
+
+## Sun Dec 20 17:38:56 UTC 2026 @ ca9057b — bnf-check (PostgreSQL 17 test)
+
+`python3 scripts/python/check_print_notices.py /workspace/duginventory.txt > /workspace/bnf-check.txt`
+
+Read-only BnF SRU lookup for candidate groups, input from isolated inventory. Individual service errors recorded in output. SUCCESS exit 0.
+
+```
+ Jacqueline Lelong-Ferrand,... Jean-Marie Arnaudiès,..."], "205": ["4e éd."], "210": ["Paris Dunod 2002 impr. en Belgique"], "215": ["X-638 p. ill., couv. ill. 24 cm"], "700": ["12364716 ISNI0000000109317926 Lelong-Ferrand Jacqueline 1918-2014 070"], "701": ["11889158 ISNI0000000116748927 Arnaudiès Jean-Marie 070"]}]]]
+```
+
+Post-Dugac audit: 180 pairs, 133 groups, 292 records, no equivalent ISBN pairs. The read-only SRU scan returned 129 distinct search responses, including empty results, without transport or XML errors. Query keys can span multiple volumes. Results are leads only.
+
+## Sun Dec 20 17:40:45 UTC 2026 @ ffd372d — 72_goblot (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 72_goblot > /workspace/72_goblot.txt`
+
+sql/data/72_goblot_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_72_goblot.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:40:52 UTC 2026 @ 5058686 — 73_krivine (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 73_krivine > /workspace/73_krivine.txt`
+
+sql/data/73_krivine_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_73_krivine.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:40:58 UTC 2026 @ a68e8ce — 74_laville (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 74_laville > /workspace/74_laville.txt`
+
+sql/data/74_laville_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_74_laville.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:41:04 UTC 2026 @ 5755f7e — 75_naudin (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 75_naudin > /workspace/75_naudin.txt`
+
+sql/data/75_naudin_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_75_naudin.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:41:10 UTC 2026 @ 9e67642 — 76_papini (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 76_papini > /workspace/76_papini.txt`
+
+sql/data/76_papini_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_76_papini.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:41:16 UTC 2026 @ 93f5217 — 77_mignotte (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 77_mignotte > /workspace/77_mignotte.txt`
+
+sql/data/77_mignotte_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_77_mignotte.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:41:22 UTC 2026 @ 5950986 — 78_perrinriou (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 78_perrinriou > /workspace/78_perrinriou.txt`
+
+sql/data/78_perrinriou_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_78_perrinriou.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:42:05 UTC 2026 @ fc35ec4 — 79_hennequin (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 79_hennequin > /workspace/79_hennequin.txt`
+
+sql/data/79_hennequin_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_79_hennequin.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:42:11 UTC 2026 @ 2a891eb — 80_herve (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 80_herve > /workspace/80_herve.txt`
+
+sql/data/80_herve_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_80_herve.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:42:17 UTC 2026 @ d3a19f6 — 81_sarmant (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 81_sarmant > /workspace/81_sarmant.txt`
+
+sql/data/81_sarmant_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_81_sarmant.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:42:22 UTC 2026 @ b85ff7b — 82_savioz (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 82_savioz > /workspace/82_savioz.txt`
+
+sql/data/82_savioz_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_82_savioz.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:42:28 UTC 2026 @ bf64e13 — 83_pazzis (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 83_pazzis > /workspace/83_pazzis.txt`
+
+sql/data/83_pazzis_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_83_pazzis.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:42:35 UTC 2026 @ 0115330 — 84_hammad (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 84_hammad > /workspace/84_hammad.txt`
+
+sql/data/84_hammad_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_84_hammad.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:42:42 UTC 2026 @ 97ebfa6 — 85_sidler (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 85_sidler > /workspace/85_sidler.txt`
+
+sql/data/85_sidler_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_85_sidler.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:43:43 UTC 2026 @ 14458d1 — 86_bonnans (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 86_bonnans > /workspace/86_bonnans.txt`
+
+sql/data/86_bonnans_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_86_bonnans.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:43:49 UTC 2026 @ e8a9dd1 — 87_brezis (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 87_brezis > /workspace/87_brezis.txt`
+
+sql/data/87_brezis_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_87_brezis.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:43:55 UTC 2026 @ 9403bb0 — 88_deltheil (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 88_deltheil > /workspace/88_deltheil.txt`
+
+sql/data/88_deltheil_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_88_deltheil.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:44:02 UTC 2026 @ 6718fbb — 89_gramain (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 89_gramain > /workspace/89_gramain.txt`
+
+sql/data/89_gramain_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_89_gramain.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:44:14 UTC 2026 @ 1714854 — inspect90 (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inspect > /workspace/inspect90.txt`
+
+inspect_print_cases.sql, refreshed raw citations and holdings after 89. SUCCESS exit 0.
+
+```
+tion_year": 1988}|[{"book_id": 3149, "position": 1, "author_id": 453}]||[["a86b26cf-d3cb-4834-9b07-8215e1cc0305", {"year": "1988", "title": "Les Contre-exemples en mathématiques", "author": "Hauchecorne, Bernard", "edition": "", "publisher": "Ellipses"}]]
+ROLLBACK
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:44:44 UTC 2026 @ 1714854 — 90_gramain (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 90_gramain > /workspace/90_gramain.txt`
+
+sql/data/90_gramain_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_90_gramain.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:44:50 UTC 2026 @ 05c7f5e — 91_deltheil (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 91_deltheil > /workspace/91_deltheil.txt`
+
+sql/data/91_deltheil_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_91_deltheil.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:44:56 UTC 2026 @ 6708561 — 92_zuily (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 92_zuily > /workspace/92_zuily.txt`
+
+sql/data/92_zuily_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_92_zuily.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:45:02 UTC 2026 @ 10c270b — 93_koninck (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 93_koninck > /workspace/93_koninck.txt`
+
+sql/data/93_koninck_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_93_koninck.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:45:14 UTC 2026 @ b8253ae — after93inventory (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_remaining_duplicates.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inventory > /workspace/after93inventory.txt`
+
+inventory_unresolved_duplicate_candidates.sql. SUCCESS exit 0.
+
+```
+                                     | Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS                           | Dunod                         |      | 1993 |            | 4e édition                    |    |               |                       156
+(156 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:45:15 UTC 2026 @ b8253ae — after93inspect (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_remaining_duplicates.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inspect > /workspace/after93inspect.txt`
+
+find_equivalent_isbn_pairs.sql. SUCCESS exit 0.
+
+```
+538 | 1358 | 9782225771989 | 2225771987 | Analyse fonctionnelle, théorie et applications | Analyse fonctionnelle | Haïm BRÉZIS | Haïm BRÉZIS |   1983 |   1983 |           | 
+(1 row)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:45:17 UTC 2026 @ b8253ae — after93counts (PostgreSQL 17 test)
+
+`python3 scripts/python/summarize_duplicate_inventory.py /workspace/after93inventory.txt /workspace/after93inspect.txt > /workspace/after93counts.txt`
+
+Candidate components and equivalent ISBNs. SUCCESS exit 0.
+
+```
+candidate_pairs=156 candidate_groups=113 distinct_records=250 equivalent_isbn_pairs=1
+```
+
+## Sun Dec 20 17:45:23 UTC 2026 @ b8253ae — inspect94 (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inspect > /workspace/inspect94.txt`
+
+inspect_print_cases.sql including newly equivalent ISBNs. SUCCESS exit 0.
+
+```
+tion_year": 1988}|[{"book_id": 3149, "position": 1, "author_id": 453}]||[["a86b26cf-d3cb-4834-9b07-8215e1cc0305", {"year": "1988", "title": "Les Contre-exemples en mathématiques", "author": "Hauchecorne, Bernard", "edition": "", "publisher": "Ellipses"}]]
+ROLLBACK
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:45:35 UTC 2026 @ b8253ae — 94_brezis (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 94_brezis > /workspace/94_brezis.txt`
+
+sql/data/94_brezis_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_94_brezis.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:47:29 UTC 2026 @ 55fa6b7 — final94inventory (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_remaining_duplicates.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inventory > /workspace/final94inventory.txt`
+
+inventory_unresolved_duplicate_candidates.sql. SUCCESS exit 0.
+
+```
+                                     | Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS                           | Dunod                         |      | 1993 |            | 4e édition                    |    |               |                       156
+(156 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:47:30 UTC 2026 @ 55fa6b7 — final94inspect (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_remaining_duplicates.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inspect > /workspace/final94inspect.txt`
+
+find_equivalent_isbn_pairs.sql. SUCCESS exit 0.
+
+```
+------+------+------+------+-------+-------+---------+---------+--------+--------+-----------+-----------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:47:31 UTC 2026 @ 55fa6b7 — final94counts (PostgreSQL 17 test)
+
+`python3 scripts/python/summarize_duplicate_inventory.py /workspace/final94inventory.txt /workspace/final94inspect.txt > /workspace/final94counts.txt`
+
+Candidate components and equivalent ISBNs. SUCCESS exit 0.
+
+```
+candidate_pairs=156 candidate_groups=113 distinct_records=250 equivalent_isbn_pairs=0
+```
+
+## Sun Dec 20 17:47:53 UTC 2026 @ 55fa6b7 — 95_francinou (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 95_francinou > /workspace/95_francinou.txt`
+
+sql/data/95_francinou_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_95_francinou.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:48:07 UTC 2026 @ c4c9e0e — 96_barbe (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 96_barbe > /workspace/96_barbe.txt`
+
+sql/data/96_barbe_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_96_barbe.sql, sql/10_validate_database.sql. FAILURE exit 3.
+
+```
+psql:sql/diagnostics/verify_96_barbe.sql:14: ERROR:  Independent verification failed for 96_barbe
+CONTEXT:  PL/pgSQL function inline_code_block line 13 at RAISE
+DROP VIEW
+COMMIT
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:48:19 UTC 2026 @ c4c9e0e — check96 (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest check96 > /workspace/check96.txt`
+
+sql/diagnostics/verify_96_barbe.sql and sql/10_validate_database.sql after commit. Failed assertion preserved in logs/verify_96_barbe_failed.sql.txt. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:48:37 UTC 2026 @ 6565eab — end96inventory (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_remaining_duplicates.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inventory > /workspace/end96inventory.txt`
+
+inventory_unresolved_duplicate_candidates.sql. SUCCESS exit 0.
+
+```
+                                     | Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS                           | Dunod                         |      | 1993 |            | 4e édition                    |    |               |                       154
+(154 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:48:38 UTC 2026 @ 6565eab — end96inspect (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_remaining_duplicates.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inspect > /workspace/end96inspect.txt`
+
+find_equivalent_isbn_pairs.sql. SUCCESS exit 0.
+
+```
+------+------+------+------+-------+-------+---------+---------+--------+--------+-----------+-----------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:48:40 UTC 2026 @ 6565eab — end96counts (PostgreSQL 17 test)
+
+`python3 scripts/python/summarize_duplicate_inventory.py /workspace/end96inventory.txt /workspace/end96inspect.txt > /workspace/end96counts.txt`
+
+Candidate components and equivalent ISBNs. SUCCESS exit 0.
+
+```
+candidate_pairs=154 candidate_groups=111 distinct_records=246 equivalent_isbn_pairs=0
+```
+
+## Sun Dec 20 17:49:08 UTC 2026 @ 6565eab — 97_samuel (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 97_samuel > /workspace/97_samuel.txt`
+
+sql/data/97_samuel_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_97_samuel.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:49:19 UTC 2026 @ d7e824a — inspect98 (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inspect > /workspace/inspect98.txt`
+
+sql/diagnostics/inspect_print_cases.sql refreshed sources. SUCCESS exit 0.
+
+```
+tion_year": 1988}|[{"book_id": 3149, "position": 1, "author_id": 453}]||[["a86b26cf-d3cb-4834-9b07-8215e1cc0305", {"year": "1988", "title": "Les Contre-exemples en mathématiques", "author": "Hauchecorne, Bernard", "edition": "", "publisher": "Ellipses"}]]
+ROLLBACK
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:49:22 UTC 2026 @ d7e824a — 98_samuel (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 98_samuel > /workspace/98_samuel.txt`
+
+sql/data/98_samuel_{preview,apply}.sql and _merge.inc, verified_print_pair.inc, sql/diagnostics/verify_98_samuel.sql, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:49:30 UTC 2026 @ e07249e — end98inventory (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_remaining_duplicates.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inventory > /workspace/end98inventory.txt`
+
+inventory_unresolved_duplicate_candidates.sql. SUCCESS exit 0.
+
+```
+                                     | Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS                           | Dunod                         |      | 1993 |            | 4e édition                    |    |               |                       151
+(151 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:49:31 UTC 2026 @ e07249e — end98inspect (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_remaining_duplicates.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest inspect > /workspace/end98inspect.txt`
+
+find_equivalent_isbn_pairs.sql. SUCCESS exit 0.
+
+```
+------+------+------+------+-------+-------+---------+---------+--------+--------+-----------+-----------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+## Sun Dec 20 17:49:33 UTC 2026 @ e07249e — end98counts (PostgreSQL 17 test)
+
+`python3 scripts/python/summarize_duplicate_inventory.py /workspace/end98inventory.txt /workspace/end98inspect.txt > /workspace/end98counts.txt`
+
+Candidate components and equivalent ISBNs. SUCCESS exit 0.
+
+```
+candidate_pairs=151 candidate_groups=110 distinct_records=243 equivalent_isbn_pairs=0
+```
+
+## Sun Dec 20 17:49:48 UTC 2026 @ e07249e — checkend98 (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest final98 > /workspace/checkend98.txt`
+
+sql/diagnostics/check_after_samuel.sql and sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+---------------------
+(0 rows)
+
+waiting for server to shut down.... done
+server stopped
+```
+
+Mode final98, résultats détaillés sur PostgreSQL 17.12 après e07249e. 28 correspondances dans la table d’archivage, aucune fiche retirée encore active, 24 fiches conservées avec 68 liens et 43 exemplaires. 1 236 exemplaires quantifiés et une ligne de quantité inconnue dans le catalogue. Le contrôle de Dumas a réussi.

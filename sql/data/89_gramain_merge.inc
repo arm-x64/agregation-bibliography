@@ -1,0 +1,7 @@
+CREATE TEMP TABLE decision ON COMMIT DROP AS SELECT 703 AS keep, 2721 AS retire, 2424 AS total,
+ 1997::integer AS yr, '9782705663339'::text AS code, 'Merged 2721. Print 1997, BnF ark:/12148/cb361670171 and jury 2020 p. 55. Le nom, le titre et la maison Hermann correspondent au volume imprimé de 262 pages. La fiche 2440 sera examinée séparément.' AS reason;
+CREATE TEMP TABLE reviewed(book_id bigint PRIMARY KEY,snapshot jsonb NOT NULL) ON COMMIT DROP;
+INSERT INTO reviewed VALUES
+(703, '[{"isbn":null,"notes":null,"title":"Géométrie élémentaire","volume":null,"authors":"André GRAMAIN","book_id":703,"subject":null,"language":null,"subtitle":null,"publisher":"Hermann","edition_label":null,"publication_year":null},[{"book_id":703,"position":1,"author_id":418}],[{"url":null,"note":null,"copies":2,"book_id":703,"checked_on":null,"location_id":1}],[["d0035307-589c-4bf7-a166-adf23e3ac980",{"Auteurs":"GRAMAIN A.","Titre et tomes":"Géométrie élémentaire","Nombre(s) d’exemplaires":"2ex.","Éditeur (extraction OCR)":"Hermann","Transcription OCR complète":"Géométrie élémentaire– 2 ex. Hermann"}]]]'::jsonb),
+(2721, '[{"isbn":null,"notes":null,"title":"Géométrie élémentaire","volume":null,"authors":"André GRAMAIN","book_id":2721,"subject":null,"language":null,"subtitle":null,"publisher":"Hermann","edition_label":null,"publication_year":null},[{"book_id":2721,"position":1,"author_id":418}],null,[["4404417e-dab8-4538-bcda-720c7a6881ee",{"title":"Géométrie élémentaire","author":"GRAMAIN A.","publisher":"Hermann"}]]]'::jsonb);
+\ir verified_print_pair.inc

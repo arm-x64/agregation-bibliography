@@ -1,0 +1,7 @@
+CREATE TEMP TABLE decision ON COMMIT DROP AS SELECT 720 AS keep, 2743 AS retire, 2433 AS total,
+ 1982::integer AS yr, NULL::text AS code, 'Merged 2743. Print 1982, BnF ark:/12148/cb34686594m and jury 2020 p. 56. Volume de Michel Hervé aux PUF, ISBN imprimé 2-13-037348-8. La notice sur les fonctions de plusieurs variables a un titre différent.' AS reason;
+CREATE TEMP TABLE reviewed(book_id bigint PRIMARY KEY,snapshot jsonb NOT NULL) ON COMMIT DROP;
+INSERT INTO reviewed VALUES
+(720, '[{"isbn":null,"notes":null,"title":"Les fonctions analytiques","volume":null,"authors":"Michel HERVÉ","book_id":720,"subject":null,"language":null,"subtitle":null,"publisher":"PUF","edition_label":null,"publication_year":null},[{"book_id":720,"position":1,"author_id":459}],[{"url":null,"note":null,"copies":4,"book_id":720,"checked_on":null,"location_id":1}],[["b1af8ca2-d700-4029-80ba-024ec2282653",{"Auteurs":"HERVÉ M.","Titre et tomes":"Les fonctions analytiques","Nombre(s) d’exemplaires":"4ex.","Éditeur (extraction OCR)":"PUF","Transcription OCR complète":"Les fonctions analytiques– 4 ex. PUF"}]]]'::jsonb),
+(2743, '[{"isbn":null,"notes":null,"title":"Les fonctions analytiques","volume":null,"authors":"Michel HERVÉ","book_id":2743,"subject":null,"language":null,"subtitle":null,"publisher":"PUF","edition_label":null,"publication_year":null},[{"book_id":2743,"position":1,"author_id":459}],null,[["16c2e94f-5d5f-4826-b216-8e28adb3cf2a",{"title":"Les fonctions analytiques","author":"HERVE M.","publisher":"PUF"}]]]'::jsonb);
+\ir verified_print_pair.inc

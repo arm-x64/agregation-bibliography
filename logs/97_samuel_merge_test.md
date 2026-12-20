@@ -1,0 +1,5 @@
+# Géométrie projective — Pierre SAMUEL
+
+Les citations PUF concordent sur le titre, la signature et la maison PUF. La ligne d’inventaire regroupe deux titres. Seule Géométrie projective est chez PUF, avec un exemplaire. Théorie algébrique des nombres chez Hermann (1067) reste intacte. La référence datée de 1986 et les deux mentions PUF sans date correspondent au broché français de 176 pages, distinct de la traduction Springer de 1988. [BnF](https://catalogue.bnf.fr/ark:/12148/cb34872023w), imprimé 1986, ISBN 9782130393672. [Catalogue CDU](https://bu.univ.edu.dj/pmb/opac_css/index.php?dcote=&id=30&lcote=&location=1&lvl=section_see&main=&nb_per_page_custom=190&nbr_lignes=190&nc=&page=1&plettreaut=&ssub=) · [Springer](https://link.springer.com/book/9780387967523)
+
+PostgreSQL 17, 97_samuel. Aperçu annulé, application protégée et validation réussis. 2497 sans stock conservée dans editorial_book_merge_archive. 1066 conserve 6 liens et un stock de 1. 2416 → 2415 fiches. Imports, inventaires, autres fiches et crédits contrôlés par comparaison intégrale. 3 082 imports, 3 211 liens, 564 lignes de stock, zéro dépendance.
