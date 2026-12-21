@@ -1,5 +1,7 @@
 # Statut du dédoublonnage — 20 décembre 2026
 
+Étape 173 — [Fuhrmann](../../logs/173_fuhrmann_test.md). Exécuter `verify 173_fuhrmann` après 172. Pour 2 345 fiches, 62 paires, 42 groupes, 95 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage, Python et Filbet, 58 paires restent à examiner.
+
 Étape 172 — [Fresnel](../../logs/172_fresnel_test.md). Exécuter `verify 172_fresnel` après 171. Pour 2 346 fiches, 63 paires, 43 groupes, 97 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage, Python et Filbet, 59 paires restent à examiner à partir de 669–2699.
 
 Étape 171 — [Analyse 2](../../logs/171_analyse2_test.md). Exécuter `verify 171_analyse2` après 170. Pour 2 347 fiches, 66 paires, 44 groupes, 100 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage, Python et Filbet, 62 paires restent à examiner à partir de 667–1130.

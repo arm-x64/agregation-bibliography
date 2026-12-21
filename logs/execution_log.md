@@ -6449,3 +6449,31 @@ SUCCESS exit 0. sql/data/172_fresnel_{preview,apply}.sql, 172_fresnel.inc, verif
 `bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end172 > /workspace/end172stats.txt 2>&1`
 
 SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=63 candidate_groups=43 distinct_records=97 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ fbf88ca — Reconstitution et inspection Fuhrmann 173
+
+`bash scripts/bash/rebuild_fuhrmann_checkpoint.sh /tmp/biblio-pg17/deb/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/delivery/bibliographie-agregation-postgresql17-2496.dump /tmp/fuhrmann-checkpoint > /tmp/fuhrmann-replay.log 2>&1`
+
+SUCCESS. PostgreSQL 17.12 isolé : archive vérifiée (SHA-256 e0fb661bc1efdaeff77deb5fdd20f4e3083d2562ece711ecb5e2364552266a3a), scripts 19–172 rejoués, vérification Fresnel et validation globale passées. `sql/diagnostics/inspect_173_fuhrmann.sql` confirme 2 346 fiches avant fusion et deux citations distinctes ; seul 669 a un exemplaire.
+
+`bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/deb/usr/lib/postgresql/17/bin /tmp/fuhrmann-checkpoint verify 173_fuhrmann > /tmp/fuhrmann-test.log 2>&1`
+
+SUCCESS (0). Aperçu annulé puis application validée, contrôle en lecture seule et validation globale. Dépendances : `sql/data/173_fuhrmann_{preview,apply}.sql`, `173_fuhrmann.inc`, `verified_print_pair.inc`, `sql/diagnostics/{check_173_fuhrmann.inc,verify_173_fuhrmann.sql}`, `sql/10_validate_database.sql`. 669 : Springer 1996, 1re édition, deux citations, un exemplaire ; 2699 archivée. 2 346 → 2 345 fiches, inventaire et imports identiques.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /tmp/biblio-pg17/deb/usr/lib/postgresql/17/bin /tmp/fuhrmann-checkpoint /tmp/fuhrmann-audit > /tmp/fuhrmann-audit.log 2>&1`
+
+SUCCESS (0). `scripts/bash/audit_remaining_duplicates.sh` (inventory, inspect) et `scripts/python/summarize_duplicate_inventory.py` : candidate_pairs=62 candidate_groups=42 distinct_records=95 equivalent_isbn_pairs=0.
+
+### 2026-12-21 — Essai indépendant Fuhrmann sur copie PostgreSQL 17
+
+Base fbf88ca. Les trois fichiers SQL preview, apply et verify et les dépendances sont identiques à ceux de e8c7cee. Pour reproduire cet essai uniquement, utiliser les deux inclusions de `logs/rehearsals/173/` à leurs chemins relatifs sous `sql/` sur une copie de travail avant fusion. Le motif d'archivage diffère et le contrôle publié vérifie en plus l'éditeur et la localisation.
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 173_fuhrmann > /workspace/fuhrmann173test.txt 2>&1`
+
+SUCCESS (0). Aperçu annulé, application protégée, contrôle et validation globale. 2699 archivée, 669 conservée (1996, 2 citations, 1 exemplaire). 2346 → 2345 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end173 > /workspace/end173stats.txt 2>&1`
+
+SUCCESS (0). Inventaire et inspection, 62 paires, 42 groupes, 95 fiches, aucune paire à ISBN équivalents.
+
+Premier pull bloqué par les fichiers locaux non suivis. Après déplacement des fichiers, avance rapide vers e8c7cee sans réappliquer la fusion.
