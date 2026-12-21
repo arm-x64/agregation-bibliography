@@ -6389,3 +6389,63 @@ SUCCESS exit 0. sql/data/166_ferrier_{preview,apply}.sql, 166_ferrier.inc, verif
 `bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end166 > /workspace/end166stats.txt 2>&1`
 
 SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=72 candidate_groups=48 distinct_records=109 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ 3eb9320 — Filbet 167, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 167_filbet > /workspace/filbet167test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/167_filbet_{preview,apply}.sql, 167_filbet.inc, sql/diagnostics/{check_167_filbet.inc,verify_167_filbet.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle. 651 NULL → 2013, 2e édition. 981 inchangée. 2348 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end167 > /workspace/end167stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=72 candidate_groups=48 distinct_records=109 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ 7d74992 — Foissy 168, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 168_foissy > /workspace/foissy168test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/168_foissy_{preview,apply}.sql, 168_foissy.inc, sql/diagnostics/{check_168_foissy.inc,verify_168_foissy.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle. 656 → 2017, 982 → 2023 avec Odile Fleury, 1006 inchangée. 2348 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end168 > /workspace/end168stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=71 candidate_groups=47 distinct_records=107 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ 05c2448 — Algèbre 1, étape 169, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 169_algebre1 > /workspace/algebre169test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/169_algebre1_{preview,apply}.sql, 169_algebre1.inc, verified_print_pair.inc, sql/diagnostics/{check_169_algebre1.inc,verify_169_algebre1.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle. 659 | 2001 | 2 citations | 7 exemplaires. 3018 | 2007 | 3 citations. 2348 → 2347 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end169 > /workspace/end169stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=68 candidate_groups=46 distinct_records=104 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ 8fb4b6f — Analyse 1, étape 170, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 170_analyse1 > /workspace/analyse170test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/170_analyse1_{preview,apply}.sql, 170_analyse1.inc, sql/diagnostics/{check_170_analyse1.inc,verify_170_analyse1.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle. 662 NULL → 2003, 1re édition. 3019 inchangée. 2347 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end170 > /workspace/end170stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=67 candidate_groups=45 distinct_records=102 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ ffa5ad1 — Analyse 2, étape 171, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 171_analyse2 > /workspace/analyse171test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/171_analyse2_{preview,apply}.sql, 171_analyse2.inc, sql/diagnostics/{check_171_analyse2.inc,verify_171_analyse2.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle. 663 NULL → 2005, 1re édition. 3020 inchangée. 2347 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end171 > /workspace/end171stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=66 candidate_groups=44 distinct_records=100 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ 93bd909 — Fresnel 172, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 172_fresnel > /workspace/fresnel172test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/172_fresnel_{preview,apply}.sql, 172_fresnel.inc, verified_print_pair.inc, sql/diagnostics/{check_172_fresnel.inc,verify_172_fresnel.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle. 667 | 2010 | 4 citations | 1 exemplaire. 2696 | 1996 | 1 citation. 2347 → 2346 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end172 > /workspace/end172stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=63 candidate_groups=43 distinct_records=97 equivalent_isbn_pairs=0

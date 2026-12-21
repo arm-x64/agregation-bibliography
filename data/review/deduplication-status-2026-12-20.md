@@ -1,5 +1,17 @@
 # Statut du dédoublonnage — 20 décembre 2026
 
+Étape 172 — [Fresnel](../../logs/172_fresnel_test.md). Exécuter `verify 172_fresnel` après 171. Pour 2 346 fiches, 63 paires, 43 groupes, 97 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage, Python et Filbet, 59 paires restent à examiner à partir de 669–2699.
+
+Étape 171 — [Analyse 2](../../logs/171_analyse2_test.md). Exécuter `verify 171_analyse2` après 170. Pour 2 347 fiches, 66 paires, 44 groupes, 100 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage, Python et Filbet, 62 paires restent à examiner à partir de 667–1130.
+
+Étape 170 — [Analyse 1](../../logs/170_analyse1_test.md). Exécuter `verify 170_analyse1` après 169. Pour 2 347 fiches, 67 paires, 45 groupes, 102 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage, Python et Filbet, 63 paires restent à examiner à partir de 663–3020.
+
+Étape 169 — [Algèbre 1](../../logs/169_algebre1_test.md). Exécuter `verify 169_algebre1` après 168. Pour 2 347 fiches, 68 paires, 46 groupes, 104 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage, Python et Filbet, 64 paires restent à examiner à partir de 662–3019.
+
+Étape 168 — [Foissy](../../logs/168_foissy_test.md). Exécuter `verify 168_foissy` après 167. Pour 2 348 fiches, 71 paires, 47 groupes, 107 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage, Python et Filbet, 67 paires restent à examiner à partir de 659–2691.
+
+Étape 167 — [Filbet](../../logs/167_filbet_test.md). Exécuter `verify 167_filbet` après 166. Pour 2 348 fiches, 72 paires, 48 groupes, 109 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage, Python et Filbet, 68 paires restent à examiner à partir de 656–982.
+
 Étape 166 — [Ferrier](../../logs/166_ferrier_test.md). Exécuter `verify 166_ferrier` après 165. Pour 2 348 fiches, 72 paires, 48 groupes, 109 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage et Python, 69 paires restent à examiner à partir de 651–981.
 
 Étape 165 — [Groupes classiques](../../logs/165_groupes_test.md). Exécuter `verify 165_groupes` après 164. Pour 2 349 fiches, 73 paires, 49 groupes, 111 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage et Python, 70 paires restent à examiner à partir de 650–2683.

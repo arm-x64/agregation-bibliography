@@ -1,5 +1,7 @@
 # Duplicate review: cases held for evidence
 
+**Filbet 651–981, décision prise.** Conserver séparément le papier et le numérique, tous deux en deuxième édition de 2013. [Contrôle 167](../../logs/167_filbet_test.md).
+
 **Programmation en Python pour les mathématiques (560–971), décision prise.** Conserver séparément le papier (560, deux exemplaires, édition inconnue) et le numérique (971, 2ᵉ édition). Le jury 2026 précise uniquement l’édition numérique (p. 160 et 188). Ne plus proposer cette paire à la fusion.
 
 **Casamayou et al. 559–972, décision prise.** Conserver séparément le papier (559, un exemplaire) et le numérique (972). Le jury 2026 cite les deux supports aux pages 160 et 188. Conserver les trois citations. Ne plus proposer cette paire à la fusion.
