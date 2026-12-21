@@ -1,5 +1,18 @@
 # Statut du dédoublonnage — 20 décembre 2026
 
+## Bilan final après l’étape 213
+
+La [dernière fusion](../../logs/213_lelong_test.md) clôt la revue des paires détectées sur la copie PostgreSQL 17. Le catalogue passe de 2 496 fiches dans l’archive de référence à **2 310**, soit 186 fiches de moins en valeur nette. Depuis le bilan Dubuc à 2 442 fiches, la baisse nette est de 132 fiches. Les 3 082 lignes d’import, 3 211 liens de citation et 564 lignes d’inventaire sont conservés. Le stock total déclaré est de 1 236 exemplaires. Aucune dépendance.
+
+L’audit final relève **9 paires dans 9 groupes, soit 18 fiches**. Aucune paire à ISBN équivalents. Les neuf décisions de maintien séparé sont documentées dans le [registre des cas](holds-after-dantzer.md).
+
+- Papier et numérique distincts pour 450–962, 559–972, 560–971, 651–981, 676–3204, 938–997 et 994–1021.
+- 672–3022 conservées séparément par [décision éditoriale](../../logs/174_gallouet_test.md).
+- 1084–1634 conservées séparément car le jury ne précise pas l’édition de son exemplaire [de Tauvel](duplicate_edition_holds.md).
+
+Aucune paire en attente de décision dans cet audit. Les titres ou crédits divergents peuvent échapper au détecteur. Les dates et tirages non attestés restent à vérifier indépendamment du dédoublonnage.
+
+## Historique des contrôles
 Étape 173 — [Fuhrmann](../../logs/173_fuhrmann_test.md). Exécuter `verify 173_fuhrmann` après 172. Pour 2 345 fiches, 62 paires, 42 groupes, 95 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage, Python et Filbet, 58 paires restent à examiner.
 
 Étape 172 — [Fresnel](../../logs/172_fresnel_test.md). Exécuter `verify 172_fresnel` après 171. Pour 2 346 fiches, 63 paires, 43 groupes, 97 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage, Python et Filbet, 59 paires restent à examiner à partir de 669–2699.

@@ -6791,3 +6791,157 @@ Succès (0). PostgreSQL 17 isolé, sql/data/200_vergnaud_{preview,apply}.sql et 
 Succès (0). inventory, inspect et synthèse. 27 paires dont huit tranchées, 21 groupes, 45 fiches, zéro paire à ISBN équivalents.
 
 Lecture pdftotext -layout réussie pour Wagschal, jury 2026 p. 186, Lamboley p. 537 et jury interne 2020.
+
+### Wagschal 201 sur b76e1f0
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 201_wagschal > ../test201.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/201_wagschal_{preview,apply}.sql et 201_wagschal.inc, sql/diagnostics/verify_201_wagschal.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2323 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end201`
+
+Succès (0). inventory, inspect et synthèse. 26 paires dont huit tranchées, 20 groupes, 43 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Bickel et Doksum, jury 2026 p. 157, Rennes A p. 3 et jury interne 2020 p. 47. Clé ISBN-13 du jury interne invalide.
+
+### Bickel et Doksum 202 sur 8c7f013
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 202_bickel > ../test202.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/202_bickel_{preview,apply}.sql et 202_bickel.inc, sql/diagnostics/verify_202_bickel.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2322 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end202`
+
+Succès (0). inventory, inspect et synthèse. 25 paires dont huit tranchées, 19 groupes, 41 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Biggs, jury 2026 p. 158, Rennes A p. 3 et jury interne 2020 p. 47.
+
+### Biggs 203 sur e724dc6
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 203_biggs > ../test203.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/203_biggs_{preview,apply}.sql et 203_biggs.inc, sql/diagnostics/verify_203_biggs.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2321 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end203`
+
+Succès (0). inventory, inspect et synthèse. 24 paires dont huit tranchées, 18 groupes, 39 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Modern Computer Algebra, jury 2026 p. 169, UPMC p. 1, N. Thiéry p. 4 et jury interne 2020 p. 54.
+
+### Von zur Gathen et Gerhard 204 sur 7a019a4
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 204_gathen > ../test204.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/204_gathen_{preview,apply}.sql et 204_gathen.inc, sql/diagnostics/verify_204_gathen.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2320 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end204`
+
+Succès (0). inventory, inspect et synthèse. 23 paires dont huit tranchées, 17 groupes, 37 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Samuel, jury 2026 p. 183, NewMegaMaths p. 45, Rennes N p. 2 et jury interne 2020.
+
+### Samuel 205 sur 08588e6
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 205_samuel > ../test205.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/205_samuel_{preview,apply}.sql et 205_samuel.inc, sql/diagnostics/verify_205_samuel.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2318 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end205`
+
+Succès (0). inventory, inspect et synthèse. 20 paires dont huit tranchées, 16 groupes, 34 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Skandalis, jury 2026 p. 184, Rennes N p. 3 et jury interne 2020 p. 64.
+
+### Skandalis 206 sur 93bd91d
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 206_skandalis > ../test206.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/206_skandalis_{preview,apply}.sql et 206_skandalis.inc, sql/diagnostics/verify_206_skandalis.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2317 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end206`
+
+Succès (0). inventory, inspect et synthèse. 19 paires dont huit tranchées, 15 groupes, 32 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Szpirglas, jury 2026 p. 184, Rennes N p. 3 et jury interne 2020 p. 64.
+
+### Szpirglas 207 sur 6710dfd
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 207_szpirglas > ../test207.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/207_szpirglas_{preview,apply}.sql et 207_szpirglas.inc, sql/diagnostics/verify_207_szpirglas.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2316 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end207`
+
+Succès (0). inventory, inspect et synthèse. 18 paires dont huit tranchées, 14 groupes, 30 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Tauvel, jury 2026 p. 184, Antoine Barrier p. 243 et jury interne 2020 p. 64.
+
+### Tauvel 208 sur 8ffd4d1
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 208_tauvel > ../test208.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/208_tauvel_{preview,apply}.sql et 208_tauvel.inc, sql/diagnostics/verify_208_tauvel.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2315 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end208`
+
+Succès (0). inventory, inspect et synthèse. 15 paires dont huit tranchées, 14 groupes, 29 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Tauvel, Coin des maths p. 361 et Rennes N p. 3.
+
+### Tauvel 209 sur 3e59f9b
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 209_tauvel > ../test209.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/209_tauvel_{preview,apply}.sql et 209_tauvel.inc, sql/diagnostics/verify_209_tauvel.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2314 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end209`
+
+Succès (0). inventory, inspect et synthèse. 13 paires, 13 groupes, 26 fiches, zéro paire à ISBN équivalents. Correction du bilan précédent, 1084–1634 était déjà tranchée dans duplicate_edition_holds.md. Neuf maintiens séparés et quatre paires ouvertes.
+
+Lecture pdftotext -layout réussie pour Tauvel et Whittaker, jury 2026 p. 184 et 186, Coin des maths p. 361, Rennes N p. 4 et jury interne 2020 p. 64. Les recherches grep Whittaker et modern analysis dans le jury interne 2020 ne donnent aucun résultat (1).
+
+### Whittaker et Watson 210 sur 09fd99b
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 210_whittaker > ../test210.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/210_whittaker_{preview,apply}.sql et 210_whittaker.inc, sql/diagnostics/verify_210_whittaker.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2313 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end210`
+
+Succès (0). inventory, inspect et synthèse. 12 paires dont neuf tranchées, 12 groupes, 24 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Wilf, jury 2026 p. 187, Rennes N p. 4 et jury interne 2020.
+
+### Wilf 211 sur 387fad1
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 211_wilf > ../test211.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/211_wilf_{preview,apply}.sql et 211_wilf.inc, sql/diagnostics/verify_211_wilf.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2312 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end211`
+
+Succès (0). inventory, inspect et synthèse. 11 paires dont neuf tranchées, 11 groupes, 22 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Zémor, jury 2026 p. 187, Rennes N p. 5, Barrier p. 243, Lyon p. 18 et agreg-maths.fr p. 16. Recherche du titre dans le jury interne 2020 sans résultat (grep 1).
+
+### Zémor 212 sur 20336b2
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 212_zemor > ../test212.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/212_zemor_{preview,apply}.sql et 212_zemor.inc, sql/diagnostics/verify_212_zemor.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2311 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end212`
+
+Succès (0). inventory, inspect et synthèse. 10 paires dont neuf tranchées, 10 groupes, 20 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Lelong-Ferrand et Arnaudiès, Rennes H p. 3, Lamboley p. 536 et agreg-maths.fr p. 27.
+
+### Lelong-Ferrand et Arnaudiès 213 sur 6e4b011
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 213_lelong > ../test213.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/213_lelong_{preview,apply}.sql et 213_lelong.inc, sql/diagnostics/verify_213_lelong.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2310 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end213`
+
+Succès (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 9 paires déjà tranchées, 9 groupes, 18 fiches, zéro paire à ISBN équivalents.
