@@ -1,5 +1,27 @@
 # Statut du dédoublonnage — 20 décembre 2026
 
+Étape 153 — [Cartan, fonctions analytiques](../../logs/153_cartan_test.md). Exécuter `verify 153_cartan` après 152. Le catalogue contient 2 359 fiches. L’audit compte 85 paires, 61 groupes et 135 fiches distinctes. Hors Allaire, 84 paires restent à examiner à partir de 559–972.
+
+Étape 152 — [Cartan](../../logs/152_cartan_test.md). Exécuter `verify 152_cartan` après 151. L’audit compte 88 paires, 62 groupes et 138 fiches distinctes. Hors Allaire, 87 paires restent à examiner à partir de 558–2613.
+
+Étape 151 — [Carrega](../../logs/151_carrega_test.md). Exécuter `verify 151_carrega` après 150. Le catalogue contient 2 360 fiches. L’audit compte 89 paires, 63 groupes et 140 fiches distinctes. Hors Allaire, 88 paires restent à examiner à partir de 557–2610.
+
+Étape 150 — [Cabannes](../../logs/150_cabannes_test.md). Exécuter `verify 150_cabannes` après 149. Le catalogue contient 2 361 fiches. L’audit compte 90 paires, 64 groupes et 142 fiches distinctes. Hors Allaire, 89 paires restent à examiner à partir de 553–2609.
+
+Étape 149 — [Brousse](../../logs/149_brousse_test.md). Exécuter `verify 149_brousse` après 148. Le catalogue contient 2 362 fiches. L’audit compte 91 paires, 65 groupes et 144 fiches distinctes. Hors Allaire, 90 paires restent à examiner à partir de 544–2606.
+
+Étape 148 — [Bouvier et Richard](../../logs/148_bouvier_test.md). Exécuter `verify 148_bouvier` après 147. Le catalogue contient 2 363 fiches. L’audit compte 92 paires, 66 groupes et 146 fiches distinctes. Hors Allaire, 91 paires restent à examiner à partir de 541–2602.
+
+Étape 147 — [Billingsley](../../logs/147_billingsley_test.md). Exécuter `verify 147_billingsley` après 146. Le catalogue contient 2 364 fiches. L’audit compte 93 paires, 67 groupes et 148 fiches distinctes. Hors Allaire, 92 paires restent à examiner à partir de 536–2598.
+
+Étape 146 — [De Biasi](../../logs/146_de_biasi_test.md). Exécuter `verify 146_de_biasi` après 145. Le catalogue contient 2 365 fiches. L’audit compte 95 paires, 68 groupes et 151 fiches distinctes. Hors Allaire, 94 paires restent à examiner à partir de 519–2220.
+
+Étape 145 — [Benzoni-Gavage](../../logs/145_benzoni_test.md). Exécuter `verify 145_benzoni` après 144. L’audit compte 97 paires, 69 groupes et 154 fiches distinctes. Hors Allaire, 96 paires restent à examiner à partir de 517–1603.
+
+Étape 144 — [Bauer](../../logs/144_bauer_test.md). Exécuter `verify 144_bauer` après 143. L’audit compte 98 paires, 70 groupes et 156 fiches distinctes. Hors Allaire, 97 paires restent à examiner à partir de 501–965.
+
+Étape 143 — [Bakhvalov](../../logs/143_bakhvalov_test.md). Exécuter `verify 143_bakhvalov` après 142. L’audit compte 99 paires, 71 groupes et 158 fiches distinctes. Hors Allaire, 98 paires restent à examiner à partir de 494–2577.
+
 Étape 142 — [Bailly-Maître](../../logs/142_bailly_test.md). Exécuter `verify 142_bailly` après 141. L’audit compte 100 paires, 72 groupes et 160 fiches distinctes. Hors Allaire, 99 paires restent à examiner à partir de 487–2570.
 
 Étape 141 — [Artin](../../logs/141_artin_test.md). Exécuter `verify 141_artin` après 140. L’audit compte 101 paires, 73 groupes et 162 fiches distinctes. Hors Allaire, 100 paires restent à examiner à partir de 486–963.

@@ -5958,3 +5958,304 @@ audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventor
 ```
 candidate_pairs=100 candidate_groups=72 distinct_records=160 equivalent_isbn_pairs=0
 ```
+
+## Sun Dec 20 23:58:47 UTC 2026 @ 4c898db — bakhvalov143test (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 143_bakhvalov > /workspace/bakhvalov143test.txt 2>&1`
+
+sql/data/143_bakhvalov_{preview,apply}.sql, 143_bakhvalov.inc, verified_print_pair.inc, sql/diagnostics/verify_143_bakhvalov.sql, checks 140–143, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+486 |             2012
+     963 |             2020
+     483 |             2011
+    2560 |             1991
+     464 |             1995
+    2548 |             1989
+ROLLBACK
+  2366 |            0 |         0 |           2366 |        3082 |              0
+```
+
+## Sun Dec 20 23:58:48 UTC 2026 @ 4c898db — end143stats (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end143 > /workspace/end143stats.txt 2>&1`
+
+audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. SUCCESS exit 0.
+
+```
+candidate_pairs=99 candidate_groups=71 distinct_records=158 equivalent_isbn_pairs=0
+```
+
+## Mon Dec 21 00:00:43 UTC 2026 @ 8a7fa05 — bauer144test (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 144_bauer > /workspace/bauer144test.txt 2>&1`
+
+sql/data/144_bauer_{preview,apply}.sql, 144_bauer.inc, sql/diagnostics/verify_144_bauer.sql, check_144_bauer.inc, verify_143_bakhvalov.sql and dependencies, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+486 |             2012
+     963 |             2020
+     483 |             2011
+    2560 |             1991
+     464 |             1995
+    2548 |             1989
+ROLLBACK
+  2366 |            0 |         0 |           2366 |        3082 |              0
+```
+
+## Mon Dec 21 00:00:44 UTC 2026 @ 8a7fa05 — end144stats (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end144 > /workspace/end144stats.txt 2>&1`
+
+audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. SUCCESS exit 0.
+
+```
+candidate_pairs=98 candidate_groups=70 distinct_records=156 equivalent_isbn_pairs=0
+```
+
+## Mon Dec 21 00:03:36 UTC 2026 @ e0adf8e — benzoni145test (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 145_benzoni > /workspace/benzoni145test.txt 2>&1`
+
+sql/data/145_benzoni_{preview,apply}.sql, 145_benzoni.inc, sql/diagnostics/verify_145_benzoni.sql, check_145_benzoni.inc, verify_144_bauer.sql and dependencies, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+486 |             2012
+     963 |             2020
+     483 |             2011
+    2560 |             1991
+     464 |             1995
+    2548 |             1989
+ROLLBACK
+  2366 |            0 |         0 |           2366 |        3082 |              0
+```
+
+## Mon Dec 21 00:03:37 UTC 2026 @ e0adf8e — end145stats (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end145 > /workspace/end145stats.txt 2>&1`
+
+audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. SUCCESS exit 0.
+
+```
+candidate_pairs=97 candidate_groups=69 distinct_records=154 equivalent_isbn_pairs=0
+```
+
+## Mon Dec 21 00:07:20 UTC 2026 @ 0c8151b — debiasi146test (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 146_de_biasi > /workspace/debiasi146test.txt 2>&1`
+
+sql/data/146_de_biasi_{preview,apply}.sql, 146_de_biasi.inc, verified_print_pair.inc, sql/diagnostics/verify_146_de_biasi.sql, checks 135,136,145,146, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+501 |             2014 | 2e édition
+     965 |             2010 | 2e édition
+    1129 |             1977
+     509 |             1990
+    2994 |             2004 | 9782842250522
+     453 |             2020 | 9782842252670
+ROLLBACK
+  2365 |            0 |         0 |           2365 |        3082 |              0
+```
+
+## Mon Dec 21 00:07:21 UTC 2026 @ 0c8151b — end146stats (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end146 > /workspace/end146stats.txt 2>&1`
+
+audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. SUCCESS exit 0.
+
+```
+candidate_pairs=95 candidate_groups=68 distinct_records=151 equivalent_isbn_pairs=0
+```
+
+## Mon Dec 21 00:09:08 UTC 2026 @ 675d698 — billingsley147test (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 147_billingsley > /workspace/billingsley147test.txt 2>&1`
+
+sql/data/147_billingsley_{preview,apply}.sql, 147_billingsley.inc, verified_print_pair.inc, sql/diagnostics/verify_147_billingsley.sql, checks 135,136,145,147, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+501 |             2014 | 2e édition
+     965 |             2010 | 2e édition
+    1129 |             1977
+     509 |             1990
+    2994 |             2004 | 9782842250522
+     453 |             2020 | 9782842252670
+ROLLBACK
+  2364 |            0 |         0 |           2364 |        3082 |              0
+```
+
+## Mon Dec 21 00:09:09 UTC 2026 @ 675d698 — end147stats (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end147 > /workspace/end147stats.txt 2>&1`
+
+audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. SUCCESS exit 0.
+
+```
+candidate_pairs=93 candidate_groups=67 distinct_records=148 equivalent_isbn_pairs=0
+```
+
+## Mon Dec 21 00:10:51 UTC 2026 @ 004b8e8 — bouvier148test (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 148_bouvier > /workspace/bouvier148test.txt 2>&1`
+
+sql/data/148_bouvier_{preview,apply}.sql, 148_bouvier.inc, verified_print_pair.inc, sql/diagnostics/verify_148_bouvier.sql, checks 140–142,148, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+486 |             2012
+     963 |             2020
+     483 |             2011
+    2560 |             1991
+     464 |             1995
+    2548 |             1989
+ROLLBACK
+  2363 |            0 |         0 |           2363 |        3082 |              0
+```
+
+## Mon Dec 21 00:10:52 UTC 2026 @ 004b8e8 — end148stats (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end148 > /workspace/end148stats.txt 2>&1`
+
+audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. SUCCESS exit 0.
+
+```
+candidate_pairs=92 candidate_groups=66 distinct_records=146 equivalent_isbn_pairs=0
+```
+
+## Mon Dec 21 00:12:50 UTC 2026 @ 84e36eb — brousse149test (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 149_brousse > /workspace/brousse149test.txt 2>&1`
+
+sql/data/149_brousse_{preview,apply}.sql, 149_brousse.inc, verified_print_pair.inc, sql/diagnostics/verify_149_brousse.sql, checks 140–142,149, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+486 |             2012
+     963 |             2020
+     483 |             2011
+    2560 |             1991
+     464 |             1995
+    2548 |             1989
+ROLLBACK
+  2362 |            0 |         0 |           2362 |        3082 |              0
+```
+
+## Mon Dec 21 00:12:52 UTC 2026 @ 84e36eb — end149stats (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end149 > /workspace/end149stats.txt 2>&1`
+
+audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. SUCCESS exit 0.
+
+```
+candidate_pairs=91 candidate_groups=65 distinct_records=144 equivalent_isbn_pairs=0
+```
+
+## Mon Dec 21 00:14:34 UTC 2026 @ a7ddfb2 — cabannes150test (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 150_cabannes > /workspace/cabannes150test.txt 2>&1`
+
+sql/data/150_cabannes_{preview,apply}.sql, 150_cabannes.inc, verified_print_pair.inc, sql/diagnostics/verify_150_cabannes.sql, checks 140–142,150, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+486 |             2012
+     963 |             2020
+     483 |             2011
+    2560 |             1991
+     464 |             1995
+    2548 |             1989
+ROLLBACK
+  2361 |            0 |         0 |           2361 |        3082 |              0
+```
+
+## Mon Dec 21 00:14:36 UTC 2026 @ a7ddfb2 — end150stats (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end150 > /workspace/end150stats.txt 2>&1`
+
+audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. SUCCESS exit 0.
+
+```
+candidate_pairs=90 candidate_groups=64 distinct_records=142 equivalent_isbn_pairs=0
+```
+
+## Mon Dec 21 00:17:42 UTC 2026 @ 445215f — carrega151test (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 151_carrega > /workspace/carrega151test.txt 2>&1`
+
+sql/data/151_carrega_{preview,apply}.sql, 151_carrega.inc, verified_print_pair.inc, sql/diagnostics/verify_151_carrega.sql, checks 140–142,151, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+486 |             2012
+     963 |             2020
+     483 |             2011
+    2560 |             1991
+     464 |             1995
+    2548 |             1989
+ROLLBACK
+  2360 |            0 |         0 |           2360 |        3082 |              0
+```
+
+## Mon Dec 21 00:17:43 UTC 2026 @ 445215f — end151stats (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end151 > /workspace/end151stats.txt 2>&1`
+
+audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. SUCCESS exit 0.
+
+```
+candidate_pairs=89 candidate_groups=63 distinct_records=140 equivalent_isbn_pairs=0
+```
+
+## Mon Dec 21 05:16:03 UTC 2026 @ 008915d — cartan152test (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 152_cartan > /workspace/cartan152test.txt 2>&1`
+
+sql/data/152_cartan_{preview,apply}.sql, 152_cartan.inc, sql/diagnostics/verify_152_cartan.sql, check_152_cartan.inc, verify_151_carrega.sql and dependencies, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+UPDATE 2
+     557 |             2007
+    2610 |             1967
+ROLLBACK
+UPDATE 2
+     557 |             2007
+    2610 |             1967
+COMMIT
+     557 |             2007
+    2610 |             1967
+ROLLBACK
+  2360 |            0 |         0 |           2360 |        3082 |              0
+```
+
+## Mon Dec 21 05:16:04 UTC 2026 @ 008915d — end152stats (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end152 > /workspace/end152stats.txt 2>&1`
+
+audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. SUCCESS exit 0.
+
+```
+candidate_pairs=88 candidate_groups=62 distinct_records=138 equivalent_isbn_pairs=0
+```
+
+## Mon Dec 21 05:18:52 UTC 2026 @ 5dcc936 — cartan153test (PostgreSQL 17 test)
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 153_cartan > /workspace/cartan153test.txt 2>&1`
+
+sql/data/153_cartan_{preview,apply}.sql, 153_cartan.inc, verified_print_pair.inc, sql/diagnostics/verify_153_cartan.sql, checks 152–153, sql/10_validate_database.sql. SUCCESS exit 0.
+
+```
+558 | Théorie élémentaire des fonctions analytiques | 9782705652159 |             1997 |         2 |      6
+    3008 | Théorie élémentaire des fonctions analytiques |               |             1961 |         1 |
+ROLLBACK
+     558 | Théorie élémentaire des fonctions analytiques | 9782705652159 |             1997 |         2 |      6
+    3008 | Théorie élémentaire des fonctions analytiques |               |             1961 |         1 |
+COMMIT
+ROLLBACK
+  2359 |            0 |         0 |           2359 |        3082 |              0
+```
+
+## Mon Dec 21 05:18:53 UTC 2026 @ 5dcc936 — end153stats (PostgreSQL 17 test)
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end153 > /workspace/end153stats.txt 2>&1`
+
+audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. SUCCESS exit 0.
+
+```
+candidate_pairs=85 candidate_groups=61 distinct_records=135 equivalent_isbn_pairs=0
+```
