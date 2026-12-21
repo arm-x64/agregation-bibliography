@@ -6477,3 +6477,165 @@ SUCCESS (0). Aperçu annulé, application protégée, contrôle et validation gl
 SUCCESS (0). Inventaire et inspection, 62 paires, 42 groupes, 95 fiches, aucune paire à ISBN équivalents.
 
 Premier pull bloqué par les fichiers locaux non suivis. Après déplacement des fichiers, avance rapide vers e8c7cee sans réappliquer la fusion.
+
+### 2026-12-21 — Gallouët et Herbin, étape 174
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 174_gallouet > ../test174.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé sur ede09a0. Scripts relus avant exécution, sql/data/174_gallouet_{preview,apply}.sql et 174_gallouet.inc, sql/diagnostics/check_174_gallouet.inc et verify_174_gallouet.sql, sql/10_validate_database.sql. ROLLBACK puis COMMIT, contrôle et validation globale. 672 datée de 2013, 3022 inchangée. 2345 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+Lecture PDF suivante avec pdftotext -layout, jury 168 et 188, Poly-Agreg 536. Échec d’ouverture du motif agreg.skyhost*pdf, lecture réussie avec agreg.skyost*pdf page 9.
+
+### 2026-12-21 — Garet et Kurtzmann, 175 sur f68d893
+
+Lecture PDF avec pdftotext -layout (Ozindy 2, Animathor 11, Riche 2, agreg-maths 5, jury 169, Newmegamaths 44 et Rennes D 4), réussie.
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 175_garet > ../test175.txt 2>&1`
+
+SUCCESS (0). Copie PostgreSQL 17. sql/data/175_garet_{preview,apply}.sql et 175_garet.inc, sql/diagnostics/verify_175_garet.sql, sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2344 fiches dont 3204 numérique, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires et zéro dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end175 > ../stats175.txt 2>&1`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 60 paires dont six déjà tranchées, 42 groupes, 93 fiches et zéro paire à ISBN équivalents.
+
+### 2026-12-21 — Godement 176 sur deb3f30
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 176_godement > ../test176.txt 2>&1`
+
+SUCCESS (0). Copie PostgreSQL 17, sql/data/176_godement_{preview,apply}.sql et 176_godement.inc, sql/diagnostics/verify_176_godement.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2342 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end176`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 57 paires, 41 groupes, 90 fiches, aucun ISBN équivalent.
+
+Lecture pdftotext -layout réussie pour Golub et Van Loan (jury 169, Rennes D 4, interne 2020 p. 55). Recherche locale *2020* sans résultat dans data/original/pdf, fichier retrouvé dans ../jury2020.pdf.
+
+### 2026-12-21 — Golub et Van Loan 177 sur db0121a
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 177_golub > ../test177.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé. sql/data/177_golub_{preview,apply}.sql et 177_golub.inc, sql/diagnostics/verify_177_golub.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2341 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires et aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end177`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 56 paires dont six tranchées, 40 groupes, 88 fiches et zéro paire à ISBN équivalents.
+
+Lecture réussie de Hardy et Wright par pdftotext -layout (jury 2026 p. 171, Rennes H p. 1 et deux consultations du rapport interne 2020).
+
+### 2026-12-21 — Hardy et Wright 178, base b0a6380
+
+Commandes depuis la racine avec PG=/workspace/scratch/pg/usr/lib/postgresql/17/bin et DB=/workspace/dubtest (copie PostgreSQL 17).
+
+- SUCCESS (0) `bash scripts/bash/review_print_cases.sh "$PG" "$DB" verify 178_hardy > ../test178.txt 2>&1` puis SUCCESS (0) `bash scripts/bash/audit_tauvel_checkpoint.sh "$PG" "$DB" /workspace/end178`. Essai B, 2340 fiches, 55 paires. Scripts exacts déplacés depuis sql/ vers logs/rehearsals/178B/ après changement de décision.
+- SUCCESS (0) `bash logs/rehearsals/178B/restore.sh "$PG" "$DB" restore` avec restore.sql. Retour à 2736 avec deux crédits et sa citation, retrait de la fusion d’essai, deux années nulles contrôlées.
+- SUCCESS (0) `bash scripts/bash/review_print_cases.sh "$PG" "$DB" verify 178_hardy > ../test178C.txt 2>&1`. Option C, sql/data/178_hardy_{preview,apply}.sql et 178_hardy.inc, sql/diagnostics/verify_178_hardy.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2341 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+- SUCCESS (0) `bash scripts/bash/audit_tauvel_checkpoint.sh "$PG" "$DB" /workspace/end178C`. Les deux audits utilisent audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 55 paires, 39 groupes, 86 fiches, zéro paire à ISBN équivalents. Hardy absent.
+- pdftotext -layout réussi pour Kahane, jury externe p. 172, Rennes H p. 2, jury interne 2020 (extraction et localisation p. 56).
+
+### 2026-12-21 — Kahane et Lemarié-Rieusset 179 sur ab79e42
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 179_kahane > ../test179.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/179_kahane_{preview,apply}.sql et 179_kahane.inc, sql/diagnostics/verify_179_kahane.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2341 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, zéro dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end179`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 54 paires, 38 groupes, 84 fiches, zéro paire à ISBN équivalents. Recherche KAHANE sans résultat attendu dans cet inventaire.
+
+Lecture pdftotext -layout pour Ketrane et Elineau, jury 2026 p. 172, Newmegamaths p. 44 puis localisation et lecture p. 11–12. Aucun résultat pour Ketrane dans le rapport interne 2020.
+
+### 2026-12-21 — Ketrane et Elineau 180 sur 5930e5c
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 180_ketrane > ../test180.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/180_ketrane_{preview,apply}.sql et 180_ketrane.inc, sql/diagnostics/verify_180_ketrane.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2340 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end180`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 53 paires, 37 groupes, 82 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Krivine (jury externe 2026 p. 173, Rennes H p. 2, jury interne 2020).
+
+### 2026-12-21 — Krivine 181 sur a4f2f2a
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 181_krivine > ../test181.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/181_krivine_{preview,apply}.sql et 181_krivine.inc, sql/diagnostics/verify_181_krivine.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2339 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end181`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 52 paires, 36 groupes, 80 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Lang (jury externe 2026 p. 173, Rennes H p. 2, jury interne 2020).
+
+### 2026-12-21 — Lang 182 sur 3a1d02f
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 182_lang > ../test182.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/182_lang_{preview,apply}.sql et 182_lang.inc, sql/diagnostics/verify_182_lang.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2338 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end182`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 51 paires, 35 groupes, 78 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Lothaire (jury externe 2026 p. 175, Rennes H p. 3, jury interne 2020 avec localisation p. 59).
+
+### 2026-12-21 — Lothaire 183 sur f006829
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 183_lothaire > ../test183.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/183_lothaire_{preview,apply}.sql et 183_lothaire.inc, sql/diagnostics/verify_183_lothaire.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2337 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end183`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 50 paires, 34 groupes, 76 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Macki et Strauss (jury externe 2026 p. 175, Rennes H p. 3, jury interne 2020 avec localisation p. 59).
+
+### 2026-12-21 — Macki et Strauss 184 sur 6e781ef
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 184_macki > ../test184.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/184_macki_{preview,apply}.sql et 184_macki.inc, sql/diagnostics/verify_184_macki.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2336 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end184`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 49 paires, 33 groupes, 74 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Le théorème de Gödel (jury externe 2026 p. 177, Rennes N p. 1, jury interne 2020 p. 60).
+
+### 2026-12-21 — Nagel et al. 185 sur f681550
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 185_nagel > ../test185.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/185_nagel_{preview,apply}.sql et 185_nagel.inc, sql/diagnostics/verify_185_nagel.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2335 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end185`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 48 paires, 32 groupes, 72 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Neveu (jury externe 2026 p. 178, Rennes N p. 1 puis vérification des lignes adjacentes). Recherche Neveu sans correspondance dans le texte du rapport interne 2020.
+
+### 2026-12-21 — Neveu 186 sur 14253a5
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 186_neveu > ../test186.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/186_neveu_{preview,apply}.sql et 186_neveu.inc, sql/diagnostics/verify_186_neveu.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. Titre au pluriel contrôlé. 2334 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end186`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 47 paires, 31 groupes, 70 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Oprea (jury externe 2026 p. 178, Rennes N p. 1, jury interne 2020 p. 61).
+
+### 2026-12-21 — Oprea 187 sur b6be0b5
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 187_oprea > ../test187.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/187_oprea_{preview,apply}.sql et 187_oprea.inc, sql/diagnostics/verify_187_oprea.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. Titre complet contrôlé. 2333 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end187`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 46 paires, 30 groupes, 68 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Analyse matricielle (jury externe 2026 p. 181–189, Rennes N p. 2, agreg-maths p. 9, Thomine p. 5, jury interne 2020 avec localisation p. 63).

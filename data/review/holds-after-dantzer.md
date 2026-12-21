@@ -61,24 +61,24 @@ Le [rapport du jury interne 2020](https://interne.agreg.org/data/uploads/rapport
 | 667–1130 | Méthodes modernes en géométrie | J 168 | F5 47, F21 ?, F4 7 | Comparer les 408 pages de 1996 et la troisième édition augmentée de 2010. Rennes précède celle-ci, sans indiquer le tirage précédent. [cb35837364t](https://catalogue.bnf.fr/ark:/12148/cb35837364t) [cb42222841s](https://catalogue.bnf.fr/ark:/12148/cb42222841s) |
 | 667–2696 | Méthodes modernes en géométrie | J 168 | RD 3 | Comparer les 408 pages de 1996 et la troisième édition augmentée de 2010. Rennes précède celle-ci, sans indiquer le tirage précédent. [cb35837364t](https://catalogue.bnf.fr/ark:/12148/cb35837364t) [cb42222841s](https://catalogue.bnf.fr/ark:/12148/cb42222841s) |
 | 669–2699 | A polynomial approach to linear algebra | J 168 | RD 3 | Identifier le tirage et le support Springer de 1996 ou 2012. |
-| 672–3022 | Mesure, Intégration, Probabilités | J 168 | F7 536, F3 27 | Distinguer 2013 et 2022 pour la citation non datée. |
-| 676–1009 | De l’intégration aux probabilités | J 168 | F11 9 | Vérifier les mentions de deuxième édition associées à 2011 et 2019, dont une augmentée. |
-| 676–2217 | De l’intégration aux probabilités | J 168 | F3 5, F14 11, F8 2, F14 11, F28 2, J 188 | La fiche 2217 contient une référence numérique du jury 2026 (section 5.2). Garder séparé du papier. Vérifier les mentions de deuxième édition associées à 2011 et 2019, dont une augmentée. |
-| 676–3023 | De l’intégration aux probabilités | J 168 | F7 536 | Vérifier les mentions de deuxième édition associées à 2011 et 2019, dont une augmentée. |
-| 687–2434 | Cours d’Algèbre | J 169 | F5 44 | Plusieurs éditions Hermann du cours. Rattacher chaque citation au tirage de 1966 ou à une autre édition. |
-| 687–2707 | Cours d’Algèbre | J 169 | RD 4 | Plusieurs éditions Hermann du cours. Rattacher chaque citation au tirage de 1966 ou à une autre édition. |
-| 688–2711 | Matrix computations | J 169 | RD 4 | I20 p. 55 indique Wiley et 9780801854149. Ni J ni RD ne donnent cet identifiant. Contrôler la véritable maison et le numéro d’édition de Matrix Computations, Wiley seul ne précise pas le format. |
-| 714–2736 | An introduction to the theory of numbers | J 171 | RH 1 | Identifier la révision Oxford et les crédits additionnels de l’édition considérée. |
+| 672–3022 | Mesure, Intégration, Probabilités | J 168 | F7 536, F3 27 | [Décision 174](../../logs/174_gallouet_test.md). Fiches séparées, 2013 attribué à 672. |
+| 676–1009 | De l’intégration aux probabilités | J 168 | F11 9 | [Décision 175](../../logs/175_garet_test.md). Papier 676, numérique 3204, parution 2011 sur 2217. |
+| 676–2217 | De l’intégration aux probabilités | J 168 | F3 5, F14 11, F8 2, F14 11, F28 2, J 188 | [Décision 175](../../logs/175_garet_test.md). Papier 676, numérique 3204, parution 2011 sur 2217. |
+| 676–3023 | De l’intégration aux probabilités | J 168 | F7 536 | [Décision 175](../../logs/175_garet_test.md). Papier 676, numérique 3204, parution 2011 sur 2217. |
+| 687–2434 | Cours d’Algèbre | J 169 | F5 44 |  [Décision 176](../../logs/176_godement_test.md). Fusion sous 687 (1966). |
+| 687–2707 | Cours d’Algèbre | J 169 | RD 4 |  [Décision 176](../../logs/176_godement_test.md). Fusion sous 687 (1966). |
+| 688–2711 | Matrix computations | J 169 | RD 4 |  [Décision 177](../../logs/177_golub_test.md). Fusion en 1996 sur 688. |
+| 714–2736 | An introduction to the theory of numbers | J 171 | RH 1 | [Décision 178](../../logs/178_hardy_test.md). 714 (2008) et 2736 (1979) séparées. |
 | 715–3149 | Les contre-exemples en mathématiques | J 171 | F6 3 | [Décision 138](../../logs/138_hauchecorne_test.md). 3149 (1988) reste distincte. |
-| 735–2752 | Séries de Fourier et ondelettes | J 172 | RH 2 | Les PDF abrègent le second crédit en GILLES P. Comparer l’édition de 1998 et la deuxième de 2016, sans modifier le crédit. [cb36991714g](https://catalogue.bnf.fr/ark:/12148/cb36991714g) [cb438237219](https://catalogue.bnf.fr/ark:/12148/cb438237219) |
-| 737–2388 | Épreuve orale d’exemples et d’exercices : Agrégation interne/CAERPA mathématiques | J 172 | F5 44, F5 44 | Le sous-titre interne et CAERPA figure dans les deux références. Les parutions de 2016 et 2019 portent des ISBN différents. [cb451125263](https://catalogue.bnf.fr/ark:/12148/cb451125263) [cb457896763](https://catalogue.bnf.fr/ark:/12148/cb457896763) |
-| 749–2763 | Théorie axiomatique des ensembles | J 173 | RH 2 | Les deux éditions PUF ne sont pas interchangeables, 120 pages en 1969 et 148 en 1972. [cb33066132c](https://catalogue.bnf.fr/ark:/12148/cb33066132c) [cb35199933q](https://catalogue.bnf.fr/ark:/12148/cb35199933q) |
-| 755–2770 | Algebra | J 173 | RH 2 | Retrouver la révision Addison Wesley d’Algebra, indépendamment des éditions Springer. |
-| 785–2795 | Algebraic combinatorics on words | J 175 | RH 3 | Vérifier la reliure Cambridge, relié de 2002 ou broché de 2011. |
-| 788–2798 | Introduction to optimal control theory | J 175 | RH 3 | Springer distingue le relié 9780387906249 et le broché 9781461256731 de 2011. Rennes est antérieur au broché, la reliure du jury 2026 reste inconnue. |
-| 826–2834 | Le théorème de Gödel | J 177 | RN 1 | I20 p. 60 indique 9782020106528 sans établir le format de RN ou de J. Les quatre noms concordent mais le Seuil propose deux formats sous les ISBN 2-02-010652-3 et 2-02-032778-3. [cb35039903c](https://catalogue.bnf.fr/ark:/12148/cb35039903c) [cb361884916](https://catalogue.bnf.fr/ark:/12148/cb361884916) |
-| 828–2836 | Base mathématique du calcul des probabilités | J 178 | RN 1 | Identifier la révision Masson de Neveu par la date de copyright et la pagination. |
-| 833–2839 | Differential geometry | J 178 | RN 1 | Le titre est abrégé. Le jury interne 2020 p. 61 cite le volume de 1997, mais Pearson/Prentice Hall propose aussi la deuxième édition de 2004. Vérifier l’ISBN des livres cités. |
+| 735–2752 | Séries de Fourier et ondelettes | J 172 | RH 2 | [Décision 179](../../logs/179_kahane_test.md). 735 (2016) et 2752 (1998) séparées. |
+| 737–2388 | Épreuve orale d’exemples et d’exercices : Agrégation interne/CAERPA mathématiques | J 172 | F5 44, F5 44 | [Décision 180](../../logs/180_ketrane_test.md). Fusion sous 737 (2016). |
+| 749–2763 | Théorie axiomatique des ensembles | J 173 | RH 2 | [Décision 181](../../logs/181_krivine_test.md). Fusion sous 749 (1972). |
+| 755–2770 | Algebra | J 173 | RH 2 | [Décision 182](../../logs/182_lang_test.md). Fusion sous 755 (1993). |
+| 785–2795 | Algebraic combinatorics on words | J 175 | RH 3 | [Décision 183](../../logs/183_lothaire_test.md). Fusion sous 785 (relié, 2002). |
+| 788–2798 | Introduction to optimal control theory | J 175 | RH 3 | [Décision 184](../../logs/184_macki_test.md). Fusion sous 788 (relié, 1982). |
+| 826–2834 | Le théorème de Gödel | J 177 | RN 1 | [Décision 185](../../logs/185_nagel_test.md). Fusion sous 826 (grand format, 1989). |
+| 828–2836 | Base mathématique du calcul des probabilités | J 178 | RN 1 | [Décision 186](../../logs/186_neveu_test.md). Fusion sous 828 (1970), titre corrigé au pluriel. |
+| 833–2839 | Differential geometry | J 178 | RN 1 | [Décision 187](../../logs/187_oprea_test.md). Fusion sous 833 (1997), titre complet rétabli. |
 | 882–994 | Analyse matricielle | J 181 | J 189, F3 9, F10 5 | La fiche 994 contient une référence numérique du jury 2026 (section 5.2). Garder séparé du papier. Rattacher les deux références sans date à une édition précise avant de les associer à la deuxième de 994. |
 | 882–2868 | Analyse matricielle | J 181 | RN 2 | Hors support numérique, identifier les 304 pages de 1999 ou la deuxième édition augmentée de 2019. [cb371058885](https://catalogue.bnf.fr/ark:/12148/cb371058885) [cb457900189](https://catalogue.bnf.fr/ark:/12148/cb457900189) |
 | 885–2490 | Thèmes pour l’Agrégation de mathématiques | J 181 | F25 8, F5 45, F13 2, RN 2 | 2490 identifie la première édition. Vérifier si 885 inclut les trois chapitres ajoutés en 2019. |
@@ -116,7 +116,7 @@ Le [rapport du jury interne 2020](https://interne.agreg.org/data/uploads/rapport
 | 1535–2928 | Cours de cryptographie | F4 18, F3 16, F15 243, J 187 | RN 5 | Rennes 2007 précède le millésime 2017 de la référence Barrier. La notice Cassini 2000 ne permet pas d’établir qu’il s’agit du même tirage. [cb37759714c](https://catalogue.bnf.fr/ark:/12148/cb37759714c) |
 | 1631–2888 | Cours d’arithmétique | F6 1, F3 10, F4 17, F18 361, F24 3, F25 6 | RN 3 | Dater les deux citations abrégées et vérifier leur rattachement à la quatrième édition PUF. |
 | 1632–2898 | Cours de géométrie | F18 361 | RN 3 | Le même titre Dunod existe en 491 pages en 2000 et 388 en 2001. La deuxième édition de 2005 est intitulée Géométrie. Vérifier l’ISBN de chaque référence. [cb371814564](https://catalogue.bnf.fr/ark:/12148/cb371814564) [cb38818930d](https://catalogue.bnf.fr/ark:/12148/cb38818930d) [cb400058257](https://catalogue.bnf.fr/ark:/12148/cb400058257) |
-| 2434–2707 | Cours d'algèbre | F5 44 | RD 4 | Plusieurs éditions Hermann du cours. Rattacher chaque citation au tirage de 1966 ou à une autre édition. |
+| 2434–2707 | Cours d'algèbre | F5 44 | RD 4 |  [Décision 176](../../logs/176_godement_test.md). Fusion sous 687 (1966). |
 | 2496–2875 | Théorie algébrique des nombres | F6 1, F5 45, F16 HTML, F3 17 | RN 2 | La bibliographie de Laura Gay confirme « Samuel : Théorie algébrique des nombres » sans année ni édition. Vérifier la deuxième édition Hermann de 1971 sur les deux références sans date, indépendamment de Géométrie projective. |
 | 2505–2896 | Mathématiques générales pour l'agrégation | F5 46 | RN 3 | Masson a publié le titre en 1992 [BnF](https://catalogue.bnf.fr/ark:/12148/cb35510136d) et la seconde édition en 1997 [BnF](https://catalogue.bnf.fr/ark:/12148/cb36170258p). Contrôler les millésimes 1995 et 2007 des citations en regard des pages de titre. |
 | 2508–2903 | Géométries affine, projective et euclidienne | F5 46 | RN 4 | Même ISBN 2-7056-1408-7 pour 1983 [BnF](https://catalogue.bnf.fr/ark:/12148/cb34781728b) et 1988 [BnF](https://catalogue.bnf.fr/ark:/12148/cb37360754z). Identifier la nouvelle présentation de 1988 sur les volumes. |
