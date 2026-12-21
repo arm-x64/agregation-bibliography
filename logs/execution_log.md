@@ -6945,3 +6945,11 @@ Succès (0). PostgreSQL 17 isolé, sql/data/213_lelong_{preview,apply}.sql et 21
 `bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end213`
 
 Succès (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 9 paires déjà tranchées, 9 groupes, 18 fiches, zéro paire à ISBN équivalents.
+
+### README review on 956e1d8
+
+PostgreSQL 17 archive inspection from the repository root, read-only.
+
+- `pg_restore -l dump/agregation-authors-1797767456.dump` succeeded. PostgreSQL 17.12 archive with the original book table.
+- `pg_restore -a -t book -f - dump/agregation-authors-1797767456.dump | grep -c '^[0-9]'` succeeded. 2509 data rows.
+- Compared README destinations with tracked paths. All 34 local links resolved. Markdown whitespace check passed. No database restore or migration executed.
