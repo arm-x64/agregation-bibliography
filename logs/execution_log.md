@@ -6953,3 +6953,13 @@ PostgreSQL 17 archive inspection from the repository root, read-only.
 - `pg_restore -l dump/agregation-authors-1797767456.dump` succeeded. PostgreSQL 17.12 archive with the original book table.
 - `pg_restore -a -t book -f - dump/agregation-authors-1797767456.dump | grep -c '^[0-9]'` succeeded. 2509 data rows.
 - Compared README destinations with tracked paths. All 34 local links resolved. Markdown whitespace check passed. No database restore or migration executed.
+
+### Reviewed catalogue export on 0a95b68
+
+`bash scripts/bash/export_reviewed_catalogue.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest dump/agregation-reviewed-2310.dump`
+
+Attempt 1 failed (3). Source checks verify_213_lelong.sql and 10_validate_database.sql passed. reviewed_catalogue_fingerprints.sql failed on authors_author_id_seq because sequences lack a composite row type. Cluster stopped before export.
+
+Attempt 2, same command, failed (1). After wrapping sequence reads in a subquery, export and restore passed SQL checks but cmp reported a difference at line 3. No archive published.
+
+Attempt 3, same command, succeeded (0). The sole prior mismatch was authors_author_id_seq. Compared last_value and is_called for sequences, excluding internal WAL log_cnt. All public table contents, book view and sequence states matched following single-transaction restore to a fresh database. Both databases passed sql/diagnostics/verify_213_lelong.sql and sql/10_validate_database.sql. 2310 books, 1089 authors, 3327 credits, 3082 imports, 3211 source links, 564 holdings, 1236 copies. SHA-256 verified against dump/agregation-reviewed-2310.dump.sha256. Verification databases remain in the stopped test cluster.

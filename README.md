@@ -8,35 +8,36 @@ Find books for the French agrégation de mathématiques, trace each reference ba
 
 | Stage | Book records | What it contains |
 | --- | ---: | --- |
-| [Bundled PostgreSQL snapshot](dump/agregation-authors-1797767456.dump) | 2,509 | Reviewed author credits stored as text in the `book` table |
+| [Historical snapshot](dump/agregation-authors-1797767456.dump) | 2,509 | Reviewed author credits stored as text in the `book` table |
 | [Editorial checkpoint](scripts/bash/replay_editorial_review_offline.sh) | 2,496 | Linked authors and source corrections through step 18 |
-| [Reviewed test catalogue](logs/213_lelong_test.md) | 2,310 | Decisions through step 213, including edition and format reviews |
+| [Reviewed catalogue](dump/agregation-reviewed-2310.dump) | 2,310 | Decisions through step 213, including edition and format reviews |
 
-**Restoring the bundled dump gives you 2,509 records.** The repository contains the SQL and review history for the final catalogue. There is no separate 2,310-record dump.
+**[Download the reviewed PostgreSQL 17 dump](dump/agregation-reviewed-2310.dump)** and its [SHA-256 checksum](dump/agregation-reviewed-2310.dump.sha256). The reviewed dump includes 1,089 authors and 3,327 author credits. You can use it directly without replaying migrations.
 
 The PostgreSQL 17 test catalogue retains 3,082 original import rows, 3,211 citation links and 564 inventory rows covering 1,236 recorded copies. One source row can cite several books. Multiple citations of one book do not imply extra copies.
 
 The final audit flagged nine pairs. Reviewers kept seven print and digital pairs separate and retained two other pairs after individual review. No flagged pair awaits a decision. Different titles or author credits can still hide duplicates. See the [decision register](data/review/holds-after-dantzer.md) and [edition notes](data/review/duplicate_edition_holds.md).
 
-## Restore the bundled snapshot
+## Restore the reviewed catalogue
 
-Use a local PostgreSQL 17 test server with `createdb`, `pg_restore` and `psql` on your path. Run the commands from the repository root with a role that can create databases. Check your connection settings first. Choose an unused database name and use it consistently.
+Use a local PostgreSQL 17 test server with `sha256sum`, `createdb`, `pg_restore` and `psql` on your path. Run the commands from the repository root with a role that can create databases. Check your connection settings first. Choose an unused database name and use it consistently.
 
 ```bash
-createdb -T template0 agregation_snapshot &&
+(cd dump && sha256sum -c agregation-reviewed-2310.dump.sha256) &&
+createdb -T template0 agregation_reviewed &&
 pg_restore --single-transaction --no-owner --no-acl \
-  -d agregation_snapshot dump/agregation-authors-1797767456.dump &&
-psql -X -v ON_ERROR_STOP=1 -d agregation_snapshot -c 'SELECT count(*) FROM book;'
+  -d agregation_reviewed dump/agregation-reviewed-2310.dump &&
+psql -X -v ON_ERROR_STOP=1 -d agregation_reviewed -c 'SELECT count(*) FROM book;'
 ```
 
-Expect **2509**. To browse visually, connect DBeaver or pgAdmin to the same server and open `agregation_snapshot → public → Tables → book`.
+Expect **2310**. To browse visually, connect DBeaver or pgAdmin to the same server and open `agregation_reviewed → public → Views → book`.
 
-### Follow the review history
+### Reproduce the review from the historical snapshot (optional)
 
 Use a separate, disposable PostgreSQL 17 cluster for replay. The scripts check specific starting states. Running every SQL file alphabetically would mix previews, writes and checks.
 
-1. [Replay the author and source review](scripts/bash/replay_editorial_review_offline.sh) from the bundled snapshot through step 18. This Bash script takes the PostgreSQL 17 binary directory and a new scratch directory. It uses Python 3 and single-user PostgreSQL. Run it as a non-root user on Linux with the `C.utf8` locale available.
-2. The [deduplication checkpoint script](scripts/bash/rebuild_dedup_checkpoint.sh) requires a verified **2,496-record** archive and stops at step 113. The [Fuhrmann checkpoint script](scripts/bash/rebuild_fuhrmann_checkpoint.sh) is an alternative starting from that same archive and stops at step 172. Neither accepts the bundled snapshot as its starting state.
+1. [Replay the author and source review](scripts/bash/replay_editorial_review_offline.sh) from the historical 2,509-record snapshot through step 18. This Bash script takes the PostgreSQL 17 binary directory and a new scratch directory. It uses Python 3 and single-user PostgreSQL. Run it as a non-root user on Linux with the `C.utf8` locale available.
+2. The [deduplication checkpoint script](scripts/bash/rebuild_dedup_checkpoint.sh) requires a verified **2,496-record** archive and stops at step 113. The [Fuhrmann checkpoint script](scripts/bash/rebuild_fuhrmann_checkpoint.sh) is an alternative starting from that same archive and stops at step 172. Neither accepts the historical 2,509-record snapshot as its starting state.
 3. For the remaining steps, follow the [execution log](logs/execution_log.md) in numerical order from the chosen checkpoint. The [review runner](scripts/bash/review_print_cases.sh) uses the isolated database `zuily_merge_test` on port 55439. Its `verify` mode **applies and commits changes** after a rollback preview. Use it only on a trusted local test machine.
 4. Run the [database validation checks](sql/10_validate_database.sql) and run the [duplicate audit](scripts/bash/audit_tauvel_checkpoint.sh) against the test cluster. Compare the counts with the [final report](data/review/deduplication-status-2026-12-20.md).
 
