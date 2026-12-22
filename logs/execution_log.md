@@ -678,7 +678,8 @@ all entries: `68a0db10d6ee2e5096fafbd939d79b5827ccf849` (all changes uncommitted
 - **Script:** `sql/diagnostics/review_import_mismatches.sql` (updated to also show `source_url_raw`; by mistake first written as a second file `review_import_mismatches_tmp.sql`, which was never executed and was moved over the original, so no stray file remains), via `scripts/powershell/run_sql.ps1`.
 - **Command:** `$env:PGPASSWORD='...'; .\scripts\powershell\run_sql.ps1 sql\diagnostics\review_import_mismatches.sql -Database agregation-bibliography -User postgres -PsqlPath '<pg>\psql.exe'`
 - **Environment:** production (read-only `SELECT`).
-- **Result:** SUCCESS, exit 0. 5 rows, all with no title in the source: `perso.ens-rennes…ref.csv` rows 21–23 (authors Carton; Cormen; Lassaigne et Rougemont), `lauragaymath…` row 2 (Al Fakir), `newmegamaths…` row 117 (the orphan "2022"). Left `REVIEW_REQUIRED`; nothing invented.
+- **Result:** SUCCESS, exit 0. 5 rows, all with no title in the source: `perso.ens-rennes…ref.csv` rows 21–23 (authors Carton; Cormen; Lassaigne et Rougemont), `
+` row 2 (Al Fakir), `newmegamaths…` row 117 (the orphan "2022"). Left `REVIEW_REQUIRED`; nothing invented.
 - **Git commit (HEAD):** `22e335c03df662ffc31bddda5d34341e7bd1a8e5` (changes uncommitted).
 
 ## 2026-12-19 09:06:58 UTC — Offline duplicate mapping check
@@ -6259,3 +6260,19 @@ audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventor
 ```
 candidate_pairs=85 candidate_groups=61 distinct_records=135 equivalent_isbn_pairs=0
 ```
+## 2026-12-22 19:26:37 UTC — Create isolated reviewed-2310 test database
+Purpose: create a local test database. Script: `sql/misc/CreateReviewed2310TestDatabase.sql`. Command: DBeaver SQL editor Ctrl+Enter on `CREATE DATABASE agregation_reviewed_2310_test_20261222;` via PostgreSQL@localhost. Dependencies: PostgreSQL 19; no related SQL files. Environment: local test, localhost:5432. Result: SUCCESS; DDL executed, 0 updated rows, 3.722 s, finished 19:26:41 UTC. No error shown; DBeaver supplied no process exit code. Archive not yet restored. Git commit: not recorded; script is uncommitted.
+
+## 2026-12-22 19:27:26 UTC — Restore reviewed archive. 
+
+Script: `scripts/powershell/restore_reviewed_2310_test.ps1`. Command: `.\scripts\powershell\restore_reviewed_2310_test.ps1` from repository root in PowerShell. Dependencies: PostgreSQL 19 pg_restore and verified `agregation-reviewed-2310.dump`. Environment: local test, `agregation_reviewed_2310_test_20261222` on localhost:5432. Result: SUCCESS, pg_restore exit code 0; tables, data, indexes and constraints processed, with single transaction and no owner or privileges. No error shown. Finished about 19:27:42 UTC. Git commit: not recorded; script uncommitted.
+
+## 2026-12-22 19:29:25 UTC — Count restored records
+Purpose: count restored fiches. Script: `sql/misc/CountReviewed2310Test.sql`. Command: DBeaver Ctrl+Enter on the saved SQL. Dependencies: PostgreSQL 19 and restored archive. Target: local test database `agregation_reviewed_2310_test_20261222` at localhost:5432. Result: SUCCESS, 1 row: database confirmed, 2,310 fiches. No error shown; DBeaver supplied no process exit code. Git commit not recorded; script uncommitted.
+
+## 2026-12-22 19:30:36 UTC — Inspecter la série Caldero
+Script: `sql/diagnostics/inspect_129_caldero_series.sql`. Command: DBeaver Alt+X (entire saved script). Purpose: inspect records, authors, sources and availability. Dependency: restored archive, PostgreSQL 19. Target: local test `agregation_reviewed_2310_test_20261222`. SUCCESS: 3 statements, 0 updates, 10 rows; 0.196 s total, no error shown. DBeaver supplied no exit code. Git commit not recorded.
+
+
+## 2026-12-22 19:32:59 UTC — Inspect reviewed sample
+Script: `sql/diagnostics/inspect_reviewed_2310_sample.sql`. Command: DBeaver Alt+X (entire saved script). Purpose: inspect authors, source citations and availability for books 547, 548, 1102 and 2237. Dependencies: restored archive, PostgreSQL 19. Target: local test database `agregation_reviewed_2310_test_20261222` on localhost:5432. Result: SUCCESS; 5 statements, 0 updates, 0.153 s total, no error shown. Availability returned 3 copies each for 547 and 548; total unverified. Git commit not recorded; script uncommitted. DBeaver supplied no process exit code.

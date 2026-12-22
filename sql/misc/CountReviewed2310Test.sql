@@ -1,0 +1,1 @@
+SELECT current_database() AS database_name, COUNT(*) AS fiches FROM public.book_record;
