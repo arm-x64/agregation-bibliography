@@ -41,7 +41,7 @@ Use a separate, disposable PostgreSQL 17 cluster for replay. The scripts check s
 3. For the remaining steps, follow the [execution log](logs/execution_log.md) in numerical order from the chosen checkpoint. The [review runner](scripts/bash/review_print_cases.sh) uses the isolated database `zuily_merge_test` on port 55439. Its `verify` mode **applies and commits changes** after a rollback preview. Use it only on a trusted local test machine.
 4. Run the [database validation checks](sql/10_validate_database.sql) and the [duplicate audit](scripts/bash/audit_tauvel_checkpoint.sh) against the test cluster. Compare the counts with the [final report](data/review/deduplication-status-2026-12-20.md).
 
-The execution log is an historical audit trail, not a single copy-paste replay script. Some early entries are explicitly retroactive, and not every historical command has a complete timestamp or execution environment recorded. Do not infer missing details. For the recommended reproducible starting point, restore the reviewed dump above.
+The execution log is an historical audit trail, not a single copy-paste replay script. Some early entries are explicitly retroactive, and not every historical command has a complete timestamp or execution environment recorded. Do not infer missing details. For the recommended reproducible starting point, restore the reviewed dump above. Read the [execution-log guide](logs/README.md) for the provenance and limitations of the historical log.
 
 ## Browse and edit linked authors
 
