@@ -1,0 +1,5 @@
+# René Deheuvels — Formes quadratiques et groupes classiques
+
+Le [jury 2026 p. 163](https://agreg.org/data/uploads/rapports/rapport_2026.pdf#page=163) cite R. Deheuvels. Rennes D p. 1 donne P., initiale conservée dans la citation brute. Les deux crédits normalisés désignent René. Attribution éditoriale à la [troisième édition](https://bu.univ.edu.dj/pmb/opac_css/index.php?dcote=&id=26&lcote=0&location=8&lvl=section_see&main=&nb_per_page_custom=183&nbr_lignes=204&nc=0&page=1&plettreaut=&ssub=0) [PUF de 1981](https://www.mollat.com/livres/1416242/rene-deheuvels-formes-quadratiques-et-groupes-classiques). Les citations ne datent pas les exemplaires. Aucun ISBN ajouté.
+
+PostgreSQL 17 isolé, aperçu annulé, application et validation globale réussis. Fiche 2646 archivée, crédit 262, deux citations et trois exemplaires sur 602. De 2 353 à 2 352 fiches, 3 082 imports inchangés, 3 211 liens, 564 lignes de stock, 1 236 exemplaires quantifiés et zéro dépendance. Voir le [journal](execution_log.md), René Deheuvels 162.

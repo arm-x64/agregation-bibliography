@@ -1,5 +1,58 @@
 # Statut du dédoublonnage — 20 décembre 2026
 
+## Bilan final après l’étape 213
+
+La [dernière fusion](../../logs/213_lelong_test.md) clôt la revue des paires détectées sur la copie PostgreSQL 17. Le catalogue passe de 2 496 fiches dans l’archive de référence à **2 310**, soit 186 fiches de moins en valeur nette. Depuis le bilan Dubuc à 2 442 fiches, la baisse nette est de 132 fiches. Les 3 082 lignes d’import, 3 211 liens de citation et 564 lignes d’inventaire sont conservés. Le stock total déclaré est de 1 236 exemplaires. Aucune dépendance.
+
+L’audit final relève **9 paires dans 9 groupes, soit 18 fiches**. Aucune paire à ISBN équivalents. Les neuf décisions de maintien séparé sont documentées dans le [registre des cas](holds-after-dantzer.md).
+
+- Papier et numérique distincts pour 450–962, 559–972, 560–971, 651–981, 676–3204, 938–997 et 994–1021.
+- 672–3022 conservées séparément par [décision éditoriale](../../logs/174_gallouet_test.md).
+- 1084–1634 conservées séparément car le jury ne précise pas l’édition de son exemplaire [de Tauvel](duplicate_edition_holds.md).
+
+Aucune paire en attente de décision dans cet audit. Les titres ou crédits divergents peuvent échapper au détecteur. Les dates et tirages non attestés restent à vérifier indépendamment du dédoublonnage.
+
+## Historique des contrôles
+Étape 173 — [Fuhrmann](../../logs/173_fuhrmann_test.md). Exécuter `verify 173_fuhrmann` après 172. Pour 2 345 fiches, 62 paires, 42 groupes, 95 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage, Python et Filbet, 58 paires restent à examiner.
+
+Étape 172 — [Fresnel](../../logs/172_fresnel_test.md). Exécuter `verify 172_fresnel` après 171. Pour 2 346 fiches, 63 paires, 43 groupes, 97 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage, Python et Filbet, 59 paires restent à examiner à partir de 669–2699.
+
+Étape 171 — [Analyse 2](../../logs/171_analyse2_test.md). Exécuter `verify 171_analyse2` après 170. Pour 2 347 fiches, 66 paires, 44 groupes, 100 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage, Python et Filbet, 62 paires restent à examiner à partir de 667–1130.
+
+Étape 170 — [Analyse 1](../../logs/170_analyse1_test.md). Exécuter `verify 170_analyse1` après 169. Pour 2 347 fiches, 67 paires, 45 groupes, 102 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage, Python et Filbet, 63 paires restent à examiner à partir de 663–3020.
+
+Étape 169 — [Algèbre 1](../../logs/169_algebre1_test.md). Exécuter `verify 169_algebre1` après 168. Pour 2 347 fiches, 68 paires, 46 groupes, 104 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage, Python et Filbet, 64 paires restent à examiner à partir de 662–3019.
+
+Étape 168 — [Foissy](../../logs/168_foissy_test.md). Exécuter `verify 168_foissy` après 167. Pour 2 348 fiches, 71 paires, 47 groupes, 107 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage, Python et Filbet, 67 paires restent à examiner à partir de 659–2691.
+
+Étape 167 — [Filbet](../../logs/167_filbet_test.md). Exécuter `verify 167_filbet` après 166. Pour 2 348 fiches, 72 paires, 48 groupes, 109 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage, Python et Filbet, 68 paires restent à examiner à partir de 656–982.
+
+Étape 166 — [Ferrier](../../logs/166_ferrier_test.md). Exécuter `verify 166_ferrier` après 165. Pour 2 348 fiches, 72 paires, 48 groupes, 109 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage et Python, 69 paires restent à examiner à partir de 651–981.
+
+Étape 165 — [Groupes classiques](../../logs/165_groupes_test.md). Exécuter `verify 165_groupes` après 164. Pour 2 349 fiches, 73 paires, 49 groupes, 111 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage et Python, 70 paires restent à examiner à partir de 650–2683.
+
+Étape 164 — [Calcul infinitésimal](../../logs/164_calcul_test.md). Exécuter `verify 164_calcul` après 163. Pour 2 350 fiches, 74 paires, 50 groupes, 113 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage et Python, 71 paires restent à examiner à partir de 617–2659.
+
+Étape 163 — [Dieudonné](../../logs/163_dieudonne_test.md). Exécuter `verify 163_dieudonne` après 162. Pour 2 351 fiches, 75 paires, 51 groupes, 115 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage et Python, 72 paires restent à examiner à partir de 616–2658.
+
+Étape 162 — [René Deheuvels](../../logs/162_rene_deheuvels_test.md). Exécuter `verify 162_rene_deheuvels` après 161. Pour 2 352 fiches, 76 paires, 52 groupes, 117 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage et Python, 73 paires restent à examiner à partir de 615–2660.
+
+Étape 161 — [Paul Deheuvels](../../logs/161_deheuvels_test.md). Exécuter `verify 161_deheuvels` après 160. Pour 2 353 fiches, 77 paires, 53 groupes, 119 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage et Python, 74 paires restent à examiner à partir de 602–2646.
+
+Étape 160 — [Dacunha-Castelle](../../logs/160_dacunha_test.md). Exécuter `verify 160_dacunha` après 159. Pour 2 354 fiches, 78 paires, 54 groupes, 121 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage et Python, 75 paires restent à examiner à partir de 601–2644.
+
+Étape 159 — [Coxeter](../../logs/159_coxeter_test.md). Exécuter `verify 159_coxeter` après 158. Pour 2 355 fiches, 79 paires, 55 groupes, 123 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage et Python, 76 paires restent à examiner à partir de 596–2639.
+
+Étape 158 — [Cottrell](../../logs/158_cottrell_test.md). Exécuter `verify 158_cottrell` après 157. Pour 2 356 fiches, 80 paires, 56 groupes, 125 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage et Python, 77 paires restent à examiner à partir de 595–2637.
+
+Étape 157 — [Combrouze](../../logs/157_combrouze_test.md). Exécuter `verify 157_combrouze` après 156. Pour 2 356 fiches, 81 paires, 57 groupes, 127 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage et Python, 78 paires restent à examiner à partir de 591–2633.
+
+Étape 156 — [Cohn](../../logs/156_cohn_test.md). Exécuter `verify 156_cohn` après 155. Pour 2 357 fiches, 82 paires, 58 groupes, 129 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage et Python, 79 paires restent à examiner à partir de 589–2629.
+
+Étape 155 — [Childs](../../logs/155_childs_test.md). Exécuter `verify 155_childs` après 154. Les dates distinctes excluent 575–2620 de l’audit. Pour 2 358 fiches, 83 paires, 59 groupes, 131 fiches distinctes et aucune paire à ISBN équivalents. Hors Allaire, Sage et Python, 80 paires restent à examiner à partir de 583–2627.
+
+Étape 154 — [Castleman](../../logs/154_castleman_test.md). Exécuter `verify 154_castleman` après 153. Le catalogue contient 2 358 fiches. L’audit compte 84 paires, 60 groupes, 133 fiches distinctes et aucune paire à ISBN équivalents. Hors [séparations validées](duplicate_edition_holds.md) (Allaire, Sage et Python), 81 paires restent à examiner à partir de 575–2620.
+
 Étape 153 — [Cartan, fonctions analytiques](../../logs/153_cartan_test.md). Exécuter `verify 153_cartan` après 152. Le catalogue contient 2 359 fiches. L’audit compte 85 paires, 61 groupes et 135 fiches distinctes. Hors Allaire, 84 paires restent à examiner à partir de 559–972.
 
 Étape 152 — [Cartan](../../logs/152_cartan_test.md). Exécuter `verify 152_cartan` après 151. L’audit compte 88 paires, 62 groupes et 138 fiches distinctes. Hors Allaire, 87 paires restent à examiner à partir de 558–2613.
