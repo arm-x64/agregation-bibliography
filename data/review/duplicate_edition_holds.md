@@ -9,7 +9,7 @@ The final audit after step 213 found nine candidate pairs in nine groups. **All 
 | 450–962 | Keep paper and digital records separate. See the [Allaire decision](holds-after-dantzer.md). |
 | 559–972 | Keep paper and digital records separate. Preserve the three citation links. |
 | 560–971 | Keep paper and digital records separate; the paper edition remains unidentified. |
-| 651–981 | Keep paper and digital records separate; both are identified as the second edition (2013). See [control 167](../../logs/167_filbet_test.md). |
+| 651–981 | Keep the paper and digital records separate. Record 651 is assigned to the second edition (2013); 981 remains a distinct digital record. See [control 167](../../logs/167_filbet_test.md). |
 | 676–3204 | Keep paper and digital records separate. The paper record is assigned to 2019; the digital record is the second edition. See [decision 175](../../logs/175_garet_test.md). |
 | 938–997 | Keep paper and digital records separate; the paper record retains its two recorded copies. See [decision 200](../../logs/200_vergnaud_test.md). |
 | 994–1021 | Keep digital and paper records separate. The digital file's precise format is not established; the paper ISBN is normalised. See [decision 189](../../logs/189_rombaldi_test.md). |
