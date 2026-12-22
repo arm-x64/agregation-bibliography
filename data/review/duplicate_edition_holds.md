@@ -1,5 +1,23 @@
 # Duplicate review: cases held for evidence
 
+## Final audit decisions (20 December 2026)
+
+The final audit after step 213 found nine candidate pairs in nine groups. **All nine have a recorded decision; none is waiting for a merge decision.** The pairs remain visible to the detector because a shared title or related bibliographic description does not establish that the records describe the same item, edition or format.
+
+| Pair | Decision |
+| --- | --- |
+| 450–962 | Keep paper and digital records separate. See the [Allaire decision](holds-after-dantzer.md). |
+| 559–972 | Keep paper and digital records separate. Preserve the three citation links. |
+| 560–971 | Keep paper and digital records separate; the paper edition remains unidentified. |
+| 651–981 | Keep paper and digital records separate; both are identified as the second edition (2013). See [control 167](../../logs/167_filbet_test.md). |
+| 676–3204 | Keep paper and digital records separate. The paper record is assigned to 2019; the digital record is the second edition. See [decision 175](../../logs/175_garet_test.md). |
+| 938–997 | Keep paper and digital records separate; the paper record retains its two recorded copies. See [decision 200](../../logs/200_vergnaud_test.md). |
+| 994–1021 | Keep digital and paper records separate. The digital file's precise format is not established; the paper ISBN is normalised. See [decision 189](../../logs/189_rombaldi_test.md). |
+| 672–3022 | Keep separate by editorial decision; the year 2013 is assigned to 672 only. See [decision 174](../../logs/174_gallouet_test.md). |
+| 1084–1634 | Keep separate because the jury citation for 1084 does not identify the edition of its copy. |
+
+These pair-level decisions do not resolve every metadata question. The evidence table below records remaining questions about editions, printings, authorship and holdings. An unresolved metadata question is not, by itself, permission to merge records.
+
 **Filbet 651–981, décision prise.** Conserver séparément le papier et le numérique, tous deux en deuxième édition de 2013. [Contrôle 167](../../logs/167_filbet_test.md).
 
 **Programmation en Python pour les mathématiques (560–971), décision prise.** Conserver séparément le papier (560, deux exemplaires, édition inconnue) et le numérique (971, 2ᵉ édition). Le jury 2026 précise uniquement l’édition numérique (p. 160 et 188). Ne plus proposer cette paire à la fusion.
@@ -24,8 +42,8 @@ These records or credits are not automatically merged or changed. The two large 
 | 591 / 2633, Cottrell et al. | [The Cassini record](https://store.cassini.fr/fr/enseignement-des-mathematiques/23-exercices-de-probabilites.html) names a third edition. Neither catalogue entry establishes the edition. | Edition statement or ISBN for each cited item. |
 | 596 / 2639, Dacunha-Castelle–Revuz–Schreiber | Both citations name Masson with no date; [Dacunha-Castelle's bibliography](https://dacunha-castelle.fr/mathematiques/livres-de-mathematiques/) identifies a revised and enlarged second edition. | An edition statement or title-page date tied to each citation. |
 | 547 / 548, Caldero–Germoni, tome 2 Encores | Le rapport du jury 2026 donne deux fois trois exemplaires du tome original. La série « Nouvelles histoires » est distincte ; 2235 et trois autres références sans stock ont été réunies sous 548. | Vérifier si 547 et 548 décrivent les mêmes trois exemplaires ou deux lots de trois. Voir [le contrôle 129](../../logs/129_caldero_tome2_merge_test.md). |
-| 1035 / 2608, Calais, groups | The [BnF](https://catalogue.bnf.fr/ark:/12148/cb347677109) dates PUF to 1984. The [Mostaganem catalogue](https://catalogue.univ-mosta.dz/fst/index.php?id=1013&lvl=coll_see) also mentions a third edition in 1998 under the same ISBN; that note alone cannot establish whether it was a new edition or a reprint. Neither citation is dated. | The edition statement in the cited copies, or a publisher record identifying the printings. | **Résolu :** références PUF regroupées au script 118, sans fixer de date de tirage ni de révision.
-| 579 / 2621, Choquet | The [BnF](https://catalogue.bnf.fr/ark:/12148/cb32950422n) records the French Hermann edition of 1964. [Mostaganem](https://catalogue.univ-mosta.dz/bc/index.php?lvl=more_results&mode=keyword&tags=ok&user_query=orientation+-+trigonom%C3%A9taire++le+cercle) shows 1971; neither source citation gives a date or distinguishes editions from reprints. | Copyright pages for the cited copies or a publisher record identifying the French printings. | **Résolu :** regroupement dans le script 119 ; le champ éditeur 1971 ne date pas la publication, la notice conserve 1964.
+| 1035 / 2608, Calais, groups | The [BnF](https://catalogue.bnf.fr/ark:/12148/cb347677109) dates PUF to 1984. The [Mostaganem catalogue](https://catalogue.univ-mosta.dz/fst/index.php?id=1013&lvl=coll_see) also mentions a third edition in 1998 under the same ISBN; that note alone cannot establish whether it was a new edition or a reprint. Neither citation is dated. | The edition statement in the cited copies, or a publisher record identifying the printings. | **Résolu :** références PUF regroupées au script 118, sans fixer de date de tirage ni de révision. |
+| 579 / 2621, Choquet | The [BnF](https://catalogue.bnf.fr/ark:/12148/cb32950422n) records the French Hermann edition of 1964. [Mostaganem](https://catalogue.univ-mosta.dz/bc/index.php?lvl=more_results&mode=keyword&tags=ok&user_query=orientation+-+trigonom%C3%A9taire++le+cercle) shows 1971; neither source citation gives a date or distinguishes editions from reprints. | Copyright pages for the cited copies or a publisher record identifying the French printings. | **Résolu :** regroupement dans le script 119 ; le champ éditeur 1971 ne date pas la publication, la notice conserve 1964. |
 | 602 / 2646, Deheuvels | The [University of Ziguinchor](https://bibliotheque.uasz.sn/index.php?lvl=more_results&mode=keyword&tags=ok&user_query=Clifford+algebra) identifies René Deheuvels, PUF 1981. One original citation instead uses initial P.; the [CDU catalogue](https://bu.univ.edu.dj/pmb/opac_css/index.php?dcote=&id=26&lcote=0&location=8&lvl=section_see&main=&nb_per_page_custom=187&nbr_lignes=191&nc=0&page=1&plettreaut=&ssub=) describes a third edition, so the exact edition is not established by the undated citations. | The original typeset author line and edition statement or title-page date tied to the citations. |
 
 [Relevé des 150 paires encore ouvertes après Perrin](holds-after-perrin.md), avec les vérifications à faire pour chacun des 109 groupes.
