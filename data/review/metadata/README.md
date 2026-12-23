@@ -74,7 +74,9 @@ Fields overlap, so the numbers cannot be added to count records. The baseline co
 
 28. [Physical print ISBNs and publisher correction](028_dated_physical_isbn.md), migration `sql/data/242_metadata_dated_physical_isbn.sql`. Eight ISBNs, one edition, one corrected publisher.
 
-Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply 215, then 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241 and 242, in that order, validating each. Never rerun an already applied batch; its preconditions fail intentionally.
+29. [Dated physical-source ISBNs and overlap holds](029_dated_physical_isbn.md), migration `sql/data/243_metadata_dated_physical_isbn.sql`. Seven ISBNs, edition overlaps documented; 2,060 blank ISBNs, zero invalid.
+
+Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply 215, then 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242 and 243, in that order, validating each. Never rerun an already applied batch; its preconditions fail intentionally.
 
 ## Next review
 
