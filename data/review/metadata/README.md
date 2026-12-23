@@ -4,17 +4,17 @@ This is a new pass over the reviewed catalogue. Retain the original reviewed dum
 
 ## Initial and current audit
 
-| Metric | Baseline | After batch 001 | After batch 002 | After batch 003 | After batch 004 | After batch 005 | After batch 006 | After batch 007 | After batch 008 | After batch 009 | After batch 010 | After batch 011 | After batch 012 | After batch 013 | After batch 014 | After batch 015 | After batch 016 | After batch 017 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Records | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 |
-| Blank ISBN | 2177 | 2172 | 2165 | 2165 | 2165 | 2155 | 2149 | 2146 | 2146 | 2146 | 2138 | 2131 | 2119 | 2115 | 2104 | 2097 | 2090 | 2090 |
-| Non-empty ISBN failing format/checksum | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Missing publication year | 1743 | 1743 | 1743 | 1740 | 1735 | 1730 | 1725 | 1717 | 1717 | 1717 | 1710 | 1704 | 1704 | 1704 | 1704 | 1704 | 1704 | 1704 |
-| Unspecified edition label | 2105 | 2105 | 2105 | 2104 | 2097 | 2092 | 2089 | 2088 | 2088 | 2088 | 2086 | 2083 | 2083 | 2083 | 2083 | 2083 | 2083 | 2083 |
-| Missing publisher | 1038 | 1038 | 1038 | 1033 | 1014 | 1007 | 989 | 986 | 986 | 986 | 982 | 978 | 978 | 978 | 978 | 978 | 978 | 978 |
-| Blank displayed author | 100 | 100 | 100 | 90 | 71 | 64 | 45 | 42 | 42 | 42 | 42 | 42 | 42 | 42 | 42 | 42 | 42 | 42 |
-| Partial author list | 33 | 33 | 33 | 33 | 33 | 33 | 33 | 27 | 24 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 16 |
-| Unresolved author credits | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 |
+| Metric | Baseline | After batch 001 | After batch 002 | After batch 003 | After batch 004 | After batch 005 | After batch 006 | After batch 007 | After batch 008 | After batch 009 | After batch 010 | After batch 011 | After batch 012 | After batch 013 | After batch 014 | After batch 015 | After batch 016 | After batch 017 | After batch 018 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Records | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 |
+| Blank ISBN | 2177 | 2172 | 2165 | 2165 | 2165 | 2155 | 2149 | 2146 | 2146 | 2146 | 2138 | 2131 | 2119 | 2115 | 2104 | 2097 | 2090 | 2090 | 2090 |
+| Non-empty ISBN failing format/checksum | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Missing publication year | 1743 | 1743 | 1743 | 1740 | 1735 | 1730 | 1725 | 1717 | 1717 | 1717 | 1710 | 1704 | 1704 | 1704 | 1704 | 1704 | 1704 | 1704 | 1704 |
+| Unspecified edition label | 2105 | 2105 | 2105 | 2104 | 2097 | 2092 | 2089 | 2088 | 2088 | 2088 | 2086 | 2083 | 2083 | 2083 | 2083 | 2083 | 2083 | 2083 | 2083 |
+| Missing publisher | 1038 | 1038 | 1038 | 1033 | 1014 | 1007 | 989 | 986 | 986 | 986 | 982 | 978 | 978 | 978 | 978 | 978 | 978 | 978 | 978 |
+| Blank displayed author | 100 | 100 | 100 | 90 | 71 | 64 | 45 | 42 | 42 | 42 | 42 | 42 | 42 | 42 | 42 | 42 | 42 | 42 | 42 |
+| Partial author list | 33 | 33 | 33 | 33 | 33 | 33 | 33 | 27 | 24 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 16 | 11 |
+| Unresolved author credits | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 |
 
 Fields overlap, so the numbers cannot be added to count records. The baseline contains 110 records with a known year, publisher, author and edition label but missing ISBN, for prioritized review. The audit is repeatable with `sql/diagnostics/audit_reviewed_metadata.sql` (read-only; returns all evidence as JSON as well as counts).
 
@@ -52,7 +52,9 @@ Fields overlap, so the numbers cannot be added to count records. The baseline co
 
 17. [Six incomplete contributor rosters](017_partial_rosters.md), migration `sql/data/230_metadata_partial_rosters.sql`. 54 links and three new author identities; director and translator roles documented separately.
 
-Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply 215, then 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229 and 230, in that order, validating each. Never rerun an already applied batch; its preconditions fail intentionally.
+18. [Five additional contributor rosters](018_partial_rosters.md), migration `sql/data/231_metadata_partial_rosters.sql`. 36 links, 12 new identities; resolved Szpirglas OCR ambiguity using the separate jury row.
+
+Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply 215, then 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230 and 231, in that order, validating each. Never rerun an already applied batch; its preconditions fail intentionally.
 
 ## Next review
 

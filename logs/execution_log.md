@@ -7202,3 +7202,31 @@ Script: `sql/diagnostics/inspect_reviewed_2310_sample.sql`. Command: DBeaver Alt
 ## 2026-12-23T13:18:19Z — Update metadata status 017
 
 - Command: `python3 scripts/review/update_metadata_status_017.py`; exit 0. Audited 2310 records, 16 partial lists (was 22); 3 new authorities, 54 added links. Preview, apply, global validation and metadata audit all successful; isolated test only. Base 79b7fa8.
+
+## 2026-12-23T13:31:36Z — Metadata 018 author identities and source diagnostic
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch018diag sql/diagnostics/inspect_metadata_batch018.sql`. Isolated PostgreSQL 17 review; exit 0. Read-only target, authority and source-list inspection; base 8622350.
+
+## 2026-12-23T13:31:56Z — Build metadata 018 roster scripts
+
+- Command: `python3 scripts/review/build_metadata_018.py`; exit 0. Generated 231 preview and apply from checked 230 template; base 8622350.
+
+## 2026-12-23T13:32:09Z — Metadata 018 preview
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch018preview sql/data/231_metadata_partial_rosters_preview.sql`. Isolated PostgreSQL 17 review; base 8622350; exit 0. Preview rollback only.
+
+## 2026-12-23T13:32:15Z — Metadata 018: sql/data/231_metadata_partial_rosters.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch018-231_metadata_partial_rosters sql/data/231_metadata_partial_rosters.sql`. Isolated PostgreSQL 17 review; base 8622350; exit 0.
+
+## 2026-12-23T13:32:16Z — Metadata 018: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch018-10_validate_database sql/10_validate_database.sql`. Isolated PostgreSQL 17 review; base 8622350; exit 0.
+
+## 2026-12-23T13:32:17Z — Metadata 018: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch018-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 review; base 8622350; exit 0.
+
+## 2026-12-23T13:32:40Z — Update metadata status 018
+
+- Command: `python3 scripts/review/update_metadata_status_018.py`; exit 0. Audited 2310 records, 11 partial lists (was 16); 12 new authorities, 36 added links. Preview, apply, global validation and metadata audit all successful; isolated test only. Base 8622350.
