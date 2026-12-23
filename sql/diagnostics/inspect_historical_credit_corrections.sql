@@ -1,0 +1,2 @@
+SELECT a.*, b.book_id, b.position FROM authors a LEFT JOIN book_author b USING(author_id) WHERE a.last_name IN ('POMMELET','POMMELLET','SERFATI','MESSERI','LEHNING','JAKUBOWICZ') ORDER BY a.author_id,b.book_id;
+SELECT book_id,title,authors,publisher,publication_year,edition_label,isbn FROM book WHERE book_id IN (1624,2452,2453,2455,2456,2500,3038) OR regexp_replace(coalesce(isbn,''),'[[:space:]-]','','g') IN ('9782701110455','2701110459','9782225808760','2225808767','9782225808784','2225808783','9782225812262','2225812268','9782100044474','2100044478') ORDER BY book_id;
