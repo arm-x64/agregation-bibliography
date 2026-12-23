@@ -7300,3 +7300,31 @@ Script: `sql/diagnostics/inspect_reviewed_2310_sample.sql`. Command: DBeaver Alt
 ## 2026-12-23T14:11Z — Update metadata status 020
 
 - Command: `python3 scripts/review/update_metadata_status_020.py`; SUCCESS, exit 0. Recorded batch 234 and audited counts; base 4d577dc. No database changes in this script.
+
+## 2026-12-23T14:16:08Z — Metadata 021: inspect 403 and authorities
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch021-inspect sql/diagnostics/inspect_metadata_403.sql` (read-only). Isolated PostgreSQL 17 review; base fcc5983; SUCCESS, exit 0. Exact sole Agreg-maths source confirmed; 403 has blank imprint/year/edition/ISBN and two director credits, partial flag true. Existing Serge Nicolas authority matches; others checked in guard.
+
+## 2026-12-23T14:16:08Z — Metadata 021: build migration 235
+
+- Command: `python3 scripts/review/build_metadata_235.py`; dependencies 232 SQL. SUCCESS, exit 0, generated guarded migration and preview. Base fcc5983, no database writes.
+
+## 2026-12-23T14:16:14Z — Metadata 021: preview migration 235
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch021-preview sql/data/235_metadata_deschamps_roster_preview.sql`. Isolated PostgreSQL 17 review; base fcc5983; SUCCESS, exit 0.
+
+## 2026-12-23T14:16:23Z — Metadata 021: apply migration 235
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch021-apply sql/data/235_metadata_deschamps_roster.sql`. Isolated PostgreSQL 17 review; base fcc5983; SUCCESS, exit 0.
+
+## 2026-12-23T14:16:24Z — Metadata 021: global validation
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch021-validate sql/10_validate_database.sql`. Isolated PostgreSQL 17 review; base fcc5983; SUCCESS, exit 0.
+
+## 2026-12-23T14:16:25Z — Metadata 021: metadata audit
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch021-audit sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 review; base fcc5983; SUCCESS, exit 0.
+
+## 2026-12-23T14:16:48Z — Update metadata status 021
+
+- Command: `python3 scripts/review/update_metadata_status_021.py`; SUCCESS, exit 0. Recorded batch 235, 2310 records, 9 partial lists, 1695 missing year, 971 missing publisher, 2082 unspecified edition. Base fcc5983.
