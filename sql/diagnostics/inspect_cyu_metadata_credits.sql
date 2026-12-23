@@ -1,0 +1,2 @@
+SELECT author_id,first_name,last_name,suffix FROM authors WHERE upper(last_name) IN ('DELAUNAY','LADEGAILLERIE','DE BIASI','MONIER','AULIAC','CABY','KARMATI','POLTEAU','ROMBALDI','DANTZER','DARRACQ','ESCOFFIER','GARNIER','DREVETON','JACQUENS','FRANCHINI','ROUYER','THOMAS','AUDIN') ORDER BY last_name,first_name;
+SELECT book_id,title,authors,publisher,publication_year,edition_label,isbn FROM book WHERE book_id BETWEEN 1647 AND 1720 ORDER BY book_id;
