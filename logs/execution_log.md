@@ -7400,3 +7400,25 @@ Diagnostic results: SUCCESS. 160 candidate notices, 171 raw credit rows; 4 verif
 - Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch024-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. PostgreSQL 17 isolated after 237; exit 0. Base e074e84.
 
 Diagnostic SUCCESS: seven raw name discrepancies checked against publishers/university catalogues; existing names confirmed. Preview/apply SUCCESS: 19 links and three imprint changes. Validation/audit SUCCESS: 2,310 notices, 964 missing publishers, 0 invalid ISBN and no pending staged rows. Guard protected source, stock and authority fingerprints.
+
+## 2026-12-23T15:15:35Z — Cassini lecture credits source/authority inspection
+
+- Script: `sql/diagnostics/inspect_cassini_lecons_credits.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch025-diagnostic sql/diagnostics/inspect_cassini_lecons_credits.sql`. PostgreSQL 17 isolated after 238; exit 0. Base 0e57082. Read-only.
+
+## 2026-12-23T15:16:14Z — Preview Cassini lecture credits
+
+- Script: `sql/data/239_metadata_cassini_lecture_credits_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch025-preview sql/data/239_metadata_cassini_lecture_credits_preview.sql`. PostgreSQL 17 isolated after 238; exit 0. Base 0e57082. Guarded rollback preview.
+
+## 2026-12-23T15:16:20Z — Cassini batch 239: 239_metadata_cassini_lecture_credits.sql
+
+- Script: `sql/data/239_metadata_cassini_lecture_credits.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch025-239_metadata_cassini_lecture_credits sql/data/239_metadata_cassini_lecture_credits.sql`. PostgreSQL 17 isolated after 238; exit 0. Base 0e57082.
+
+## 2026-12-23T15:16:21Z — Cassini batch 239: 10_validate_database.sql
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch025-10_validate_database sql/10_validate_database.sql`. PostgreSQL 17 isolated after 238; exit 0. Base 0e57082.
+
+## 2026-12-23T15:16:22Z — Cassini batch 239: audit_reviewed_metadata.sql
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch025-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. PostgreSQL 17 isolated after 238; exit 0. Base 0e57082.
+
+Diagnostic SUCCESS; preview/apply SUCCESS (8 authorities, 11 credit links inserted, 1 erroneous link removed, net 10); global validation and audit SUCCESS (2,310 notices, 8 partial lists, no invalid ISBN or unhandled staged rows). All protected fingerprints unchanged.
