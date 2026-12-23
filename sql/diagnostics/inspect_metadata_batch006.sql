@@ -1,0 +1,4 @@
+SELECT author_id,first_name,last_name,suffix FROM authors WHERE lower(last_name) ~ 'beck|malic|peyr|combes|ellul|fredon|cottet|beauquier|berstel|chr.tienne|cori|lascar|david|nour|raffall|baader|nipkow|francinou|gianella|nicolas|jaume|journault|lesot|manoury|mounier|mercier' ORDER BY last_name,first_name;
+SELECT count(*) AS author_count, (SELECT count(*) FROM book_author) AS credit_count FROM authors;
+SELECT book_id,title,authors,publisher,publication_year,edition_label,isbn FROM book WHERE book_id IN (1650,1668,1697,1700,1713,1716,1717,1819,1849,1851,1852,1853,1877,2198,2199,2200,2201,2202,2203,2204,2530) ORDER BY book_id;
+SELECT book_id,title,isbn FROM book_record WHERE regexp_replace(coalesce(isbn,''),'[^0-9Xx]','','g') ~ '^(978)?(210088189|210082298|280733427|210005452|210080770)[0-9Xx]$';
