@@ -93,7 +93,9 @@ Fields overlap, so the numbers cannot be added to count records. The baseline co
 
 43. [Modern dated titles and media holds](043_modern_isbn.md), migration `sql/data/258_metadata_modern_isbn.sql`. Seven ISBNs, one edition label and one publisher correction; 1,951 blank ISBNs, zero invalid.
 
-Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply 215, then 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257 and 258, in that order, validating each. Never rerun an already applied batch; its preconditions fail intentionally.
+44. [Modern dated titles and complete credits](044_modern_isbn_and_credits.md), migrations `sql/data/259_metadata_objectif_credits.sql` and `sql/data/260_metadata_modern_isbn.sql`. Twelve ISBNs, four edition labels, two author links; 1,939 blank ISBNs, zero invalid.
+
+Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply 215, then 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259 and 260, in that order, validating each. Never rerun an already applied batch; its preconditions fail intentionally.
 
 ## Next review
 
