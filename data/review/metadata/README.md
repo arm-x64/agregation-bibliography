@@ -2,6 +2,28 @@
 
 This is a new pass over the reviewed catalogue. Retain the original reviewed dump (2,310 records) as a reproducible baseline. Do not equate missing ISBN with an error: older books, articles, notes and reports may never have had one. A blank edition label does not prove a first edition. A source may intentionally omit details; only enrich the selected bibliographic edition when the evidence identifies it. Do not assign print ISBNs to digital records or reinterpret stock. Never modify raw source citations.
 
+## Final checkpoint — 23 December 2026
+
+The prioritized metadata pass is complete (45 evidence notes, migrations 214–262). All SQL previews, guarded applications and final global checks succeeded. The original dump remains step 213; the results below refer to the isolated test database after replaying the migrations, not to the downloadable archive or any existing user database.
+
+| Indicator | Baseline | Final | Improvement |
+|---|---:|---:|---:|
+| Book records | 2310 | 2310 | 0 |
+| Missing ISBN | 2177 | 1935 | 242 filled |
+| Invalid ISBN format/checksum | 2 | 0 | 2 repaired |
+| Missing year | 1743 | 1690 | 53 filled (net) |
+| Unspecified edition | 2105 | 2033 | 72 filled (net) |
+| Missing publisher | 1038 | 961 | 77 filled (net) |
+| Blank displayed author | 100 | 42 | 58 filled |
+| Explicitly partial author list | 33 | 7 | 26 completed |
+| Unresolved author credits | 7 | 7 | 0 |
+| Author authorities | 1089 | 1178 | 89 net additions |
+| Contributor links | 3327 | 3739 | 412 net additions |
+
+Final checkpoint diagnostic: 3082 raw source rows, 3211 citation links, 564 inventory declarations, 1236 declared copies (not a deduplicated physical count). The protected source and stock data were compared inside the guarded migrations; no merge or inventory reinterpretation was made. The final read-only diagnostic is `sql/diagnostics/audit_metadata_final_checkpoint.sql`.
+
+The remaining 187 dated ISBN candidates include 33 likely physical and 58 edition-labelled (overlapping filters); prior decisions and the 45 evidence notes document the assessed holds. Many other blank fields represent undated generic references, digital formats, older publications, unsigned documents or records with insufficient evidence. This is a prioritized enrichment review, not proof that every missing field across all 2310 records is resolvable.
+
 ## Initial and current audit
 
 | Metric | Baseline | After batch 001 | After batch 002 | After batch 003 | After batch 004 | After batch 005 | After batch 006 | After batch 007 | After batch 008 | After batch 009 | After batch 010 | After batch 011 | After batch 012 | After batch 013 | After batch 014 | After batch 015 | After batch 016 | After batch 017 | After batch 018 | After batch 019 | After batch 020 | After batch 021 | After batch 022 |
@@ -95,8 +117,10 @@ Fields overlap, so the numbers cannot be added to count records. The baseline co
 
 44. [Modern dated titles and complete credits](044_modern_isbn_and_credits.md), migrations `sql/data/259_metadata_objectif_credits.sql` and `sql/data/260_metadata_modern_isbn.sql`. Twelve ISBNs, four edition labels, two author links; 1,939 blank ISBNs, zero invalid.
 
-Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply 215, then 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259 and 260, in that order, validating each. Never rerun an already applied batch; its preconditions fail intentionally.
+45. [Final dated-reference review](045_final_dated_review.md), migrations `sql/data/261_metadata_pearson_credits.sql` and `sql/data/262_metadata_final_dated_isbn.sql`. Four ISBNs, seven edition labels, seven contributor links.
 
-## Next review
+Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply 215, then 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261 and 262, in that order, validating each. Never rerun an already applied batch; its preconditions fail intentionally.
 
-Before choosing any ISBN, check the prior explicit media decisions in `data/review/duplicate_edition_holds.md`, per-title test logs, and the original source list identity. Do not select among multiple bindings or e-book formats without sufficient evidence. Prioritize the remaining dated edition candidates, then missing publisher/year and the unresolved author credits. Record an explicit source and old/new value for each decision. Keep distinct formats separate and document insufficient evidence instead of guessing. The 2,310-record archive remains unchanged until a new full export can be restored and verified.
+## Further review
+
+The prioritized review (dated physical/title/edition candidates and targeted credit and raw-imprint checks) is complete. Resume only with new source-specific evidence or a newly scoped enrichment pass. Before choosing any future ISBN, check `data/review/duplicate_edition_holds.md`, per-title notes and original source identities; preserve distinct media, editions and raw citations. Do not infer a missing field or invent a unique stock total. The original 2,310-record archive remains unchanged until a new full export is separately authorized, restored and verified.
