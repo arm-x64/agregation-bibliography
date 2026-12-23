@@ -79,8 +79,9 @@ Fields overlap, so the numbers cannot be added to count records. The baseline co
 30. [Physical print identifiers and editorial dates](030_dated_physical_isbn.md), migration `sql/data/244_metadata_dated_physical_isbn.sql`. Thirteen ISBNs and two edition labels; 2,047 blank ISBNs, zero invalid.
 
 31. [Last dated physical-source pass](031_dated_physical_isbn.md), migration `sql/data/245_metadata_dated_physical_isbn.sql`. Twelve ISBNs and one edition label; 33 remaining physical candidates are documented holds.
+32. [Edition-specific identifiers outside the physical-source filter](032_edition_identifiers.md), migration `sql/data/246_metadata_edition_identifiers.sql`. Three ISBNs, including earlier editorially identified 1998 first edition of Kahane–Lemarié-Rieusset. 2,032 missing, zero invalid; retail-format and binding holds.
 
-Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply 215, then 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244 and 245, in that order, validating each. Never rerun an already applied batch; its preconditions fail intentionally.
+Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply 215, then 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245 and 246, in that order, validating each. Never rerun an already applied batch; its preconditions fail intentionally.
 
 ## Next review
 
