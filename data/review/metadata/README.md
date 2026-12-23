@@ -4,25 +4,26 @@ This is a new pass over the reviewed catalogue. Retain the original reviewed dum
 
 ## Initial and current audit
 
-| Metric | Baseline | After batch 001 |
-|---|---:|---:|
-| Records | 2310 | 2310 |
-| Blank ISBN | 2177 | 2172 |
-| Non-empty ISBN failing format/checksum | 2 | 0 |
-| Missing publication year | 1743 | 1743 |
-| Unspecified edition label | 2105 | 2105 |
-| Missing publisher | 1038 | 1038 |
-| Blank displayed author | 100 | 100 |
-| Partial author list | 33 | 33 |
-| Unresolved author credits | 7 | 7 |
+| Metric | Baseline | After batch 001 | After batch 002 |
+|---|---:|---:|---:|
+| Records | 2310 | 2310 | 2310 |
+| Blank ISBN | 2177 | 2172 | 2165 |
+| Non-empty ISBN failing format/checksum | 2 | 0 | 0 |
+| Missing publication year | 1743 | 1743 | 1743 |
+| Unspecified edition label | 2105 | 2105 | 2105 |
+| Missing publisher | 1038 | 1038 | 1038 |
+| Blank displayed author | 100 | 100 | 100 |
+| Partial author list | 33 | 33 | 33 |
+| Unresolved author credits | 7 | 7 | 7 |
 
 Fields overlap, so the numbers cannot be added to count records. The baseline contains 110 records with a known year, publisher, author and edition label but missing ISBN, for prioritized review. The audit is repeatable with `sql/diagnostics/audit_reviewed_metadata.sql` (read-only; returns all evidence as JSON as well as counts).
 
 ## Applied batches
 
 1. [ISBN validation and enrichment](001_isbn.md), migration `sql/data/214_metadata_isbn.sql`. Five additions and two corrections. Preview and global validation succeeded on the isolated restored archive.
+2. [Seven edition-specific ISBN additions](002_isbn.md), migration `sql/data/215_metadata_isbn.sql`. The Ulmer 933/1026 conflict is held for review; no merge performed.
 
-Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. Never rerun an already applied batch; its preconditions fail intentionally.
+Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply batch 215 in the same order, then validate again. Never rerun an already applied batch; its preconditions fail intentionally.
 
 ## Next review
 
