@@ -6982,3 +6982,20 @@ Script: `sql/diagnostics/inspect_129_caldero_series.sql`. Command: DBeaver Alt+X
 ## 2026-12-22 19:32:59 UTC — Inspect reviewed sample
 Script: `sql/diagnostics/inspect_reviewed_2310_sample.sql`. Command: DBeaver Alt+X (entire saved script). Purpose: inspect authors, source citations and availability for books 547, 548, 1102 and 2237. Dependencies: restored archive, PostgreSQL 19. Target: local test database `agregation_reviewed_2310_test_20261222` on localhost:5432. Result: SUCCESS; 5 statements, 0 updates, 0.153 s total, no error shown. Availability returned 3 copies each for 547 and 548; total unverified. Git commit not recorded; script uncommitted. DBeaver supplied no process exit code.
 
+
+## 2026-12-23 — Metadata review environment preparation
+
+- Command: `apt-get install -y postgresql-17 postgresql-client-17` (cloud test environment).
+- Result: FAILURE (exit 100). Package installation requires root; no database modified. Use relocatable PostgreSQL binaries in a scratch directory instead.
+- Starting repository: d8a0995ecf5af0450a74c170e5e9e79f61eb5c31.
+
+- Script: `scripts/bash/prepare_metadata_review_pg17.sh`; command: `bash scripts/bash/prepare_metadata_review_pg17.sh /tmp/bib-metadata-pg17`; result: PARTIAL (exit 1).
+- SHA-256 verified; PostgreSQL 17.12 binaries extracted and isolated cluster initialized. Server startup failed: Unix-domain socket creation not permitted. No production connection. Use standalone backend for offline audit.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/audit dump/agregation-reviewed-2310.dump sql/diagnostics/audit_reviewed_metadata.sql`.
+- Result: SUCCESS (exit 0). Restored the checksum-verified archive offline; read-only audit returned 2,310 records, 2,177 without ISBN, 1,743 without year, 2,105 without edition label, 1,038 without publisher, 100 without displayed author, 33 partial author lists, 7 unresolved author credits. Two recorded ISBNs failed checksum (791, 1013). All citation data exported for review. No database update.
+- Command: `python3 scripts/review/list_metadata_source_candidates.py /tmp/bib-metadata-pg17/audit/01-audit_reviewed_metadata.log > /tmp/bib-metadata-pg17/source_candidates.jsonl`.
+- Result: SUCCESS (exit 0). All 2,310 records parsed. None of the four blank fields (ISBN, year, edition, publisher) had non-empty values under the checked explicit source keys. External verification is needed; no update inferred.
+- Command: `python3 scripts/review/prioritize_metadata.py /tmp/bib-metadata-pg17/audit/01-audit_reviewed_metadata.log > /tmp/bib-metadata-pg17/prioritized.txt`.
+- Result: SUCCESS (exit 0). 110 dated edition candidates lacking ISBN and 7 unresolved author credits; these are triage candidates, not automatic changes.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch001 sql/data/214_metadata_isbn_preview.sql sql/data/214_metadata_isbn.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`.
+- Result: SUCCESS (exit 0), 23 Dec 2026 09:29 UTC. Preview rolled back, application committed to isolated offline cluster only, global validation returned no error rows. Seven ISBNs changed; 2,172 blank ISBNs, zero invalid ISBNs by checksum. Exact protected table fingerprints (sources, inventory, authors and credits) unchanged. All other book fields unchanged. Archive on work remains the original historical checkpoint, replay 214 to obtain metadata batch 001.

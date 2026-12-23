@@ -1,0 +1,29 @@
+# Metadata enrichment status
+
+This is a new pass over the reviewed catalogue. Retain the original reviewed dump (2,310 records) as a reproducible baseline. Do not equate missing ISBN with an error: older books, articles, notes and reports may never have had one. A blank edition label does not prove a first edition. A source may intentionally omit details; only enrich the selected bibliographic edition when the evidence identifies it. Do not assign print ISBNs to digital records or reinterpret stock. Never modify raw source citations.
+
+## Initial and current audit
+
+| Metric | Baseline | After batch 001 |
+|---|---:|---:|
+| Records | 2310 | 2310 |
+| Blank ISBN | 2177 | 2172 |
+| Non-empty ISBN failing format/checksum | 2 | 0 |
+| Missing publication year | 1743 | 1743 |
+| Unspecified edition label | 2105 | 2105 |
+| Missing publisher | 1038 | 1038 |
+| Blank displayed author | 100 | 100 |
+| Partial author list | 33 | 33 |
+| Unresolved author credits | 7 | 7 |
+
+Fields overlap, so the numbers cannot be added to count records. The baseline contains 110 records with a known year, publisher, author and edition label but missing ISBN, for prioritized review. The audit is repeatable with `sql/diagnostics/audit_reviewed_metadata.sql` (read-only; returns all evidence as JSON as well as counts).
+
+## Applied batches
+
+1. [ISBN validation and enrichment](001_isbn.md), migration `sql/data/214_metadata_isbn.sql`. Five additions and two corrections. Preview and global validation succeeded on the isolated restored archive.
+
+Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. Never rerun an already applied batch; its preconditions fail intentionally.
+
+## Next review
+
+Prioritize the remaining dated edition candidates, then missing publisher/year and the unresolved author credits. Record an explicit source and old/new value for each decision. Keep distinct formats separate and document insufficient evidence instead of guessing. The 2,310-record archive remains unchanged until a new full export can be restored and verified.
