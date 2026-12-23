@@ -7230,3 +7230,43 @@ Script: `sql/diagnostics/inspect_reviewed_2310_sample.sql`. Command: DBeaver Alt
 ## 2026-12-23T13:32:40Z — Update metadata status 018
 
 - Command: `python3 scripts/review/update_metadata_status_018.py`; exit 0. Audited 2310 records, 11 partial lists (was 16); 12 new authorities, 36 added links. Preview, apply, global validation and metadata audit all successful; isolated test only. Base 8622350.
+
+## 2026-12-23T13:52:55Z — Metadata 019 author, print source and ISBN diagnostic
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019diag sql/diagnostics/inspect_metadata_batch019.sql`. Isolated PostgreSQL 17 review; exit 0. Read-only target, authority, source-list and ISBN-equivalence inspection; base 9474f61.
+
+## 2026-12-23T13:53:15Z — Build metadata 019 scripts
+
+- Command: `python3 scripts/review/build_metadata_019.py`; exit 0. Generated 232 and 233 preview/apply from checked 231 and 229 templates; base 9474f61.
+
+## 2026-12-23T13:53:22Z — Metadata 019: sql/data/232_metadata_albert_roster_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019-232_metadata_albert_roster_preview-1798034002470147132 sql/data/232_metadata_albert_roster_preview.sql`. Isolated PostgreSQL 17 review; base 9474f61; exit 0.
+
+## 2026-12-23T13:53:23Z — Metadata 019: sql/data/232_metadata_albert_roster.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019-232_metadata_albert_roster-1798034002758609503 sql/data/232_metadata_albert_roster.sql`. Isolated PostgreSQL 17 review; base 9474f61; exit 0.
+
+## 2026-12-23T13:53:23Z — Metadata 019: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019-10_validate_database-1798034003120141709 sql/10_validate_database.sql`. Isolated PostgreSQL 17 review; base 9474f61; exit 0.
+
+## 2026-12-23T13:53:23Z — Metadata 019: sql/data/233_metadata_print_identifiers_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019-233_metadata_print_identifiers_preview-1798034003286160804 sql/data/233_metadata_print_identifiers_preview.sql`. Isolated PostgreSQL 17 review; base 9474f61; exit 0.
+
+## 2026-12-23T13:53:23Z — Metadata 019: sql/data/233_metadata_print_identifiers.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019-233_metadata_print_identifiers-1798034003607825415 sql/data/233_metadata_print_identifiers.sql`. Isolated PostgreSQL 17 review; base 9474f61; exit 0.
+
+## 2026-12-23T13:53:24Z — Metadata 019: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019-10_validate_database-1798034003954148482 sql/10_validate_database.sql`. Isolated PostgreSQL 17 review; base 9474f61; exit 0.
+
+## 2026-12-23T13:53:25Z — Metadata 019: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019-audit_reviewed_metadata-1798034004048455593 sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 review; base 9474f61; exit 0.
+
+## 2026-12-23T13:53:48Z — Update metadata status 019
+
+- Command: `python3 scripts/review/update_metadata_status_019.py`; exit 0. Audited 2310 records, 10 partial lists (was 11); one new authority, five added links, four ISBNs and years. Both previews, applications, global validations and audit passed; isolated test only. Base 9474f61.

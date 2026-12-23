@@ -1,0 +1,5 @@
+SELECT book_id,title,authors,publisher,publication_year,edition_label,isbn FROM book WHERE book_id IN (1651,1279,1284,1981,2533,1641) ORDER BY book_id;
+SELECT ba.book_id,ba.position,a.* FROM book_author ba JOIN authors a USING(author_id) WHERE ba.book_id=2533 ORDER BY ba.position;
+SELECT a.*,(SELECT count(*) FROM book_author ba WHERE ba.author_id=a.author_id) AS links FROM authors a WHERE upper(last_name) ~ 'ALBERT|GASTIN|PETAZZONI|PETIT$|PUECH|WEIL$' ORDER BY last_name,first_name;
+SELECT s.book_id,string_agg(DISTINCT b.source_filename,', ' ORDER BY b.source_filename) AS source_lists FROM book_source s JOIN import_row i USING(import_row_id) JOIN import_batch b USING(batch_id) WHERE s.book_id IN (1651,1279,1284,1981,2533,1641) GROUP BY s.book_id ORDER BY s.book_id;
+SELECT book_id,title,isbn FROM book_record WHERE length(regexp_replace(isbn,'[[:space:]-]','','g')) IN (10,13) AND CASE WHEN length(regexp_replace(isbn,'[[:space:]-]','','g'))=10 THEN '978'||left(regexp_replace(isbn,'[[:space:]-]','','g'),9) ELSE left(regexp_replace(isbn,'[[:space:]-]','','g'),12) END IN ('978272981855','978272981857','978210049498','978210070116','978271178621','978234005699');
