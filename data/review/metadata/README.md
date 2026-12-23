@@ -4,17 +4,17 @@ This is a new pass over the reviewed catalogue. Retain the original reviewed dum
 
 ## Initial and current audit
 
-| Metric | Baseline | After batch 001 | After batch 002 | After batch 003 | After batch 004 |
-|---|---:|---:|---:|---:|---:|
-| Records | 2310 | 2310 | 2310 | 2310 | 2310 |
-| Blank ISBN | 2177 | 2172 | 2165 | 2165 | 2165 |
-| Non-empty ISBN failing format/checksum | 2 | 0 | 0 | 0 | 0 |
-| Missing publication year | 1743 | 1743 | 1743 | 1740 | 1735 |
-| Unspecified edition label | 2105 | 2105 | 2105 | 2104 | 2097 |
-| Missing publisher | 1038 | 1038 | 1038 | 1033 | 1014 |
-| Blank displayed author | 100 | 100 | 100 | 90 | 71 |
-| Partial author list | 33 | 33 | 33 | 33 | 33 |
-| Unresolved author credits | 7 | 7 | 7 | 7 | 7 |
+| Metric | Baseline | After batch 001 | After batch 002 | After batch 003 | After batch 004 | After batch 005 |
+|---|---:|---:|---:|---:|---:|---:|
+| Records | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 |
+| Blank ISBN | 2177 | 2172 | 2165 | 2165 | 2165 | 2155 |
+| Non-empty ISBN failing format/checksum | 2 | 0 | 0 | 0 | 0 | 0 |
+| Missing publication year | 1743 | 1743 | 1743 | 1740 | 1735 | 1730 |
+| Unspecified edition label | 2105 | 2105 | 2105 | 2104 | 2097 | 2092 |
+| Missing publisher | 1038 | 1038 | 1038 | 1033 | 1014 | 1007 |
+| Blank displayed author | 100 | 100 | 100 | 90 | 71 | 64 |
+| Partial author list | 33 | 33 | 33 | 33 | 33 | 33 |
+| Unresolved author credits | 7 | 7 | 7 | 7 | 7 | 7 |
 
 Fields overlap, so the numbers cannot be added to count records. The baseline contains 110 records with a known year, publisher, author and edition label but missing ISBN, for prioritized review. The audit is repeatable with `sql/diagnostics/audit_reviewed_metadata.sql` (read-only; returns all evidence as JSON as well as counts).
 
@@ -26,7 +26,9 @@ Fields overlap, so the numbers cannot be added to count records. The baseline co
 
 4. [CY Cergy Paris Université guide](004_cyu_credits.md), migration `sql/data/217_metadata_cyu_credits.sql`. Nineteen author displays and publishers, five years, seven edition labels; printed and digital records remain distinct.
 
-Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply 215, then 216 and 217, in that order, validating each. Never rerun an already applied batch; its preconditions fail intentionally.
+5. [New verified author identities and format-specific ISBNs](005_new_authorities_and_isbn.md), migration `sql/data/218_metadata_new_authorities.sql`. Three author identities, seven attribution and publisher completions, five dates and editions, ten ISBNs.
+
+Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply 215, then 216, 217 and 218, in that order, validating each. Never rerun an already applied batch; its preconditions fail intentionally.
 
 ## Next review
 
