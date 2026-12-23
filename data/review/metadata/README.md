@@ -4,17 +4,17 @@ This is a new pass over the reviewed catalogue. Retain the original reviewed dum
 
 ## Initial and current audit
 
-| Metric | Baseline | After batch 001 | After batch 002 | After batch 003 | After batch 004 | After batch 005 | After batch 006 | After batch 007 | After batch 008 | After batch 009 | After batch 010 | After batch 011 | After batch 012 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Records | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 |
-| Blank ISBN | 2177 | 2172 | 2165 | 2165 | 2165 | 2155 | 2149 | 2146 | 2146 | 2146 | 2138 | 2131 | 2119 |
-| Non-empty ISBN failing format/checksum | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Missing publication year | 1743 | 1743 | 1743 | 1740 | 1735 | 1730 | 1725 | 1717 | 1717 | 1717 | 1710 | 1704 | 1704 |
-| Unspecified edition label | 2105 | 2105 | 2105 | 2104 | 2097 | 2092 | 2089 | 2088 | 2088 | 2088 | 2086 | 2083 | 2083 |
-| Missing publisher | 1038 | 1038 | 1038 | 1033 | 1014 | 1007 | 989 | 986 | 986 | 986 | 982 | 978 | 978 |
-| Blank displayed author | 100 | 100 | 100 | 90 | 71 | 64 | 45 | 42 | 42 | 42 | 42 | 42 | 42 |
-| Partial author list | 33 | 33 | 33 | 33 | 33 | 33 | 33 | 27 | 24 | 22 | 22 | 22 | 22 |
-| Unresolved author credits | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 |
+| Metric | Baseline | After batch 001 | After batch 002 | After batch 003 | After batch 004 | After batch 005 | After batch 006 | After batch 007 | After batch 008 | After batch 009 | After batch 010 | After batch 011 | After batch 012 | After batch 013 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Records | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 |
+| Blank ISBN | 2177 | 2172 | 2165 | 2165 | 2165 | 2155 | 2149 | 2146 | 2146 | 2146 | 2138 | 2131 | 2119 | 2115 |
+| Non-empty ISBN failing format/checksum | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Missing publication year | 1743 | 1743 | 1743 | 1740 | 1735 | 1730 | 1725 | 1717 | 1717 | 1717 | 1710 | 1704 | 1704 | 1704 |
+| Unspecified edition label | 2105 | 2105 | 2105 | 2104 | 2097 | 2092 | 2089 | 2088 | 2088 | 2088 | 2086 | 2083 | 2083 | 2083 |
+| Missing publisher | 1038 | 1038 | 1038 | 1033 | 1014 | 1007 | 989 | 986 | 986 | 986 | 982 | 978 | 978 | 978 |
+| Blank displayed author | 100 | 100 | 100 | 90 | 71 | 64 | 45 | 42 | 42 | 42 | 42 | 42 | 42 | 42 |
+| Partial author list | 33 | 33 | 33 | 33 | 33 | 33 | 33 | 27 | 24 | 22 | 22 | 22 | 22 | 22 |
+| Unresolved author credits | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 |
 
 Fields overlap, so the numbers cannot be added to count records. The baseline contains 110 records with a known year, publisher, author and edition label but missing ISBN, for prioritized review. The audit is repeatable with `sql/diagnostics/audit_reviewed_metadata.sql` (read-only; returns all evidence as JSON as well as counts).
 
@@ -42,8 +42,10 @@ Fields overlap, so the numbers cannot be added to count records. The baseline co
 
 12. [Twelve dated print ISBNs](012_dated_isbn.md), migration `sql/data/225_metadata_dated_isbn.sql`. Twelve ISBNs added and one inaccurate publication year corrected; one ISBN collision and two binding ambiguities documented.
 
-Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply 215, then 216, 217, 218, 219, 220, 221, 222, 223, 224 and 225, in that order, validating each. Never rerun an already applied batch; its preconditions fail intentionally.
+13. [Five format-specific digital ISBNs](013_digital_isbn.md), migration `sql/data/226_metadata_digital_isbn.sql`. Corrects the paper ISBN on 963, and adds four eISBNs; leaves all print records intact.
+
+Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply 215, then 216, 217, 218, 219, 220, 221, 222, 223, 224, 225 and 226, in that order, validating each. Never rerun an already applied batch; its preconditions fail intentionally.
 
 ## Next review
 
-Prioritize the remaining dated edition candidates, then missing publisher/year and the unresolved author credits. Record an explicit source and old/new value for each decision. Keep distinct formats separate and document insufficient evidence instead of guessing. The 2,310-record archive remains unchanged until a new full export can be restored and verified.
+Before choosing any ISBN, check the prior explicit media decisions in `data/review/duplicate_edition_holds.md`, per-title test logs, and the original source list identity. Do not select among multiple bindings or e-book formats without sufficient evidence. Prioritize the remaining dated edition candidates, then missing publisher/year and the unresolved author credits. Record an explicit source and old/new value for each decision. Keep distinct formats separate and document insufficient evidence instead of guessing. The 2,310-record archive remains unchanged until a new full export can be restored and verified.

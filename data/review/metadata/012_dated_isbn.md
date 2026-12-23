@@ -23,3 +23,5 @@ All twelve original ISBN fields were blank. Match title, author, publisher, sele
 - 714 Hardy–Wright: 2008 sixth edition has a [printed edition](https://academic.oup.com/book/54489) and a [paperback edition](https://libsearch.mtu.ie/cgi-bin/koha/opac-detail.pl?biblionumber=86579) with different ISBNs. The binding is not confirmed.
 
 No other metadata, source citation, stock or authority changed. Preview rollback, migration, global checks and audit succeeded; see execution log.
+
+**Follow-up correction:** 963 is explicitly digital in prior decision 142, not paper. Batch 013 (migration 226) replaces its mistakenly assigned print ISBN with the digital ISBN 9782340046726; 2021 is retained. 982 is also digital and its separate eISBN is assigned in batch 013, without changing 1006. See [format-specific follow-up](013_digital_isbn.md) for the corrected identities.
