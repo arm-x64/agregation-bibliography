@@ -1,0 +1,21 @@
+from pathlib import Path
+sql=Path("sql/data/224_metadata_cyu_print.sql").read_text()
+start=sql.index("INSERT INTO review_target VALUES")
+end=sql.index("CREATE TEMP TABLE old_books")
+values="""INSERT INTO review_target VALUES
+(595,'Introduction to Geometry','Harold Scott MacDonald COXETER','John Wiley','John Wiley',1989,1989,'2e édition','2e édition','9780471504580'),
+(669,'A polynomial approach to linear algebra','Paul A. FUHRMANN','Springer','Springer',1996,1996,'1re édition','1re édition','9780387946436'),
+(755,'Algebra','Serge LANG','Addison Wesley','Addison Wesley',1993,1993,'3e édition','3e édition','9780201555400'),
+(785,'Algebraic combinatorics on words','M. Lothaire','Cambridge','Cambridge',2002,2002,'Relié','Relié','9780521812207'),
+(788,'Introduction to optimal control theory','Jack MACKI; Aaron STRAUSS','Springer','Springer',1982,1982,'Relié','Relié','9780387906249'),
+(941,'Topologie et analyse fonctionnelle','Claude WAGSCHAL','Hermann','Hermann',2012,2012,'Nouvelle édition revue et augmentée','Nouvelle édition revue et augmentée','9782705683511'),
+(963,'Arithmétique et cryptologie','Gilles BAILLY-MAÎTRE','Ellipses','Ellipses',2020,2021,'2e édition','2e édition','9782340046191'),
+(1092,'Algèbre et géométrie – 38 leçons pour l’agrégation','Mathieu KIEFFER','Ellipses','Ellipses',2025,2025,'1re édition','1re édition','9782340103146'),
+(1093,'Analyse et probabilités – 39 leçons pour l’agrégation','Mathieu KIEFFER','Ellipses','Ellipses',2025,2025,'1re édition','1re édition','9782340105560'),
+(1456,'Probabilités : Tome 2','Jean-Yves OUVRARD','Cassini','Cassini',2009,2009,'3e édition','3e édition','9782842251444'),
+(1509,'Algèbre linéaire','Joseph GRIFONE','Cépaduès','Cépaduès',2015,2015,'5e édition','5e édition','9782364931831'),
+(1516,'Probabilités : Tome 1','Jean-Yves OUVRARD','Cassini','Cassini',2008,2008,'2e édition','2e édition','9782842251307');
+"""
+sql=sql[:start]+values+sql[end:]
+Path("sql/data/225_metadata_dated_isbn.sql").write_text(sql)
+Path("sql/data/225_metadata_dated_isbn_preview.sql").write_text(sql.replace("\nCOMMIT;\n","\nROLLBACK;\n"))
