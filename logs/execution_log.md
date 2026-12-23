@@ -7352,3 +7352,29 @@ Script: `sql/diagnostics/inspect_reviewed_2310_sample.sql`. Command: DBeaver Alt
 ## 2026-12-23T14:27:51Z — Update metadata status 022
 
 - Command: `python3 scripts/review/update_metadata_status_022.py`; SUCCESS, exit 0. Recorded batch 236 and audited counts; base 74743e2.
+
+## 2026-12-23T14:45:52Z — Audit unflagged coauthor references
+
+- Script: `sql/diagnostics/audit_unflagged_coauthors.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch023-coauthors sql/diagnostics/audit_unflagged_coauthors.sql`. Isolated PostgreSQL 17 review after 236; exit 0. Read-only candidate diagnostic; punctuation is not proof of coauthorship. Base 7c8f520.
+
+## 2026-12-23T14:46:17Z — Inspect coauthor authorities and original citations
+
+- Script: `sql/diagnostics/inspect_unflagged_coauthor_targets.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch023-targets sql/diagnostics/inspect_unflagged_coauthor_targets.sql`. PostgreSQL 17 isolated after 236; exit 0. Read-only authority and citation checks; base 7c8f520.
+
+## 2026-12-23T14:46:42Z — Preview coauthor additions
+
+- Script: `sql/data/237_metadata_unflagged_coauthors_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch023 sql/data/237_metadata_unflagged_coauthors_preview.sql`. PostgreSQL 17 isolated after 236; exit 0. Base 7c8f520. Guarded rollback preview.
+
+## 2026-12-23T14:46:47Z — Coauthor batch 237: 237_metadata_unflagged_coauthors.sql
+
+- Script: `sql/data/237_metadata_unflagged_coauthors.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch023-237_metadata_unflagged_coauthors sql/data/237_metadata_unflagged_coauthors.sql`. PostgreSQL 17 isolated after 236; exit 0. Base 7c8f520.
+
+## 2026-12-23T14:46:48Z — Coauthor batch 237: 10_validate_database.sql
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch023-10_validate_database sql/10_validate_database.sql`. PostgreSQL 17 isolated after 236; exit 0. Base 7c8f520.
+
+## 2026-12-23T14:46:49Z — Coauthor batch 237: audit_reviewed_metadata.sql
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch023-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. PostgreSQL 17 isolated after 236; exit 0. Base 7c8f520.
+
+Diagnostic results: SUCCESS. 160 candidate notices, 171 raw credit rows; 4 verified omissions. Authority inspection SUCCESS. Preview and apply SUCCESS (2 new authorities, 5 links); validation SUCCESS (0 orphaned dependencies/rows pending); audit SUCCESS (2,310 notices, unchanged missing-field counts, no invalid ISBN rows). Protected data fingerprints unchanged by guarded migration.
