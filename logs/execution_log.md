@@ -7514,3 +7514,25 @@ Diagnostic SUCCESS; preview/apply SUCCESS: 8 ISBNs, 1 edition label, 1 publisher
 - Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch029-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 after 242; exit 0. Base d7fb464.
 
 Diagnostic, preview, apply, global validation and audit SUCCESS: 7 ISBNs added; 2,310 notices, 2,060 missing ISBN, zero invalid ISBN and no unhandled staged rows. Protected fingerprints unchanged.
+
+## 2026-12-23T16:50:05Z — Dated ISBN source and collision inspection, batch 030
+
+- Script: `sql/diagnostics/inspect_dated_isbn_batch030.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch030-targets sql/diagnostics/inspect_dated_isbn_batch030.sql`. Isolated PostgreSQL 17 after 243; exit 0. Base 92359fe. Read-only.
+
+## 2026-12-23T16:50:27Z — Preview dated ISBN batch 244
+
+- Script: `sql/data/244_metadata_dated_physical_isbn_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch030-preview sql/data/244_metadata_dated_physical_isbn_preview.sql`. Isolated PostgreSQL 17 after 243; exit 0. Base 92359fe. Rollback preview.
+
+## 2026-12-23T16:50:33Z — Dated ISBN batch 244: 244_metadata_dated_physical_isbn
+
+- Script: `sql/data/244_metadata_dated_physical_isbn.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch030-244_metadata_dated_physical_isbn sql/data/244_metadata_dated_physical_isbn.sql`. Isolated PostgreSQL 17 after 243; exit 0. Base 92359fe.
+
+## 2026-12-23T16:50:33Z — Dated ISBN batch 244: 10_validate_database
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch030-10_validate_database sql/10_validate_database.sql`. Isolated PostgreSQL 17 after 243; exit 0. Base 92359fe.
+
+## 2026-12-23T16:50:36Z — Dated ISBN batch 244: audit_reviewed_metadata
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch030-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 after 243; exit 0. Base 92359fe.
+
+Diagnostic, preview, apply, global validation and audit SUCCESS: 13 ISBNs and 2 edition labels added; 2,310 notices, 2,047 missing ISBN, zero invalid ISBN and no unhandled staged rows. Protected fingerprints unchanged.
