@@ -7328,3 +7328,27 @@ Script: `sql/diagnostics/inspect_reviewed_2310_sample.sql`. Command: DBeaver Alt
 ## 2026-12-23T14:16:48Z — Update metadata status 021
 
 - Command: `python3 scripts/review/update_metadata_status_021.py`; SUCCESS, exit 0. Recorded batch 235, 2310 records, 9 partial lists, 1695 missing year, 971 missing publisher, 2082 unspecified edition. Base fcc5983.
+
+## 2026-12-23T14:25:55Z — Metadata 022: French headers and title tokens
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch022-raw-fr sql/diagnostics/audit_raw_imprint_omissions_fr.sql`. Isolated PostgreSQL 17 review; base 74743e2; SUCCESS, exit 0. Read-only, no changes.
+
+## 2026-12-23T14:27:09Z — Metadata 022: preview migration 236
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch022-preview sql/data/236_metadata_dated_titles_preview.sql`. Isolated PostgreSQL 17 review; base 74743e2; SUCCESS, exit 0.
+
+## 2026-12-23T14:27:20Z — Metadata 022: apply migration 236
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch022-apply sql/data/236_metadata_dated_titles.sql`. Isolated PostgreSQL 17 review; base 74743e2; SUCCESS, exit 0. Seven targets, five publishers, five years, one edition, two ISBNs and one existing-author credit; preservation guards passed.
+
+## 2026-12-23T14:27:20Z — Metadata 022: global validation
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch022-validate sql/10_validate_database.sql`. Isolated PostgreSQL 17 review; base 74743e2; SUCCESS, exit 0.
+
+## 2026-12-23T14:27:22Z — Metadata 022: metadata audit
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch022-audit sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 review; base 74743e2; SUCCESS, exit 0.
+
+## 2026-12-23T14:27:51Z — Update metadata status 022
+
+- Command: `python3 scripts/review/update_metadata_status_022.py`; SUCCESS, exit 0. Recorded batch 236 and audited counts; base 74743e2.
