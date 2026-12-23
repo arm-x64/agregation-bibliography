@@ -1,0 +1,3 @@
+SELECT book_id,title,authors,publisher,publication_year,edition_label,isbn FROM book WHERE book_id IN (1096,1097,1098) OR book_id IN (SELECT book_id FROM book_author WHERE author_id=317) ORDER BY book_id;
+SELECT ba.book_id,ba.position,a.author_id,a.first_name,a.last_name FROM book_author ba JOIN authors a USING(author_id) WHERE ba.book_id IN (1096,1097,1098) ORDER BY ba.book_id,ba.position;
+SELECT s.book_id,string_agg(DISTINCT b.source_filename,', ' ORDER BY b.source_filename) AS source_lists FROM book_source s JOIN import_row i USING(import_row_id) JOIN import_batch b USING(batch_id) WHERE s.book_id IN (1096,1097,1098) OR s.book_id IN (SELECT book_id FROM book_author WHERE author_id=317) GROUP BY s.book_id ORDER BY s.book_id;
