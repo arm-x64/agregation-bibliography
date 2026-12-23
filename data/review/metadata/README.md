@@ -64,7 +64,9 @@ Fields overlap, so the numbers cannot be added to count records. The baseline co
 
 23. [Unflagged coauthor omissions](023_unflagged_coauthors.md), migration `sql/data/237_metadata_unflagged_coauthors.sql`. Five contributor links on four records, two new authorities; explicit collaborator roles documented.
 
-Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply 215, then 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236 and 237, in that order, validating each. Never rerun an already applied batch; its preconditions fail intentionally.
+24. [L3 rosters and author-name conflict verification](024_l3_rosters_and_author_conflicts.md), migration `sql/data/238_metadata_l3_rosters.sql`. Nineteen contributor links, two missing publishers and one series-as-publisher correction. Seven conflicting imported first names verified without authority changes.
+
+Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply 215, then 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237 and 238, in that order, validating each. Never rerun an already applied batch; its preconditions fail intentionally.
 
 ## Next review
 

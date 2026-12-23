@@ -7378,3 +7378,25 @@ Script: `sql/diagnostics/inspect_reviewed_2310_sample.sql`. Command: DBeaver Alt
 - Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch023-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. PostgreSQL 17 isolated after 236; exit 0. Base 7c8f520.
 
 Diagnostic results: SUCCESS. 160 candidate notices, 171 raw credit rows; 4 verified omissions. Authority inspection SUCCESS. Preview and apply SUCCESS (2 new authorities, 5 links); validation SUCCESS (0 orphaned dependencies/rows pending); audit SUCCESS (2,310 notices, unchanged missing-field counts, no invalid ISBN rows). Protected data fingerprints unchanged by guarded migration.
+
+## 2026-12-23T15:04:07Z — Inspect conflicting author names and exact L3 rosters
+
+- Script: `sql/diagnostics/inspect_author_conflicts_and_rosters.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch024-diagnostic sql/diagnostics/inspect_author_conflicts_and_rosters.sql`. PostgreSQL 17 isolated after 237; exit 0. Base e074e84; read-only.
+
+## 2026-12-23T15:04:39Z — Preview L3 contributor rosters and publisher corrections
+
+- Script: `sql/data/238_metadata_l3_rosters_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch024-preview sql/data/238_metadata_l3_rosters_preview.sql`. PostgreSQL 17 isolated after 237; exit 0. Base e074e84. Guarded rollback preview.
+
+## 2026-12-23T15:04:47Z — L3 roster batch 238: 238_metadata_l3_rosters.sql
+
+- Script: `sql/data/238_metadata_l3_rosters.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch024-238_metadata_l3_rosters sql/data/238_metadata_l3_rosters.sql`. PostgreSQL 17 isolated after 237; exit 0. Base e074e84.
+
+## 2026-12-23T15:04:47Z — L3 roster batch 238: 10_validate_database.sql
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch024-10_validate_database sql/10_validate_database.sql`. PostgreSQL 17 isolated after 237; exit 0. Base e074e84.
+
+## 2026-12-23T15:04:48Z — L3 roster batch 238: audit_reviewed_metadata.sql
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch024-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. PostgreSQL 17 isolated after 237; exit 0. Base e074e84.
+
+Diagnostic SUCCESS: seven raw name discrepancies checked against publishers/university catalogues; existing names confirmed. Preview/apply SUCCESS: 19 links and three imprint changes. Validation/audit SUCCESS: 2,310 notices, 964 missing publishers, 0 invalid ISBN and no pending staged rows. Guard protected source, stock and authority fingerprints.
