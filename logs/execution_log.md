@@ -7726,3 +7726,38 @@ Corrected preview, apply, global validation and metadata audit SUCCESS: 12 ISBNs
 - Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 255, no production or archive changes.
 - Result: SUCCESS (exit 0); runner output in test directory batch041-diagnostic.
 - Base Git commit: 4f9e07cd36abf4f49375d46540b5daf3cec06260.
+
+## 2026-12-23T20:38:46Z — Metadata review batch 042: sql/data/257_metadata_modern_isbn_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch042-preview sql/data/257_metadata_modern_isbn_preview.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 256, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch042-preview.
+- Base Git commit: b618f2e6fcc4a427a984a9a254eec0fdf2ed8672.
+
+## 2026-12-23T20:38:47Z — Metadata review batch 042: sql/data/257_metadata_modern_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch042-apply sql/data/257_metadata_modern_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 256, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch042-apply.
+- Base Git commit: b618f2e6fcc4a427a984a9a254eec0fdf2ed8672.
+
+## 2026-12-23T20:38:47Z — Metadata review batch 042: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch042-validate sql/10_validate_database.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 256, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch042-validate.
+- Base Git commit: b618f2e6fcc4a427a984a9a254eec0fdf2ed8672.
+
+## 2026-12-23T20:38:48Z — Metadata review batch 042: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch042-audit sql/diagnostics/audit_reviewed_metadata.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 256, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch042-audit.
+- Base Git commit: b618f2e6fcc4a427a984a9a254eec0fdf2ed8672.
+
+## 2026-12-23T20:38:48Z — Metadata review batch 042: sql/diagnostics/audit_remaining_dated_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch042-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 256, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch042-diagnostic.
+- Base Git commit: b618f2e6fcc4a427a984a9a254eec0fdf2ed8672.
