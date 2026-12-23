@@ -7422,3 +7422,25 @@ Diagnostic SUCCESS: seven raw name discrepancies checked against publishers/univ
 - Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch025-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. PostgreSQL 17 isolated after 238; exit 0. Base 0e57082.
 
 Diagnostic SUCCESS; preview/apply SUCCESS (8 authorities, 11 credit links inserted, 1 erroneous link removed, net 10); global validation and audit SUCCESS (2,310 notices, 8 partial lists, no invalid ISBN or unhandled staged rows). All protected fingerprints unchanged.
+
+## 2026-12-23T15:31:25Z — Inspect remaining partial rosters
+
+- Script: `sql/diagnostics/inspect_remaining_partial_rosters.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch026-diagnostic sql/diagnostics/inspect_remaining_partial_rosters.sql`. PostgreSQL 17 isolated after 239; exit 0. Base 4b89f589. Read-only.
+
+## 2026-12-23T15:32:07Z — Preview L2 roster and Ramis volume imprint
+
+- Script: `sql/data/240_metadata_l2_rosters_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch026-preview sql/data/240_metadata_l2_rosters_preview.sql`. PostgreSQL 17 isolated after 239; exit 0. Base 4b89f589. Guarded rollback preview.
+
+## 2026-12-23T15:32:14Z — L2 batch 240: 240_metadata_l2_rosters.sql
+
+- Script: `sql/data/240_metadata_l2_rosters.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch026-240_metadata_l2_rosters sql/data/240_metadata_l2_rosters.sql`. PostgreSQL 17 isolated after 239; exit 0. Base 4b89f589.
+
+## 2026-12-23T15:32:15Z — L2 batch 240: 10_validate_database.sql
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch026-10_validate_database sql/10_validate_database.sql`. PostgreSQL 17 isolated after 239; exit 0. Base 4b89f589.
+
+## 2026-12-23T15:32:16Z — L2 batch 240: audit_reviewed_metadata.sql
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch026-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. PostgreSQL 17 isolated after 239; exit 0. Base 4b89f589.
+
+Diagnostic SUCCESS; preview/apply SUCCESS (40 links, three publishers, one partial roster completed). Global validation and audit SUCCESS (2,310 notices, 7 partial lists, 961 missing publishers, no invalid ISBN or unhandled staged rows). All protected fingerprints unchanged.

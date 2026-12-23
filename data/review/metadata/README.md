@@ -68,7 +68,9 @@ Fields overlap, so the numbers cannot be added to count records. The baseline co
 
 25. [Cassini lecture credits](025_cassini_lecture_credits.md), migration `sql/data/239_metadata_cassini_lecture_credits.sql`. Correct volume-specific directors, identify the Rennes volume 1 and complete its chapter roster; ten net links, eight new authorities.
 
-Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply 215, then 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238 and 239, in that order, validating each. Never rerun an already applied batch; its preconditions fail intentionally.
+26. [Pearson L2 rosters and remaining partial-source holds](026_l2_rosters_and_partial_holds.md), migration `sql/data/240_metadata_l2_rosters.sql`. Forty contributor links on four records, three publishers, seven explicitly partial records held with reasons.
+
+Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply 215, then 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239 and 240, in that order, validating each. Never rerun an already applied batch; its preconditions fail intentionally.
 
 ## Next review
 
