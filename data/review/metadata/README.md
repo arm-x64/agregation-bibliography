@@ -89,9 +89,11 @@ Fields overlap, so the numbers cannot be added to count records. The baseline co
 39. [Last historical dated review](039_historical_isbn.md), migration `sql/data/254_metadata_historical_isbn.sql`. Seven ISBNs and four edition labels; 1,974 blank ISBNs, zero invalid.
 40. [Modern dated references](040_modern_isbn.md), migration `sql/data/255_metadata_modern_isbn.sql`. Two ISBNs; five holds documented. 1,972 blank ISBNs, zero invalid.
 41. [Modern dated titles and editions](041_modern_isbn.md), migration `sql/data/256_metadata_modern_isbn.sql`. Eight ISBNs, five edition labels; nine holds. 1,964 blank ISBNs, zero invalid.
-42. [Modern editions, identifiers and imprint correction](042_modern_isbn.md), migration `sql/data/257_metadata_modern_isbn.sql`. Six ISBNs, five edition labels and one publisher correction. 1,958 blank ISBNs, zero invalid.
+42. [Modern editions, identifiers and imprint correction](042_modern_isbn.md), migration `sql/data/257_metadata_modern_isbn.sql`. Six ISBNs, two edition labels and one publisher correction. 1,958 blank ISBNs, zero invalid.
 
-Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply 215, then 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256 and 257, in that order, validating each. Never rerun an already applied batch; its preconditions fail intentionally.
+43. [Modern dated titles and media holds](043_modern_isbn.md), migration `sql/data/258_metadata_modern_isbn.sql`. Seven ISBNs, one edition label and one publisher correction; 1,951 blank ISBNs, zero invalid.
+
+Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply 215, then 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257 and 258, in that order, validating each. Never rerun an already applied batch; its preconditions fail intentionally.
 
 ## Next review
 
