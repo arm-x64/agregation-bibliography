@@ -7270,3 +7270,33 @@ Script: `sql/diagnostics/inspect_reviewed_2310_sample.sql`. Command: DBeaver Alt
 ## 2026-12-23T13:53:48Z — Update metadata status 019
 
 - Command: `python3 scripts/review/update_metadata_status_019.py`; exit 0. Audited 2310 records, 10 partial lists (was 11); one new authority, five added links, four ISBNs and years. Both previews, applications, global validations and audit passed; isolated test only. Base 9474f61.
+
+## 2026-12-23T14:09Z — Metadata 020: explicit raw imprint omissions
+
+- Script: `sql/diagnostics/audit_raw_imprint_omissions.sql`.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch020-raw-imprint sql/diagnostics/audit_raw_imprint_omissions.sql`.
+- Isolated PostgreSQL 17 review, base 4d577dc; SUCCESS, exit 0. No records with missing normalized publisher and nonempty explicit raw publisher, or missing year and four-digit explicit raw year. No rows updated. Raw title/citation prose not assessed by this diagnostic.
+
+## 2026-12-23T14:10Z — Metadata 020: preview of imprint and coauthor completions
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch020-234-preview sql/data/234_metadata_imprints_and_coauthors_preview.sql`.
+- Isolated PostgreSQL 17 review; base 4d577dc; SUCCESS, exit 0. Five records previewed; preservation and precondition guards passed; rollback.
+
+## 2026-12-23T14:11Z — Metadata 020: apply imprint and coauthor completions
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch020-234-apply sql/data/234_metadata_imprints_and_coauthors.sql`.
+- Isolated PostgreSQL 17 review; base 4d577dc; SUCCESS, exit 0. Five publishers, four years, three credit links, two new author identities. No source or stock change.
+
+## 2026-12-23T14:11Z — Metadata 020: global validation
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch020-validate sql/10_validate_database.sql`.
+- Isolated PostgreSQL 17 review; base 4d577dc; SUCCESS, exit 0.
+
+## 2026-12-23T14:11Z — Metadata 020: metadata audit
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch020-audit sql/diagnostics/audit_reviewed_metadata.sql`.
+- Isolated PostgreSQL 17 review; base 4d577dc; SUCCESS, exit 0. 2310 books; 1696 missing year; 972 missing publisher; 2086 blank ISBN; no invalid ISBN; 10 partial author lists unchanged.
+
+## 2026-12-23T14:11Z — Update metadata status 020
+
+- Command: `python3 scripts/review/update_metadata_status_020.py`; SUCCESS, exit 0. Recorded batch 234 and audited counts; base 4d577dc. No database changes in this script.
