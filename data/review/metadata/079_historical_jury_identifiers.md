@@ -1,6 +1,6 @@
 # Historical jury ISBN evidence (2019), reviewed 2026-12-24
 
-The [official 2019 external agrégation jury report](https://www.devenirenseignant.gouv.fr/media/8945/download) (SHA-256 `890f08a9975f79656239304f2da31b0a988cbeea9b7fc33bd98ea261f57a8776`) names physical library works with ISBNs. The saved extraction and candidate matching scripts found 309 parsed ISBN rows and 183 possible catalogue matches; layout extraction is incomplete and is only a candidate aid. The 2026 physical jury citations are checked independently; older inventory counts are not used.
+The [official 2019 internal agrégation and CAERPA jury report](https://www.devenirenseignant.gouv.fr/media/8945/download) (SHA-256 `890f08a9975f79656239304f2da31b0a988cbeea9b7fc33bd98ea261f57a8776`) names physical library works with ISBNs. The saved extraction and candidate matching scripts found 309 parsed ISBN rows and 183 possible catalogue matches; layout extraction is incomplete and is only a candidate aid. The 2026 physical jury citations are checked independently; older inventory counts are not used.
 
 | Notice | ISBN | Evidence and scope |
 |---|---|---|

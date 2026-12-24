@@ -8069,3 +8069,16 @@ Corrected preview, apply, global validation and metadata audit SUCCESS: 12 ISBNs
 - Command: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch080 sql/data/297_metadata_historical_jury_print_works_preview.sql sql/data/297_metadata_historical_jury_print_works.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`.
 - Target: isolated PostgreSQL 17 review cluster, base 66b63da074c8b85328508ca8f142341c20449da3.
 - SUCCESS (exit 0): rollback preview, application, global validation and both audits reported SUCCESS; six ISBNs and six original publication years. Guarded records, raw imports, citation, inventory and author fingerprints unchanged.
+
+## 2026-12-24 20:21:58 UTC — Verify Shapiro physical citation against original 2026 jury PDF
+
+- Script: `scripts/review/inspect_jury_2026_shapiro.py`. Command: `python3 scripts/review/inspect_jury_2026_shapiro.py`.
+- Dependencies: repository jury PDF and pdftotext. Target: read-only local source.
+- SUCCESS (exit 0): PDF page 183 identifies SHAPIRO H.N., Introduction to the theory of numbers, Dover, one declaration; p171 identifies distinct Hardy title. No stock changes.
+- Base commit: 2f4832dad84ea885f0402a867aa5c7adfd8830cd.
+
+## 2026-12-24 20:22:16 UTC — Historical jury remaining identifiers, guarded migration 298
+
+- Command: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch081 sql/data/298_metadata_historical_jury_remaining_identifiers_preview.sql sql/data/298_metadata_historical_jury_remaining_identifiers.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`.
+- Target: isolated PostgreSQL 17 review cluster, base 2f4832dad84ea885f0402a867aa5c7adfd8830cd.
+- SUCCESS (exit 0): rollback preview, application, global validation and both audits reported SUCCESS; two ISBNs and two publication years. Guarded records, raw imports, citation, inventory and author fingerprints unchanged.

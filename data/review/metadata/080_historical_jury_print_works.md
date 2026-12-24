@@ -1,6 +1,6 @@
 # Historical jury ISBN evidence (2019): further physical books
 
-The source [2019 external agrégation jury report](https://www.devenirenseignant.gouv.fr/media/8945/download) was extracted in batch 079. All six current physical jury citations have matching title, author roster (where abbreviated in the older report, the current row supplies the other authors) and imprint. Original print publication year is not a claim about a particular copy's printing date. Checked the full current audit for related titles and ISBN-10/13 equivalents; the migration independently guards against equivalent ISBN reuse.
+The source [2019 internal agrégation and CAERPA jury report](https://www.devenirenseignant.gouv.fr/media/8945/download) was extracted in batch 079. All six current physical jury citations have matching title, author roster (where abbreviated in the older report, the current row supplies the other authors) and imprint. Original print publication year is not a claim about a particular copy's printing date. Checked the full current audit for related titles and ISBN-10/13 equivalents; the migration independently guards against equivalent ISBN reuse.
 
 | Notice | ISBN | Original year | Source |
 |---|---|---|---|
