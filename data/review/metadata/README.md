@@ -215,4 +215,6 @@ Restore the baseline in a **new test database**. From the repository root, run `
 
 91. [Jury series and credits](091_jury_series_and_credits.md), migration `sql/data/308_metadata_jury_series_and_credits.sql`. Twelve print ISBNs, twelve original years and one author link; 1,879 ISBNs, 1,443 years missing. Guarded rollback preview, apply, global validation and both audits passed; replay after 307.
 
+92. [Exact print volumes and probability books](092_jury_analysis_probability.md), migration `sql/data/309_metadata_jury_analysis_probability.sql`. Eight ISBNs, eight original years; 1,871 ISBNs and 1,435 years missing. Guarded rollback preview, apply, global validation and both audits passed; replay after 308.
+
 The new pass targets missing fields on previously unreviewed undated references and new source-specific evidence, not speculative edition assignment. Before choosing any future ISBN, check `data/review/duplicate_edition_holds.md`, per-title notes and original source identities; preserve distinct media, editions and raw citations. Do not infer a missing field or invent a unique stock total. The original 2,310-record archive remains unchanged until a new full export is separately authorized, restored and verified.
