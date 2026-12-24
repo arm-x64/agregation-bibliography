@@ -127,4 +127,6 @@ Restore the baseline in a **new test database**. From the repository root, run `
 
 47. [Verified author identity and ISBN](047_verified_authority_and_isbn.md), migration `sql/data/264_metadata_verified_authority_and_isbn.sql`. One ISBN, one edition label and one corrected author link; 1,934 blank ISBNs, 2,032 unspecified editions and zero invalid ISBNs. Preview, application and global validation succeeded. Replay after 263.
 
+48. [Undated imprints and complete book rosters](048_undated_imprints_and_rosters.md), migration `sql/data/265_metadata_undated_imprints_and_rosters.sql`. 22 publishers, one edition label and six existing-author links added. 926 blank publishers, 2,031 unspecified editions, 3,745 contributor links. All guarded checks succeeded; replay after 264.
+
 The new pass targets missing fields on previously unreviewed undated references and new source-specific evidence, not speculative edition assignment. Before choosing any future ISBN, check `data/review/duplicate_edition_holds.md`, per-title notes and original source identities; preserve distinct media, editions and raw citations. Do not infer a missing field or invent a unique stock total. The original 2,310-record archive remains unchanged until a new full export is separately authorized, restored and verified.
