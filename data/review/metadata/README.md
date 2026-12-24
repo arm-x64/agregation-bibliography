@@ -187,4 +187,6 @@ Restore the baseline in a **new test database**. From the repository root, run `
 
 77. [Lamboley online course versions](077_lamboley_course_versions.md), migration `sql/data/294_metadata_lamboley_courses.sql`. Nine notices, five missing years supplied, eight clarified existing online labels; 1,583 missing years, 411 missing publishers. Guarded rollback preview, application and validation passed; replay after 293.
 
+78. [Original years of identified editions](078_explicit_edition_years.md), migration `sql/data/295_metadata_explicit_edition_years.sql`. Fifteen original edition years filled and eight existing labels clarified; 1,568 missing years. Guarded rollback preview, application and validation passed; replay after 294.
+
 The new pass targets missing fields on previously unreviewed undated references and new source-specific evidence, not speculative edition assignment. Before choosing any future ISBN, check `data/review/duplicate_edition_holds.md`, per-title notes and original source identities; preserve distinct media, editions and raw citations. Do not infer a missing field or invent a unique stock total. The original 2,310-record archive remains unchanged until a new full export is separately authorized, restored and verified.
