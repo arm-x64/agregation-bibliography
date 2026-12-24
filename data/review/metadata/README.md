@@ -133,4 +133,6 @@ Restore the baseline in a **new test database**. From the repository root, run `
 
 50. [IREMS oral preparation and dated imprints](050_irems_oral_imprints.md), migration `sql/data/267_metadata_irems_oral_imprints.sql`. 24 publishers, four print ISBNs, two edition labels; 882 blank publishers, 1,921 blank ISBNs, 2,025 unspecified editions. Guarded preview, apply and checks passed; replay after 266.
 
+51. [Classic imprints and confirmed identifiers](051_classic_imprints_and_identifiers.md), migration `sql/data/268_metadata_classic_imprints_and_identifiers.sql`. 13 publishers, one ISBN and one edition label; 869 blank publishers, 1,920 blank ISBNs, 2,024 unspecified editions. All guarded checks passed; replay after 267.
+
 The new pass targets missing fields on previously unreviewed undated references and new source-specific evidence, not speculative edition assignment. Before choosing any future ISBN, check `data/review/duplicate_edition_holds.md`, per-title notes and original source identities; preserve distinct media, editions and raw citations. Do not infer a missing field or invent a unique stock total. The original 2,310-record archive remains unchanged until a new full export is separately authorized, restored and verified.
