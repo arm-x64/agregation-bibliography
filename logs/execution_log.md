@@ -8063,3 +8063,9 @@ Corrected preview, apply, global validation and metadata audit SUCCESS: 12 ISBNs
 - Command: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch079 sql/data/296_metadata_historical_jury_identifiers_preview.sql sql/data/296_metadata_historical_jury_identifiers.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`.
 - Target: isolated PostgreSQL 17 review cluster, base c01004034fb7230a6549b3430cb2cfc3104eddf9.
 - SUCCESS (exit 0): rollback preview, application, global validation and both audits reported SUCCESS; four ISBNs, one date; guarded records, original raw imports, citation, inventory and author fingerprints unchanged.
+
+## 2026-12-24 20:07:52 UTC — Historical jury print works, guarded migration 297
+
+- Command: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch080 sql/data/297_metadata_historical_jury_print_works_preview.sql sql/data/297_metadata_historical_jury_print_works.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`.
+- Target: isolated PostgreSQL 17 review cluster, base 66b63da074c8b85328508ca8f142341c20449da3.
+- SUCCESS (exit 0): rollback preview, application, global validation and both audits reported SUCCESS; six ISBNs and six original publication years. Guarded records, raw imports, citation, inventory and author fingerprints unchanged.
