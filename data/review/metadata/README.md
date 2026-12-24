@@ -141,4 +141,6 @@ Restore the baseline in a **new test database**. From the repository root, run `
 
 54. [Computer science original documents and imprints](054_cs_original_documents.md), migration `sql/data/271_metadata_cs_original_documents.sql`. 19 publishers, four added contributor links, one corrected link and title, one resolved contributor and volume/subtitle. Guarded preview retry, application and validation passed; 815 missing publishers, 6 unresolved author strings. Replay after 270.
 
+55. [Mathematical imprints and dated original lesson evidence](055_math_imprints.md), migration `sql/data/272_metadata_math_imprints.sql`. 19 publishers filled; 796 blank publishers. All guarded checks passed; replay after 271.
+
 The new pass targets missing fields on previously unreviewed undated references and new source-specific evidence, not speculative edition assignment. Before choosing any future ISBN, check `data/review/duplicate_edition_holds.md`, per-title notes and original source identities; preserve distinct media, editions and raw citations. Do not infer a missing field or invent a unique stock total. The original 2,310-record archive remains unchanged until a new full export is separately authorized, restored and verified.
