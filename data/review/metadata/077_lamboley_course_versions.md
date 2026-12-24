@@ -1,0 +1,21 @@
+# Batch 077 — Lamboley online course versions
+
+Base 293 / 244ea334. Original bibliography in `data/original/pdf/webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.pdf`, pages 535–537. Exact link annotations extracted by saved scripts; two downloads succeeded and eight were unavailable or non-PDF. Further checks used indexed primary-source pages and migrated academic sites. No publication imprint is inferred from hosting or author affiliation.
+
+| Notice | Evidence and decision |
+|---|---|
+| 3004 | [Exact linked Boyer course](https://www.math.univ-toulouse.fr/~fboyer/_media/enseignements/agreg/cours_an_agreg_fboyer_2014.pdf), title page 14 October 2014, Aix-Marseille Université. SHA256 584e308ae4c78ce1c11490c61eb085024331c4888322ee7cc2727ff27a61b6f3. |
+| 3005 | [Exact linked Boyer EDO course](https://www.math.univ-toulouse.fr/~fboyer/_media/enseignements/agreg/cours_edo_agreg_fboyer.pdf), title page 19 October 2017. SHA256 3e3c86863d9cd1c45d7e2477d1b478772d43c51d1f582d83e25c191a91724cb2. Both Boyer PDFs predate their cited access dates; university on cover is affiliation, not established publisher. |
+| 3011 | [Exact linked Danchin PDF indexed title page](https://perso.math.u-pem.fr/danchin.raphael/cours/equadiff.pdf#page=1) says L3, 2010–2011. [Author teaching list](https://perso.math.u-pem.fr/danchin.raphael/teaching.html) explicitly identifies the 2011 version. |
+| 3021 | [Exact Frouvelle title page](https://www.ceremade.dauphine.fr/~amic/enseignement/MNO2017/MNO2017.pdf#page=1), semester 2, L3 2016–2017, 5 May 2017. |
+| 3027 | [Author teaching page](https://www.ceremade.dauphine.fr/~gontier/enseignement.html) links the exact PDF, course L3 Dauphine 2017–2020. Actual version year not established; course range in label only. |
+| 3036 | Original Lamboley bibliographic entry [Laz] explicitly gives agrégation 2021 polycopié; year 2021, no publisher or exact date. |
+| 3041 | [Exact Matheron link, HTTPS](https://matheron.perso.math.cnrs.fr/enseignement_fichiers/topanafonc.pdf) confirms notes de cours, no date. |
+| 3042 | [Author's current teaching page](https://perso.imj-prg.fr/vincent-minerbe/enseignement/) links [same 3M266 filename under migrated site](https://perso.imj-prg.fr/vincent-minerbe/wp-content/uploads/minerbe-pub/Analysecomplexe/3M266.pdf): Université Pierre et Marie Curie, Licence, 2017–2018. Academic year in version label; leave single-year field absent. |
+| 3047 | [Perrin's matching document on migrated site](https://www.imo.universite-paris-saclay.fr/~daniel.perrin/Conferences/logistiqueDP.pdf) identifies conference text. [Author conference list](https://www.imo.universite-paris-saclay.fr/~daniel.perrin/conferences.html) identifies March and August 2008 talks but points to logistiqueDP2.pdf, so no assertion about publication year of exact original version. |
+
+Holds: 3016 Féjoz and 3061 Tonon exact original PDFs inaccessible; no date or publisher established. The original source includes access dates which are not publication dates. No ISBN assignment to online courses. Dated print notices in this range were already examined in batches 014–016, 029–045 and 051 (notably 3006, 3010, 3012, 3022, 3029, 3034, 3040, 3044–3046, 3049, 3051–3052, 3058). Keep their medium, overlap and year holds. 3037 cites 1993 in Lamboley but current ISBN and 1977 original fourth edition verified in batch 014; original citation retained, no printing inference. No new ISBN or merge here.
+
+Additional corroboration not warranting a change: 2040 already has Claudine Ruget and Springer including the raw Scribd attribution "Catherine"; [Patrois mirror](https://fr.doczz.net/doc/903116/bibliographie-pour-l-agr%C3%A9gation---nicolas-patrois) gives C. Ruget. [Historical listing](https://ttabvue.uspto.gov/ttabvue/ttabvue-91156493-OPP-16.pdf#page=16) confirms Schrafstetter's distinctive title (3199), but not publisher, ISBN or publication date; retain hold.
+
+Guarded preview rolled back, application committed to isolated test copy, validation and audits succeeded. Nine notices enriched, five dates and eight clarified labels. 2,310 records, 411 missing publishers, 1,583 missing years, no changes to source, inventory, author or credit fingerprints.
