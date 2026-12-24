@@ -157,4 +157,6 @@ Restore the baseline in a **new test database**. From the repository root, run `
 
 62. [Mathematical imprints and Ciarlet/Pearson contributor rosters](062_math_imprints_rosters.md), migration `sql/data/279_metadata_math_imprints_rosters.sql`. 34 publishers, five years, five clarified existing edition fields, seven contributor links and one new authority; 627 missing publishers, 1,671 missing years, 3,810 credits. All guarded checks passed; replay after 278.
 
+63. [Further mathematical imprints](063_math_imprints.md), migration `sql/data/280_metadata_math_imprints.sql`. Eleven publishers, two years and one clarified existing edition label; 616 blank publishers, 1,669 missing years. All guarded checks passed; replay after 279.
+
 The new pass targets missing fields on previously unreviewed undated references and new source-specific evidence, not speculative edition assignment. Before choosing any future ISBN, check `data/review/duplicate_edition_holds.md`, per-title notes and original source identities; preserve distinct media, editions and raw citations. Do not infer a missing field or invent a unique stock total. The original 2,310-record archive remains unchanged until a new full export is separately authorized, restored and verified.
