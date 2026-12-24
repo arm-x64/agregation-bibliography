@@ -205,4 +205,6 @@ Restore the baseline in a **new test database**. From the repository root, run `
 
 86. [Historical jury edition dates](086_historical_jury_edition_dates.md), migration `sql/data/303_metadata_historical_jury_edition_dates.sql`. 14 original publication years and one edition label; 1,485 missing years and 1,979 unspecified edition labels. Guarded rollback preview, application and validation passed; replay after 302.
 
+87. [Historical jury identified imprints](087_historical_jury_imprints.md), migration `sql/data/304_metadata_historical_jury_imprints.sql`. Nine original publication years and two edition labels; 1,476 missing years and 1,977 unspecified edition labels. Guarded rollback preview, application and validation passed; replay after 303.
+
 The new pass targets missing fields on previously unreviewed undated references and new source-specific evidence, not speculative edition assignment. Before choosing any future ISBN, check `data/review/duplicate_edition_holds.md`, per-title notes and original source identities; preserve distinct media, editions and raw citations. Do not infer a missing field or invent a unique stock total. The original 2,310-record archive remains unchanged until a new full export is separately authorized, restored and verified.
