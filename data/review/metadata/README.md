@@ -151,4 +151,6 @@ Restore the baseline in a **new test database**. From the repository root, run `
 
 59. [Mathematical imprints and identified editions](059_math_imprints_new_series.md), migration `sql/data/276_metadata_math_imprints.sql`. 21 publishers, seven dates, six edition labels; 708 blank publishers, 1,681 missing years, 2,016 unspecified editions. All guarded checks passed; replay after 275.
 
+60. [OCR corrections and complete contributor rosters](060_ocr_and_rosters.md), migration `sql/data/277_metadata_ocr_and_rosters.sql`. 15 missing publishers, six corrected publishers, one title, one author authority correction, one new authority, 14 contributor links; 693 blank publishers, 3,802 credits. All guarded checks passed; replay after 276.
+
 The new pass targets missing fields on previously unreviewed undated references and new source-specific evidence, not speculative edition assignment. Before choosing any future ISBN, check `data/review/duplicate_edition_holds.md`, per-title notes and original source identities; preserve distinct media, editions and raw citations. Do not infer a missing field or invent a unique stock total. The original 2,310-record archive remains unchanged until a new full export is separately authorized, restored and verified.
