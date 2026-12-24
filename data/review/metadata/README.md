@@ -137,4 +137,6 @@ Restore the baseline in a **new test database**. From the repository root, run `
 
 52. [French imprints and complete contributor rosters](052_french_imprints_and_rosters.md), migration `sql/data/269_metadata_french_imprints_and_rosters.sql`. 25 publishers and 12 contributor links; 844 blank publishers, 3,774 links. All guarded checks passed; replay after 268.
 
+53. [Computer science imprints and contributor rosters](053_cs_imprints_and_rosters.md), migration `sql/data/270_metadata_cs_imprints_and_rosters.sql`. Ten publishers, one edition and nine contributor links (three new authorities); 834 blank publishers, 2,023 unspecified editions, 3,783 links. All guarded checks passed; replay after 269.
+
 The new pass targets missing fields on previously unreviewed undated references and new source-specific evidence, not speculative edition assignment. Before choosing any future ISBN, check `data/review/duplicate_edition_holds.md`, per-title notes and original source identities; preserve distinct media, editions and raw citations. Do not infer a missing field or invent a unique stock total. The original 2,310-record archive remains unchanged until a new full export is separately authorized, restored and verified.
