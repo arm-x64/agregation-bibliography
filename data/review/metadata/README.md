@@ -209,4 +209,6 @@ Restore the baseline in a **new test database**. From the repository root, run `
 
 88. [Identified editions and journal articles](088_identified_books_articles.md), migration `sql/data/305_metadata_identified_books_articles.sql`. Six original years, two publishers, one edition label, one completed title and two journal notes; 1,470 missing years, 408 missing publishers. Guarded rollback preview, application, global validation and both audits passed; replay after 304.
 
+89. [Periodicals and identified book credits](089_periodicals_and_credits.md), migration `sql/data/306_metadata_periodicals_and_credits.sql`. Four original years, three publishers, one ISBN, one author link and three normalized titles; 405 publishers, 1,466 years, 1,906 ISBNs missing. Guarded rollback preview, apply, global validation and both audits succeeded; replay after 305.
+
 The new pass targets missing fields on previously unreviewed undated references and new source-specific evidence, not speculative edition assignment. Before choosing any future ISBN, check `data/review/duplicate_edition_holds.md`, per-title notes and original source identities; preserve distinct media, editions and raw citations. Do not infer a missing field or invent a unique stock total. The original 2,310-record archive remains unchanged until a new full export is separately authorized, restored and verified.
