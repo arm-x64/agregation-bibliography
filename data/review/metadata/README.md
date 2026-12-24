@@ -183,4 +183,6 @@ Restore the baseline in a **new test database**. From the repository root, run `
 
 75. [Remaining print imprints](075_remaining_print_imprints.md), migration `sql/data/292_metadata_remaining_print_imprints.sql`. Twelve publishers filled, revised edition clarified and its original year supplied; 436 missing publishers and 1,592 missing years. Guarded rollback preview, application and validation passed; replay after 291.
 
+76. [Scribd bibliography imprints](076_scribd_print_imprints.md), migration `sql/data/293_metadata_scribd_print_imprints.sql`. 25 publishers filled, four original dates of expressly cited editions or fascicles; 411 missing publishers and 1,588 missing years. Guarded rollback preview, application and validation passed; replay after 292.
+
 The new pass targets missing fields on previously unreviewed undated references and new source-specific evidence, not speculative edition assignment. Before choosing any future ISBN, check `data/review/duplicate_edition_holds.md`, per-title notes and original source identities; preserve distinct media, editions and raw citations. Do not infer a missing field or invent a unique stock total. The original 2,310-record archive remains unchanged until a new full export is separately authorized, restored and verified.
