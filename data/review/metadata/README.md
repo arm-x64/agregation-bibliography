@@ -173,4 +173,6 @@ Restore the baseline in a **new test database**. From the repository root, run `
 
 70. [Exact linked course, article and book evidence](070_linked_documents.md), migration `sql/data/287_metadata_linked_documents.sql`. 30 document notices enriched, 29 exact title changes, 18 years, ten version labels, one imprint, three credits; 514 blank publishers, 40 notices without author, 3,846 credits. Guarded rollback preview, application and validation passed; replay after 286.
 
+71. [Remaining original linked documents](071_remaining_linked_documents.md), migration `sql/data/288_metadata_remaining_linked_documents.sql`. 40 notices enriched, 35 title changes, 24 dates, 11 version labels, three author credits; 37 notices without author, 3,849 contributor links. Guarded rollback preview, application and validation passed; replay after 287.
+
 The new pass targets missing fields on previously unreviewed undated references and new source-specific evidence, not speculative edition assignment. Before choosing any future ISBN, check `data/review/duplicate_edition_holds.md`, per-title notes and original source identities; preserve distinct media, editions and raw citations. Do not infer a missing field or invent a unique stock total. The original 2,310-record archive remains unchanged until a new full export is separately authorized, restored and verified.
