@@ -7915,3 +7915,8 @@ Corrected preview, apply, global validation and metadata audit SUCCESS: 12 ISBNs
 - Dependencies: isolated PostgreSQL 17 checkpoint, migrations 214–262.
 - Result: SUCCESS (exit 0); runner output in batch045-final.
 - Base Git commit: f54309c7d79519348a118f0412133131d3aa21ed.
+
+- 2026-12-24T10:12:03Z — Reprise metadata: `bash scripts/bash/rebuild_metadata_checkpoint_262.sh ../bib-pg17-20261224`; isolated test, parent 608831a; exit 0. SUCCESS: verified dump, replayed migrations 214–262, validation and audit; output retained in test workspace.
+- 2026-12-24 — Rebuild verification: `sha256sum -c dump/agregation-reviewed-2310.dump.sha256` from repository root failed because checksum filename is relative to the dump directory; no data modified. Retried successfully in `scripts/bash/rebuild_metadata_checkpoint_262.sh`. Read-only audit output verified counts 2310/3082/3211/564/1178/3739 and previous protected fingerprints. Examined undated publisher candidates and original evidence using saved `sql/diagnostics/audit_reviewed_metadata.sql` output; no automatic edits from source titles.
+
+- 2026-12-24T10:13:45Z — Metadata 263: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch046 sql/data/263_metadata_undated_imprints_preview.sql sql/data/263_metadata_undated_imprints.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test, parent 608831a; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. Thirteen publishers filled, all other book fields and protected source/inventory/author/credit fingerprints unchanged.
