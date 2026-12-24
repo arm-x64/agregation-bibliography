@@ -1,0 +1,31 @@
+# Mathematical imprints and Pham's author credit (281)
+
+2026-12-24: 23 previously blank publishers filled on existing records; no changes to other metadata, source rows or stock. Undated citations do not establish an edition, printing or medium.
+
+| Record | Evidence |
+|---|---|
+| 1289 | [Sudoc 013006177](https://www.sudoc.fr/013006177) identifies Pham Mâu Quân as author and Lichnerowicz as preface writer; [Persée authority](https://femenrev.persee.fr/authority/25144) and [contemporary bulletin](https://selfranga-prod11.ethz.ch/cntmng?pid=ens-001%3A1968%3A14%3A%3A139#page=10) corroborate that role. [Ziguinchor university catalogue](https://bibliotheque.uasz.sn/index.php?id=14568&lvl=author_see) and [CIRM](https://bibli.cirm-math.fr/record.htm?record=19253605146910718879) corroborate Dunod; 1968/1969 references differ. Pham remains sole author, year/edition/ISBN blank. |
+| 1352 | [Hermann](https://www.editions-hermann.fr/livre/introduction-a-la-theorie-des-groupes-de-lie-classique-rached-mneimne) confirms both author identities and the expanded title. |
+| 1360 | [University catalogue](https://catalogue.univ-mosta.dz/bc/index.php?id=808&lvl=indexint_see&main=0) and [university memorial bibliography](https://www.lacl.fr/cegielski/JourneeRechercheHonneur/Denis.pdf#page=3) identify Bouvier/Richard's Groupes, observation, théorie, pratique; 1974 and [1994](https://maktabati.univ-usto.dz/pmb_centrale/index.php?id=199&lvl=coll_see) Hermann. |
+| 1362 | [IREM bibliography](https://www-irem.univ-paris13.fr/site_spip/IMG/pdf/cuculiere1975inclusion-exclusion.pdf#page=31), the two Comtet volumes, PUF. |
+| 1365 | [EDP Sciences](https://laboutique.edpsciences.fr/produit/89/9782759801060/probabilite), identifies exercise collection as Carrieu, distinct from Barbe–Ledoux course. Preserve raw title. |
+| 1379 | [Springer](https://link.springer.com/book/9783540423355), exact title and contributors. |
+| 1380 | [BnF](https://catalogue.bnf.fr/affinerAdv.do?afficheRegroup=false&corpus=&critereRecherche=&dateCreaSpec=&dateEnregistrement=&datepub=&facDocs=&facNots=&facPays=&facSpec=&index=&issn=&langue0=&langue1=&langue2=&langue3=&langue4=&listeAffinages=AUT3_12056600&mots0=NRC%3B-1%3B2%3B1960-6826&mots1=&mots2=&mots3=&mots4=&nbResultParPage=10&numNotice=&pageRech=rav&statutAuto=&suppPhys=&triResultParPage=&trouveDansFiltre=&typeAuto=&typeDatePer=&typeNotice=&typoAudio=&typoIcono=&typoMus=&typoNumis=&typoPerio=) and [publisher catalogue](https://webusers.imj-prg.fr/~rached.mneimne/CM/IMG/pdf/catalogue.pdf#page=1). |
+| 1381 | [Cassini](https://cassini.fr/110-algebre-et-geometrie-lineaires.html) and [university catalogue](https://biblio.estin.dz/index.php?id=365&lvl=notice_display), French translation only. |
+| 1382 | Springer [third](https://link.springer.com/book/10.1007/978-3-319-11080-6) and [fourth](https://link.springer.com/book/10.1007/978-3-031-41026-0) editions. |
+| 1385 | [IREM acquisition record](https://mathinfo.unistra.fr/irem/bibliotheque/nouvelles-acquisitions/acquisitions-anterieures) and [2020 manifestation](https://public-procure-production.azurewebsites.net/product/622300/debreil-alain-le-groupe-symetrique-s4-et-ses-metamorphoses-une-introduction-a-la-symetrie) confirm common Calvage & Mounet imprint, differing editions; no author ordering change. |
+| 1390 | [Cambridge University Press](https://www.cambridge.org/en/titles/groups-graphs-and-trees-introduction-geometry-infinite-groups), hardcover, paperback and digital manifestations; no ISBN assumption. |
+| 1399 | [BnF](https://catalogue.bnf.fr/rechercher.do?motRecherche=Choimet%2C+Denis), and [Calvage & Mounet](https://www.calvage-et-mounet.fr/analyse-mathematique-grands-theoremes-du-siecle-denis-choimet-et-herve-queffelec), multiple editions. |
+| 1406 | [Ziguinchor university catalogue](https://bibliotheque.uasz.sn/index.php?id=13644&lvl=notice_display). |
+| 1407 | [Vuibert](https://www.vuibert.fr/livre/9782311405279-probabilites-classes-preparatoires-scientifiques), [university catalogue](https://biblio.estin.dz/index.php?id=160&lvl=notice_display). |
+| 1411 | [Dunod catalogue](https://www.dunod.com/collection/sciences-sup?page=13), qualified title Analyse complexe pour la Licence 3; no merge with 1347. |
+| 1413 | [BnF](https://catalogue.bnf.fr/ark:/12148/cb43704324w) and [original imprint listing](https://www.editions-ellipses.fr/fr/accueil/2896-elements-d-analyse-et-d-algebre-et-de-theorie-des-nombres-9782730215633.html). Éditions de l'École polytechnique, not distributor Ellipses. |
+| 1419 | [Wiley](https://www.wiley.com/en-fr/introduction-to-geometry-2nd-edition-p-9780471504580), [first edition](https://obnb.uk/p12213767-introduction-to-geometry). |
+| 1420 | [Author university page](https://www.math.univ-paris13.fr/~boyer/calvage.html) and [publisher press sheet](https://webusers.imj-prg.fr/~rached.mneimne/CM/IMG/pdf/boyer-2014-press.pdf#page=1). |
+| 1421 | [Publisher](https://www.calvage-et-mounet.fr/geometrie-analytique-classique-jean-denis-eiden) and [Publimath](https://publimath.fr/avm09023/). |
+| 1426 | [Ellipses catalogue](https://www.editions-ellipses.fr/fr/15-mathematiques?page=38&resultsPerPage=50) exact title and two authors. |
+| 1428 | [CNRS Analysis Situs bibliography](https://analysis-situs.pages.math.cnrs.fr/site/Livres-de-reference.html) and [ISAE library](https://bibliotheque.ensma.fr/index.php?id=1897&lvl=categ_see). |
+| 1429 | [Springer](https://link.springer.com/book/10.1007/978-0-387-68120-7) and [Dresden library](https://katalog.slub-dresden.de/en/id/0-182691454), different printings. |
+| 1430 | [Springer](https://link.springer.com/book/10.1007/978-1-4612-0899-0), hardcover and softcover/reprint. |
+
+Hold 1254 (Lafontaine: [PUG 1996](https://publimath.fr/avm97007/), [EDP new edition 2010](https://laboutique.edpsciences.fr/produit/396/9782759801206/introduction-aux-varietes-differentielles)); 1351 possible misquoted Gramain title; generic 1356, 1361, 1368–1370; multiple publisher possibilities 1367, 1374, 1377–1378, 1383, 1387, 1395, 1404, 1417–1418, 1423–1425, 1427; 1393 verify title versus Topologie et analyse; 1397, 1400, 1412 likely courses or alternate manifestations; 1408 author offers distinct self-published digital revision. No speculative field filled.
