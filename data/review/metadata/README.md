@@ -181,4 +181,6 @@ Restore the baseline in a **new test database**. From the repository root, run `
 
 74. [Probability, analysis and Monier imprints](074_probability_and_monier.md), migration `sql/data/291_metadata_probability_and_monier.sql`. 28 notices, 24 publishers filled, two imprint corrections, two online labels, one year and one existing-author link; 448 blank publishers, 1,593 missing years, 3,857 contributor links. Guarded rollback preview, application and validation passed; replay after 290.
 
+75. [Remaining print imprints](075_remaining_print_imprints.md), migration `sql/data/292_metadata_remaining_print_imprints.sql`. Twelve publishers filled, revised edition clarified and its original year supplied; 436 missing publishers and 1,592 missing years. Guarded rollback preview, application and validation passed; replay after 291.
+
 The new pass targets missing fields on previously unreviewed undated references and new source-specific evidence, not speculative edition assignment. Before choosing any future ISBN, check `data/review/duplicate_edition_holds.md`, per-title notes and original source identities; preserve distinct media, editions and raw citations. Do not infer a missing field or invent a unique stock total. The original 2,310-record archive remains unchanged until a new full export is separately authorized, restored and verified.
