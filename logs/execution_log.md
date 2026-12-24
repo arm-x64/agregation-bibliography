@@ -8041,3 +8041,25 @@ Corrected preview, apply, global validation and metadata audit SUCCESS: 12 ISBNs
 - 2026-12-24T19:19:50Z — Metadata 294: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch077 sql/data/294_metadata_lamboley_courses_preview.sql sql/data/294_metadata_lamboley_courses.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated PG17 test after 293, parent 244ea334; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. Nine notices, five course dates and eight clarified online labels. All raw citations, inventory and contributor data preserved.
 
 - 2026-12-24T19:36:15Z — Metadata 295: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch078 sql/data/295_metadata_explicit_edition_years_preview.sql sql/data/295_metadata_explicit_edition_years.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated PG17 test after 294, parent c51a434; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. Fifteen explicitly identified edition or volume original years; eight edition labels clarified. All raw citations, inventory and contributor data preserved.
+
+## 2026-12-24 19:50:51 UTC — Historical jury report retrieval
+
+- Script: `scripts/review/extract_jury_2019.py`.
+- Command: `python3 scripts/review/extract_jury_2019.py ../bib-pg17-20261224/jury-2019`.
+- Dependencies: official public 2019 jury PDF, curl, pdftotext. Target: isolated review files (no database writes).
+- SUCCESS (exit 0): SHA-256 890f08a9975f79656239304f2da31b0a988cbeea9b7fc33bd98ea261f57a8776, 372 ISBN-bearing candidate lines. Candidate lines are not validated identifiers.
+- Base commit: c01004034fb7230a6549b3430cb2cfc3104eddf9.
+
+## 2026-12-24 19:51:09 UTC — Match historical jury identifiers to current references
+
+- Script: `scripts/review/match_jury_2019.py`.
+- Command: `python3 scripts/review/match_jury_2019.py ../bib-pg17-20261224/jury-2019/jury-2019.txt ../bib-pg17-20261224/batch078/04-audit_reviewed_metadata.log > ../bib-pg17-20261224/jury-2019/matches.jsonl`.
+- Target: isolated read-only candidate review; dependencies: extracted public report and checkpoint after migration 295.
+- SUCCESS (exit 0): 309 parsed ISBN rows compared to 2,310 notices, candidate matches require manual corroboration; layout parsing can miss multiline rows.
+- Base commit: c01004034fb7230a6549b3430cb2cfc3104eddf9.
+
+## 2026-12-24 19:51:48 UTC — Historical jury identifier guarded migration 296
+
+- Command: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch079 sql/data/296_metadata_historical_jury_identifiers_preview.sql sql/data/296_metadata_historical_jury_identifiers.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`.
+- Target: isolated PostgreSQL 17 review cluster, base c01004034fb7230a6549b3430cb2cfc3104eddf9.
+- SUCCESS (exit 0): rollback preview, application, global validation and both audits reported SUCCESS; four ISBNs, one date; guarded records, original raw imports, citation, inventory and author fingerprints unchanged.
