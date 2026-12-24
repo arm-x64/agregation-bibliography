@@ -131,4 +131,6 @@ Restore the baseline in a **new test database**. From the repository root, run `
 
 49. [Dated imprints, exact source formats and missing credits](049_dated_imprints_and_rosters.md), migration `sql/data/266_metadata_dated_imprints_and_rosters.sql`. 20 publishers, nine ISBNs (two verified CYU digital), four edition labels, one date correction and 17 contributor links (three new authorities). 906 blank publishers, 1,925 blank ISBNs, 2,027 unspecified editions and 3,762 credits. All guarded checks succeeded; replay after 265.
 
+50. [IREMS oral preparation and dated imprints](050_irems_oral_imprints.md), migration `sql/data/267_metadata_irems_oral_imprints.sql`. 24 publishers, four print ISBNs, two edition labels; 882 blank publishers, 1,921 blank ISBNs, 2,025 unspecified editions. Guarded preview, apply and checks passed; replay after 266.
+
 The new pass targets missing fields on previously unreviewed undated references and new source-specific evidence, not speculative edition assignment. Before choosing any future ISBN, check `data/review/duplicate_edition_holds.md`, per-title notes and original source identities; preserve distinct media, editions and raw citations. Do not infer a missing field or invent a unique stock total. The original 2,310-record archive remains unchanged until a new full export is separately authorized, restored and verified.
