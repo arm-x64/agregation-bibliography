@@ -225,4 +225,6 @@ Restore the baseline in a **new test database**. From the repository root, run `
 
 96. [Henrici, Lehning and independently verified print volumes](096_jury_henrici_lehning.md), migration `sql/data/313_metadata_jury_henrici_lehning.sql`. Ten ISBNs, twelve years; 1,831 ISBNs and 1,397 years missing. Duplicate guard rejected first preview; diagnostic, revised rollback preview, apply, global validation and both audits passed; replay after 312.
 
+97. [Verified probability, analysis and algebra print works](097_jury_probability_algebra.md), migration `sql/data/314_metadata_jury_probability_algebra.sql`. Thirteen ISBNs, thirteen years; 1,818 ISBNs and 1,384 years missing. Guarded rollback preview, apply, global validation and both audits passed; replay after 313.
+
 The new pass targets missing fields on previously unreviewed undated references and new source-specific evidence, not speculative edition assignment. Before choosing any future ISBN, check `data/review/duplicate_edition_holds.md`, per-title notes and original source identities; preserve distinct media, editions and raw citations. Do not infer a missing field or invent a unique stock total. The original 2,310-record archive remains unchanged until a new full export is separately authorized, restored and verified.
