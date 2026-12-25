@@ -229,4 +229,6 @@ Restore the baseline in a **new test database**. From the repository root, run `
 
 98. [Distinct Monier and Pólya–Szegő volumes](098_jury_monier_polya.md), migration `sql/data/315_metadata_jury_monier_polya.sql`. Thirteen ISBNs, thirteen years, two title corrections and two contributor links; 1,805 ISBNs and 1,371 years missing. Duplicate guard rejected first preview; diagnostic, revised rollback preview, apply, global validation and both audits passed; replay after 314.
 
+99. [Verified Ramis to Schwartz print records](099_jury_ramis_to_schwartz.md), migration `sql/data/316_metadata_jury_ramis_to_schwartz.sql`. Twelve ISBNs, six years, one publisher OCR correction; 1,793 ISBNs and 1,365 years missing. Guarded rollback preview, apply, global validation and both audits passed; replay after 315.
+
 The new pass targets missing fields on previously unreviewed undated references and new source-specific evidence, not speculative edition assignment. Before choosing any future ISBN, check `data/review/duplicate_edition_holds.md`, per-title notes and original source identities; preserve distinct media, editions and raw citations. Do not infer a missing field or invent a unique stock total. The original 2,310-record archive remains unchanged until a new full export is separately authorized, restored and verified.
