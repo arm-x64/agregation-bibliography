@@ -8082,3 +8082,15 @@ Corrected preview, apply, global validation and metadata audit SUCCESS: 12 ISBNs
 - Command: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch081 sql/data/298_metadata_historical_jury_remaining_identifiers_preview.sql sql/data/298_metadata_historical_jury_remaining_identifiers.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`.
 - Target: isolated PostgreSQL 17 review cluster, base 2f4832dad84ea885f0402a867aa5c7adfd8830cd.
 - SUCCESS (exit 0): rollback preview, application, global validation and both audits reported SUCCESS; two ISBNs and two publication years. Guarded records, raw imports, citation, inventory and author fingerprints unchanged.
+
+## 2026-12-26 08:39:46 UTC — Rebuild and restore metadata checkpoint 320
+
+- Isolated PostgreSQL test, base 05a795efb34c24bc49c2e43033f04596335317e3. Command: `bash scripts/bash/export_metadata_checkpoint_320.sh ../pg/root/usr/lib/postgresql/17/bin ../export320`. Private logs in /tmp/catalogue320.KV956K2Q.
+- Tools: pg_dump (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1). Input: dump/agregation-reviewed-2310.dump (213).
+- 2026-12-26 08:39:47 UTC — FAILURE (exit 1) during initialization. No release. Inspect private logs in /tmp/catalogue320.KV956K2Q.
+- Environment prefix for the command above: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu"` (unpacked Debian libpq5, postgresql-17 and postgresql-client-17 17.12-0+deb13u1). SHA-256 and initdb passed. pg_ctl failed: Unix socket creation not permitted. No database restored or SQL applied. Cluster retained.
+
+## 2026-12-26 08:40:00 UTC — Test-only loopback transport
+
+- Base 05a795efb34c24bc49c2e43033f04596335317e3. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/check_editorial_export_transport.sh ../pg/root/usr/lib/postgresql/17/bin /tmp/catalogue320.KV956K2Q/cluster /tmp/catalogue320.KV956K2Q/loopback.log`.
+- SUCCESS (exit 0), PostgreSQL 17.12 started and stopped, pg_isready detected the server. Host authentication rejected the probe as configured. No SQL or migrations. Use SCRAM on a new loopback-only cluster.

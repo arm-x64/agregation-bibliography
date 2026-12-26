@@ -47,11 +47,16 @@ done
 
 phase=initialization
 unset PGHOSTADDR PGDATABASE PGSERVICE PGSERVICEFILE PGOPTIONS PGPASSWORD PGDATA
-export PGHOST="$scratch" PGPORT=55439 PGUSER=postgres PGTZ=UTC
-"$pg/initdb" -D "$scratch/cluster" -U postgres --locale=C.utf8 --auth-local=trust --auth-host=reject > "$scratch/init.log"
+export PGHOST=127.0.0.1 PGPORT=55439 PGUSER=postgres PGTZ=UTC
+# Standalone containers may forbid Unix sockets. Only listen on loopback.
+password=$(od -An -N32 -tx1 /dev/urandom | tr -d ' \n')
+"$pg/initdb" -D "$scratch/cluster" -U postgres --locale=C.utf8 \
+    --auth=scram-sha-256 --pwfile=- <<< "$password" > "$scratch/init.log"
 "$pg/pg_ctl" -D "$scratch/cluster" -l "$scratch/server.log" \
-    -o "-h '' -k $scratch -p $PGPORT -c jit=off" -w start
+    -o "-h 127.0.0.1 -k '' -p $PGPORT -c jit=off" -w start
 started=yes
+export PGPASSWORD="$password"
+unset password
 
 # Record every restore, SQL execution and dump, including failures.
 run() {
