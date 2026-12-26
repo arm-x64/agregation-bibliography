@@ -106,6 +106,8 @@ for n in {214..320}; do
     sql enriched "${migration[n]}" "$n"
 done
 verify enriched
+phase="comparison with the recorded step-320 catalogue"
+cmp dump/agregation-enriched-2310-320.fingerprints.txt "$scratch/enriched.txt"
 name=agregation-enriched-2310-320.dump
 run "$pg/pg_dump" -Fc --no-owner --no-acl -d enriched -f "$scratch/$name"
 restore restored "$scratch/$name"
@@ -113,6 +115,8 @@ verify restored
 phase="round-trip comparison"
 cmp "$scratch/enriched.txt" "$scratch/restored.txt"
 cmp "$scratch/enriched.audit.txt" "$scratch/restored.audit.txt"
+cmp "$scratch/enriched.metadata.txt" "$scratch/restored.metadata.txt"
+cmp "$scratch/enriched.validation.txt" "$scratch/restored.validation.txt"
 cat "$scratch/restored.audit.txt"
 phase="checksum and delivery"
 (cd "$scratch" && sha256sum "$name" > "$name.sha256" && sha256sum -c "$name.sha256")
