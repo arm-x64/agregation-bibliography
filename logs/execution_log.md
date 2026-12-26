@@ -8101,3 +8101,88 @@ Corrected preview, apply, global validation and metadata audit SUCCESS: 12 ISBNs
 - Tools: pg_dump (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1). Input: dump/agregation-reviewed-2310.dump (213).
 - 2026-12-26 08:40:17 UTC — FAILURE (exit 1) during initialization. No release. Inspect private logs in /tmp/catalogue320.LwgIwcUh.
 - Full command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/export_metadata_checkpoint_320.sh ../pg/root/usr/lib/postgresql/17/bin ../export320`. initdb treated "-" as a literal file name. No server started or SQL applied.
+
+## 2026-12-26 08:40:24 UTC — Rebuild and restore metadata checkpoint 320
+
+- Isolated PostgreSQL test, base 034d01b902df0710b7b26191b7415dd5ddb15ed1. Command: `bash scripts/bash/export_metadata_checkpoint_320.sh ../pg/root/usr/lib/postgresql/17/bin ../export320`. Private logs in /tmp/catalogue320.0sUfJw4r.
+- Tools: pg_dump (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1). Input: dump/agregation-reviewed-2310.dump (213).
+- 2026-12-26 08:40:25 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/createdb -T template0 enriched`
+- 2026-12-26 08:40:25 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/pg_restore -1 --no-owner --no-acl -d enriched dump/agregation-reviewed-2310.dump`
+- 2026-12-26 08:40:25 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/diagnostics/verify_213_lelong.sql`
+- 2026-12-26 08:40:26 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/diagnostics/reviewed_catalogue_fingerprints.sql`
+- 2026-12-26 08:40:26 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/214_metadata_isbn.sql`
+- 2026-12-26 08:40:27 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/215_metadata_isbn.sql`
+- 2026-12-26 08:40:27 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/216_metadata_credits.sql`
+- 2026-12-26 08:40:27 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/217_metadata_cyu_credits.sql`
+- 2026-12-26 08:40:27 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/218_metadata_new_authorities.sql`
+- 2026-12-26 08:40:28 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/219_metadata_source_credits.sql`
+- 2026-12-26 08:40:28 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/220_metadata_full_author_lists.sql`
+- 2026-12-26 08:40:28 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/221_metadata_hk_rosters.sql`
+- 2026-12-26 08:40:28 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/222_metadata_hk_rosters.sql`
+- 2026-12-26 08:40:29 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/223_metadata_cyu_print.sql`
+- 2026-12-26 08:40:29 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/224_metadata_cyu_print.sql`
+- 2026-12-26 08:40:29 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/225_metadata_dated_isbn.sql`
+- 2026-12-26 08:40:30 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/226_metadata_digital_isbn.sql`
+- 2026-12-26 08:40:30 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/227_metadata_dated_print.sql`
+- 2026-12-26 08:40:30 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/228_metadata_dated_print.sql`
+- 2026-12-26 08:40:30 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/229_metadata_dated_print.sql`
+- 2026-12-26 08:40:31 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/230_metadata_partial_rosters.sql`
+- 2026-12-26 08:40:31 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/231_metadata_partial_rosters.sql`
+- 2026-12-26 08:40:31 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/232_metadata_albert_roster.sql`
+- 2026-12-26 08:40:31 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/233_metadata_print_identifiers.sql`
+- 2026-12-26 08:40:32 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/234_metadata_imprints_and_coauthors.sql`
+- 2026-12-26 08:40:32 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/235_metadata_deschamps_roster.sql`
+- 2026-12-26 08:40:33 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/236_metadata_dated_titles.sql`
+- 2026-12-26 08:40:34 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/237_metadata_unflagged_coauthors.sql`
+- 2026-12-26 08:40:34 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/238_metadata_l3_rosters.sql`
+- 2026-12-26 08:40:34 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/239_metadata_cassini_lecture_credits.sql`
+- 2026-12-26 08:40:35 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/240_metadata_l2_rosters.sql`
+- 2026-12-26 08:40:35 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/241_metadata_dated_physical_isbn.sql`
+- 2026-12-26 08:40:35 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/242_metadata_dated_physical_isbn.sql`
+- 2026-12-26 08:40:35 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/243_metadata_dated_physical_isbn.sql`
+- 2026-12-26 08:40:36 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/244_metadata_dated_physical_isbn.sql`
+- 2026-12-26 08:40:36 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/245_metadata_dated_physical_isbn.sql`
+- 2026-12-26 08:40:36 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/246_metadata_edition_identifiers.sql`
+- 2026-12-26 08:40:37 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/247_metadata_edition_identifiers.sql`
+- 2026-12-26 08:40:37 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/248_metadata_edition_credits.sql`
+- 2026-12-26 08:40:37 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/249_metadata_historical_isbn.sql`
+- 2026-12-26 08:40:37 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/250_metadata_historical_isbn.sql`
+- 2026-12-26 08:40:38 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/251_metadata_historical_isbn.sql`
+- 2026-12-26 08:40:38 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/252_metadata_historical_credit_corrections.sql`
+- 2026-12-26 08:40:38 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/253_metadata_historical_isbn.sql`
+- 2026-12-26 08:40:38 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/254_metadata_historical_isbn.sql`
+- 2026-12-26 08:40:39 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/255_metadata_modern_isbn.sql`
+- 2026-12-26 08:40:39 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/256_metadata_modern_isbn.sql`
+- 2026-12-26 08:40:39 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/257_metadata_modern_isbn.sql`
+- 2026-12-26 08:40:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/258_metadata_modern_isbn.sql`
+- 2026-12-26 08:40:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/259_metadata_objectif_credits.sql`
+- 2026-12-26 08:40:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/260_metadata_modern_isbn.sql`
+- 2026-12-26 08:40:41 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/261_metadata_pearson_credits.sql`
+- 2026-12-26 08:40:41 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/262_metadata_final_dated_isbn.sql`
+- 2026-12-26 08:40:42 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/263_metadata_undated_imprints.sql`
+- 2026-12-26 08:40:42 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/264_metadata_verified_authority_and_isbn.sql`
+- 2026-12-26 08:40:43 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/265_metadata_undated_imprints_and_rosters.sql`
+- 2026-12-26 08:40:43 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/266_metadata_dated_imprints_and_rosters.sql`
+- 2026-12-26 08:40:43 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/267_metadata_irems_oral_imprints.sql`
+- 2026-12-26 08:40:43 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/268_metadata_classic_imprints_and_identifiers.sql`
+- 2026-12-26 08:40:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/269_metadata_french_imprints_and_rosters.sql`
+- 2026-12-26 08:40:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/270_metadata_cs_imprints_and_rosters.sql`
+- 2026-12-26 08:40:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/271_metadata_cs_original_documents.sql`
+- 2026-12-26 08:40:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/272_metadata_math_imprints.sql`
+- 2026-12-26 08:40:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/273_metadata_math_imprints_article_credit.sql`
+- 2026-12-26 08:40:45 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/274_metadata_math_imprints.sql`
+- 2026-12-26 08:40:45 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/275_metadata_math_imprints.sql`
+- 2026-12-26 08:40:45 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/276_metadata_math_imprints.sql`
+- 2026-12-26 08:40:46 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/277_metadata_ocr_and_rosters.sql`
+- 2026-12-26 08:40:46 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/278_metadata_math_imprints_and_edition.sql`
+- 2026-12-26 08:40:46 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/279_metadata_math_imprints_rosters.sql`
+- 2026-12-26 08:40:46 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/280_metadata_math_imprints.sql`
+- 2026-12-26 08:40:47 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/281_metadata_math_imprints.sql`
+- 2026-12-26 08:40:47 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/282_metadata_math_imprints.sql`
+- 2026-12-26 08:40:48 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/283_metadata_imprints_licence_chaos.sql`
+- 2026-12-26 08:40:48 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/284_metadata_cs_rosters.sql`
+- 2026-12-26 08:40:48 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/285_metadata_cs_imprints_editions.sql`
+- 2026-12-26 08:40:49 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/286_metadata_math_imprints_credits.sql`
+- 2026-12-26 08:40:49 UTC — FAILURE (exit 3) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/287_metadata_linked_documents.sql`
+- 2026-12-26 08:40:49 UTC — FAILURE (exit 3) during /workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/287_metadata_linked_documents.sql . No release. Inspect private logs in /tmp/catalogue320.0sUfJw4r.
+- Full command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/export_metadata_checkpoint_320.sh ../pg/root/usr/lib/postgresql/17/bin ../export320`. Restored 213, applied 214–286 successfully. Step 287 line 49: Roster precondition failed. Cluster stopped. No archive generated.

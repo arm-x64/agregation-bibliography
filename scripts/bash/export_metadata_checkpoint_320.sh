@@ -16,7 +16,7 @@ finish() {
         "$pg/pg_ctl" -D "$scratch/cluster" -m fast -w stop || rc=1
     fi
     if (( rc == 0 )); then
-        result="SUCCESS (exit 0): 107 migrations, step 320 assertions, protected rows and full restore fingerprints matched. $digest"
+        result="SUCCESS (exit 0): 107 migrations, 58 previews, step 320 assertions, protected rows and full restore fingerprints matched. $digest"
     else
         result="FAILURE (exit $rc) during $phase. No release. Inspect private logs in $scratch."
     fi
@@ -43,6 +43,10 @@ for n in {214..320}; do
     done
     [[ ${#files[@]} == 1 ]] || { echo "Expected exactly one migration for $n" >&2; exit 1; }
     migration[n]=${files[0]}
+    if (( n >= 263 )); then
+        preview[n]=${files[0]%.sql}_preview.sql
+        grep -qx 'ROLLBACK;' "${preview[n]}"
+    fi
 done
 
 phase=initialization
@@ -94,6 +98,11 @@ restore enriched dump/agregation-reviewed-2310.dump
 sql enriched sql/diagnostics/verify_213_lelong.sql baseline.guard
 fingerprint enriched baseline
 for n in {214..320}; do
+    # Match the logged rebuild through 262, then the original review order.
+    # ROLLBACK does not rewind author IDs. Step 287 checks Ligier's ID.
+    if (( n >= 263 )); then
+        sql enriched "${preview[n]}" "$n.preview"
+    fi
     sql enriched "${migration[n]}" "$n"
 done
 verify enriched
