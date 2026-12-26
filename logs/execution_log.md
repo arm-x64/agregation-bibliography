@@ -8094,3 +8094,10 @@ Corrected preview, apply, global validation and metadata audit SUCCESS: 12 ISBNs
 
 - Base 05a795efb34c24bc49c2e43033f04596335317e3. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/check_editorial_export_transport.sh ../pg/root/usr/lib/postgresql/17/bin /tmp/catalogue320.KV956K2Q/cluster /tmp/catalogue320.KV956K2Q/loopback.log`.
 - SUCCESS (exit 0), PostgreSQL 17.12 started and stopped, pg_isready detected the server. Host authentication rejected the probe as configured. No SQL or migrations. Use SCRAM on a new loopback-only cluster.
+
+## 2026-12-26 08:40:16 UTC — Rebuild and restore metadata checkpoint 320
+
+- Isolated PostgreSQL test, base 5cb81c48f12ef1a6a99d971426535957d10cffd4. Command: `bash scripts/bash/export_metadata_checkpoint_320.sh ../pg/root/usr/lib/postgresql/17/bin ../export320`. Private logs in /tmp/catalogue320.LwgIwcUh.
+- Tools: pg_dump (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1). Input: dump/agregation-reviewed-2310.dump (213).
+- 2026-12-26 08:40:17 UTC — FAILURE (exit 1) during initialization. No release. Inspect private logs in /tmp/catalogue320.LwgIwcUh.
+- Full command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/export_metadata_checkpoint_320.sh ../pg/root/usr/lib/postgresql/17/bin ../export320`. initdb treated "-" as a literal file name. No server started or SQL applied.
