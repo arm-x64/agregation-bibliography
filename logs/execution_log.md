@@ -8803,3 +8803,413 @@ Corrected preview, apply, global validation and metadata audit SUCCESS: 12 ISBNs
 
 - Local development/test, base 9a23d6ad8a8746e8f740154c423591147a349aee. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/review_dubuc_geometrie_plane_merge.sh ../pg/root/usr/lib/postgresql/17/bin ../dubuc-after check > ../dubuc-check.txt`.
 - SUCCESS (exit 0). review_session.sh, sql/diagnostics/verify_dubuc_geometrie_plane_merge.sql and sql/10_validate_database.sql passed against the isolated step 70 cluster.
+
+## 2026-12-27 08:58:51 UTC — Run unchanged Python review tests
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `PYTHONPATH=../test-python python3 -m unittest discover -s scripts/python -p "test_*.py" -v`.
+- SUCCESS (exit 0). scripts/python/test_review_remaining_duplicates.py, CPython 3.12 with psycopg 3.3.11 in the test directory. Duplicate review unit tests passed.
+
+## 2026-12-27 08:58:54 UTC — Run unchanged PGlite regression checks
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `NODE_PATH="$PWD/../test-node/node_modules" node scripts/tests/newmegamaths_year.cjs`.
+- SUCCESS (exit 0). Node 24.24, @electric-sql/pglite, scripts/tests/newmegamaths_year.sql, SQL 01, 05, 06 and data/06. Conflict, batch, rollback, apply, provenance and rerun checks passed.
+
+## 2026-12-27 09:00:42 UTC — Check local README links after SQL factoring
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `../ps/root/opt/microsoft/powershell/7/pwsh -NoLogo -NoProfile -File scripts/powershell/check_readme_links.ps1`.
+- SUCCESS (exit 0). All local references in README.md resolve. PowerShell 7.6.9.
+
+## 2026-12-27 09:00:58 UTC — Exercise unmodified PowerShell schema suite
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd .. && LD_LIBRARY_PATH="$PWD/pg/root/usr/lib/x86_64-linux-gnu" PATH="$PWD/pg/root/usr/lib/postgresql/17/bin:$PATH" TEMP="$PWD" PYTHONPATH="$PWD/test-python" PGPORT=55439 PGPASSWORD=unused ps/root/opt/microsoft/powershell/7/pwsh -NoLogo -NoProfile -File repo/scripts/powershell/test_schema.ps1 -PgHost 127.0.0.1 -User postgres -SourceDatabase zuily_merge_test`.
+- FAILURE (exit 1). == Fresh install on agreg_test_fresh_20261227100058 Exception: /workspace/scratch/b75fedaaf3ee/repo/scripts/powershell/test_schema.ps1:73 Line |   73 |          throw "psql failed on '$Database': $($output | Out-String)"      |          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~      | psql failed on 'postgres': psql: error: connection to server at      | "127.0.0.1", port 55439 failed: Connection refused  Is the server      | running on that host and accepting TCP/IP connections? Isolated step 70 database with local trust, placeholder only. Started with `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" ../pg/root/usr/lib/postgresql/17/bin/pg_ctl -D ../dubuc-after -l ../dubuc-after/ps-test-server.log -o "-h 127.0.0.1 -k '' -p 55439 -c jit=off" -w start`.
+
+## 2026-12-27 09:01:17 UTC — Exercise unmodified PowerShell schema suite in the same process environment
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" && source scripts/bash/review_session.sh && start_review_cluster ../pg/root/usr/lib/postgresql/17/bin ../dubuc-after ps-test && cd .. && LD_LIBRARY_PATH="$PWD/pg/root/usr/lib/x86_64-linux-gnu" PATH="$PWD/pg/root/usr/lib/postgresql/17/bin:$PATH" TEMP="$PWD" PYTHONPATH="$PWD/test-python" PGPORT=55439 PGPASSWORD=unused ps/root/opt/microsoft/powershell/7/pwsh -NoLogo -NoProfile -File repo/scripts/powershell/test_schema.ps1 -PgHost 127.0.0.1 -User postgres -SourceDatabase zuily_merge_test`.
+- SUCCESS (exit 0). PostgreSQL 17.12, PowerShell 7.6.9.   ok, rejected: importing the same file twice   ok: two duplicates removed WARNING: 'zuily_merge_test' is already up to date; migration test skipped. All checks passed. Isolated step 70 cluster, local trust authentication and a non-secret placeholder for the PowerShell precondition.
+
+## 2026-12-27 09:02:52 UTC — Replay the original print decisions after Dubuc
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/review_print_cases.sh ../pg/root/usr/lib/postgresql/17/bin ../steps213-before apply71-213 > ../steps213-before.txt`.
+- SUCCESS (exit 0). PostgreSQL 17.12. Copy of original step 70 cluster. scripts/bash/review_session.sh and sql/data/71..213_*_apply.sql. Last step attempted — Apply sql/data/213_lelong_apply.sql. verify_213_lelong.sql and sql/10_validate_database.sql passed.
+
+## 2026-12-27 09:02:57 UTC — Capture the original step 213 for comparison
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/review_print_cases.sh ../pg/root/usr/lib/postgresql/17/bin ../steps213-before fingerprints > ../before213.fingerprints`.
+- SUCCESS (exit 0). PostgreSQL 17.12. sql/diagnostics/reviewed_catalogue_fingerprints.sql completed. The preceding replay had a notice for digital book 3204 at step 175.
+
+## 2026-12-27 09:03:49 UTC — Replay the factored print decisions after Dubuc
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/review_print_cases.sh ../pg/root/usr/lib/postgresql/17/bin ../steps213-after apply71-213 > ../steps213-after.txt`.
+- FAILURE (exit 3). PostgreSQL 17.12. Copy of refactored step 70 cluster. scripts/bash/review_session.sh and sql/data/71..213_*_apply.sql. Last step attempted — Apply sql/data/130_caldero_series_apply.sql. psql:sql/data/129_caldero_tome2_group_guard.inc:2: ERROR:  relation "merge_plan" already exists
+
+## 2026-12-27 09:04:07 UTC — Replay the factored print decisions after Dubuc
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/review_print_cases.sh ../pg/root/usr/lib/postgresql/17/bin ../steps213-retry apply71-213 > ../steps213-retry.txt`.
+- SUCCESS (exit 0). PostgreSQL 17.12. Copy of refactored step 70 cluster. scripts/bash/review_session.sh and sql/data/71..213_*_apply.sql. Last step attempted — Apply sql/data/213_lelong_apply.sql. verify_213_lelong.sql and sql/10_validate_database.sql passed.
+
+## 2026-12-27 09:04:12 UTC — Compare both step 213 replays after fixing the second Caldero merge
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/review_print_cases.sh ../pg/root/usr/lib/postgresql/17/bin ../steps213-retry fingerprints > ../after213.fingerprints && cmp ../before213.fingerprints ../after213.fingerprints`.
+- SUCCESS (exit 0). All 23 results of sql/diagnostics/reviewed_catalogue_fingerprints.sql match, including 2,310 books and 187 archive entries. Same notice for digital book 3204 on both replays. The shared merge_plan view is released after each group, including both decisions in the single step 130 transaction.
+
+## 2026-12-27 09:04:29 UTC — Investigate pre-existing historical replay differences against the published step 213
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" && source scripts/bash/review_session.sh && start_review_cluster ../pg/root/usr/lib/postgresql/17/bin ../steps213-before compare && "$pg/pg_dump" --data-only -t book_record -t editorial_book_merge_archive -f ../replay-records.sql && "$pg/pg_restore" -a -t book_record -t editorial_book_merge_archive -f ../published-records.sql dump/agregation-reviewed-2310.dump`.
+- SUCCESS (exit 0). PostgreSQL 17.12. Read-only data extracts of book_record and editorial_book_merge_archive kept outside the repository. Comparing pre-refactor replay to the published step 213 dump showed different fingerprints in these two tables and the book view, with the other 20 unchanged.
+
+## 2026-12-27 09:05:24 UTC — Distinguish the two historical wordings of step 173
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `grep -F "|" ../after213.fingerprints | diff -u /tmp/catalogue320.jOxqR7z7/baseline.txt -`.
+- DIFFERENCE (diff exit 1), unchanged by refactoring. Both full replays agree on 23/23 fingerprints. Against the published 213 dump only book, book_record and editorial_book_merge_archive differ. Comparing the complete COPY rows by ID in the two data extracts located exactly two text values. The wording of book_record.notes for 669 and editorial_book_merge_archive.decision for 2699 comes from sql/data/173_fuhrmann.inc on replay and logs/rehearsals/173/data/173_fuhrmann.inc in the archive. All other fields matched. The export path still starts from the actual step 213 dump.
+
+## 2026-12-27 09:06:34 UTC — Reproduce metadata status for batch 5
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-5/data/review/metadata && git show 6a6f5bd:data/review/metadata/README.md > ../status-5/data/review/metadata/README.md && cd ../status-5 && python3 ../repo/scripts/review/update_metadata_status_005.py && git -C ../repo show e9e638b:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in e9e638b.
+
+## 2026-12-27 09:06:34 UTC — Reproduce metadata status for batch 6
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-6/data/review/metadata && git show e9e638b:data/review/metadata/README.md > ../status-6/data/review/metadata/README.md && cd ../status-6 && python3 ../repo/scripts/review/update_metadata_status_006.py && git -C ../repo show 0b4236e:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 0b4236e.
+
+## 2026-12-27 09:06:35 UTC — Reproduce metadata status for batch 7
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-7/data/review/metadata && git show 0b4236e:data/review/metadata/README.md > ../status-7/data/review/metadata/README.md && cd ../status-7 && python3 ../repo/scripts/review/update_metadata_status_007.py && git -C ../repo show 1b0bf8d:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 1b0bf8d.
+
+## 2026-12-27 09:06:35 UTC — Reproduce metadata status for batch 8
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-8/data/review/metadata && git show 1b0bf8d:data/review/metadata/README.md > ../status-8/data/review/metadata/README.md && cd ../status-8 && python3 ../repo/scripts/review/update_metadata_status_008.py && git -C ../repo show 6781dda:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 6781dda.
+
+## 2026-12-27 09:06:36 UTC — Reproduce metadata status for batch 9
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-9/data/review/metadata && git show 6781dda:data/review/metadata/README.md > ../status-9/data/review/metadata/README.md && cd ../status-9 && python3 ../repo/scripts/review/update_metadata_status_009.py && git -C ../repo show 2534b07:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 2534b07.
+
+## 2026-12-27 09:06:36 UTC — Reproduce metadata status for batch 10
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-10/data/review/metadata && git show 2534b07:data/review/metadata/README.md > ../status-10/data/review/metadata/README.md && cd ../status-10 && python3 ../repo/scripts/review/update_metadata_status_010.py && git -C ../repo show 1470814:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 1470814.
+
+## 2026-12-27 09:06:37 UTC — Reproduce metadata status for batch 11
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-11/data/review/metadata && git show 1470814:data/review/metadata/README.md > ../status-11/data/review/metadata/README.md && cd ../status-11 && python3 ../repo/scripts/review/update_metadata_status_011.py && git -C ../repo show ec9a929:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in ec9a929.
+
+## 2026-12-27 09:06:37 UTC — Reproduce metadata status for batch 12
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-12/data/review/metadata && git show ec9a929:data/review/metadata/README.md > ../status-12/data/review/metadata/README.md && cd ../status-12 && python3 ../repo/scripts/review/update_metadata_status_012.py && git -C ../repo show 5450b07:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 5450b07.
+
+## 2026-12-27 09:06:38 UTC — Reproduce metadata status for batch 13
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-13/data/review/metadata && git show 5450b07:data/review/metadata/README.md > ../status-13/data/review/metadata/README.md && cd ../status-13 && python3 ../repo/scripts/review/update_metadata_status_013.py && git -C ../repo show 0e286cf:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 0e286cf.
+
+## 2026-12-27 09:06:38 UTC — Reproduce metadata status for batch 14
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-14/data/review/metadata && git show 0e286cf:data/review/metadata/README.md > ../status-14/data/review/metadata/README.md && cd ../status-14 && python3 ../repo/scripts/review/update_metadata_status_014.py && git -C ../repo show f4e0f9e:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in f4e0f9e.
+
+## 2026-12-27 09:06:39 UTC — Reproduce metadata status for batch 15
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-15/data/review/metadata && git show f4e0f9e:data/review/metadata/README.md > ../status-15/data/review/metadata/README.md && cd ../status-15 && python3 ../repo/scripts/review/update_metadata_status_015.py && git -C ../repo show 397d0bd:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 397d0bd.
+
+## 2026-12-27 09:06:39 UTC — Reproduce metadata status for batch 16
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-16/data/review/metadata && git show 397d0bd:data/review/metadata/README.md > ../status-16/data/review/metadata/README.md && cd ../status-16 && python3 ../repo/scripts/review/update_metadata_status_016.py && git -C ../repo show 79b7fa8:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 79b7fa8.
+
+## 2026-12-27 09:06:40 UTC — Reproduce metadata status for batch 17
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-17/data/review/metadata && git show 79b7fa8:data/review/metadata/README.md > ../status-17/data/review/metadata/README.md && cd ../status-17 && python3 ../repo/scripts/review/update_metadata_status_017.py && git -C ../repo show 8622350:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 8622350.
+
+## 2026-12-27 09:06:41 UTC — Reproduce metadata status for batch 18
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-18/data/review/metadata && git show 8622350:data/review/metadata/README.md > ../status-18/data/review/metadata/README.md && cd ../status-18 && python3 ../repo/scripts/review/update_metadata_status_018.py && git -C ../repo show 9474f61:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 9474f61.
+
+## 2026-12-27 09:06:41 UTC — Reproduce metadata status for batch 19
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-19/data/review/metadata && git show 9474f61:data/review/metadata/README.md > ../status-19/data/review/metadata/README.md && cd ../status-19 && python3 ../repo/scripts/review/update_metadata_status_019.py && git -C ../repo show 4d577dc:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 4d577dc.
+
+## 2026-12-27 09:06:42 UTC — Reproduce metadata status for batch 20
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-20/data/review/metadata && git show 4d577dc:data/review/metadata/README.md > ../status-20/data/review/metadata/README.md && cd ../status-20 && python3 ../repo/scripts/review/update_metadata_status_020.py && git -C ../repo show fcc5983:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in fcc5983.
+
+## 2026-12-27 09:06:42 UTC — Reproduce metadata status for batch 21
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-21/data/review/metadata && git show fcc5983:data/review/metadata/README.md > ../status-21/data/review/metadata/README.md && cd ../status-21 && python3 ../repo/scripts/review/update_metadata_status_021.py && git -C ../repo show 74743e2:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 74743e2.
+
+## 2026-12-27 09:06:43 UTC — Reproduce metadata status for batch 22
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-22/data/review/metadata && git show 74743e2:data/review/metadata/README.md > ../status-22/data/review/metadata/README.md && cd ../status-22 && python3 ../repo/scripts/review/update_metadata_status_022.py && git -C ../repo show 7c8f520:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 7c8f520.
+
+## 2026-12-27 09:07:20 UTC — Rebuild a 2,496-book input to test both checkpoint commands
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/replay_editorial_review_offline.sh ../pg/root/usr/lib/postgresql/17/bin ../refactor-18 > ../refactor-18.txt`.
+- SUCCESS (exit 0). Original author archive restored by scripts/review/run_standalone_author_review.py in a new PostgreSQL 17.12 single-user cluster. Applied author and editorial decisions through step 18 and checked protected content.
+
+## 2026-12-27 09:07:26 UTC — Validate the intermediate test archive independently
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/export_verified_editorial_archive.sh ../pg/root/usr/lib/postgresql/17/bin ../refactor-18/cluster ../refactor-18/step18.dump > ../refactor-18-export.txt`.
+- SUCCESS (exit 0). PostgreSQL 17.12. Ran step 18 checks, sql/10_validate_database.sql and sql/diagnostics/editorial_archive_fingerprints.sql. Eight matching fingerprints between the test cluster and separate restore.
+
+## 2026-12-27 09:07:37 UTC — Check the existing step 113 rebuild entry point
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/rebuild_dedup_checkpoint.sh ../pg/root/usr/lib/postgresql/17/bin ../refactor-18/step18.dump ../refactor-113 > ../refactor-113.txt`.
+- SUCCESS (exit 0). PostgreSQL 17.12. scripts/bash/review_session.sh restored the verified 2,496-book test archive, replayed steps 19–113, and passed sql/diagnostics/verify_113_tauvel.sql and sql/10_validate_database.sql.
+
+## 2026-12-27 09:07:47 UTC — Check the existing step 172 rebuild entry point
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/rebuild_fuhrmann_checkpoint.sh ../pg/root/usr/lib/postgresql/17/bin ../refactor-18/step18.dump ../refactor-172 > ../refactor-172.txt`.
+- SUCCESS (exit 0). PostgreSQL 17.12. scripts/bash/review_session.sh restored the verified 2,496-book test archive, replayed steps 19–172, and passed sql/diagnostics/verify_172_fresnel.sql and sql/10_validate_database.sql. Also ran sql/diagnostics/inspect_173_fuhrmann.sql.
+
+## 2026-12-27 09:07:59 UTC — Check SQL generation from existing inputs for batch002
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_batch002.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical.
+
+## 2026-12-27 09:08:00 UTC — Check SQL generation from existing inputs for 008
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_008.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical. 3 records 47 total links
+
+## 2026-12-27 09:08:01 UTC — Check SQL generation from existing inputs for 009
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_009.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical. 2 records 29 total links
+
+## 2026-12-27 09:08:01 UTC — Check SQL generation from existing inputs for 011
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_011.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical.
+
+## 2026-12-27 09:08:02 UTC — Check SQL generation from existing inputs for 012
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_012.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical.
+
+## 2026-12-27 09:08:02 UTC — Check SQL generation from existing inputs for 013
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_013.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical.
+
+## 2026-12-27 09:08:03 UTC — Check SQL generation from existing inputs for 014
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_014.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical.
+
+## 2026-12-27 09:08:03 UTC — Check SQL generation from existing inputs for 015
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_015.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical.
+
+## 2026-12-27 09:08:04 UTC — Check SQL generation from existing inputs for 016
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_016.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical.
+
+## 2026-12-27 09:08:05 UTC — Check SQL generation from existing inputs for 018
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_018.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical.
+
+## 2026-12-27 09:08:05 UTC — Check SQL generation from existing inputs for 019
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_019.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical.
+
+## 2026-12-27 09:08:06 UTC — Check SQL generation from existing inputs for 235
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_235.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical.
+
+## 2026-12-27 09:08:30 UTC — Reconstruct the inputs to metadata batch 004
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" ../pg/root/usr/lib/postgresql/17/bin/initdb -D ../batch-audit/cluster -A trust --encoding=UTF8 --locale=C.utf8 > ../batch-audit-init.log && LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" python3 scripts/review/run_standalone_author_review.py ../pg/root/usr/lib/postgresql/17/bin ../batch-audit/cluster ../batch-audit/batch003 dump/agregation-reviewed-2310.dump sql/data/214_metadata_isbn.sql sql/data/215_metadata_isbn.sql sql/data/216_metadata_credits.sql sql/diagnostics/audit_reviewed_metadata.sql`.
+- SUCCESS (exit 0). Isolated PostgreSQL 17.12 single-user cluster. Ran step 213 restore and steps 214–216 with relative includes, then the metadata audit.
+
+## 2026-12-27 09:08:38 UTC — Reconstruct the inputs to metadata batch 006
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" python3 scripts/review/run_standalone_author_review.py ../pg/root/usr/lib/postgresql/17/bin ../batch-audit/cluster ../batch-audit/batch005 sql/data/217_metadata_cyu_credits.sql sql/data/218_metadata_new_authorities.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`.
+- SUCCESS (exit 0). Steps 217, 218, validation and metadata audit passed in PostgreSQL 17.12 single-user mode.
+
+## 2026-12-27 09:08:40 UTC — Reconstruct the inputs to metadata batch 007
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" python3 scripts/review/run_standalone_author_review.py ../pg/root/usr/lib/postgresql/17/bin ../batch-audit/cluster ../batch-audit/batch006 sql/data/219_metadata_source_credits.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`.
+- SUCCESS (exit 0). Step 219, validation, final checkpoint audit and metadata audit passed in PostgreSQL 17.12 single-user mode.
+
+## 2026-12-27 09:08:45 UTC — Capture original CYU cover index
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/extract_cyu_cover_evidence.py data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.html > ../batch-audit/cyu-cover-evidence.jsonl`.
+- SUCCESS (exit 0). CPython 3.12. Used the archived HTML and locally stored cover files in the original script with OCR disabled. No network calls.
+
+## 2026-12-27 09:08:46 UTC — Capture original CYU ebook index
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/extract_cyu_ebook_evidence.py data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.html > ../batch-audit/cyu-ebook-evidence.jsonl`.
+- SUCCESS (exit 0). CPython 3.12. Used the archived HTML and locally stored cover files in the original script with OCR disabled. No network calls.
+
+## 2026-12-27 09:09:07 UTC — Compare CYU cover extraction after sharing the parser
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `python3 scripts/review/extract_cyu_cover_evidence.py data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.html > ../batch-audit/cyu-cover-after.jsonl && cmp ../batch-audit/cyu-cover-evidence.jsonl ../batch-audit/cyu-cover-after.jsonl`.
+- SUCCESS (exit 0). CPython 3.12 and scripts/review/cyu_evidence.py, no OCR. All 47 records identical to the earlier index.
+
+## 2026-12-27 09:09:08 UTC — Compare CYU ebook extraction after sharing the parser
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `python3 scripts/review/extract_cyu_ebook_evidence.py data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.html > ../batch-audit/cyu-ebook-after.jsonl && cmp ../batch-audit/cyu-ebook-evidence.jsonl ../batch-audit/cyu-ebook-after.jsonl`.
+- SUCCESS (exit 0). CPython 3.12 and scripts/review/cyu_evidence.py, no OCR. All 27 records identical to the earlier index.
+
+## 2026-12-27 09:09:08 UTC — Regenerate metadata batch 004 using the reconstructed inputs
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_004.py ../batch-audit && git diff --exit-code --stat -- sql/data data/review/metadata`.
+- SUCCESS (exit 0). CPython 3.12. Used the corresponding audit from the PostgreSQL 17.12 replay and CYU evidence indexes (renumbered the audit log from 04 to 03 for this historical CLI). SQL and evidence unchanged in the isolated checkout.
+
+## 2026-12-27 09:09:09 UTC — Regenerate metadata batch 006 using the reconstructed inputs
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_006.py ../batch-audit && git diff --exit-code --stat -- sql/data data/review/metadata`.
+- SUCCESS (exit 0). CPython 3.12. Used the corresponding audit from the PostgreSQL 17.12 replay. SQL and evidence unchanged in the isolated checkout.
+
+## 2026-12-27 09:09:09 UTC — Regenerate metadata batch 007 using the reconstructed inputs
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_007.py ../batch-audit && git diff --exit-code --stat -- sql/data data/review/metadata`.
+- SUCCESS (exit 0). CPython 3.12. Used the corresponding audit from the PostgreSQL 17.12 replay. SQL and evidence unchanged in the isolated checkout.
+
+## 2026-12-27 09:09:33 UTC — Set up the historical author workflow on an isolated local socket
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && initdb -U postgres --locale=C.utf8 --encoding=UTF8 -A trust -D ../author-run/cluster > ../author-init.log && source scripts/bash/author_session.sh && start_author_cluster ../author-run inspected && createdb inspected && pg_restore --exit-on-error --no-owner --no-acl -d inspected dump/agregation-authors-1797767456.dump`.
+- FAILURE (exit 1). waiting for server to start....pg_ctl: could not start server Examine the log output.  stopped waiting createdb: error:  pg_ctl: PID file "/workspace/scratch/b75fedaaf3ee/author-run/cluster/postmaster.pid" does not exist Is server running?
+
+## 2026-12-27 09:09:53 UTC — Prepare the initial linked author database over loopback
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && source scripts/bash/author_session.sh && start_author_cluster ../author-run restored_links && createdb restored_links && pg_restore --exit-on-error --no-owner --no-acl -d restored_links dump/agregation-authors-1797767456.dump && psql -X -v ON_ERROR_STOP=1 -f sql/migrations/006_authors.sql > ../author-run/006.log`.
+- SUCCESS (exit 0). The sandbox refused Unix socket creation. Restored the original 2,509-book snapshot and applied the author migration under PostgreSQL 17.12 with loopback only.
+
+## 2026-12-27 09:10:04 UTC — Exercise author review command people apply people
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/people.sh ../author-run apply people > ../author-run/people-0.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/08_people.sql. Applied to the test database and validated the separate restore.
+
+## 2026-12-27 09:10:06 UTC — Exercise author review command remaining apply reviewed83
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/remaining.sh ../author-run apply reviewed83 > ../author-run/remaining-1.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/09_remaining.sql. Applied to the test database and validated the separate restore.
+
+## 2026-12-27 09:10:07 UTC — Exercise author review command ocr apply reviewed57
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/ocr.sh ../author-run apply reviewed57 > ../author-run/ocr-2.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/10_ocr.sql. Applied to the test database and validated the separate restore.
+
+## 2026-12-27 09:10:08 UTC — Exercise author review command fragments 530
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 530 > ../author-run/fragments-3.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/530.sql. Completed without SQL errors.
+
+## 2026-12-27 09:10:09 UTC — Exercise author review command fragments 603
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 603 > ../author-run/fragments-4.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/603.sql. Completed without SQL errors. psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+
+## 2026-12-27 09:10:10 UTC — Exercise author review command fragments 630
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 630 > ../author-run/fragments-5.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/630.sql. Completed without SQL errors. psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+
+## 2026-12-27 09:10:10 UTC — Exercise author review command fragments 678
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 678 > ../author-run/fragments-6.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/678.sql. Completed without SQL errors. psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+
+## 2026-12-27 09:10:11 UTC — Exercise author review command fragments 712
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 712 > ../author-run/fragments-7.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/712.sql. Completed without SQL errors. psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+
+## 2026-12-27 09:10:12 UTC — Exercise author review command fragments 744
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 744 > ../author-run/fragments-8.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/744.sql. Completed without SQL errors. psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+
+## 2026-12-27 09:10:13 UTC — Exercise author review command fragments 841
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 841 > ../author-run/fragments-9.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/841.sql. Completed without SQL errors. psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+
+## 2026-12-27 09:10:13 UTC — Exercise author review command fragments 855
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 855 > ../author-run/fragments-10.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/855.sql. Completed without SQL errors. psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+
+## 2026-12-27 09:10:14 UTC — Exercise author review command fragments 872
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 872 > ../author-run/fragments-11.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/872.sql. Completed without SQL errors. psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+
+## 2026-12-27 09:10:15 UTC — Exercise author review command fragments 900
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 900 > ../author-run/fragments-12.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/900.sql. Completed without SQL errors. psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+
+## 2026-12-27 09:10:15 UTC — Exercise author review command fragments 901
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 901 > ../author-run/fragments-13.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/901.sql. Completed without SQL errors. psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+
+## 2026-12-27 09:10:16 UTC — Exercise author review command fragments 948
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 948 > ../author-run/fragments-14.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/948.sql. Applied to the test database and validated the separate restore. psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+
+## 2026-12-27 09:10:17 UTC — Exercise author review command inspect_fragments
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/inspect_fragments.sh ../author-run  > ../author-run/inspect_fragments-15.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/diagnostics/fragments.sql. Completed without SQL errors.
+
+## 2026-12-27 09:10:18 UTC — Exercise author review command credits35 apply credits35
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/credits35.sh ../author-run apply credits35 > ../author-run/credits35-16.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/11_credits35.sql. Applied to the test database and validated the separate restore.
+
+## 2026-12-27 09:10:20 UTC — Exercise author review command credits17 apply credits17
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/credits17.sh ../author-run apply credits17 > ../author-run/credits17-17.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/12_credits17.sql. Applied to the test database and validated the separate restore.
+
+## 2026-12-27 09:10:21 UTC — Exercise author review command credits11 apply credits11
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/credits11.sh ../author-run apply credits11 > ../author-run/credits11-18.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/13_credits11.sql. Applied to the test database and validated the separate restore.
+
+## 2026-12-27 09:10:22 UTC — Exercise author review command credits08 apply credits08
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/credits08.sh ../author-run apply credits08 > ../author-run/credits08-19.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/14_credits08.sql. Applied to the test database and validated the separate restore.
+
+## 2026-12-27 09:10:23 UTC — Exercise author review command authority_checks apply authority_checks
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/authority_checks.sh ../author-run apply authority_checks > ../author-run/authority_checks-20.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/15_authority_checks.sql. Applied to the test database and validated the separate restore.
+
+## 2026-12-27 09:10:48 UTC — Recheck README links including the step 173 history
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `../ps/root/opt/microsoft/powershell/7/pwsh -NoLogo -NoProfile -File scripts/powershell/check_readme_links.ps1`.
+- SUCCESS (exit 0). PowerShell 7.6.9. All local paths in the updated README.md exist.
+
+## 2026-12-27 09:10:48 UTC — Final comparison of the 214 SQL entry points with the last published catalogue
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `python3 scripts/review/metadata_sql.py 8ea2636`.
+- SUCCESS (exit 0). Verified 107 expanded transaction pairs including their transaction ends against the original revision, ignoring trailing line breaks.
+
+## 2026-12-27 09:10:57 UTC — Confirm both published archives and record revision correspondence
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd dump && sha256sum -c agregation-enriched-2310-320.dump.sha256 && sha256sum -c agregation-reviewed-2310.dump.sha256`.
+- SUCCESS (exit 0). Both release checksums verified. The GitHub commits corresponding to local test bases 9a23d6ad8a8746e8f740154c423591147a349aee and 0913e6df244602f2ea7717c876daa10451c0fcd5 are 2fa46240a2519c3058e66f01f80944e404b5f105 and d71a0bf39aaa777f719cefe7e17104f62e06e19c respectively, with identical Git trees. Across scripts/ and sql/ including diagnostics, tests and new shared files, the tracked line count went from 32,582 to 22,848. No changes to tests, sql/diagnostics, historical logs preceding this work, or dumps.

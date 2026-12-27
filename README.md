@@ -65,7 +65,9 @@ Use a separate, disposable PostgreSQL 17 cluster for replay. The scripts check s
 3. For the remaining steps, follow the [execution log](logs/execution_log.md) in numerical order from the chosen checkpoint. The [review runner](scripts/bash/review_print_cases.sh) uses the isolated database `zuily_merge_test` on port 55439. Its `verify` mode **applies and commits changes** after a rollback preview. Use it only on a trusted local test machine.
 4. Run the [database validation checks](sql/10_validate_database.sql) and the [duplicate audit](scripts/bash/audit_tauvel_checkpoint.sh) against the test cluster. Compare the counts with the [final report](data/review/deduplication-status-2026-12-20.md).
 
-The execution log is a historical audit trail. Some early entries are retroactive or lack complete timestamps or environment details. For a reproducible metadata replay, start with the reviewed step 213 dump and use the export script above. Read the [execution-log guide](logs/README.md) for the provenance and limitations of the historical log.
+To replay steps 71–213 after [the Dubuc rebuild](scripts/bash/rebuild_dubuc_test.sh), run `bash scripts/bash/review_print_cases.sh /usr/lib/postgresql/17/bin /path/to/stopped-step-70-cluster apply71-213`. This **commits each step** on the disposable cluster. The [step 173 decision](sql/data/173_fuhrmann.inc) uses different wording from the [archived run](logs/rehearsals/173/data/173_fuhrmann.inc) in the note on record 669 and the archive entry for 2699. For the published fingerprints and step 320 export, start from the step 213 dump.
+
+The [execution-log guide](logs/README.md) explains the provenance of the historical log and the limits of early entries.
 
 ## Browse and edit linked authors
 

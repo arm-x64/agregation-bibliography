@@ -3,6 +3,9 @@ source "$(dirname "$0")/review_session.sh" || exit 1
 start_review_cluster "$1" "$2" el_amrani
 [[ $(cat "$cluster/PG_VERSION") == 17 ]]
 case "$3" in
+ apply71-213)
+   "${PSQL[@]}" -f sql/diagnostics/verify_dubuc_geometrie_plane_merge.sql
+   apply_reviewed_merges 71 213 213_lelong ;;
  fingerprints) "${PSQL[@]}" -qAt -f sql/diagnostics/reviewed_catalogue_fingerprints.sql ;;
  files) "${PSQL[@]}" -At -f sql/diagnostics/citation_files.sql ;;
  caldero129) "${PSQL[@]}" -At -f sql/diagnostics/inspect_129_caldero_series.sql ;;
