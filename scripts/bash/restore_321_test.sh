@@ -27,11 +27,24 @@ sql "$fingerprints" | cmp "$reference" -
 sql sql/diagnostics/review_321_editions.sql > "$out/editions.txt"
 apply=sql/data/321_analysis_topology.sql
 undo=sql/data/321_analysis_topology_undo.sql
+# A refused migration must fail for the intended reason and leave no partial writes.
+expect_refusal() {
+    local expected=$1 status=0 report="$out/refusal-${BASH_LINENO[0]}.txt"
+    shift
+    "$pg/psql" -XqAt -v ON_ERROR_STOP=1 -d test321 "$@" 2> "$report" || status=$?
+    [[ $status == 3 ]]
+    grep -F "$expected" "$report"
+}
+export LC_ALL=C
+expect_refusal '321: catalogue or edition mismatch' -v wrong_edition=on -f scripts/tests/321_reject.sql
+expect_refusal 'Dependency would create a cycle:' -v wrong_edition=off -f scripts/tests/321_reject.sql
+sql "$fingerprints" | cmp "$reference" -
 sql sql/data/321_analysis_topology_preview.sql > "$out/preview.txt"
 sql "$fingerprints" | cmp "$reference" -
 sql "$apply" | tee "$out/applied.txt"
 sort "$out/preview.txt" > "$out/sorted.txt"
 sort "$out/applied.txt" | cmp "$out/sorted.txt" -
+expect_refusal 'duplicate key value violates unique constraint' -f "$apply"
 sql scripts/tests/321_dependency_cycles.sql
 sql sql/10_validate_database.sql | tee "$out/validation.txt"
 sql "$fingerprints" > "$out/after.txt"
@@ -51,10 +64,6 @@ sql "$fingerprints" | cmp "$out/unrelated.txt" -
 sql "$apply" > "$out/reapply.txt"
 sql scripts/tests/321_edit_fixture.sql
 sql "$fingerprints" > "$out/edited.txt"
-if sql "$undo" 2> "$out/refusal.txt"; then
-    echo 'Unexpectedly removed an edited batch' >&2
-    exit 1
-fi
-grep -F '321: missing or edited dependency, undo cancelled' "$out/refusal.txt"
+expect_refusal '321: missing or edited dependency, undo cancelled' -f "$undo"
 sql "$fingerprints" | cmp "$out/edited.txt" -
 echo 'Unrelated row preserved and edited batch protected'
