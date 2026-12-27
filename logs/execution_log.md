@@ -8565,3 +8565,23 @@ Corrected preview, apply, global validation and metadata audit SUCCESS: 12 ISBNs
 - 2026-12-26 08:43:18 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d restored -f sql/diagnostics/reviewed_catalogue_fingerprints.sql`
 - 2026-12-26 08:43:18 UTC — SUCCESS (exit 0): 107 migrations, 58 previews, step 320 assertions, protected rows and full restore fingerprints matched. 18cc0004f93a308c37706a54f7200860e6c23cc6f12b91f57c2ac5931538e195  agregation-enriched-2310-320.dump
 - Full command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/export_metadata_checkpoint_320.sh ../pg/root/usr/lib/postgresql/17/bin ../export320-repeat`. Independent rebuild from 213 on PostgreSQL 17.12. All 23 reference fingerprints matched, including sequences and contributor links. Both independent restores matched the respective sources. SHA-256 above is for the second test export only. The repository retains the first verified dump (c4355d6c7a9a81c95c1f6c4975e356985b378583491fe7efbf5a49c52df46f47) and its matching checksum. The historical dumps are unchanged.
+
+## 2026-12-27 08:53:22 UTC — Share metadata transaction bodies and compare expanded SQL
+
+- Local development/test, base 8ea26364fefeb60cbbc05c23b7e468d0b91b2225. Command: `python3 scripts/review/metadata_sql.py 8ea2636 --factor`.
+- SUCCESS (exit 0). Compared 107 migrations and 107 previews to step 320 as published. Relative includes under sql/data/metadata/ expand to the original SQL, ignoring trailing newlines. No database access.
+
+## 2026-12-27 08:54:14 UTC — Rebuild H&K roster batch 008
+
+- Local development/test, base 8ea26364fefeb60cbbc05c23b7e468d0b91b2225. Command: `python3 scripts/review/build_metadata_008.py`.
+- SUCCESS (exit 0). Regenerated the pair from data/review/metadata/008_hk_rosters.tsv via hk_rosters.py and metadata_sql.py. No database access.
+
+## 2026-12-27 08:54:15 UTC — Rebuild H&K roster batch 009
+
+- Local development/test, base 8ea26364fefeb60cbbc05c23b7e468d0b91b2225. Command: `python3 scripts/review/build_metadata_009.py`.
+- SUCCESS (exit 0). Regenerated the pair from data/review/metadata/009_hk_rosters.tsv via hk_rosters.py and metadata_sql.py. No database access.
+
+## 2026-12-27 08:54:15 UTC — Check all metadata after regenerating the H&K rosters
+
+- Local development/test, base 8ea26364fefeb60cbbc05c23b7e468d0b91b2225. Command: `python3 scripts/review/metadata_sql.py 8ea2636`.
+- SUCCESS (exit 0). All 214 SQL entry points expand to the original SQL (apart from final newlines).

@@ -1,5 +1,5 @@
-from pathlib import Path
-sql=Path("sql/data/228_metadata_dated_print.sql").read_text()
+from metadata_sql import read_sql, write_pair
+sql=read_sql("sql/data/228_metadata_dated_print.sql")
 start=sql.index("INSERT INTO review_target VALUES")
 end=sql.index("CREATE TEMP TABLE old_books")
 values="""INSERT INTO review_target VALUES
@@ -12,5 +12,4 @@ values="""INSERT INTO review_target VALUES
 (3108,'Geometry','Michèle AUDIN','Springer','Springer',2002,2002,'Universitext','Universitext','9783540434986');
 """
 sql=sql[:start]+values+sql[end:]
-Path("sql/data/229_metadata_dated_print.sql").write_text(sql)
-Path("sql/data/229_metadata_dated_print_preview.sql").write_text(sql.replace("\nCOMMIT;\n","\nROLLBACK;\n"))
+write_pair("sql/data/229_metadata_dated_print.sql", sql)

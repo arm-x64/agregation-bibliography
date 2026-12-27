@@ -48,6 +48,8 @@ Run the [export script](scripts/bash/export_metadata_checkpoint_320.sh) from the
 bash scripts/bash/export_metadata_checkpoint_320.sh /usr/lib/postgresql/17/bin ../export320
 ```
 
+The original `.sql` paths remain the entry points. Run them with `psql -X -v ON_ERROR_STOP=1 -f` or the [standalone runner](scripts/review/run_standalone_author_review.py) so that relative `\ir` includes resolve. Each preview and commit shares a [batch body](sql/data/metadata) and ends with an explicit `ROLLBACK` or `COMMIT`. Keep the [shared guards and updates](sql/data/metadata/shared) with the batch files. To check the expanded SQL against the published step 320 revision, run `python3 scripts/review/metadata_sql.py 8ea2636` in a checkout with that commit available.
+
 1. Verify the step 213 checksum, restore into an empty database and check the [starting state](sql/diagnostics/verify_213_lelong.sql). Apply steps 214–262 as in the [262 rebuild](scripts/bash/rebuild_metadata_checkpoint_262.sh).
 2. For each step from 263 through 320, run its rollback preview and then its migration. PostgreSQL sequences advance even on rollback. Skipping previews changes author IDs and breaks the [step 287 roster check](sql/data/287_metadata_linked_documents.sql).
 3. Check step 320 and run the [global validation](sql/10_validate_database.sql), [source and stock audit](sql/diagnostics/audit_metadata_final_checkpoint.sql) and [metadata audit](sql/diagnostics/audit_reviewed_metadata.sql). Compare import, citation and inventory fingerprints with 213. Author records and credits legitimately change during enrichment.

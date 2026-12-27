@@ -1,5 +1,5 @@
-from pathlib import Path
-src=Path("sql/data/232_metadata_albert_roster.sql").read_text()
+from metadata_sql import read_sql, write_pair
+src=read_sql("sql/data/232_metadata_albert_roster.sql")
 src=src.replace("(2533,'Cours et exercices d’informatique','Luc ALBERT et al.');","(403,'Tout-en-un MP/MP* MPI/MPI*','Claude DESCHAMPS; François MOULIN et al.');")
 src=src.replace("(2533,1,'Luc','ALBERT'),(2533,2,'Paul','GASTIN'),(2533,3,'Bruno','PETAZZONI'),(2533,4,'Antoine','PETIT'),(2533,5,'Nicolas','PUECH'),(2533,6,'Pascal','WEIL');","(403,1,'Claude','DESCHAMPS'),(403,2,'François','MOULIN'),(403,3,'Emmanuel','DELSINNE'),(403,4,'François','LUSSIER'),(403,5,'Chloé','MULLAERT'),(403,6,'Serge','NICOLAS'),(403,7,'Jean','NOUGAYRÈDE'),(403,8,'Claire','TÊTE');")
 src=src.replace("<>1159","<>1162").replace("<>3621","<>3629")
@@ -12,6 +12,4 @@ src=src.replace(" IF EXISTS(SELECT * FROM old_authors", """ IF NOT EXISTS(SELECT
  IF EXISTS(SELECT * FROM old_authors""",1)
 src=src.replace("SELECT book_id,title,authors,isbn FROM book", "SELECT book_id,title,authors,publisher,publication_year,edition_label,isbn FROM book")
 assert "2533" not in src and "1159" not in src and "3621" not in src
-p=Path("sql/data/235_metadata_deschamps_roster.sql")
-p.write_text(src)
-p.with_name("235_metadata_deschamps_roster_preview.sql").write_text(src.replace("COMMIT;","ROLLBACK;"))
+write_pair("sql/data/235_metadata_deschamps_roster.sql", src)
