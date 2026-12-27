@@ -1,14 +1,9 @@
 #!/usr/bin/env bash
-# Continue the isolated rehearsal on PostgreSQL 17.
-set -euo pipefail
-pg=$(realpath "$1"); cluster=$(realpath "$2"); mode="$3"
-export PGHOST=127.0.0.1 PGPORT=55439 PGUSER=postgres PGDATABASE=zuily_merge_test
-unset PGSERVICE PGHOSTADDR
-"$pg/pg_ctl" -D "$cluster" -l "$cluster/el_amrani-server.log" -o "-h 127.0.0.1 -k '' -p $PGPORT -c jit=off" -w -t 10 start
-trap '"$pg/pg_ctl" -D "$cluster" -m fast -w stop' EXIT
-PSQL=("$pg/psql" -X -v ON_ERROR_STOP=1)
+source "$(dirname "$0")/review_session.sh" || exit 1
+start_review_cluster "$1" "$2" el_amrani
 [[ $(cat "$cluster/PG_VERSION") == 17 ]]
-case "$mode" in
+case "$3" in
+ fingerprints) "${PSQL[@]}" -qAt -f sql/diagnostics/reviewed_catalogue_fingerprints.sql ;;
  files) "${PSQL[@]}" -At -f sql/diagnostics/citation_files.sql ;;
  caldero129) "${PSQL[@]}" -At -f sql/diagnostics/inspect_129_caldero_series.sql ;;
  inspect) "${PSQL[@]}" -At -f sql/diagnostics/inspect_print_cases.sql ;;
