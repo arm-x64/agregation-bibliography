@@ -24,4 +24,37 @@ reference=dump/agregation-enriched-2310-320.fingerprints.txt
 fingerprints=sql/diagnostics/reviewed_catalogue_fingerprints.sql
 sql sql/diagnostics/verify_320_catalogue.sql
 sql "$fingerprints" | cmp "$reference" -
-sql sql/diagnostics/review_321_editions.sql
+sql sql/diagnostics/review_321_editions.sql > "$out/editions.txt"
+apply=sql/data/321_analysis_topology.sql
+undo=sql/data/321_analysis_topology_undo.sql
+sql sql/data/321_analysis_topology_preview.sql > "$out/preview.txt"
+sql "$fingerprints" | cmp "$reference" -
+sql "$apply" | tee "$out/applied.txt"
+sort "$out/preview.txt" > "$out/sorted.txt"
+sort "$out/applied.txt" | cmp "$out/sorted.txt" -
+sql scripts/tests/321_dependency_cycles.sql
+sql sql/10_validate_database.sql | tee "$out/validation.txt"
+sql "$fingerprints" > "$out/after.txt"
+grep -v '^dependency|' "$reference" > "$out/protected.txt"
+grep -v '^dependency|' "$out/after.txt" | cmp "$out/protected.txt" -
+sql "$undo"
+sql "$fingerprints" | cmp "$reference" -
+sql sql/diagnostics/verify_320_catalogue.sql
+echo 'Preview, cycles, 22 protected fingerprints and 23 restored fingerprints OK'
+
+# Test preservation of an unrelated row and refusal to overwrite later edits.
+sql scripts/tests/321_undo_fixture.sql
+sql "$fingerprints" > "$out/unrelated.txt"
+sql "$apply" > "$out/replay.txt"
+sql "$undo"
+sql "$fingerprints" | cmp "$out/unrelated.txt" -
+sql "$apply" > "$out/reapply.txt"
+sql scripts/tests/321_edit_fixture.sql
+sql "$fingerprints" > "$out/edited.txt"
+if sql "$undo" 2> "$out/refusal.txt"; then
+    echo 'Unexpectedly removed an edited batch' >&2
+    exit 1
+fi
+grep -F '321: missing or edited dependency, undo cancelled' "$out/refusal.txt"
+sql "$fingerprints" | cmp "$out/edited.txt" -
+echo 'Unrelated row preserved and edited batch protected'

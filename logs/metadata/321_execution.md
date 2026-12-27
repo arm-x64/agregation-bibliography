@@ -23,3 +23,10 @@
 
 - Local test, base 70a350398a8ff6af2ea1db4224cb423d040f43a0. Command: `bash scripts/bash/restore_321_test.sh ../pg/usr/lib/postgresql/17/bin ../test321c`.
 - SUCCESS (exit 0). Repeated SHA-256, restore and sql/diagnostics/{verify_320_catalogue,reviewed_catalogue_fingerprints,review_321_editions}.sql with expanded title selection. 23 fingerprints matched, editions compared by book_id. Cluster stopped.
+
+## 2026-12-27 15:16:46 CET (UTC+01) — Step 321 round trip and negative tests
+
+- Local isolated PostgreSQL 17.12 test, base 7083e1c. Command: `bash scripts/bash/restore_321_test.sh ../pg/usr/lib/postgresql/17/bin ../test321d`.
+- SUCCESS (exit 0). Restored checksum-verified dump/agregation-enriched-2310-320.dump. Ran sql/diagnostics/{verify_320_catalogue,reviewed_catalogue_fingerprints,review_321_editions}.sql, sql/data/321_analysis_topology{_preview,,_undo}.sql with 321_apply.inc and 321_dependencies.inc, scripts/tests/321_dependency_cycles.sql and sql/10_validate_database.sql.
+- 2,310 books, 6 dependencies (2 essential), 2,303 isolated books, 3,082 imports, no validation anomalies. Preview and undo matched all 23 reference fingerprints. Apply changed only dependency. Self, reverse, mixed and UPDATE cycles rejected. Valid reversal accepted within rollback.
+- scripts/tests/321_undo_fixture.sql, apply and undo preserved an unrelated edge. After reapply and scripts/tests/321_edit_fixture.sql, undo intentionally failed ("missing or edited dependency, undo cancelled"). All 23 fingerprints matched the edited state. Cluster stopped.
