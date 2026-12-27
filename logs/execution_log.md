@@ -9213,3 +9213,20 @@ Corrected preview, apply, global validation and metadata audit SUCCESS: 12 ISBNs
 
 - Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd dump && sha256sum -c agregation-enriched-2310-320.dump.sha256 && sha256sum -c agregation-reviewed-2310.dump.sha256`.
 - SUCCESS (exit 0). Both release checksums verified. The GitHub commits corresponding to local test bases 9a23d6ad8a8746e8f740154c423591147a349aee and 0913e6df244602f2ea7717c876daa10451c0fcd5 are 2fa46240a2519c3058e66f01f80944e404b5f105 and d71a0bf39aaa777f719cefe7e17104f62e06e19c respectively, with identical Git trees. Across scripts/ and sql/ including diagnostics, tests and new shared files, the tracked line count went from 32,582 to 22,848. No changes to tests, sql/diagnostics, historical logs preceding this work, or dumps.
+
+## 2026-12-27 20:19:41 UTC — Review algebra and number theory editions
+
+- Local PostgreSQL 17.12 test, base c5b1744d76c26caa7fd2cda0f32f1393b473342f. Command: `bash scripts/bash/restore_322_test.sh ../pg/usr/lib/postgresql/17/bin ../review322 --review-only`.
+- SUCCESS (exit 0). scripts/bash/restore_322_test.sh verified the 320 dump checksum, restored it, ran sql/diagnostics/verify_320_catalogue.sql and matched all reviewed_catalogue_fingerprints.sql results. sql/diagnostics/review_322_editions.sql returned 399 candidates. Clean shutdown, no warnings.
+
+## 2026-12-27 20:22:20 UTC — Test algebra migration and combined graph
+
+- Local PostgreSQL 17.12 test, base c5b1744d76c26caa7fd2cda0f32f1393b473342f. Command: `bash scripts/bash/restore_322_test.sh ../pg/usr/lib/postgresql/17/bin ../test322`.
+- SUCCESS (exit 0). scripts/bash/restore_322_test.sh verified and restored dump/agregation-enriched-2310-320.dump. Ran sql/diagnostics/{verify_320_catalogue,reviewed_catalogue_fingerprints,review_322_editions}.sql, sql/data/321_analysis_topology{,_undo}.sql, sql/data/322_algebra{_preview,,_undo}.sql (shared 321 and 322 manifests and apply bodies), scripts/tests/{321_dependency_cycles,321_undo_fixture,322_reject,322_dependency_cycles,322_undo_fixture}.sql and sql/10_validate_database.sql. The runner records the order, psql flags and fixture parameters.
+- Preview matched application. 2,310 records, 11 edges (4 essential), 2,298 isolated books, 3,082 imports, zero pending. No validation anomalies. 23 closure pairs, maximum chain to 3097 of length 4. All 22 non-graph fingerprints matched step 320. All 23 matched after preview and both undo stages. Unrelated row retained.
+- Seven intentional psql failures (exit 3 each, diagnostics and unchanged fingerprints checked): missing 321, changed edition, missing ISBN, conflicting pair, cycle through 321, second application, undo after note edit. No unexpected errors or warnings. Private cluster stopped.
+
+## 2026-12-27 20:22:50 UTC — Verify the roadmap for 322
+
+- Local review, base c5b1744d76c26caa7fd2cda0f32f1393b473342f. Command: `python3 scripts/review/roadmap_algebra.py`.
+- SUCCESS (exit 0). Read data/drawio/mathematics-roadmap.drawio. H115, H132, X34 and X76 connect H70 → H110 → H127 → X24 → X73. Listed 23 child titles across five topics, no errors or warnings.
