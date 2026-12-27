@@ -87,7 +87,7 @@ Keep missing names null. Never create an author named “et al.” Preserve the 
 
 ![Mathematics study roadmap](data/svg/mathematics-roadmap.drawio.svg)
 
-In the diagram, **A → B means study A before B**. It shows up to two levels of prerequisites. The SQL table records the same relationship as `book_id = B` and `prerequisite_id = A`. The reviewed catalogue currently has zero dependency rows, so use the diagram for study planning.
+In the diagram, **A → B means study A before B**. It shows up to two levels of prerequisites. The SQL table records the same relationship as `book_id = B` and `prerequisite_id = A`. The step 320 archive has no dependencies. After verifying the restore, optionally apply [step 321 for analysis and topology](docs/321_analysis_topology.md) to add two essential prerequisites and four recommended readings across seven editions. The guide includes sources, preview, tests and undo.
 
 Edit the [Draw.io source](data/drawio/mathematics-roadmap.drawio) in [diagrams.net](https://app.diagrams.net/), export the [SVG](data/svg/mathematics-roadmap.drawio.svg), and update the [topic list](data/md/mathematics-roadmap-topics.md) alongside it.
 
