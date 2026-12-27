@@ -18,8 +18,9 @@ def label(key):
 
 topics = {key for key, v in vertices.items() if "swimlane" in v.get("style", "")
           and re.search("analysis|topology", label(key), re.I)}
-print(len(vertices), "vertices,", len(edges), "edges")
-for edge in edges:
+linked = [e for e in edges if e.get("source") in vertices and e.get("target") in vertices]
+print(len(vertices), "vertices,", len(linked), "connections,", len(edges) - len(linked), "unbound")
+for edge in linked:
     a, b = edge.get("source"), edge.get("target")
     if a in topics or b in topics:
         print(edge.get("id"), label(a), "->", label(b))
