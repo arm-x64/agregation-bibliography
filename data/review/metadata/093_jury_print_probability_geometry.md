@@ -1,0 +1,21 @@
+# Identified print editions and separated volumes (310)
+
+The 2026 jury stock references identify the following print works. Prior source citations and stock are preserved; years refer to publication of the identified edition, not to an individual copy's printing. Where the title or format is ambiguous the field remains unset.
+
+| ID | Evidence and decision |
+|---|---|
+| 552 | [Publisher prospectus](https://webusers.imj-prg.fr/~rached.mneimne/CM/IMG/pdf/candelpergher-2012-10-press.pdf) and [university catalogue](https://bibliotheque.uasz.sn/index.php?id=13644&lvl=notice_display): exact Candelpergher print title, 2013, 9782916352138. Other generic citations not assigned ISBN. |
+| 570 | [Hachette/Dunod](https://www.hachette.fr/livre/analyse-fonctionnelle-et-theorie-des-operateurs-9782100545148/) and [library](https://bu.univ-chlef.dz/index.php/index.php?id=3587&lvl=indexint_see): all three authors, print 2010 and 9782100545148. |
+| 590 | [University library](https://bibliotheque.uasz.sn/index.php?id=13640&lvl=notice_display) and [independent university catalogue](https://bu.univ-chlef.dz/index.php?id=3585&lvl=indexint_see): Cortella, Algèbre : théorie des groupes, Vuibert, 2011, print 9782311002775. |
+| 600 | [Ellipses](https://www.editions-ellipses.fr/fr/accueil/3213-face-au-jury-du-capes-preparer-les-lecons-d-analyse-9782729832186.html): De Bièvre, exact analysis book, 2007, paper 9782729832186. |
+| 612 | [Springer](https://link.springer.com/book/10.1007/978-3-642-11657-5) identifies original French 2010 and softcover 9783642116568, distinct from English translation and ebook. |
+| 622 | [EPFL Press](https://www.epflpress.org/produit/864/9782889151745/analyse-complexe) (first edition 2017) and [physical library record](https://biblio.estin.dz/index.php?id=427&lvl=notice_display) establish print 9782889151745. |
+| 624 | [EPFL Press](https://www.epflpress.org/produit/347/9782880745707/analyse-volume-2) and [Publimath](https://publimath.fr/m1u04002/): exact volume 2 first edition 2004, print 9782880745707. No transfer to volume 1. |
+| 631 | [2019 internal jury p.77](https://www.devenirenseignant.gouv.fr/media/8945/download#page=77), [Publimath](https://publimath.fr/avm98017/) and prior evidence 085 confirm French Vuibert ISBN 9782711789016; retain existing 1998. |
+| 632 | [Publisher catalogue](https://webusers.imj-prg.fr/~rached.mneimne/CM/IMG/pdf/catalogue.pdf), [Publimath](https://publimath.fr/avm09023/) and 2019 jury p.77 confirm 9782916352084, retain 2009. |
+| 633 | [Publisher prospectus](https://webusers.imj-prg.fr/~rached.mneimne/CM/IMG/pdf/eiden-2012-press.pdf) exact title, 2012, paper 9782916352275. |
+| 635–636 | [Cassini vol.1](https://cassini.fr/50-solutions-d-expert.html) 2007 ISBN 9782842250515 and [vol.2](https://cassini.fr/51-solutions-d-expert.html) 2010 ISBN 9782842250553: historical jury p.78 matches these distinct identifiers. Translation credit is not an author link. |
+
+Held: Debreil 598 [2014 prospectus](https://webusers.imj-prg.fr/~rached.mneimne/CM/IMG/pdf/debreil-2014-05-press.pdf) versus [new 2025 edition](https://www.calvage-et-mounet.fr/groupes-finis-et-treillis-de-leurs-sous-groupes-alain-debreil); 599 2017 and 2024 editions both plausible, no edition selection. 618/619 historical ISBNs point toward Gabay republishing rather than original Gauthier-Villars; 620 historical ISBN is [Dunod 2001](https://www.dunod.com/sciences-techniques/cours-mathematiques-du-premier-cycle-exercices-indications-solutions-reponses), not decisive for the current Gauthier-Villars reference; 621 identifier may refer to multi-volume set rather than specifically year 2. 623 multiple editions, [BnF earlier](https://catalogue.bnf.fr/ark:/12148/cb39100313z) versus [EPFL third](https://www.epflpress.org/product/346/9782880748920/analyse-volume-1); 625 multiple editions, [EPFL 2023](https://www.epflpress.org/produit/334/9782889152728/calcul-differentiel-et-integral) not assigned. Other cases remain for review.
+
+Twelve ISBNs and ten years; preview rolled back, application/global validation and both audits succeeded. 2,310 records, 3,211 citations, 564 stock rows and all credits unchanged. See [execution](../../../logs/metadata/310_execution.md).

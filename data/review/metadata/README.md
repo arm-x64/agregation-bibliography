@@ -189,4 +189,54 @@ Restore the baseline in a **new test database**. From the repository root, run `
 
 78. [Original years of identified editions](078_explicit_edition_years.md), migration `sql/data/295_metadata_explicit_edition_years.sql`. Fifteen original edition years filled and eight existing labels clarified; 1,568 missing years. Guarded rollback preview, application and validation passed; replay after 294.
 
+79. [Historical jury identifiers](079_historical_jury_identifiers.md), migration `sql/data/296_metadata_historical_jury_identifiers.sql`. Four print ISBNs and one original year; 1,915 missing ISBNs, 1,567 missing years. Guarded rollback preview, application and validation passed; replay after 295.
+
+80. [Historical jury print works](080_historical_jury_print_works.md), migration `sql/data/297_metadata_historical_jury_print_works.sql`. Six print ISBNs and six original years; 1,909 missing ISBNs, 1,561 missing years. Guarded rollback preview, application and validation passed; replay after 296.
+
+81. [Remaining historical jury identifiers and original dates](081_historical_jury_remaining_identifiers.md), migration `sql/data/298_metadata_historical_jury_remaining_identifiers.sql`. Two ISBNs and two years; 1,907 missing ISBNs, 1,559 missing years. Guarded rollback preview, application and validation passed; replay after 297.
+
+82. [Original years corroborated by the historical jury candidates](082_historical_jury_original_years.md), migration `sql/data/299_metadata_historical_jury_original_years.sql`. Ten original publication years, no ISBN assigned; 1,549 missing years. Guarded rollback preview, application and validation passed; replay after 298.
+
+83. [Named historical jury volumes and original years](083_historical_jury_named_volumes.md), migration `sql/data/300_metadata_historical_jury_named_volumes.sql`. Ten original publication years, no ISBN assigned; 1,539 missing years. Guarded rollback preview, application and validation passed; replay after 299.
+
+84. [Historical jury original series and dates](084_historical_jury_original_series.md), migration `sql/data/301_metadata_historical_jury_original_series.sql`. 22 original publication years, no ISBN assigned; 1,517 missing years. Guarded rollback preview, application and validation passed; replay after 300.
+
+85. [Historical jury French works and translation](085_historical_jury_french_works.md), migration `sql/data/302_metadata_historical_jury_french_works.sql`. 18 original publication years and one publisher; 1,499 missing years and 410 publishers. Guarded rollback preview, application and validation passed; replay after 301.
+
+86. [Historical jury edition dates](086_historical_jury_edition_dates.md), migration `sql/data/303_metadata_historical_jury_edition_dates.sql`. 14 original publication years and one edition label; 1,485 missing years and 1,979 unspecified edition labels. Guarded rollback preview, application and validation passed; replay after 302.
+
+87. [Historical jury identified imprints](087_historical_jury_imprints.md), migration `sql/data/304_metadata_historical_jury_imprints.sql`. Nine original publication years and two edition labels; 1,476 missing years and 1,977 unspecified edition labels. Guarded rollback preview, application and validation passed; replay after 303.
+
+88. [Identified editions and journal articles](088_identified_books_articles.md), migration `sql/data/305_metadata_identified_books_articles.sql`. Six original years, two publishers, one edition label, one completed title and two journal notes; 1,470 missing years, 408 missing publishers. Guarded rollback preview, application, global validation and both audits passed; replay after 304.
+
+89. [Periodicals and identified book credits](089_periodicals_and_credits.md), migration `sql/data/306_metadata_periodicals_and_credits.sql`. Four original years, three publishers, one ISBN, one author link and three normalized titles; 405 publishers, 1,466 years, 1,906 ISBNs missing. Guarded rollback preview, apply, global validation and both audits succeeded; replay after 305.
+
+90. [Numbered jury volumes and identifiers](090_numbered_jury_volumes.md), migration `sql/data/307_metadata_numbered_jury_volumes.sql`. Fifteen print ISBNs and eleven original years; 1,891 missing ISBNs, 1,455 missing years. Guarded rollback preview, application, global validation and both audits passed; replay after 306.
+
+91. [Jury series and credits](091_jury_series_and_credits.md), migration `sql/data/308_metadata_jury_series_and_credits.sql`. Twelve print ISBNs, twelve original years and one author link; 1,879 ISBNs, 1,443 years missing. Guarded rollback preview, apply, global validation and both audits passed; replay after 307.
+
+92. [Exact print volumes and probability books](092_jury_analysis_probability.md), migration `sql/data/309_metadata_jury_analysis_probability.sql`. Eight ISBNs, eight original years; 1,871 ISBNs and 1,435 years missing. Guarded rollback preview, apply, global validation and both audits passed; replay after 308.
+
+93. [Identified print editions and separated volumes](093_jury_print_probability_geometry.md), migration `sql/data/310_metadata_jury_print_probability_geometry.sql`. Twelve ISBNs, ten years; 1,859 ISBNs and 1,425 years missing. Guarded rollback preview, apply, global validation and both audits passed; replay after 309.
+
+94. [Classic series and verified print identifiers](094_jury_classic_series.md), migration `sql/data/311_metadata_jury_classic_series.sql`. Nine ISBNs, seven years; 1,850 ISBNs and 1,418 years missing. Duplicate guard rejected first preview; revised rollback preview, apply, global validation and both audits passed; replay after 310.
+
+95. [Gostiaux volumes and verified print identifiers](095_jury_gostiaux_and_print.md), migration `sql/data/312_metadata_jury_gostiaux_and_print.sql`. Nine ISBNs, nine original years; 1,841 ISBNs and 1,409 years missing. Duplicate guard rejected first preview; diagnostic, revised rollback preview, apply, global validation and both audits passed; replay after 311.
+
+96. [Henrici, Lehning and independently verified print volumes](096_jury_henrici_lehning.md), migration `sql/data/313_metadata_jury_henrici_lehning.sql`. Ten ISBNs, twelve years; 1,831 ISBNs and 1,397 years missing. Duplicate guard rejected first preview; diagnostic, revised rollback preview, apply, global validation and both audits passed; replay after 312.
+
+97. [Verified probability, analysis and algebra print works](097_jury_probability_algebra.md), migration `sql/data/314_metadata_jury_probability_algebra.sql`. Thirteen ISBNs, thirteen years; 1,818 ISBNs and 1,384 years missing. Guarded rollback preview, apply, global validation and both audits passed; replay after 313.
+
+98. [Distinct Monier and Pólya–Szegő volumes](098_jury_monier_polya.md), migration `sql/data/315_metadata_jury_monier_polya.sql`. Thirteen ISBNs, thirteen years, two title corrections and two contributor links; 1,805 ISBNs and 1,371 years missing. Duplicate guard rejected first preview; diagnostic, revised rollback preview, apply, global validation and both audits passed; replay after 314.
+
+99. [Verified Ramis to Schwartz print records](099_jury_ramis_to_schwartz.md), migration `sql/data/316_metadata_jury_ramis_to_schwartz.sql`. Twelve ISBNs, six years, one publisher OCR correction; 1,793 ISBNs and 1,365 years missing. Guarded rollback preview, apply, global validation and both audits passed; replay after 315.
+
+100. [Verified Serfati to Zavidovique print records](100_jury_serfati_zavidovique.md), migration `sql/data/317_metadata_jury_serfati_zavidovique.sql`. Fifteen ISBNs, twelve years, one incomplete publisher completed; 1,778 ISBNs and 1,353 years missing. Duplicate guard rejected first preview; diagnostic, revised rollback preview, apply, global validation and both audits passed; replay after 316.
+
+101. [Remaining physical jury entries and Princeton coauthors](101_remaining_jury_print.md), migration `sql/data/318_metadata_remaining_jury_print.sql`. Sixteen ISBNs, thirteen years, one publisher correction, four contributor links; 1,762 ISBNs and 1,340 years missing. Duplicate and ISBN guards rejected first two previews; diagnostic, revised rollback preview, apply, global validation and both audits passed; replay after 317.
+
+102. [Verified specific jury roster corrections](102_jury_roster_corrections.md), migration `sql/data/319_metadata_jury_roster_corrections.sql`. Three ISBNs, three years, one edition, two normalized titles and one contributor replacement (one removed, one added); 1,759 ISBNs and 1,337 years missing. Guarded rollback preview, apply, global validation and both audits passed; replay after 318.
+
+103. [Final targeted physical-source review and remaining evidence gaps](103_final_print_candidates.md), migration `sql/data/320_metadata_final_print_candidates.sql`. Five print ISBNs, five years and one publisher correction; 1,754 ISBNs and 1,332 years missing. Guarded rollback preview, apply, global validation and both audits passed; replay after 319. Final review cycle complete; further work requires new evidence rather than speculative assignments.
+
 The new pass targets missing fields on previously unreviewed undated references and new source-specific evidence, not speculative edition assignment. Before choosing any future ISBN, check `data/review/duplicate_edition_holds.md`, per-title notes and original source identities; preserve distinct media, editions and raw citations. Do not infer a missing field or invent a unique stock total. The original 2,310-record archive remains unchanged until a new full export is separately authorized, restored and verified.
