@@ -90,16 +90,29 @@ if [[ ${3:-} == --export ]]; then
     "$pg/pg_dump" -Fc --no-owner --no-acl -d test324 -f "$out/$name.dump"
     (cd "$out" && sha256sum "$name.dump" > "$name.dump.sha256" && sha256sum -c "$name.dump.sha256")
 
-    "$pg/createdb" -T template0 restored324
-    "$pg/pg_restore" --single-transaction --no-owner --no-acl -d restored324 "$out/$name.dump"
-    restored=("$pg/psql" -XqAt -v ON_ERROR_STOP=1 -d restored324)
-    "${restored[@]}" -f sql/diagnostics/verify_324_catalogue.sql
-    "${restored[@]}" -f scripts/tests/324_dependency_cycles.sql | grep -Fx '53|5'
-    "${restored[@]}" -f sql/10_validate_database.sql | cmp "$out/validation.txt" -
-    "${restored[@]}" -f sql/diagnostics/audit_metadata_final_checkpoint.sql | cmp "$out/audit.txt" -
-    "${restored[@]}" -f sql/diagnostics/audit_reviewed_metadata.sql | cmp "$out/metadata.txt" -
-    "${restored[@]}" -f "$fingerprints" > "$out/$name.fingerprints.txt"
-    cmp "$baseline" "$out/$name.fingerprints.txt"
+    verify_archive() {
+        local db=$1 archive=$2 report=$3
+        local -a restored=("$pg/psql" -XqAt -v ON_ERROR_STOP=1 -d "$db")
+        "$pg/createdb" -T template0 "$db"
+        "$pg/pg_restore" --single-transaction --no-owner --no-acl -d "$db" "$archive"
+        "${restored[@]}" -f sql/diagnostics/verify_324_catalogue.sql
+        "${restored[@]}" -f scripts/tests/324_dependency_cycles.sql | grep -Fx '53|5'
+        "${restored[@]}" -f sql/10_validate_database.sql | cmp "$out/validation.txt" -
+        "${restored[@]}" -f sql/diagnostics/audit_metadata_final_checkpoint.sql | cmp "$out/audit.txt" -
+        "${restored[@]}" -f sql/diagnostics/audit_reviewed_metadata.sql | cmp "$out/metadata.txt" -
+        "${restored[@]}" -f "$fingerprints" > "$report"
+        cmp "$baseline" "$report"
+        echo "$db: validation, audits and fingerprints match the clean replay"
+    }
+    verify_archive restored324 "$out/$name.dump" "$out/$name.fingerprints.txt"
+
+    # Allow an initial build without a release. Reject incomplete release sets.
+    if [[ -e dump/$name.dump || -e dump/$name.dump.sha256 || -e dump/$name.fingerprints.txt ]]; then
+        (cd dump && sha256sum "$name.dump" | cmp "$name.dump.sha256" -)
+        cat "dump/$name.dump.sha256"
+        verify_archive published324 "dump/$name.dump" "$out/published324.fingerprints.txt"
+        cmp "dump/$name.fingerprints.txt" "$out/published324.fingerprints.txt"
+    fi
     cat "$out/audit.txt"
 fi
 

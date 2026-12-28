@@ -29,7 +29,7 @@ psql -XqAt -v ON_ERROR_STOP=1 -d agregation_enriched_324 \
   cmp dump/agregation-enriched-2310-324.fingerprints.txt -
 ```
 
-Browse the `public.book` view in DBeaver or pgAdmin. [Catalogue guide](docs/catalogue_guide.md) covers the earlier snapshots, reproducible export, metadata audit, replay and linked author editing.
+Browse the `public.book` view in DBeaver or pgAdmin. To check the published dump against a fresh replay, [rebuild step 324 from step 320](docs/catalogue_guide.md#rebuild-step-324-from-step-320). The [catalogue guide](docs/catalogue_guide.md) also covers earlier snapshots, metadata audits and linked author editing.
 
 ## Study roadmap
 
