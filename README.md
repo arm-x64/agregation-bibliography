@@ -93,6 +93,8 @@ After 321, [step 322 for algebra and number theory](docs/322_algebra.md) adds fi
 
 [Step 323 for combinatorics, probability and statistics](docs/323_probability.md) adds six links after 322. Introductory probability leads separately to statistics and to advanced probability. The combined graph has 17 direct links (seven essential and ten recommended) across 17 books. Reverse the steps in order 323, 322, 321.
 
+[Step 324 for numerical analysis and optimization](docs/324_numerical_optimization.md) adds five links after 323. The clean graph has 22 direct links (eight essential and fourteen recommended) and 53 reachable pairs. The downloadable dump is still step 320; replay 321–324 in order and undo in reverse order.
+
 Edit the [Draw.io source](data/drawio/mathematics-roadmap.drawio) in [diagrams.net](https://app.diagrams.net/), export the [SVG](data/svg/mathematics-roadmap.drawio.svg), and update the [topic list](data/md/mathematics-roadmap-topics.md) alongside it.
 
 ## Sources and development
