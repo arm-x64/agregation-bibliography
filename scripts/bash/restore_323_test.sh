@@ -1,0 +1,96 @@
+#!/usr/bin/env bash
+# PostgreSQL 17, private cluster. Keep reports and the stopped data directory.
+set -euo pipefail
+umask 077
+pg=$(realpath "${1:?PostgreSQL 17 bin directory}")
+out=$(realpath -m "${2:?new test directory}")
+mkdir "$out"
+unset PGHOSTADDR PGDATABASE PGSERVICE PGSERVICEFILE PGOPTIONS PGPASSWORD PGDATA
+export PGHOST=127.0.0.1 PGPORT=55439 PGUSER=postgres PGTZ=UTC LC_ALL=C
+(cd dump && sha256sum -c agregation-enriched-2310-320.dump.sha256)
+password=$(od -An -N32 -tx1 /dev/urandom | tr -d ' \n')
+"$pg/initdb" -D "$out/data" -U postgres --locale=C.utf8 --auth=scram-sha-256 \
+    --pwfile=/dev/stdin <<< "$password" > "$out/init.log"
+"$pg/pg_ctl" -D "$out/data" -l "$out/server.log" \
+    -o "-h 127.0.0.1 -k '' -p $PGPORT -c jit=off" -w start
+trap '"$pg/pg_ctl" -D "$out/data" -m fast -w stop' EXIT
+export PGPASSWORD="$password"
+"$pg/createdb" -T template0 test323
+"$pg/pg_restore" -1 --no-owner --no-acl -d test323 dump/agregation-enriched-2310-320.dump
+sql() {
+    "$pg/psql" -XqAt -v ON_ERROR_STOP=1 -d test323 "$@"
+}
+reference=dump/agregation-enriched-2310-320.fingerprints.txt
+fingerprints=sql/diagnostics/reviewed_catalogue_fingerprints.sql
+sql -f sql/diagnostics/verify_320_catalogue.sql
+sql -f "$fingerprints" | cmp "$reference" -
+sql -f sql/diagnostics/review_323_editions.sql > "$out/editions.txt"
+wc -l "$out/editions.txt"
+if [[ ${3:-} == --review-only ]]; then exit 0; fi
+
+apply=sql/data/323_probability.sql
+undo=sql/data/323_probability_undo.sql
+expect_refusal() {
+    local expected=$1 status=0 report="$out/refusal-${BASH_LINENO[0]}-${missing:-na}.txt"
+    shift
+    sql "$@" 2> "$report" || status=$?
+    [[ $status == 3 ]]
+    grep -F "$expected" "$report"
+    sql -f "$fingerprints" | cmp "$baseline" -
+}
+
+sql -f sql/data/321_analysis_topology.sql > "$out/321.txt"
+sql -f scripts/tests/321_dependency_cycles.sql
+baseline="$out/321.fingerprints"
+sql -f "$fingerprints" > "$baseline"
+prior='323: missing or edited step 321 or 322'
+expect_refusal "$prior" -f "$apply"
+sql -f sql/data/322_algebra.sql > "$out/322.txt"
+sql -f scripts/tests/322_dependency_cycles.sql
+baseline="$out/322.fingerprints"
+sql -f "$fingerprints" > "$baseline"
+fixture=(-v edit321=off -v edition=off -v isbn=off -v conflict=off -v disabled=off)
+reject=scripts/tests/323_reject.sql
+mismatch='323: catalogue or edition mismatch'
+duplicate='duplicate key value violates unique constraint'
+expect_refusal "$prior" "${fixture[@]}" -v edit321=on -f "$reject"
+expect_refusal "$mismatch" "${fixture[@]}" -v edition=on -f "$reject"
+expect_refusal "$mismatch" "${fixture[@]}" -v isbn=on -f "$reject"
+expect_refusal "$duplicate" "${fixture[@]}" -v conflict=on -f "$reject"
+expect_refusal '323: inactive cycle protection' "${fixture[@]}" -v disabled=on -f "$reject"
+expect_refusal 'Dependency would create a cycle:' "${fixture[@]}" -f "$reject"
+
+sql -f sql/data/323_probability_preview.sql | sort > "$out/preview.txt"
+sql -f "$fingerprints" | cmp "$baseline" -
+sql -f "$apply" | sort | tee "$out/applied.txt" | cmp "$out/preview.txt" -
+sql -f scripts/tests/323_dependency_cycles.sql
+sql -f sql/10_validate_database.sql | tee "$out/validation.txt"
+grep -Fx '2310|17|7|2293|3082|0' "$out/validation.txt"
+baseline="$out/323.fingerprints"
+sql -f "$fingerprints" > "$baseline"
+grep -v '^dependency|' "$reference" > "$out/protected.txt"
+grep -v '^dependency|' "$baseline" | cmp "$out/protected.txt" -
+expect_refusal "$duplicate" -f "$apply"
+
+sql -f "$undo"
+sql -f "$fingerprints" | cmp "$out/322.fingerprints" -
+sql -f sql/data/322_algebra_undo.sql
+sql -f "$fingerprints" | cmp "$out/321.fingerprints" -
+sql -f sql/data/321_analysis_topology_undo.sql
+sql -f "$fingerprints" | cmp "$reference" -
+sql -f sql/diagnostics/verify_320_catalogue.sql
+echo 'Protected fingerprints and all three rollback points OK'
+
+sql -f sql/data/321_analysis_topology.sql -f sql/data/322_algebra.sql > "$out/replay.txt"
+sql -f scripts/tests/321_undo_fixture.sql
+sql -f "$fingerprints" > "$out/unrelated.txt"
+sql -f "$apply" -f "$undo" >> "$out/replay.txt"
+sql -f "$fingerprints" | cmp "$out/unrelated.txt" -
+sql -f "$apply" >> "$out/replay.txt"
+for missing in off on; do
+    sql -v missing="$missing" -f scripts/tests/323_undo_fixture.sql
+    baseline="$out/changed-$missing.fingerprints"
+    sql -f "$fingerprints" > "$baseline"
+    expect_refusal '323: missing or edited dependency, undo cancelled' -f "$undo"
+done
+echo 'Unrelated row preserved, edited and incomplete batches protected'
