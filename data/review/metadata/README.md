@@ -121,6 +121,72 @@ Fields overlap, so the numbers cannot be added to count records. The baseline co
 
 Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply 215, then 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261 and 262, in that order, validating each. Never rerun an already applied batch; its preconditions fail intentionally.
 
-## Further review
+## Further review — resumed 24 December 2026
 
-The prioritized review (dated physical/title/edition candidates and targeted credit and raw-imprint checks) is complete. Resume only with new source-specific evidence or a newly scoped enrichment pass. Before choosing any future ISBN, check `data/review/duplicate_edition_holds.md`, per-title notes and original source identities; preserve distinct media, editions and raw citations. Do not infer a missing field or invent a unique stock total. The original 2,310-record archive remains unchanged until a new full export is separately authorized, restored and verified.
+46. [Undated imprints, first pass](046_undated_imprints.md), migration `sql/data/263_metadata_undated_imprints.sql`. Thirteen previously blank publishers filled, leaving 948 blank. Preview, guarded application, global validation and checkpoint diagnostic passed; no other field changed. Replay after step 262.
+
+47. [Verified author identity and ISBN](047_verified_authority_and_isbn.md), migration `sql/data/264_metadata_verified_authority_and_isbn.sql`. One ISBN, one edition label and one corrected author link; 1,934 blank ISBNs, 2,032 unspecified editions and zero invalid ISBNs. Preview, application and global validation succeeded. Replay after 263.
+
+48. [Undated imprints and complete book rosters](048_undated_imprints_and_rosters.md), migration `sql/data/265_metadata_undated_imprints_and_rosters.sql`. 22 publishers, one edition label and six existing-author links added. 926 blank publishers, 2,031 unspecified editions, 3,745 contributor links. All guarded checks succeeded; replay after 264.
+
+49. [Dated imprints, exact source formats and missing credits](049_dated_imprints_and_rosters.md), migration `sql/data/266_metadata_dated_imprints_and_rosters.sql`. 20 publishers, nine ISBNs (two verified CYU digital), four edition labels, one date correction and 17 contributor links (three new authorities). 906 blank publishers, 1,925 blank ISBNs, 2,027 unspecified editions and 3,762 credits. All guarded checks succeeded; replay after 265.
+
+50. [IREMS oral preparation and dated imprints](050_irems_oral_imprints.md), migration `sql/data/267_metadata_irems_oral_imprints.sql`. 24 publishers, four print ISBNs, two edition labels; 882 blank publishers, 1,921 blank ISBNs, 2,025 unspecified editions. Guarded preview, apply and checks passed; replay after 266.
+
+51. [Classic imprints and confirmed identifiers](051_classic_imprints_and_identifiers.md), migration `sql/data/268_metadata_classic_imprints_and_identifiers.sql`. 13 publishers, one ISBN and one edition label; 869 blank publishers, 1,920 blank ISBNs, 2,024 unspecified editions. All guarded checks passed; replay after 267.
+
+52. [French imprints and complete contributor rosters](052_french_imprints_and_rosters.md), migration `sql/data/269_metadata_french_imprints_and_rosters.sql`. 25 publishers and 12 contributor links; 844 blank publishers, 3,774 links. All guarded checks passed; replay after 268.
+
+53. [Computer science imprints and contributor rosters](053_cs_imprints_and_rosters.md), migration `sql/data/270_metadata_cs_imprints_and_rosters.sql`. Ten publishers, one edition and nine contributor links (three new authorities); 834 blank publishers, 2,023 unspecified editions, 3,783 links. All guarded checks passed; replay after 269.
+
+54. [Computer science original documents and imprints](054_cs_original_documents.md), migration `sql/data/271_metadata_cs_original_documents.sql`. 19 publishers, four added contributor links, one corrected link and title, one resolved contributor and volume/subtitle. Guarded preview retry, application and validation passed; 815 missing publishers, 6 unresolved author strings. Replay after 270.
+
+55. [Mathematical imprints and dated original lesson evidence](055_math_imprints.md), migration `sql/data/272_metadata_math_imprints.sql`. 19 publishers filled; 796 blank publishers. All guarded checks passed; replay after 271.
+
+56. [Mathematical imprints, identified article and coauthor](056_math_imprints_article_credit.md), migration `sql/data/273_metadata_math_imprints_article_credit.sql`. 26 publishers, one existing contributor link, one article title and year with DOI note; 770 missing publishers, 1,689 missing years. All guarded checks passed; replay after 272.
+
+57. [Mathematical imprints and confirmed Salomaa](057_math_imprints_salomaa.md), migration `sql/data/274_metadata_math_imprints.sql`. 20 publishers filled; 750 blank publishers. All guarded checks passed; replay after 273.
+
+58. [Mathematical imprints and dated second edition](058_math_imprints_bernis.md), migration `sql/data/275_metadata_math_imprints.sql`. 21 publishers, one edition and one year filled; 729 blank publishers, 1,688 missing years. All guarded checks passed; replay after 274.
+
+59. [Mathematical imprints and identified editions](059_math_imprints_new_series.md), migration `sql/data/276_metadata_math_imprints.sql`. 21 publishers, seven dates, six edition labels; 708 blank publishers, 1,681 missing years, 2,016 unspecified editions. All guarded checks passed; replay after 275.
+
+60. [OCR corrections and complete contributor rosters](060_ocr_and_rosters.md), migration `sql/data/277_metadata_ocr_and_rosters.sql`. 15 missing publishers, six corrected publishers, one title, one author authority correction, one new authority, 14 contributor links; 693 blank publishers, 3,802 credits. All guarded checks passed; replay after 276.
+
+61. [Mathematical imprints and source-specific edition](061_math_imprints_and_edition.md), migration `sql/data/278_metadata_math_imprints_and_edition.sql`. 32 publishers, five years, one new edition and five normalized existing labels, one contributor link; 661 blank publishers, 1,676 missing years, 2,015 unspecified editions. Guarded preview retry, application and checks passed; replay after 277.
+
+62. [Mathematical imprints and Ciarlet/Pearson contributor rosters](062_math_imprints_rosters.md), migration `sql/data/279_metadata_math_imprints_rosters.sql`. 34 publishers, five years, five clarified existing edition fields, seven contributor links and one new authority; 627 missing publishers, 1,671 missing years, 3,810 credits. All guarded checks passed; replay after 278.
+
+63. [Further mathematical imprints](063_math_imprints.md), migration `sql/data/280_metadata_math_imprints.sql`. Eleven publishers, two years and one clarified existing edition label; 616 blank publishers, 1,669 missing years. All guarded checks passed; replay after 279.
+
+64. [Mathematical imprints and Pham author role](064_math_imprints_pham.md), migration `sql/data/281_metadata_math_imprints.sql`. 23 publishers filled; 593 missing publishers. All guarded checks passed; replay after 280.
+
+65. [Mathematical imprints and explicit editions](065_math_imprints_editions.md), migration `sql/data/282_metadata_math_imprints.sql`. 17 publishers, six years and six edition labels; 576 missing publishers, 1,663 missing years, 2,009 unspecified editions. All guarded checks passed; replay after 281.
+
+66. [Mathematical imprints and licence/chaos contributors](066_licence_chaos_imprints.md), migration `sql/data/283_metadata_imprints_licence_chaos.sql`. 18 publishers, one year and four contributor links (two new authorities); 558 missing publishers, 41 records without author and eight partial lists. All guarded checks passed; replay after 282.
+
+67. [Computer science publisher and contributor metadata](067_cs_rosters.md), migration `sql/data/284_metadata_cs_rosters.sql`. Nine publishers, two years, 21 contributor links and four new authorities; 549 blank publishers, 3,835 credits. All guarded checks passed; replay after 283.
+
+68. [Computer science imprints, editions and contributors](068_cs_imprints_editions.md), migration `sql/data/285_metadata_cs_imprints_editions.sql`. 22 publishers, three dates, two clarified edition labels, five contributor links and two new authorities, one title correction; 527 blank publishers and 3,840 credits. All guarded checks passed; replay after 284.
+
+69. [Further mathematical imprints and contributor credits](069_math_imprints_credits.md), migration `sql/data/286_metadata_math_imprints_credits.sql`. Twelve publishers, one date, one ISBN, three contributor links and two new author authorities; 515 blank publishers and 3,843 credits. Guarded rollback preview, application and validation passed; replay after 285.
+
+70. [Exact linked course, article and book evidence](070_linked_documents.md), migration `sql/data/287_metadata_linked_documents.sql`. 30 document notices enriched, 29 exact title changes, 18 years, ten version labels, one imprint, three credits; 514 blank publishers, 40 notices without author, 3,846 credits. Guarded rollback preview, application and validation passed; replay after 286.
+
+71. [Remaining original linked documents](071_remaining_linked_documents.md), migration `sql/data/288_metadata_remaining_linked_documents.sql`. 40 notices enriched, 35 title changes, 24 dates, 11 version labels, three author credits; 37 notices without author, 3,849 contributor links. Guarded rollback preview, application and validation passed; replay after 287.
+
+72. [Original bibliographic keys and online books](072_original_reference_keys.md), migration `sql/data/289_metadata_original_reference_keys.sql`. 25 notices, 16 publishers filled, 19 cited years, six version/edition labels, 20 normalized titles, two existing-author links; 498 blank publishers, 1,595 missing years, 3,851 contributor links. Guarded rollback preview, application and validation passed; replay after 288.
+
+73. [Laura Gay bibliography imprints and abbreviated volumes](073_laura_gay_bibliography.md), migration `sql/data/290_metadata_laura_gay_bibliography.sql`. 28 notices, 26 publishers, six corrected titles, one year, one clarified edition label, five existing-author links; 472 blank publishers, 1,594 missing years, 3,856 contributor links. Guarded rollback preview, application and validation passed; replay after 289.
+
+74. [Probability, analysis and Monier imprints](074_probability_and_monier.md), migration `sql/data/291_metadata_probability_and_monier.sql`. 28 notices, 24 publishers filled, two imprint corrections, two online labels, one year and one existing-author link; 448 blank publishers, 1,593 missing years, 3,857 contributor links. Guarded rollback preview, application and validation passed; replay after 290.
+
+75. [Remaining print imprints](075_remaining_print_imprints.md), migration `sql/data/292_metadata_remaining_print_imprints.sql`. Twelve publishers filled, revised edition clarified and its original year supplied; 436 missing publishers and 1,592 missing years. Guarded rollback preview, application and validation passed; replay after 291.
+
+76. [Scribd bibliography imprints](076_scribd_print_imprints.md), migration `sql/data/293_metadata_scribd_print_imprints.sql`. 25 publishers filled, four original dates of expressly cited editions or fascicles; 411 missing publishers and 1,588 missing years. Guarded rollback preview, application and validation passed; replay after 292.
+
+77. [Lamboley online course versions](077_lamboley_course_versions.md), migration `sql/data/294_metadata_lamboley_courses.sql`. Nine notices, five missing years supplied, eight clarified existing online labels; 1,583 missing years, 411 missing publishers. Guarded rollback preview, application and validation passed; replay after 293.
+
+78. [Original years of identified editions](078_explicit_edition_years.md), migration `sql/data/295_metadata_explicit_edition_years.sql`. Fifteen original edition years filled and eight existing labels clarified; 1,568 missing years. Guarded rollback preview, application and validation passed; replay after 294.
+
+The new pass targets missing fields on previously unreviewed undated references and new source-specific evidence, not speculative edition assignment. Before choosing any future ISBN, check `data/review/duplicate_edition_holds.md`, per-title notes and original source identities; preserve distinct media, editions and raw citations. Do not infer a missing field or invent a unique stock total. The original 2,310-record archive remains unchanged until a new full export is separately authorized, restored and verified.
