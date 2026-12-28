@@ -9230,3 +9230,20 @@ Corrected preview, apply, global validation and metadata audit SUCCESS: 12 ISBNs
 
 - Local review, base c5b1744d76c26caa7fd2cda0f32f1393b473342f. Command: `python3 scripts/review/roadmap_algebra.py`.
 - SUCCESS (exit 0). Read data/drawio/mathematics-roadmap.drawio. H115, H132, X34 and X76 connect H70 → H110 → H127 → X24 → X73. Listed 23 child titles across five topics, no errors or warnings.
+
+## 2026-12-28 07:32:23 UTC — Review editions for step 323
+
+- Local test, base 0579c3d45d7024607f0a00a15a95a74c4e896fca. Command: `LD_LIBRARY_PATH=$PWD/../pg/usr/lib/x86_64-linux-gnu bash scripts/bash/restore_323_test.sh ../pg/usr/lib/postgresql/17/bin ../review323 --review-only`.
+- SUCCESS (exit 0). PostgreSQL 17.12. scripts/bash/restore_323_test.sh checked and restored dump/agregation-enriched-2310-320.dump, ran sql/diagnostics/{verify_320_catalogue,reviewed_catalogue_fingerprints,review_323_editions}.sql. All 23 fingerprints matched, 262 candidate rows exported. Server stopped, no warnings.
+
+## 2026-12-28 07:33:56 UTC — Verify the probability and statistics topic arrows
+
+- Local test, base 0579c3d45d7024607f0a00a15a95a74c4e896fca. Command: `python3 scripts/review/roadmap_probability.py`.
+- SUCCESS (exit 0). scripts/review/roadmap_probability.py verified X83, X93, X102, X108 and their five topics in data/drawio/mathematics-roadmap.drawio. Listed 26 titles including X99 and X105. No warnings.
+
+## 2026-12-28 07:35:56 UTC — Test probability and statistics after 321 and 322
+
+- Local test, base 0579c3d45d7024607f0a00a15a95a74c4e896fca. Command: `LD_LIBRARY_PATH=$PWD/../pg/usr/lib/x86_64-linux-gnu bash scripts/bash/restore_323_test.sh ../pg/usr/lib/postgresql/17/bin ../test323`.
+- SUCCESS (exit 0). PostgreSQL 17.12. scripts/bash/restore_323_test.sh verified and restored dump/agregation-enriched-2310-320.dump. Ran sql/diagnostics/{verify_320_catalogue,reviewed_catalogue_fingerprints,review_323_editions}.sql, sql/data/{321_analysis_topology,322_algebra,323_probability}{,_undo}.sql, sql/data/323_probability_preview.sql and their shared includes, scripts/tests/{321_dependency_cycles,322_dependency_cycles,323_dependency_cycles,323_reject,321_undo_fixture,323_undo_fixture}.sql and sql/10_validate_database.sql. Exact order, psql flags and fixture parameters are in the runner.
+- Preview matched all six applied rows. 2,310 books, 17 edges (7 essential), 2,293 isolated books, 3,082 imports, zero pending. No validation anomalies. 34 reachable pairs, maximum depth 4. No path between 2231 and 2220. All 22 non-dependency fingerprints matched 320, all 23 matched after preview and each undo. Unrelated row retained.
+- Ten expected psql refusals (exit 3 each, diagnostic and fingerprints checked) for missing 322, edited 321, changed edition, missing ISBN, conflicting pair, disabled cycle trigger, cycle through all three steps, reapplication, undo after note edit and undo after deletion. No unexpected errors or warnings. Private cluster stopped.

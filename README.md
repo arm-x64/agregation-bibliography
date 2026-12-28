@@ -91,6 +91,8 @@ In the diagram, **A → B means study A before B**. It shows up to two levels of
 
 After 321, [step 322 for algebra and number theory](docs/322_algebra.md) adds five links, including a complex analysis prerequisite for two chapters of Ireland and Rosen. Together the two steps cover 12 books with four essential links and seven recommendations. Undo 322 first if reversing both steps.
 
+[Step 323 for combinatorics, probability and statistics](docs/323_probability.md) adds six links after 322. Introductory probability leads separately to statistics and to advanced probability. The combined graph has 17 direct links (seven essential and ten recommended) across 17 books. Reverse the steps in order 323, 322, 321.
+
 Edit the [Draw.io source](data/drawio/mathematics-roadmap.drawio) in [diagrams.net](https://app.diagrams.net/), export the [SVG](data/svg/mathematics-roadmap.drawio.svg), and update the [topic list](data/md/mathematics-roadmap-topics.md) alongside it.
 
 ## Sources and development
