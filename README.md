@@ -6,9 +6,9 @@ A catalogue of books for the French agrégation de mathématiques, with source c
 
 ## Which catalogue do I get?
 
-**[Download the enriched PostgreSQL 17 dump (step 320)](dump/agregation-enriched-2310-320.dump)** · [SHA-256](dump/agregation-enriched-2310-320.dump.sha256)
+**[Download the enriched PostgreSQL 17 dump (step 324)](dump/agregation-enriched-2310-324.dump)** · [SHA-256](dump/agregation-enriched-2310-324.dump.sha256)
 
-It contains 2,310 books, 1,203 authors, 3,865 contributor links, 3,211 citations and 564 inventory rows (1,236 recorded copies). Steps 214–320 are already included. The [historical step 213 dump](dump/agregation-reviewed-2310.dump) ([SHA-256](dump/agregation-reviewed-2310.dump.sha256)) has the same book count but older metadata.
+It contains 2,310 books, 1,203 authors, 3,865 contributor links, 3,211 citations and 564 inventory rows (1,236 recorded copies). It includes the study prerequisites through step 324. [Earlier snapshots](docs/catalogue_guide.md#historical-checkpoints-and-review) remain available for replay.
 
 ## Restore the enriched catalogue
 
@@ -16,17 +16,17 @@ Run from the repository root against a local PostgreSQL 17 server. Use an unused
 
 ```bash
 set -o pipefail
-(cd dump && sha256sum -c agregation-enriched-2310-320.dump.sha256) &&
-createdb -T template0 agregation_enriched_320 &&
+(cd dump && sha256sum -c agregation-enriched-2310-324.dump.sha256) &&
+createdb -T template0 agregation_enriched_324 &&
 pg_restore --single-transaction --no-owner --no-acl \
-  -d agregation_enriched_320 dump/agregation-enriched-2310-320.dump &&
-psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_320 \
-  -f sql/diagnostics/verify_320_catalogue.sql \
+  -d agregation_enriched_324 dump/agregation-enriched-2310-324.dump &&
+psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_324 \
+  -f sql/diagnostics/verify_324_catalogue.sql \
   -f sql/10_validate_database.sql \
   -f sql/diagnostics/audit_metadata_final_checkpoint.sql &&
-psql -XqAt -v ON_ERROR_STOP=1 -d agregation_enriched_320 \
+psql -XqAt -v ON_ERROR_STOP=1 -d agregation_enriched_324 \
   -f sql/diagnostics/reviewed_catalogue_fingerprints.sql |
-  cmp dump/agregation-enriched-2310-320.fingerprints.txt -
+  cmp dump/agregation-enriched-2310-324.fingerprints.txt -
 ```
 
 Browse the `public.book` view in DBeaver or pgAdmin. [Catalogue guide](docs/catalogue_guide.md) covers the earlier snapshots, reproducible export, metadata audit, replay and linked author editing.
@@ -35,7 +35,7 @@ Browse the `public.book` view in DBeaver or pgAdmin. [Catalogue guide](docs/cata
 
 [Open the diagram](data/svg/mathematics-roadmap.drawio.svg) · [Draw.io source](data/drawio/mathematics-roadmap.drawio)
 
-A → B means study A before B (`book_id = B`, `prerequisite_id = A`). Step 320 has no dependencies; apply these optional migrations **in order** after restoring and verifying it:
+A → B means study A before B (`book_id = B`, `prerequisite_id = A`). The dump already includes all four steps below. **Do not reapply them.** To replay them in order, start with the [step 320 restore](docs/catalogue_guide.md#restore-step-320-for-replay).
 
 | Step | Topic |
 | --- | --- |
@@ -44,7 +44,7 @@ A → B means study A before B (`book_id = B`, `prerequisite_id = A`). Step 320 
 | [323](docs/323_probability.md) | Combinatorics, probability and statistics |
 | [324](docs/324_numerical_optimization.md) | Numerical analysis and optimization |
 
-Combined: **22 direct dependencies** (8 essential, 14 recommended), 53 reachable pairs, no cycles. Each guide includes sources, preview, apply, tests and undo. Undo in reverse order (324 → 321).
+Combined: **22 direct dependencies** (8 essential, 14 recommended), 53 reachable pairs, maximum depth 5, no cycles. Each guide includes sources, preview, apply, tests and undo. Undo in reverse order (324 → 321).
 
 ## Sources and development
 

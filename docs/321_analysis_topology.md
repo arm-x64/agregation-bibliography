@@ -33,7 +33,7 @@ X4 is the Stein and Shakarchi title. X5 is represented by the French translation
 
 ## Run on a verified step 320 restore
 
-From the repository root, use a separate psql invocation for each action. Run the [step 320 checks](../README.md#restore-the-enriched-catalogue) before applying. They expect an empty graph. The original snapshots stay at step 320 or earlier.
+From the repository root, use a separate psql invocation for each action. Run the [step 320 checks](catalogue_guide.md#restore-step-320-for-replay) before applying. They expect an empty graph. The current 324 archive already includes this step.
 
 ```bash
 psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_320 -f sql/data/321_analysis_topology_preview.sql

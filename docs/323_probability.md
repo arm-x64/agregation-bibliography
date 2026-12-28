@@ -33,7 +33,7 @@ The [diagnostic query](../sql/diagnostics/review_323_editions.sql) returned 262 
 
 ## Preview, apply and undo
 
-Verify the [320 restore](../README.md#restore-the-enriched-catalogue), then apply 321 and 322 once. From the repository root, run each command separately against the intended database. Log each execution in [the audit log](../logs/execution_log.md).
+Verify the [320 restore](catalogue_guide.md#restore-step-320-for-replay), then apply 321 and 322 once. From the repository root, run each command separately against the intended database. Log each execution in [the audit log](../logs/execution_log.md).
 
 ```bash
 psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_320 -f sql/data/323_probability_preview.sql

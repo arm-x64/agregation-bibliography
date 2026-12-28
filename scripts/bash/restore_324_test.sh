@@ -77,6 +77,32 @@ grep -v '^dependency|' "$reference" > "$out/protected.txt"
 grep -v '^dependency|' "$baseline" | cmp "$out/protected.txt" -
 expect_refusal "$duplicate" -f "$apply"
 
+# Snapshot only the clean state. The remaining tests undo every batch and
+# deliberately leave edited fixtures in test324. Never dump that final state.
+if [[ ${3:-} == --export ]]; then
+    name=agregation-enriched-2310-324
+    # One summary and three stock categories. Extra rows indicate anomalies.
+    [[ $(wc -l < "$out/validation.txt") == 4 ]]
+    [[ $(wc -l < "$out/protected.txt") == 22 ]]
+    sql -f sql/diagnostics/verify_324_catalogue.sql
+    sql -f sql/diagnostics/audit_metadata_final_checkpoint.sql > "$out/audit.txt"
+    sql -f sql/diagnostics/audit_reviewed_metadata.sql > "$out/metadata.txt"
+    "$pg/pg_dump" -Fc --no-owner --no-acl -d test324 -f "$out/$name.dump"
+    (cd "$out" && sha256sum "$name.dump" > "$name.dump.sha256" && sha256sum -c "$name.dump.sha256")
+
+    "$pg/createdb" -T template0 restored324
+    "$pg/pg_restore" --single-transaction --no-owner --no-acl -d restored324 "$out/$name.dump"
+    restored=("$pg/psql" -XqAt -v ON_ERROR_STOP=1 -d restored324)
+    "${restored[@]}" -f sql/diagnostics/verify_324_catalogue.sql
+    "${restored[@]}" -f scripts/tests/324_dependency_cycles.sql | grep -Fx '53|5'
+    "${restored[@]}" -f sql/10_validate_database.sql | cmp "$out/validation.txt" -
+    "${restored[@]}" -f sql/diagnostics/audit_metadata_final_checkpoint.sql | cmp "$out/audit.txt" -
+    "${restored[@]}" -f sql/diagnostics/audit_reviewed_metadata.sql | cmp "$out/metadata.txt" -
+    "${restored[@]}" -f "$fingerprints" > "$out/$name.fingerprints.txt"
+    cmp "$baseline" "$out/$name.fingerprints.txt"
+    cat "$out/audit.txt"
+fi
+
 sql -f "$undo"
 sql -f "$fingerprints" | cmp "$out/323.fingerprints" -
 sql -f sql/data/323_probability_undo.sql

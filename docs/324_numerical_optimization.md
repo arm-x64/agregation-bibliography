@@ -34,7 +34,7 @@ The [candidate query](../sql/diagnostics/review_324_editions.sql) returned 166 r
 
 ## Preview, apply, undo
 
-Verify the [320 archive](../README.md#restore-the-enriched-catalogue), then apply 321, 322 and 323 once in that order. From the repository root, against a chosen test database:
+Verify the [320 archive](catalogue_guide.md#restore-step-320-for-replay), then apply 321, 322 and 323 once in that order. From the repository root, against a chosen test database:
 
 ```bash
 psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_320 -f sql/data/324_numerical_optimization_preview.sql
@@ -63,4 +63,4 @@ bash scripts/bash/restore_324_test.sh /usr/lib/postgresql/17/bin ../test324
 
 The [combined graph test](../scripts/tests/324_dependency_cycles.sql) checks exact rows, 53 reachable pairs, both kinds, depth, study order, absence of the omitted 323 path, self-links, reversed edges and a cyclic update traversing test-only cross-batch bridges. Eleven intentional failures must each return psql status 3 with the expected diagnostic. All 22 non-dependency fingerprints match 320 after application, and all 23 match each baseline after preview, each refusal and each undo. Unrelated rows survive undo; edited and incomplete batches are protected. The [separate execution journal](../logs/metadata/324_execution.md) includes actual commands, results and the failed initial attempt.
 
-The downloadable archive remains step 320; no remote database migration has been executed.
+The [current archive](../README.md#restore-the-enriched-catalogue) already includes 321–324. See the [rebuild procedure](catalogue_guide.md#rebuild-step-324-from-step-320) to reproduce the export.

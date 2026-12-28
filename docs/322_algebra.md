@@ -33,7 +33,7 @@ Bordellès, Risler and Boyer, and Ireland and Rosen are local choices for H70, H
 
 ## Apply and reverse
 
-Verify the [320 restore](../README.md#restore-the-enriched-catalogue) and apply [321](321_analysis_topology.md) once. Run each command from the repository root in a separate process. The preview uses the same SQL as the migration and rolls back.
+Verify the [320 restore](catalogue_guide.md#restore-step-320-for-replay) and apply [321](321_analysis_topology.md) once. Run each command from the repository root in a separate process. The preview uses the same SQL as the migration and rolls back.
 
 ```bash
 psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_320 -f sql/data/322_algebra_preview.sql
