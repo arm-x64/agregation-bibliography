@@ -6982,3 +6982,936 @@ Script: `sql/diagnostics/inspect_129_caldero_series.sql`. Command: DBeaver Alt+X
 ## 2026-12-22 19:32:59 UTC — Inspect reviewed sample
 Script: `sql/diagnostics/inspect_reviewed_2310_sample.sql`. Command: DBeaver Alt+X (entire saved script). Purpose: inspect authors, source citations and availability for books 547, 548, 1102 and 2237. Dependencies: restored archive, PostgreSQL 19. Target: local test database `agregation_reviewed_2310_test_20261222` on localhost:5432. Result: SUCCESS; 5 statements, 0 updates, 0.153 s total, no error shown. Availability returned 3 copies each for 547 and 548; total unverified. Git commit not recorded; script uncommitted. DBeaver supplied no process exit code.
 
+
+## 2026-12-23 — Metadata review environment preparation
+
+- Command: `apt-get install -y postgresql-17 postgresql-client-17` (cloud test environment).
+- Result: FAILURE (exit 100). Package installation requires root; no database modified. Use relocatable PostgreSQL binaries in a scratch directory instead.
+- Starting repository: d8a0995ecf5af0450a74c170e5e9e79f61eb5c31.
+
+- Script: `scripts/bash/prepare_metadata_review_pg17.sh`; command: `bash scripts/bash/prepare_metadata_review_pg17.sh /tmp/bib-metadata-pg17`; result: PARTIAL (exit 1).
+- SHA-256 verified; PostgreSQL 17.12 binaries extracted and isolated cluster initialized. Server startup failed: Unix-domain socket creation not permitted. No production connection. Use standalone backend for offline audit.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/audit dump/agregation-reviewed-2310.dump sql/diagnostics/audit_reviewed_metadata.sql`.
+- Result: SUCCESS (exit 0). Restored the checksum-verified archive offline; read-only audit returned 2,310 records, 2,177 without ISBN, 1,743 without year, 2,105 without edition label, 1,038 without publisher, 100 without displayed author, 33 partial author lists, 7 unresolved author credits. Two recorded ISBNs failed checksum (791, 1013). All citation data exported for review. No database update.
+- Command: `python3 scripts/review/list_metadata_source_candidates.py /tmp/bib-metadata-pg17/audit/01-audit_reviewed_metadata.log > /tmp/bib-metadata-pg17/source_candidates.jsonl`.
+- Result: SUCCESS (exit 0). All 2,310 records parsed. None of the four blank fields (ISBN, year, edition, publisher) had non-empty values under the checked explicit source keys. External verification is needed; no update inferred.
+- Command: `python3 scripts/review/prioritize_metadata.py /tmp/bib-metadata-pg17/audit/01-audit_reviewed_metadata.log > /tmp/bib-metadata-pg17/prioritized.txt`.
+- Result: SUCCESS (exit 0). 110 dated edition candidates lacking ISBN and 7 unresolved author credits; these are triage candidates, not automatic changes.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch001 sql/data/214_metadata_isbn_preview.sql sql/data/214_metadata_isbn.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`.
+- Result: SUCCESS (exit 0), 23 Dec 2026 09:29 UTC. Preview rolled back, application committed to isolated offline cluster only, global validation returned no error rows. Seven ISBNs changed; 2,172 blank ISBNs, zero invalid ISBNs by checksum. Exact protected table fingerprints (sources, inventory, authors and credits) unchanged. All other book fields unchanged. Archive on work remains the original historical checkpoint, replay 214 to obtain metadata batch 001.
+
+## 2026-12-23 — Metadata batch 002
+
+- Prepared isolated PostgreSQL 17 review against work 28b5c0674e1271017d58e0a8027614109d03aea0, continuing the already applied batch 214.
+- Command: `python3 scripts/review/build_metadata_batch002.py`; SUCCESS (exit 0). Generated guarded `sql/data/215_metadata_isbn.sql` and rollback preview from the tested batch 214 guard. Authority records in `data/review/metadata/002_isbn.md`.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch002 sql/data/215_metadata_isbn_preview.sql sql/data/215_metadata_isbn.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. FAILURE (runner exit 1), 09:42 UTC. Preview stopped before updating because ISBN-13 9782340057241 (proposed for 933) already exists as equivalent ISBN-10 2340057248 on 1026. Original attempted scripts preserved under `logs/rehearsals/215_metadata_isbn_rejected/`. No merge or database update.
+- Command: `python3 scripts/review/build_metadata_batch002.py`; SUCCESS (exit 0). Regenerated preview and application excluding 933 for separate editorial review.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch002-revised sql/data/215_metadata_isbn_preview.sql sql/data/215_metadata_isbn.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0), 09:43 UTC. Preview rolled back, seven additions applied. 2,310 records, 2,165 missing ISBN, zero checksum-invalid ISBN; protected source/stock/author fingerprints and all non-ISBN book fields unchanged, global integrity checks passed with no error rows.
+
+## 2026-12-23 — Metadata batch 003
+
+- Work base: 7cac122620e7c5059aeaec39a4a895d41573a7b5.
+- Command: `python3 scripts/review/prioritize_missing_fields.py /tmp/bib-metadata-pg17/batch002-revised/03-audit_reviewed_metadata.log > /tmp/bib-metadata-pg17/missing-fields.txt`.
+- Result: SUCCESS. Prioritized blank author credits and records already carrying ISBNs but lacking publisher, date or author. Read-only evidence extraction.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch003 sql/data/216_metadata_credits_preview.sql sql/data/216_metadata_credits.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0). Preview rolled back, application verified, global validation returned no error rows. Ten blank book-author displays filled via 13 links to existing authors; five publishers, three years and one edition label filled. 2,310 records, 90 blank author displays, 1,033 missing publishers, 1,740 missing years, 2,104 unspecified edition labels, 2,165 missing ISBN and zero invalid ISBN. Source, inventory and existing author identities/credits protected, all matched.
+
+## 2026-12-23 — Metadata batch 004
+
+- Work base: e6c6c292403ac1c66cd7acad04b0afb5fc8c3a1c.
+- CYU catalogue links in the archived guide returned an access challenge or search-tool retrieval failure; no attempt to bypass it.
+- Commands: `python3 scripts/review/extract_cyu_cover_evidence.py data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.html --ocr > /tmp/bib-metadata-pg17/cyu-cover-evidence.jsonl` and same without `--ocr` to `/tmp/bib-metadata-pg17/cyu-cover-links.jsonl`. SUCCESS (exit 0), 47 distinct archived print-guide cover links extracted; OCR is review evidence, not an automatic update.
+
+- Command: `OMP_THREAD_LIMIT=1 python3 scripts/review/extract_cyu_ebook_evidence.py data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.html --ocr > /tmp/bib-metadata-pg17/cyu-ebook-evidence.jsonl`. Exit 0; 27 exact ebook links, 24 OCR processes succeeded, 3 unreadable images. No database changes.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch004-diagnostic sql/diagnostics/inspect_cyu_metadata_credits.sql`. Exit 0; exact existing author authorities and missing fields confirmed; read-only.
+- Command: `python3 scripts/review/build_metadata_004.py /tmp/bib-metadata-pg17`. Exit 0; generated batch 217 and preview, with 19 notices, 23 new links to existing author identities, 19 publishers, 5 dates, 7 edition labels.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch004 sql/data/217_metadata_cyu_credits_preview.sql sql/data/217_metadata_cyu_credits.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. Exit 0; all four scripts SUCCESS. Preview rolled back; application committed in isolated PostgreSQL 17 test copy. Validation and protected-data fingerprints passed. 2310 books, 3082 raw rows, 3211 citation links, 564 stock rows unchanged. 71 missing displayed authors, 1014 missing publisher, 1735 missing year, 2097 missing edition, 2165 missing ISBN, zero invalid ISBN. No live database change.
+
+## 2026-12-23 — Metadata batch 005
+
+- Work base: 6a6f5bd993bb083bf442ee45cdd555301011f9a1; fetched and matched the local tested batch 004 tree.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch005-diagnostic sql/diagnostics/inspect_metadata_batch005.sql`. SUCCESS (exit 0), 23 Dec 2026 UTC: read-only comparison of prior authorities, target records and equivalent ISBNs.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch005 sql/data/218_metadata_new_authorities_preview.sql sql/data/218_metadata_new_authorities.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0), 23 Dec 2026 UTC. Preview rolled back (identity sequence may advance, as normal in PostgreSQL); migration applied solely to isolated PG17 test cluster; validation and audit succeeded. Three new distinct authorities, 11 author links on seven blank-author records, seven publishers, five years, five edition labels, ten ISBNs. 2,310 records, 3,082 raw rows, 3,211 citation links and 564 inventory rows unchanged. 2,155 blank ISBNs, zero invalid ISBNs, 64 author blanks, 1,007 missing publishers, 1,730 missing years, 2,092 edition labels unspecified. All previous author identities and links preserved. No production changes.
+- Command: `python3 scripts/review/update_metadata_status_005.py`. SUCCESS (exit 0): Updated metadata status with observed totals and replay order.
+
+## 2026-12-23 — Metadata batch 006
+
+- Work base: e9e638bb29e344af4a47d2c9aff4fa15940ed85a; fetched and matched batch 005 tested tree.
+- Command: `sh scripts/review/extract_metadata_006_sources.sh /tmp/bib-metadata-pg17/source006`. SUCCESS (exit 0), 23 Dec 2026 UTC: three original archived PDFs converted to text for source-key review; no database changes.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch006-diagnostic sql/diagnostics/inspect_metadata_batch006.sql`. SUCCESS (exit 0), 23 Dec 2026 UTC: checked possible author matches and candidate ISBN collisions; read-only.
+- Command: `python3 scripts/review/build_metadata_006.py /tmp/bib-metadata-pg17`. SUCCESS (exit 0): generated guarded SQL and preview from explicit source decisions.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch006 sql/data/219_metadata_source_credits_preview.sql sql/data/219_metadata_source_credits.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0), 23 Dec 2026 UTC. Preview rolled back (identity sequences may advance); migration applied solely to isolated PG17 cluster; validation and audit succeeded. 19 previously blank author displays, eight new author authorities, 46 credit links, 18 publishers, five years, three editions, six ISBNs. 2,310 records, 3,082 raw rows, 3,211 citation links and 564 inventory rows unchanged. 45 missing author displays, 989 missing publishers, 1,725 missing years, 2,089 unspecified editions, 2,149 missing ISBN, zero invalid ISBN. No changes to previous authors or credit links.
+- Command: `python3 scripts/review/update_metadata_status_006.py`. SUCCESS (exit 0): Updated metadata status with observed totals and replay order.
+
+## 2026-12-23 — Metadata batch 007
+
+- Work base: 0b4236e908b98f314bc705cc5de453fc2df7888d; fetched and matched batch 006 tested tree.
+- The Patrois original archived index was inspected. Four linked unsigned documents were inaccessible from web retrieval (analyse-matricielle, berlekamp, ceva-menelaüs, réduction-jordan); the archive contains only the index and stylesheet, not their PDFs. No speculative authors assigned.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch007-diagnostic sql/diagnostics/inspect_metadata_batch007.sql`. SUCCESS (exit 0), 23 Dec 2026 UTC: checked author identities and current partial credit order, ISBN collision candidates; read-only.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch007-sage sql/diagnostics/inspect_sage_authorities_007.sql`. SUCCESS (exit 0): checked 2013 Sage book author authorities, both records' original credits and publishers; read-only.
+- Command: `python3 scripts/review/build_metadata_007.py /tmp/bib-metadata-pg17`. SUCCESS (exit 0): generated guarded SQL and preview for blank and partial credits, preserving prior credit rows and identities.
+- Command: `python3 scripts/review/build_metadata_007.py /tmp/bib-metadata-pg17`. SUCCESS (exit 0): review caught partial-flag assertion placed before updating; preserved first generated version in logs/rehearsals/220_precheck_review and regenerated with assertion after update. No database execution of initial version.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch007 sql/data/220_metadata_full_author_lists_preview.sql sql/data/220_metadata_full_author_lists.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. FAILURE (runner exit 1), 23 Dec 2026 10:46 UTC. Guard rejected possible initial-match author authority before any changes. Application not run; will use read-only inspection.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch007-similar sql/diagnostics/inspect_metadata_007_initial_match.sql`. SUCCESS (exit 0), read-only initial-match diagnostic.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch007-lebreton sql/diagnostics/inspect_lebreton_authority_007.sql`. SUCCESS (exit 0): check all links of authority 565 (Rémi Lebreton) before correction.
+- Initial-match diagnostic found that authority 565 was incorrectly named Rémi Lebreton; its only two links (1032 and 1110) are for the same Bostan et al. work, fourth author. Inria's official roster and the author's LIRMM publication list identify Romain Lebreton. Avoid a duplicate authority; correct first name in place, keep both prior links, and add newly verified link for 968. All other authorities remain unchanged.
+- Command: `python3 scripts/review/build_metadata_007.py /tmp/bib-metadata-pg17`. SUCCESS (exit 0): regenerated migration with explicit guarded correction and ten new authorities (rehearsal preserved).
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch007-revised sql/data/220_metadata_full_author_lists_preview.sql sql/data/220_metadata_full_author_lists.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0), 23 Dec 2026 UTC: preview rolled back (identity sequences may advance), applied to isolated PG17 cluster, global validation and audit succeeded. Three missing author displays and six partial lists completed, ten author authorities inserted, 40 credit links added, authority 565 first name corrected without changing any prior credit links. Three publishers, eight years, one edition and three ISBNs added. 2,310 records, 3,082 raw rows, 3,211 citation links and 564 inventory rows unchanged. 42 missing author displays, 27 partial, seven unresolved; 986 missing publishers, 1,717 missing years, 2,088 unspecified editions, 2,146 missing ISBN, zero invalid ISBN. No production changes.
+- Command: `python3 scripts/review/update_metadata_status_007.py`. SUCCESS (exit 0): Updated metadata status with observed totals and replay order.
+
+## 2026-12-23 — Metadata batch 008
+
+- Work base: 1b0bf8d24600921facc44ac14c80aaa0a365b7a0; fetched and matched batch 007 tested tree.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch008-diagnostic sql/diagnostics/inspect_metadata_batch008.sql`. SUCCESS (exit 0), 23 Dec 2026 UTC: verified H&K target ISBNs, initial author links and candidate existing author names; read-only.
+- Command: `python3 scripts/review/build_metadata_008.py`. SUCCESS (exit 0): generated guarded H&K roster migration and rollback preview from the exact publisher rosters and previously stored ISBNs.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch008 sql/data/221_metadata_hk_rosters_preview.sql sql/data/221_metadata_hk_rosters.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0), 23 Dec 2026 UTC: preview rolled back (identity sequence may advance), migration applied only to isolated PG17 test; all validations succeeded. Three H&K partial rosters fully completed using official edition-specific lists, 29 author identities and 44 new links; existing Barrier relationships preserved, positions corrected to publisher order. 2310 records, 3082 raw rows, 3211 citation links, 564 stock rows unchanged. 24 partial author lists, 42 blank author displays, seven unresolved. All ISBN/publisher/year/edition values unchanged; zero invalid ISBN.
+- Command: `python3 scripts/review/update_metadata_status_008.py`. SUCCESS (exit 0): Updated metadata status with observed totals and replay order.
+
+## 2026-12-23 — Metadata batch 009
+
+- Work base: 6781dda5667a2fe38cffff1ac0fb6b22b119d360; fetched and matched batch 008 tested tree.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch009-diagnostic sql/diagnostics/inspect_metadata_batch009.sql`. SUCCESS (exit 0), 23 Dec 2026 UTC: checked remaining H&K edition-specific rosters, existing authority matches and relationship preconditions; read-only.
+- Command: `python3 scripts/review/build_metadata_009.py`. SUCCESS (exit 0): generated guarded SQL and preview for the two newly verified H&K publisher rosters, preserving prior credits and verifying ISBN and year preconditions.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch009 sql/data/222_metadata_hk_rosters_preview.sql sql/data/222_metadata_hk_rosters.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0), 23 Dec 2026 UTC: preview rolled back (identity sequences may advance), isolated PG17 application and integrity checks succeeded. Two complete author lists; 5 new author identities, 27 new credit links. Original Barrier links retained and positions corrected to publisher order. 2310 books, 3082 raw rows, 3211 citation links, 564 stock rows intact. Partial credits 24→22, other metadata counts unchanged; no invalid ISBN.
+- Command: `python3 scripts/review/update_metadata_status_009.py`. SUCCESS (exit 0): Updated metadata status with observed totals and replay order.
+
+## 2026-12-23 — Metadata batch 010
+
+- Work base: 2534b07db2a0a52121ab2693376c1899ef58be31; fetched and matched batch 009 tested tree.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch010-diagnostic sql/diagnostics/inspect_metadata_batch010.sql`. SUCCESS (exit 0), 11:36 UTC, isolated test: eight CY print title/credit and old field preconditions confirmed; no equivalent ISBN in existing catalogue.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch010 sql/data/223_metadata_cyu_print_preview.sql sql/data/223_metadata_cyu_print.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0), 11:37 UTC: rollback preview and guarded application on isolated PostgreSQL 17, global validation and audit succeeded. Eight ISBNs, seven publication years, four publishers and two edition labels filled. 2,310 records, 3,082 raw rows, 3,211 citation links, 564 stock rows, 1,144 authorities and 3,531 credit links unchanged. Missing ISBN 2,138; invalid ISBN zero; missing year 1,710; unspecified edition 2,086; missing publisher 982; missing author 42; partial 22; unresolved 7. Original dump unchanged.
+- Command: `python3 scripts/review/update_metadata_status_010.py`. SUCCESS (exit 0): updated metadata status with observed totals and replay order.
+
+## 2026-12-23 — Metadata batch 011
+
+- Work base: 147081402eb78a5208b9a27ff16482441b2eaa3c; fetched and matched batch 010 tested tree.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch011-diagnostic sql/diagnostics/inspect_metadata_batch011.sql`. SUCCESS (exit 0), 11:50 UTC, isolated test: nine CY print titles inspected; two ISBN equivalents already exist (1679/959 and 1692/597), held without merge.
+- Command: `python3 scripts/review/build_metadata_011.py`. SUCCESS (exit 0): generated guarded SQL and rollback preview for seven distinct CY print identifiers, excluding both collisions.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch011 sql/data/224_metadata_cyu_print_preview.sql sql/data/224_metadata_cyu_print.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0), 11:50 UTC: rollback preview and guarded application on isolated PostgreSQL 17, global validation and audit succeeded. Seven ISBNs, six publication years, four publishers and three edition labels filled. 2,310 records, 3,082 raw rows, 3,211 citation links, 564 stock rows, 1,144 authorities and 3,531 credit links unchanged. Missing ISBN 2,131; invalid ISBN zero; missing year 1,704; unspecified edition 2,083; missing publisher 978; missing author 42; partial 22; unresolved 7. Original dump unchanged.
+- Command: `python3 scripts/review/update_metadata_status_011.py`. SUCCESS (exit 0): updated metadata status with observed totals and replay order.
+
+## 2026-12-23 — Metadata batch 012
+
+- Work base: ec9a92990a701c0272928991fa4a55c2fcb4d733; fetched and matched batch 011 tested tree.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch012-diagnostic sql/diagnostics/inspect_metadata_batch012.sql`. SUCCESS (exit 0), 12:08 UTC, isolated test: thirteen candidate records inspected; ISBN-equivalent collision 982/1006 (2340078563) held without merge.
+- Command: `python3 scripts/review/build_metadata_012.py`. SUCCESS (exit 0): generated guarded SQL and preview for twelve dated print editions, excluding 982/1006 and ambiguous binding cases 583 and 714.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch012 sql/data/225_metadata_dated_isbn_preview.sql sql/data/225_metadata_dated_isbn.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0), 12:08 UTC: rollback preview and guarded application on isolated PostgreSQL 17, global validation and audit succeeded. Twelve ISBNs added and one publication year corrected. 2,310 records, 3,082 raw rows, 3,211 citation links, 564 stock rows, 1,144 authorities and 3,531 credit links unchanged. Missing ISBN 2,119; invalid ISBN zero; missing year 1,704; unspecified edition 2,083; missing publisher 978; missing author 42; partial 22; unresolved 7. Original dump unchanged.
+- Command: `python3 scripts/review/update_metadata_status_012.py`. SUCCESS (exit 0): updated metadata status with observed totals and replay order.
+
+## 2026-12-23 — Metadata batch 013
+
+- Work base: 5450b07b09d68063e1994df53dd03cbdedfb41d9; fetched and matched batch 012 tested tree.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch013-diagnostic sql/diagnostics/inspect_metadata_batch013.sql`. SUCCESS (exit 0), 12:15 UTC, isolated test: verified the prior format-specific decisions (142, 167, 168, 175, 188/189 and 200), 963's incorrect print ISBN, distinct paper records, source rows, no stock on digital targets and no equivalent proposed digital ISBN anywhere else.
+- Command: `python3 scripts/review/build_metadata_013.py`. SUCCESS (exit 0): generated guarded SQL and preview for five digital ISBNs, replacing the incorrect format for 963, and checking known separate paper records.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch013 sql/data/226_metadata_digital_isbn_preview.sql sql/data/226_metadata_digital_isbn.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0), 12:14 UTC: rollback preview and guarded application on isolated PostgreSQL 17, global validation and audit succeeded. Replaced 963's print ISBN with the correct digital ISBN, four missing eISBNs added. 2,310 records, 3,082 raw rows, 3,211 citation links, 564 stock rows, 1,144 authorities and 3,531 credit links unchanged. Missing ISBN 2,115; invalid ISBN zero; other counts unchanged. Original dump unchanged.
+- Command: `python3 scripts/review/update_metadata_status_013.py`. SUCCESS (exit 0): updated metadata totals, replay order and prior-media-decision checks.
+
+## 2026-12-23 — Metadata batch 014
+
+- Work base: 0e286cfbd69ab28ba599d99e978c71089779ab8a; fetched and matched batch 013 tested tree.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch014-diagnostic sql/diagnostics/inspect_metadata_batch014.sql`. SUCCESS (exit 0), 12:24 UTC, isolated test: verified target values and original source lists, detected one existing equivalent print ISBN on Demazure 607; 1109 includes online jury reference, hold without merge or print ISBN assignment.
+- Command: `python3 scripts/review/build_metadata_014.py`. SUCCESS (exit 0): generated guarded SQL and preview for eleven dated print bibliographic editions; excludes Demazure 1109 and Biggs binding ambiguity. Added source-list guard for online jury references.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch014 sql/data/227_metadata_dated_print_preview.sql sql/data/227_metadata_dated_print.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0), 12:24 UTC: rollback preview and guarded application on isolated PostgreSQL 17, global validation and audit succeeded. Eleven ISBNs added; every other field unchanged. 2,310 records, 3,082 raw rows, 3,211 citation links, 564 stock rows, 1,144 authorities and 3,531 credit links unchanged. Missing ISBN 2,104; invalid ISBN zero. Original dump unchanged.
+- Command: `python3 scripts/review/update_metadata_status_014.py`. SUCCESS (exit 0): updated metadata totals and replay order.
+
+## 2026-12-23T12:38:38Z — Metadata 015 source and collision diagnostic
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch015diag sql/diagnostics/inspect_metadata_batch015.sql`. Isolated PostgreSQL 17 review; exit 0. Read-only target, source-list and ISBN-equivalence inspection; base f4e0f9e.
+
+## 2026-12-23T12:38:56Z — Build metadata 015 SQL
+
+- Command: `python3 scripts/review/build_metadata_015.py`. Base f4e0f9e; exit 0. Generated 228 preview and apply from checked 227 guard template.
+
+## 2026-12-23T12:39:01Z — Metadata 015: sql/data/228_metadata_dated_print_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch015-228_metadata_dated_print_preview sql/data/228_metadata_dated_print_preview.sql`. Isolated PostgreSQL 17 review; base f4e0f9e; exit 0.
+
+## 2026-12-23T12:39:02Z — Metadata 015: sql/data/228_metadata_dated_print.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch015-228_metadata_dated_print sql/data/228_metadata_dated_print.sql`. Isolated PostgreSQL 17 review; base f4e0f9e; exit 0.
+
+## 2026-12-23T12:39:02Z — Metadata 015: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch015-10_validate_database sql/10_validate_database.sql`. Isolated PostgreSQL 17 review; base f4e0f9e; exit 0.
+
+## 2026-12-23T12:39:03Z — Metadata 015: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch015-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 review; base f4e0f9e; exit 0.
+
+## 2026-12-23T12:39:25Z — Update metadata status 015
+
+- Command: `python3 scripts/review/update_metadata_status_015.py`; exit 0. Audited 2310 records, 2097 missing ISBN, zero invalid ISBN. Preview, apply, global validation and metadata audit all successful; isolated test only. Base f4e0f9e.
+
+## 2026-12-23T13:00:54Z — Metadata 016 source and collision diagnostic
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch016diag sql/diagnostics/inspect_metadata_batch016.sql`. Isolated PostgreSQL 17 review; exit 0. Read-only target, source-list and ISBN-equivalence inspection; base 397d0bd.
+
+## 2026-12-23T13:01:03Z — Build metadata 016 SQL
+
+- Command: `python3 scripts/review/build_metadata_016.py`. Base 397d0bd; exit 0. Generated 229 preview and apply from checked 228 guard template.
+
+## 2026-12-23T13:01:08Z — Metadata 016: sql/data/229_metadata_dated_print_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch016-229_metadata_dated_print_preview sql/data/229_metadata_dated_print_preview.sql`. Isolated PostgreSQL 17 review; base 397d0bd; exit 0.
+
+## 2026-12-23T13:01:09Z — Metadata 016: sql/data/229_metadata_dated_print.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch016-229_metadata_dated_print sql/data/229_metadata_dated_print.sql`. Isolated PostgreSQL 17 review; base 397d0bd; exit 0.
+
+## 2026-12-23T13:01:09Z — Metadata 016: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch016-10_validate_database sql/10_validate_database.sql`. Isolated PostgreSQL 17 review; base 397d0bd; exit 0.
+
+## 2026-12-23T13:01:10Z — Metadata 016: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch016-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 review; base 397d0bd; exit 0.
+
+## 2026-12-23T13:01:34Z — Update metadata status 016
+
+- Command: `python3 scripts/review/update_metadata_status_016.py`; exit 0. Audited 2310 records, 2090 missing ISBN, zero invalid ISBN. Preview, apply, global validation and metadata audit all successful; isolated test only. Base 397d0bd.
+
+## 2026-12-23T13:16:38Z — Metadata 017 author identities and source diagnostic
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch017diag sql/diagnostics/inspect_metadata_batch017.sql`. Isolated PostgreSQL 17 review; exit 1. Read-only target, authority, source-list and ISBN-equivalence inspection; base 79b7fa8.
+
+- Diagnostic failed: column additional_authors is not exposed by book view; original SQL preserved in logs/rehearsals/metadata017. Runner exit was nonzero despite backend exit 0. No update executed.
+
+## 2026-12-23T13:16:44Z — Corrected metadata 017 author identities diagnostic
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch017diag2 sql/diagnostics/inspect_metadata_batch017.sql`. Isolated PostgreSQL 17 review; exit 0. Read-only target, authority, source-list and ISBN-equivalence inspection; base 79b7fa8.
+
+## 2026-12-23T13:16:53Z — Metadata 017 related roster diagnostic
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch017rosters sql/diagnostics/inspect_metadata_batch017_rosters.sql`. Isolated PostgreSQL 17 review; exit 0. Read-only related records and credit IDs, base 79b7fa8.
+
+## 2026-12-23T13:17:51Z — Metadata 017 preview
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch017preview sql/data/230_metadata_partial_rosters_preview.sql`. Isolated PostgreSQL 17 review; base 79b7fa8; exit 0. Preview rollback only.
+
+## 2026-12-23T13:17:56Z — Metadata 017: sql/data/230_metadata_partial_rosters.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch017-230_metadata_partial_rosters sql/data/230_metadata_partial_rosters.sql`. Isolated PostgreSQL 17 review; base 79b7fa8; exit 0.
+
+## 2026-12-23T13:17:56Z — Metadata 017: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch017-10_validate_database sql/10_validate_database.sql`. Isolated PostgreSQL 17 review; base 79b7fa8; exit 0.
+
+## 2026-12-23T13:17:57Z — Metadata 017: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch017-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 review; base 79b7fa8; exit 0.
+
+## 2026-12-23T13:18:19Z — Update metadata status 017
+
+- Command: `python3 scripts/review/update_metadata_status_017.py`; exit 0. Audited 2310 records, 16 partial lists (was 22); 3 new authorities, 54 added links. Preview, apply, global validation and metadata audit all successful; isolated test only. Base 79b7fa8.
+
+## 2026-12-23T13:31:36Z — Metadata 018 author identities and source diagnostic
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch018diag sql/diagnostics/inspect_metadata_batch018.sql`. Isolated PostgreSQL 17 review; exit 0. Read-only target, authority and source-list inspection; base 8622350.
+
+## 2026-12-23T13:31:56Z — Build metadata 018 roster scripts
+
+- Command: `python3 scripts/review/build_metadata_018.py`; exit 0. Generated 231 preview and apply from checked 230 template; base 8622350.
+
+## 2026-12-23T13:32:09Z — Metadata 018 preview
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch018preview sql/data/231_metadata_partial_rosters_preview.sql`. Isolated PostgreSQL 17 review; base 8622350; exit 0. Preview rollback only.
+
+## 2026-12-23T13:32:15Z — Metadata 018: sql/data/231_metadata_partial_rosters.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch018-231_metadata_partial_rosters sql/data/231_metadata_partial_rosters.sql`. Isolated PostgreSQL 17 review; base 8622350; exit 0.
+
+## 2026-12-23T13:32:16Z — Metadata 018: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch018-10_validate_database sql/10_validate_database.sql`. Isolated PostgreSQL 17 review; base 8622350; exit 0.
+
+## 2026-12-23T13:32:17Z — Metadata 018: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch018-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 review; base 8622350; exit 0.
+
+## 2026-12-23T13:32:40Z — Update metadata status 018
+
+- Command: `python3 scripts/review/update_metadata_status_018.py`; exit 0. Audited 2310 records, 11 partial lists (was 16); 12 new authorities, 36 added links. Preview, apply, global validation and metadata audit all successful; isolated test only. Base 8622350.
+
+## 2026-12-23T13:52:55Z — Metadata 019 author, print source and ISBN diagnostic
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019diag sql/diagnostics/inspect_metadata_batch019.sql`. Isolated PostgreSQL 17 review; exit 0. Read-only target, authority, source-list and ISBN-equivalence inspection; base 9474f61.
+
+## 2026-12-23T13:53:15Z — Build metadata 019 scripts
+
+- Command: `python3 scripts/review/build_metadata_019.py`; exit 0. Generated 232 and 233 preview/apply from checked 231 and 229 templates; base 9474f61.
+
+## 2026-12-23T13:53:22Z — Metadata 019: sql/data/232_metadata_albert_roster_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019-232_metadata_albert_roster_preview-1798034002470147132 sql/data/232_metadata_albert_roster_preview.sql`. Isolated PostgreSQL 17 review; base 9474f61; exit 0.
+
+## 2026-12-23T13:53:23Z — Metadata 019: sql/data/232_metadata_albert_roster.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019-232_metadata_albert_roster-1798034002758609503 sql/data/232_metadata_albert_roster.sql`. Isolated PostgreSQL 17 review; base 9474f61; exit 0.
+
+## 2026-12-23T13:53:23Z — Metadata 019: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019-10_validate_database-1798034003120141709 sql/10_validate_database.sql`. Isolated PostgreSQL 17 review; base 9474f61; exit 0.
+
+## 2026-12-23T13:53:23Z — Metadata 019: sql/data/233_metadata_print_identifiers_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019-233_metadata_print_identifiers_preview-1798034003286160804 sql/data/233_metadata_print_identifiers_preview.sql`. Isolated PostgreSQL 17 review; base 9474f61; exit 0.
+
+## 2026-12-23T13:53:23Z — Metadata 019: sql/data/233_metadata_print_identifiers.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019-233_metadata_print_identifiers-1798034003607825415 sql/data/233_metadata_print_identifiers.sql`. Isolated PostgreSQL 17 review; base 9474f61; exit 0.
+
+## 2026-12-23T13:53:24Z — Metadata 019: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019-10_validate_database-1798034003954148482 sql/10_validate_database.sql`. Isolated PostgreSQL 17 review; base 9474f61; exit 0.
+
+## 2026-12-23T13:53:25Z — Metadata 019: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019-audit_reviewed_metadata-1798034004048455593 sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 review; base 9474f61; exit 0.
+
+## 2026-12-23T13:53:48Z — Update metadata status 019
+
+- Command: `python3 scripts/review/update_metadata_status_019.py`; exit 0. Audited 2310 records, 10 partial lists (was 11); one new authority, five added links, four ISBNs and years. Both previews, applications, global validations and audit passed; isolated test only. Base 9474f61.
+
+## 2026-12-23T14:09Z — Metadata 020: explicit raw imprint omissions
+
+- Script: `sql/diagnostics/audit_raw_imprint_omissions.sql`.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch020-raw-imprint sql/diagnostics/audit_raw_imprint_omissions.sql`.
+- Isolated PostgreSQL 17 review, base 4d577dc; SUCCESS, exit 0. No records with missing normalized publisher and nonempty explicit raw publisher, or missing year and four-digit explicit raw year. No rows updated. Raw title/citation prose not assessed by this diagnostic.
+
+## 2026-12-23T14:10Z — Metadata 020: preview of imprint and coauthor completions
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch020-234-preview sql/data/234_metadata_imprints_and_coauthors_preview.sql`.
+- Isolated PostgreSQL 17 review; base 4d577dc; SUCCESS, exit 0. Five records previewed; preservation and precondition guards passed; rollback.
+
+## 2026-12-23T14:11Z — Metadata 020: apply imprint and coauthor completions
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch020-234-apply sql/data/234_metadata_imprints_and_coauthors.sql`.
+- Isolated PostgreSQL 17 review; base 4d577dc; SUCCESS, exit 0. Five publishers, four years, three credit links, two new author identities. No source or stock change.
+
+## 2026-12-23T14:11Z — Metadata 020: global validation
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch020-validate sql/10_validate_database.sql`.
+- Isolated PostgreSQL 17 review; base 4d577dc; SUCCESS, exit 0.
+
+## 2026-12-23T14:11Z — Metadata 020: metadata audit
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch020-audit sql/diagnostics/audit_reviewed_metadata.sql`.
+- Isolated PostgreSQL 17 review; base 4d577dc; SUCCESS, exit 0. 2310 books; 1696 missing year; 972 missing publisher; 2086 blank ISBN; no invalid ISBN; 10 partial author lists unchanged.
+
+## 2026-12-23T14:11Z — Update metadata status 020
+
+- Command: `python3 scripts/review/update_metadata_status_020.py`; SUCCESS, exit 0. Recorded batch 234 and audited counts; base 4d577dc. No database changes in this script.
+
+## 2026-12-23T14:16:08Z — Metadata 021: inspect 403 and authorities
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch021-inspect sql/diagnostics/inspect_metadata_403.sql` (read-only). Isolated PostgreSQL 17 review; base fcc5983; SUCCESS, exit 0. Exact sole Agreg-maths source confirmed; 403 has blank imprint/year/edition/ISBN and two director credits, partial flag true. Existing Serge Nicolas authority matches; others checked in guard.
+
+## 2026-12-23T14:16:08Z — Metadata 021: build migration 235
+
+- Command: `python3 scripts/review/build_metadata_235.py`; dependencies 232 SQL. SUCCESS, exit 0, generated guarded migration and preview. Base fcc5983, no database writes.
+
+## 2026-12-23T14:16:14Z — Metadata 021: preview migration 235
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch021-preview sql/data/235_metadata_deschamps_roster_preview.sql`. Isolated PostgreSQL 17 review; base fcc5983; SUCCESS, exit 0.
+
+## 2026-12-23T14:16:23Z — Metadata 021: apply migration 235
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch021-apply sql/data/235_metadata_deschamps_roster.sql`. Isolated PostgreSQL 17 review; base fcc5983; SUCCESS, exit 0.
+
+## 2026-12-23T14:16:24Z — Metadata 021: global validation
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch021-validate sql/10_validate_database.sql`. Isolated PostgreSQL 17 review; base fcc5983; SUCCESS, exit 0.
+
+## 2026-12-23T14:16:25Z — Metadata 021: metadata audit
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch021-audit sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 review; base fcc5983; SUCCESS, exit 0.
+
+## 2026-12-23T14:16:48Z — Update metadata status 021
+
+- Command: `python3 scripts/review/update_metadata_status_021.py`; SUCCESS, exit 0. Recorded batch 235, 2310 records, 9 partial lists, 1695 missing year, 971 missing publisher, 2082 unspecified edition. Base fcc5983.
+
+## 2026-12-23T14:25:55Z — Metadata 022: French headers and title tokens
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch022-raw-fr sql/diagnostics/audit_raw_imprint_omissions_fr.sql`. Isolated PostgreSQL 17 review; base 74743e2; SUCCESS, exit 0. Read-only, no changes.
+
+## 2026-12-23T14:27:09Z — Metadata 022: preview migration 236
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch022-preview sql/data/236_metadata_dated_titles_preview.sql`. Isolated PostgreSQL 17 review; base 74743e2; SUCCESS, exit 0.
+
+## 2026-12-23T14:27:20Z — Metadata 022: apply migration 236
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch022-apply sql/data/236_metadata_dated_titles.sql`. Isolated PostgreSQL 17 review; base 74743e2; SUCCESS, exit 0. Seven targets, five publishers, five years, one edition, two ISBNs and one existing-author credit; preservation guards passed.
+
+## 2026-12-23T14:27:20Z — Metadata 022: global validation
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch022-validate sql/10_validate_database.sql`. Isolated PostgreSQL 17 review; base 74743e2; SUCCESS, exit 0.
+
+## 2026-12-23T14:27:22Z — Metadata 022: metadata audit
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch022-audit sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 review; base 74743e2; SUCCESS, exit 0.
+
+## 2026-12-23T14:27:51Z — Update metadata status 022
+
+- Command: `python3 scripts/review/update_metadata_status_022.py`; SUCCESS, exit 0. Recorded batch 236 and audited counts; base 74743e2.
+
+## 2026-12-23T14:45:52Z — Audit unflagged coauthor references
+
+- Script: `sql/diagnostics/audit_unflagged_coauthors.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch023-coauthors sql/diagnostics/audit_unflagged_coauthors.sql`. Isolated PostgreSQL 17 review after 236; exit 0. Read-only candidate diagnostic; punctuation is not proof of coauthorship. Base 7c8f520.
+
+## 2026-12-23T14:46:17Z — Inspect coauthor authorities and original citations
+
+- Script: `sql/diagnostics/inspect_unflagged_coauthor_targets.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch023-targets sql/diagnostics/inspect_unflagged_coauthor_targets.sql`. PostgreSQL 17 isolated after 236; exit 0. Read-only authority and citation checks; base 7c8f520.
+
+## 2026-12-23T14:46:42Z — Preview coauthor additions
+
+- Script: `sql/data/237_metadata_unflagged_coauthors_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch023 sql/data/237_metadata_unflagged_coauthors_preview.sql`. PostgreSQL 17 isolated after 236; exit 0. Base 7c8f520. Guarded rollback preview.
+
+## 2026-12-23T14:46:47Z — Coauthor batch 237: 237_metadata_unflagged_coauthors.sql
+
+- Script: `sql/data/237_metadata_unflagged_coauthors.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch023-237_metadata_unflagged_coauthors sql/data/237_metadata_unflagged_coauthors.sql`. PostgreSQL 17 isolated after 236; exit 0. Base 7c8f520.
+
+## 2026-12-23T14:46:48Z — Coauthor batch 237: 10_validate_database.sql
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch023-10_validate_database sql/10_validate_database.sql`. PostgreSQL 17 isolated after 236; exit 0. Base 7c8f520.
+
+## 2026-12-23T14:46:49Z — Coauthor batch 237: audit_reviewed_metadata.sql
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch023-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. PostgreSQL 17 isolated after 236; exit 0. Base 7c8f520.
+
+Diagnostic results: SUCCESS. 160 candidate notices, 171 raw credit rows; 4 verified omissions. Authority inspection SUCCESS. Preview and apply SUCCESS (2 new authorities, 5 links); validation SUCCESS (0 orphaned dependencies/rows pending); audit SUCCESS (2,310 notices, unchanged missing-field counts, no invalid ISBN rows). Protected data fingerprints unchanged by guarded migration.
+
+## 2026-12-23T15:04:07Z — Inspect conflicting author names and exact L3 rosters
+
+- Script: `sql/diagnostics/inspect_author_conflicts_and_rosters.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch024-diagnostic sql/diagnostics/inspect_author_conflicts_and_rosters.sql`. PostgreSQL 17 isolated after 237; exit 0. Base e074e84; read-only.
+
+## 2026-12-23T15:04:39Z — Preview L3 contributor rosters and publisher corrections
+
+- Script: `sql/data/238_metadata_l3_rosters_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch024-preview sql/data/238_metadata_l3_rosters_preview.sql`. PostgreSQL 17 isolated after 237; exit 0. Base e074e84. Guarded rollback preview.
+
+## 2026-12-23T15:04:47Z — L3 roster batch 238: 238_metadata_l3_rosters.sql
+
+- Script: `sql/data/238_metadata_l3_rosters.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch024-238_metadata_l3_rosters sql/data/238_metadata_l3_rosters.sql`. PostgreSQL 17 isolated after 237; exit 0. Base e074e84.
+
+## 2026-12-23T15:04:47Z — L3 roster batch 238: 10_validate_database.sql
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch024-10_validate_database sql/10_validate_database.sql`. PostgreSQL 17 isolated after 237; exit 0. Base e074e84.
+
+## 2026-12-23T15:04:48Z — L3 roster batch 238: audit_reviewed_metadata.sql
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch024-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. PostgreSQL 17 isolated after 237; exit 0. Base e074e84.
+
+Diagnostic SUCCESS: seven raw name discrepancies checked against publishers/university catalogues; existing names confirmed. Preview/apply SUCCESS: 19 links and three imprint changes. Validation/audit SUCCESS: 2,310 notices, 964 missing publishers, 0 invalid ISBN and no pending staged rows. Guard protected source, stock and authority fingerprints.
+
+## 2026-12-23T15:15:35Z — Cassini lecture credits source/authority inspection
+
+- Script: `sql/diagnostics/inspect_cassini_lecons_credits.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch025-diagnostic sql/diagnostics/inspect_cassini_lecons_credits.sql`. PostgreSQL 17 isolated after 238; exit 0. Base 0e57082. Read-only.
+
+## 2026-12-23T15:16:14Z — Preview Cassini lecture credits
+
+- Script: `sql/data/239_metadata_cassini_lecture_credits_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch025-preview sql/data/239_metadata_cassini_lecture_credits_preview.sql`. PostgreSQL 17 isolated after 238; exit 0. Base 0e57082. Guarded rollback preview.
+
+## 2026-12-23T15:16:20Z — Cassini batch 239: 239_metadata_cassini_lecture_credits.sql
+
+- Script: `sql/data/239_metadata_cassini_lecture_credits.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch025-239_metadata_cassini_lecture_credits sql/data/239_metadata_cassini_lecture_credits.sql`. PostgreSQL 17 isolated after 238; exit 0. Base 0e57082.
+
+## 2026-12-23T15:16:21Z — Cassini batch 239: 10_validate_database.sql
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch025-10_validate_database sql/10_validate_database.sql`. PostgreSQL 17 isolated after 238; exit 0. Base 0e57082.
+
+## 2026-12-23T15:16:22Z — Cassini batch 239: audit_reviewed_metadata.sql
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch025-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. PostgreSQL 17 isolated after 238; exit 0. Base 0e57082.
+
+Diagnostic SUCCESS; preview/apply SUCCESS (8 authorities, 11 credit links inserted, 1 erroneous link removed, net 10); global validation and audit SUCCESS (2,310 notices, 8 partial lists, no invalid ISBN or unhandled staged rows). All protected fingerprints unchanged.
+
+## 2026-12-23T15:31:25Z — Inspect remaining partial rosters
+
+- Script: `sql/diagnostics/inspect_remaining_partial_rosters.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch026-diagnostic sql/diagnostics/inspect_remaining_partial_rosters.sql`. PostgreSQL 17 isolated after 239; exit 0. Base 4b89f589. Read-only.
+
+## 2026-12-23T15:32:07Z — Preview L2 roster and Ramis volume imprint
+
+- Script: `sql/data/240_metadata_l2_rosters_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch026-preview sql/data/240_metadata_l2_rosters_preview.sql`. PostgreSQL 17 isolated after 239; exit 0. Base 4b89f589. Guarded rollback preview.
+
+## 2026-12-23T15:32:14Z — L2 batch 240: 240_metadata_l2_rosters.sql
+
+- Script: `sql/data/240_metadata_l2_rosters.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch026-240_metadata_l2_rosters sql/data/240_metadata_l2_rosters.sql`. PostgreSQL 17 isolated after 239; exit 0. Base 4b89f589.
+
+## 2026-12-23T15:32:15Z — L2 batch 240: 10_validate_database.sql
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch026-10_validate_database sql/10_validate_database.sql`. PostgreSQL 17 isolated after 239; exit 0. Base 4b89f589.
+
+## 2026-12-23T15:32:16Z — L2 batch 240: audit_reviewed_metadata.sql
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch026-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. PostgreSQL 17 isolated after 239; exit 0. Base 4b89f589.
+
+Diagnostic SUCCESS; preview/apply SUCCESS (40 links, three publishers, one partial roster completed). Global validation and audit SUCCESS (2,310 notices, 7 partial lists, 961 missing publishers, no invalid ISBN or unhandled staged rows). All protected fingerprints unchanged.
+
+## 2026-12-23T15:53:21Z — Dated ISBN candidate audit
+
+- Script: `sql/diagnostics/audit_remaining_dated_isbn.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch027-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`. PostgreSQL 17 isolated after 240; exit 0. Base bc142d5. Read-only.
+
+## 2026-12-23T15:53:48Z — Dated ISBN source and collision inspection
+
+- Script: `sql/diagnostics/inspect_dated_isbn_batch027.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch027-targets sql/diagnostics/inspect_dated_isbn_batch027.sql`. PostgreSQL 17 isolated after 240; exit 0. Base bc142d5. Read-only.
+
+## 2026-12-23T15:54:58Z — Preview dated physical ISBN additions
+
+- Script: `sql/data/241_metadata_dated_physical_isbn_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch027-preview sql/data/241_metadata_dated_physical_isbn_preview.sql`. PostgreSQL 17 isolated after 240; exit 0. Base bc142d5. Guarded rollback preview.
+
+## 2026-12-23T15:55:04Z — Dated ISBN batch 241: 241_metadata_dated_physical_isbn.sql
+
+- Script: `sql/data/241_metadata_dated_physical_isbn.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch027-241_metadata_dated_physical_isbn sql/data/241_metadata_dated_physical_isbn.sql`. PostgreSQL 17 isolated after 240; exit 0. Base bc142d5.
+
+## 2026-12-23T15:55:04Z — Dated ISBN batch 241: 10_validate_database.sql
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch027-10_validate_database sql/10_validate_database.sql`. PostgreSQL 17 isolated after 240; exit 0. Base bc142d5.
+
+## 2026-12-23T15:55:05Z — Dated ISBN batch 241: audit_reviewed_metadata.sql
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch027-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. PostgreSQL 17 isolated after 240; exit 0. Base bc142d5.
+
+Diagnostic SUCCESS: 336 dated candidates, 82 likely physical, 59 dated with edition. Source inspection SUCCESS, 1472 collision held. Preview/apply SUCCESS: 9 ISBNs and 2 edition labels. Global validation/audit SUCCESS: 2,310 notices, 2,075 missing ISBN, zero invalid ISBN or unhandled staged rows. All protected fingerprints unchanged.
+
+## 2026-12-23T16:07:19Z — Dated ISBN source and collision inspection, batch 028
+
+- Script: `sql/diagnostics/inspect_dated_isbn_batch028.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch028-targets sql/diagnostics/inspect_dated_isbn_batch028.sql`. PostgreSQL 17 isolated after 241; exit 0. Base 8377728. Read-only.
+
+## 2026-12-23T16:07:56Z — Preview dated physical ISBN additions and publisher correction
+
+- Script: `sql/data/242_metadata_dated_physical_isbn_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch028-preview sql/data/242_metadata_dated_physical_isbn_preview.sql`. PostgreSQL 17 isolated after 241; exit 0. Base 8377728. Guarded rollback preview.
+
+## 2026-12-23T16:08:04Z — Dated ISBN batch 242: 242_metadata_dated_physical_isbn.sql
+
+- Script: `sql/data/242_metadata_dated_physical_isbn.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch028-242_metadata_dated_physical_isbn sql/data/242_metadata_dated_physical_isbn.sql`. PostgreSQL 17 isolated after 241; exit 0. Base 8377728.
+
+## 2026-12-23T16:08:04Z — Dated ISBN batch 242: 10_validate_database.sql
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch028-10_validate_database sql/10_validate_database.sql`. PostgreSQL 17 isolated after 241; exit 0. Base 8377728.
+
+## 2026-12-23T16:08:06Z — Dated ISBN batch 242: audit_reviewed_metadata.sql
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch028-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. PostgreSQL 17 isolated after 241; exit 0. Base 8377728.
+
+Diagnostic SUCCESS; preview/apply SUCCESS: 8 ISBNs, 1 edition label, 1 publisher correction. Global validation/audit SUCCESS: 2,310 notices, 2,067 missing ISBN, zero invalid ISBN or unhandled staged rows. All protected fingerprints unchanged.
+
+## 2026-12-23T16:29:08Z — Dated ISBN source and collision inspection, batch 029
+
+- Script: `sql/diagnostics/inspect_dated_isbn_batch029.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch029-targets sql/diagnostics/inspect_dated_isbn_batch029.sql`. Isolated PostgreSQL 17 after 242; exit 0. Base d7fb464. Read-only.
+
+## 2026-12-23T16:29:28Z — Preview dated ISBN batch 243
+
+- Script: `sql/data/243_metadata_dated_physical_isbn_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch029-preview sql/data/243_metadata_dated_physical_isbn_preview.sql`. Isolated PostgreSQL 17 after 242; exit 0. Base d7fb464. Rollback preview.
+
+## 2026-12-23T16:29:33Z — Dated ISBN batch 243: 243_metadata_dated_physical_isbn
+
+- Script: `sql/data/243_metadata_dated_physical_isbn.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch029-243_metadata_dated_physical_isbn sql/data/243_metadata_dated_physical_isbn.sql`. Isolated PostgreSQL 17 after 242; exit 0. Base d7fb464.
+
+## 2026-12-23T16:29:34Z — Dated ISBN batch 243: 10_validate_database
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch029-10_validate_database sql/10_validate_database.sql`. Isolated PostgreSQL 17 after 242; exit 0. Base d7fb464.
+
+## 2026-12-23T16:29:35Z — Dated ISBN batch 243: audit_reviewed_metadata
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch029-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 after 242; exit 0. Base d7fb464.
+
+Diagnostic, preview, apply, global validation and audit SUCCESS: 7 ISBNs added; 2,310 notices, 2,060 missing ISBN, zero invalid ISBN and no unhandled staged rows. Protected fingerprints unchanged.
+
+## 2026-12-23T16:50:05Z — Dated ISBN source and collision inspection, batch 030
+
+- Script: `sql/diagnostics/inspect_dated_isbn_batch030.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch030-targets sql/diagnostics/inspect_dated_isbn_batch030.sql`. Isolated PostgreSQL 17 after 243; exit 0. Base 92359fe. Read-only.
+
+## 2026-12-23T16:50:27Z — Preview dated ISBN batch 244
+
+- Script: `sql/data/244_metadata_dated_physical_isbn_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch030-preview sql/data/244_metadata_dated_physical_isbn_preview.sql`. Isolated PostgreSQL 17 after 243; exit 0. Base 92359fe. Rollback preview.
+
+## 2026-12-23T16:50:33Z — Dated ISBN batch 244: 244_metadata_dated_physical_isbn
+
+- Script: `sql/data/244_metadata_dated_physical_isbn.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch030-244_metadata_dated_physical_isbn sql/data/244_metadata_dated_physical_isbn.sql`. Isolated PostgreSQL 17 after 243; exit 0. Base 92359fe.
+
+## 2026-12-23T16:50:33Z — Dated ISBN batch 244: 10_validate_database
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch030-10_validate_database sql/10_validate_database.sql`. Isolated PostgreSQL 17 after 243; exit 0. Base 92359fe.
+
+## 2026-12-23T16:50:36Z — Dated ISBN batch 244: audit_reviewed_metadata
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch030-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 after 243; exit 0. Base 92359fe.
+
+Diagnostic, preview, apply, global validation and audit SUCCESS: 13 ISBNs and 2 edition labels added; 2,310 notices, 2,047 missing ISBN, zero invalid ISBN and no unhandled staged rows. Protected fingerprints unchanged.
+
+## 2026-12-23T17:04:18Z — Dated ISBN source and collision inspection, batch 031
+
+- Script: `sql/diagnostics/inspect_dated_isbn_batch031.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch031-targets sql/diagnostics/inspect_dated_isbn_batch031.sql`. Isolated PostgreSQL 17 after 244; exit 0. Base d0572f2. Read-only.
+
+## 2026-12-23T17:04:34Z — Preview dated ISBN batch 245
+
+- Script: `sql/data/245_metadata_dated_physical_isbn_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch031-preview sql/data/245_metadata_dated_physical_isbn_preview.sql`. Isolated PostgreSQL 17 after 244; exit 1. Base d0572f2. Rollback preview.
+
+FAILURE: guard rejected 9782712407202 printed in historical jury report (invalid ISBN-13); no changes committed. Exact attempted preview and draft retained in logs/rehearsals. BnF ISBN-10 2712407202 is valid, equivalent ISBN-13 9782712407209 confirmed.
+
+## 2026-12-23T17:04:55Z — Dated ISBN batch 245: 245_metadata_dated_physical_isbn_preview
+
+- Script: `sql/data/245_metadata_dated_physical_isbn_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch031-245_metadata_dated_physical_isbn_preview sql/data/245_metadata_dated_physical_isbn_preview.sql`. Isolated PostgreSQL 17 after 244; exit 0. Base d0572f2.
+
+## 2026-12-23T17:04:55Z — Dated ISBN batch 245: 245_metadata_dated_physical_isbn
+
+- Script: `sql/data/245_metadata_dated_physical_isbn.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch031-245_metadata_dated_physical_isbn sql/data/245_metadata_dated_physical_isbn.sql`. Isolated PostgreSQL 17 after 244; exit 0. Base d0572f2.
+
+## 2026-12-23T17:04:56Z — Dated ISBN batch 245: 10_validate_database
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch031-10_validate_database sql/10_validate_database.sql`. Isolated PostgreSQL 17 after 244; exit 0. Base d0572f2.
+
+## 2026-12-23T17:04:58Z — Dated ISBN batch 245: audit_reviewed_metadata
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch031-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 after 244; exit 0. Base d0572f2.
+
+## 2026-12-23T17:05:10Z — Refresh dated ISBN candidate diagnostic after batch 245
+
+- Script: `sql/diagnostics/audit_remaining_dated_isbn.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch031-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`. Isolated PostgreSQL 17 after 245; exit 0. Base d0572f2.
+
+Corrected preview, apply, global validation and metadata audit SUCCESS: 12 ISBNs and 1 edition label added; 2,310 notices, 2,035 missing ISBN, zero invalid ISBN and no unhandled staged rows. Protected fingerprints unchanged. Refreshed diagnostic SUCCESS: 287 dated candidates, 33 likely physical, 51 edition-specific. All 33 physical candidates documented holds.
+
+- 2026-12-23T17:23:11Z — Batch 246 preview: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch032-preview sql/data/246_metadata_edition_identifiers_preview.sql`; isolated PG17 restored archive, after 245, parent 3bee935. Exit 0; SUCCESS: guarded three ISBN targets, rollback; protected rows and checksum/equivalence checks passed.
+
+- 2026-12-23T17:23:15Z — Batch 246 apply: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch032-apply sql/data/246_metadata_edition_identifiers.sql`; isolated PG17 restored archive, parent 3bee935. Exit 0; SUCCESS: three verified ISBNs applied; protected rows unchanged.
+
+- 2026-12-23T17:23:20Z — Batch 246 validate: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch032-validate sql/10_validate_database.sql`; isolated PG17 restored archive, parent 3bee935. Exit 0; SUCCESS: read-only verification executed without error.
+
+- 2026-12-23T17:23:23Z — Batch 246 audit_reviewed_metadata: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch032-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`; isolated PG17 restored archive, parent 3bee935. Exit 0; SUCCESS: read-only verification executed without error.
+
+- 2026-12-23T17:23:24Z — Batch 246 diagnostic: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch032-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`; isolated PG17 restored archive, parent 3bee935. Exit 0; SUCCESS: read-only verification executed without error.
+
+- 2026-12-23T17:40:50Z — Metadata review 247-preview: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch033-247-preview sql/data/247_metadata_edition_identifiers_preview.sql`; isolated PG17 restored archive, parent 1c5c786. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T17:40:51Z — Metadata review 247-apply: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch033-247-apply sql/data/247_metadata_edition_identifiers.sql`; isolated PG17 restored archive, parent 1c5c786. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T17:40:51Z — Metadata review 247-validate: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch033-247-validate sql/10_validate_database.sql`; isolated PG17 restored archive, parent 1c5c786. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T17:40:51Z — Metadata review 248-preview: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch033-248-preview sql/data/248_metadata_edition_credits_preview.sql`; isolated PG17 restored archive, parent 1c5c786. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T17:40:52Z — Metadata review 248-apply: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch033-248-apply sql/data/248_metadata_edition_credits.sql`; isolated PG17 restored archive, parent 1c5c786. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T17:40:52Z — Metadata review 248-validate: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch033-248-validate sql/10_validate_database.sql`; isolated PG17 restored archive, parent 1c5c786. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T17:40:54Z — Metadata review audit_reviewed_metadata: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch033-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`; isolated PG17 restored archive, parent 1c5c786. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T17:40:54Z — Metadata review diagnostic: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch033-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`; isolated PG17 restored archive, parent 1c5c786. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:02:41Z — Metadata review 249-preview: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch034-preview sql/data/249_metadata_historical_isbn_preview.sql`; isolated PG17 restored archive, parent b70d464. Exit 0; SUCCESS: guarded preview rolled back.
+
+- 2026-12-23T18:02:46Z — Metadata review 249-apply: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch034-apply sql/data/249_metadata_historical_isbn.sql`; isolated PG17 restored archive, parent b70d464. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:02:46Z — Metadata review 249-validate: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch034-validate sql/10_validate_database.sql`; isolated PG17 restored archive, parent b70d464. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:02:48Z — Metadata review 249-audit: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch034-audit sql/diagnostics/audit_reviewed_metadata.sql`; isolated PG17 restored archive, parent b70d464. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:02:49Z — Metadata review 249-diagnostic: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch034-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`; isolated PG17 restored archive, parent b70d464. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:18:44Z — Metadata review 250-preview: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch035-preview sql/data/250_metadata_historical_isbn_preview.sql`; isolated PG17 restored archive, parent c466c8a. Exit 0; SUCCESS: guarded preview rolled back.
+
+- 2026-12-23T18:18:49Z — Metadata review 250-apply: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch035-apply sql/data/250_metadata_historical_isbn.sql`; isolated PG17 restored archive, parent c466c8a. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:18:50Z — Metadata review 250-validate: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch035-validate sql/10_validate_database.sql`; isolated PG17 restored archive, parent c466c8a. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:18:52Z — Metadata review 250-audit: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch035-audit sql/diagnostics/audit_reviewed_metadata.sql`; isolated PG17 restored archive, parent c466c8a. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:18:53Z — Metadata review 250-diagnostic: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch035-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`; isolated PG17 restored archive, parent c466c8a. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:38:42Z — Metadata review 251-preview: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch036-preview sql/data/251_metadata_historical_isbn_preview.sql`; isolated PG17 restored archive, parent e6a1c58. Exit 0; SUCCESS: guarded preview rolled back.
+
+- 2026-12-23T18:38:47Z — Metadata review 251-apply: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch036-apply sql/data/251_metadata_historical_isbn.sql`; isolated PG17 restored archive, parent e6a1c58. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:38:47Z — Metadata review 251-validate: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch036-validate sql/10_validate_database.sql`; isolated PG17 restored archive, parent e6a1c58. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:38:49Z — Metadata review 251-audit: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch036-audit sql/diagnostics/audit_reviewed_metadata.sql`; isolated PG17 restored archive, parent e6a1c58. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:38:49Z — Metadata review 251-diagnostic: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch036-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`; isolated PG17 restored archive, parent e6a1c58. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:58:29Z — Metadata review 252-inspect: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch037-inspect sql/diagnostics/inspect_historical_credit_corrections.sql`; isolated PG17 restored archive, parent acbbaa8. Exit 0; SUCCESS: read-only credit and identifier inspection.
+
+- 2026-12-23T18:59:17Z — Metadata review 252-preview: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch037-preview sql/data/252_metadata_historical_credit_corrections_preview.sql`; isolated PG17 restored archive, parent acbbaa8. Exit 0; SUCCESS: guarded preview rolled back.
+
+- 2026-12-23T18:59:23Z — Metadata review 252-apply: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch037-apply sql/data/252_metadata_historical_credit_corrections.sql`; isolated PG17 restored archive, parent acbbaa8. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:59:24Z — Metadata review 252-validate: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch037-validate sql/10_validate_database.sql`; isolated PG17 restored archive, parent acbbaa8. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:59:26Z — Metadata review 252-audit: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch037-audit sql/diagnostics/audit_reviewed_metadata.sql`; isolated PG17 restored archive, parent acbbaa8. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:59:26Z — Metadata review 252-diagnostic: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch037-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`; isolated PG17 restored archive, parent acbbaa8. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T19:19:04Z — Metadata review 253-preview: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch038-preview sql/data/253_metadata_historical_isbn_preview.sql`; isolated PG17 restored archive, parent c903e5a. Exit 0; SUCCESS: guarded preview rolled back.
+
+- 2026-12-23T19:19:10Z — Metadata review 253-apply: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch038-apply sql/data/253_metadata_historical_isbn.sql`; isolated PG17 restored archive, parent c903e5a. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T19:19:10Z — Metadata review 253-validate: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch038-validate sql/10_validate_database.sql`; isolated PG17 restored archive, parent c903e5a. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T19:19:12Z — Metadata review 253-audit: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch038-audit sql/diagnostics/audit_reviewed_metadata.sql`; isolated PG17 restored archive, parent c903e5a. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T19:19:13Z — Metadata review 253-diagnostic: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch038-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`; isolated PG17 restored archive, parent c903e5a. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T19:40:48Z — Metadata review 254-preview: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch039-preview sql/data/254_metadata_historical_isbn_preview.sql`; isolated PG17 restored archive, parent 39f5c19. Exit 0; SUCCESS: guarded preview rolled back.
+
+- 2026-12-23T19:40:54Z — Metadata review 254-apply: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch039-apply sql/data/254_metadata_historical_isbn.sql`; isolated PG17 restored archive, parent 39f5c19. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T19:40:54Z — Metadata review 254-validate: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch039-validate sql/10_validate_database.sql`; isolated PG17 restored archive, parent 39f5c19. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T19:40:55Z — Metadata review 254-audit: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch039-audit sql/diagnostics/audit_reviewed_metadata.sql`; isolated PG17 restored archive, parent 39f5c19. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T19:40:56Z — Metadata review 254-diagnostic: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch039-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`; isolated PG17 restored archive, parent 39f5c19. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+## 2026-12-23T20:05:43Z — Metadata review batch 040: sql/data/255_metadata_modern_isbn_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch040-preview sql/data/255_metadata_modern_isbn_preview.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 254, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch040-preview.
+- Base Git commit: cfc3efc0275dd11bc576150b37d5661b9ceb9fc4.
+
+## 2026-12-23T20:05:43Z — Metadata review batch 040: sql/data/255_metadata_modern_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch040-apply sql/data/255_metadata_modern_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 254, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch040-apply.
+- Base Git commit: cfc3efc0275dd11bc576150b37d5661b9ceb9fc4.
+
+## 2026-12-23T20:05:43Z — Metadata review batch 040: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch040-validate sql/10_validate_database.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 254, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch040-validate.
+- Base Git commit: cfc3efc0275dd11bc576150b37d5661b9ceb9fc4.
+
+## 2026-12-23T20:05:45Z — Metadata review batch 040: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch040-audit sql/diagnostics/audit_reviewed_metadata.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 254, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch040-audit.
+- Base Git commit: cfc3efc0275dd11bc576150b37d5661b9ceb9fc4.
+
+## 2026-12-23T20:05:45Z — Metadata review batch 040: sql/diagnostics/audit_remaining_dated_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch040-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 254, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch040-diagnostic.
+- Base Git commit: cfc3efc0275dd11bc576150b37d5661b9ceb9fc4.
+
+## 2026-12-23T20:23:59Z — Metadata review batch 041: sql/data/256_metadata_modern_isbn_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch041-preview sql/data/256_metadata_modern_isbn_preview.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 255, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch041-preview.
+- Base Git commit: 4f9e07cd36abf4f49375d46540b5daf3cec06260.
+
+## 2026-12-23T20:23:59Z — Metadata review batch 041: sql/data/256_metadata_modern_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch041-apply sql/data/256_metadata_modern_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 255, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch041-apply.
+- Base Git commit: 4f9e07cd36abf4f49375d46540b5daf3cec06260.
+
+## 2026-12-23T20:23:59Z — Metadata review batch 041: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch041-validate sql/10_validate_database.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 255, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch041-validate.
+- Base Git commit: 4f9e07cd36abf4f49375d46540b5daf3cec06260.
+
+## 2026-12-23T20:24:01Z — Metadata review batch 041: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch041-audit sql/diagnostics/audit_reviewed_metadata.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 255, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch041-audit.
+- Base Git commit: 4f9e07cd36abf4f49375d46540b5daf3cec06260.
+
+## 2026-12-23T20:24:02Z — Metadata review batch 041: sql/diagnostics/audit_remaining_dated_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch041-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 255, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch041-diagnostic.
+- Base Git commit: 4f9e07cd36abf4f49375d46540b5daf3cec06260.
+
+## 2026-12-23T20:38:46Z — Metadata review batch 042: sql/data/257_metadata_modern_isbn_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch042-preview sql/data/257_metadata_modern_isbn_preview.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 256, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch042-preview.
+- Base Git commit: b618f2e6fcc4a427a984a9a254eec0fdf2ed8672.
+
+## 2026-12-23T20:38:47Z — Metadata review batch 042: sql/data/257_metadata_modern_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch042-apply sql/data/257_metadata_modern_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 256, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch042-apply.
+- Base Git commit: b618f2e6fcc4a427a984a9a254eec0fdf2ed8672.
+
+## 2026-12-23T20:38:47Z — Metadata review batch 042: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch042-validate sql/10_validate_database.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 256, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch042-validate.
+- Base Git commit: b618f2e6fcc4a427a984a9a254eec0fdf2ed8672.
+
+## 2026-12-23T20:38:48Z — Metadata review batch 042: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch042-audit sql/diagnostics/audit_reviewed_metadata.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 256, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch042-audit.
+- Base Git commit: b618f2e6fcc4a427a984a9a254eec0fdf2ed8672.
+
+## 2026-12-23T20:38:48Z — Metadata review batch 042: sql/diagnostics/audit_remaining_dated_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch042-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 256, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch042-diagnostic.
+- Base Git commit: b618f2e6fcc4a427a984a9a254eec0fdf2ed8672.
+
+## 2026-12-23T20:55:01Z — Metadata review batch 043: sql/data/258_metadata_modern_isbn_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch043-preview sql/data/258_metadata_modern_isbn_preview.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migration 257; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch043-preview.
+- Base Git commit: 2863b9f16122d4d65e63b1f6bed7a0c60e96ace0.
+
+## 2026-12-23T20:55:01Z — Metadata review batch 043: sql/data/258_metadata_modern_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch043-apply sql/data/258_metadata_modern_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migration 257; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch043-apply.
+- Base Git commit: 2863b9f16122d4d65e63b1f6bed7a0c60e96ace0.
+
+## 2026-12-23T20:55:02Z — Metadata review batch 043: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch043-validate sql/10_validate_database.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migration 257; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch043-validate.
+- Base Git commit: 2863b9f16122d4d65e63b1f6bed7a0c60e96ace0.
+
+## 2026-12-23T20:55:03Z — Metadata review batch 043: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch043-audit sql/diagnostics/audit_reviewed_metadata.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migration 257; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch043-audit.
+- Base Git commit: 2863b9f16122d4d65e63b1f6bed7a0c60e96ace0.
+
+## 2026-12-23T20:55:03Z — Metadata review batch 043: sql/diagnostics/audit_remaining_dated_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch043-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migration 257; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch043-diagnostic.
+- Base Git commit: 2863b9f16122d4d65e63b1f6bed7a0c60e96ace0.
+
+## 2026-12-23T21:15:09Z — Metadata review batch 044: sql/data/259_metadata_objectif_credits_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch044-credit-preview sql/data/259_metadata_objectif_credits_preview.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 258–260; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch044-credit-preview.
+- Base Git commit: d0e47536568e078e91db08f5f41ee3aed227aa4d.
+
+## 2026-12-23T21:15:10Z — Metadata review batch 044: sql/data/259_metadata_objectif_credits.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch044-credit-apply sql/data/259_metadata_objectif_credits.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 258–260; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch044-credit-apply.
+- Base Git commit: d0e47536568e078e91db08f5f41ee3aed227aa4d.
+
+## 2026-12-23T21:15:10Z — Metadata review batch 044: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch044-credit-validate sql/10_validate_database.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 258–260; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch044-credit-validate.
+- Base Git commit: d0e47536568e078e91db08f5f41ee3aed227aa4d.
+
+## 2026-12-23T21:15:11Z — Metadata review batch 044: sql/data/260_metadata_modern_isbn_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch044-preview sql/data/260_metadata_modern_isbn_preview.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 258–260; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch044-preview.
+- Base Git commit: d0e47536568e078e91db08f5f41ee3aed227aa4d.
+
+## 2026-12-23T21:15:12Z — Metadata review batch 044: sql/data/260_metadata_modern_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch044-apply sql/data/260_metadata_modern_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 258–260; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch044-apply.
+- Base Git commit: d0e47536568e078e91db08f5f41ee3aed227aa4d.
+
+## 2026-12-23T21:15:12Z — Metadata review batch 044: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch044-validate sql/10_validate_database.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 258–260; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch044-validate.
+- Base Git commit: d0e47536568e078e91db08f5f41ee3aed227aa4d.
+
+## 2026-12-23T21:15:15Z — Metadata review batch 044: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch044-audit sql/diagnostics/audit_reviewed_metadata.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 258–260; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch044-audit.
+- Base Git commit: d0e47536568e078e91db08f5f41ee3aed227aa4d.
+
+## 2026-12-23T21:15:16Z — Metadata review batch 044: sql/diagnostics/audit_remaining_dated_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch044-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 258–260; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch044-diagnostic.
+- Base Git commit: d0e47536568e078e91db08f5f41ee3aed227aa4d.
+
+## 2026-12-23T21:35:08Z — Metadata review batch 045: sql/data/261_metadata_pearson_credits_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch045-credit-preview sql/data/261_metadata_pearson_credits_preview.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 260–262; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch045-credit-preview.
+- Base Git commit: f54309c7d79519348a118f0412133131d3aa21ed.
+
+## 2026-12-23T21:35:08Z — Metadata review batch 045: sql/data/261_metadata_pearson_credits.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch045-credit-apply sql/data/261_metadata_pearson_credits.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 260–262; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch045-credit-apply.
+- Base Git commit: f54309c7d79519348a118f0412133131d3aa21ed.
+
+## 2026-12-23T21:35:08Z — Metadata review batch 045: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch045-credit-validate sql/10_validate_database.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 260–262; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch045-credit-validate.
+- Base Git commit: f54309c7d79519348a118f0412133131d3aa21ed.
+
+## 2026-12-23T21:35:09Z — Metadata review batch 045: sql/data/262_metadata_final_dated_isbn_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch045-preview sql/data/262_metadata_final_dated_isbn_preview.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 260–262; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch045-preview.
+- Base Git commit: f54309c7d79519348a118f0412133131d3aa21ed.
+
+## 2026-12-23T21:35:09Z — Metadata review batch 045: sql/data/262_metadata_final_dated_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch045-apply sql/data/262_metadata_final_dated_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 260–262; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch045-apply.
+- Base Git commit: f54309c7d79519348a118f0412133131d3aa21ed.
+
+## 2026-12-23T21:35:10Z — Metadata review batch 045: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch045-validate sql/10_validate_database.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 260–262; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch045-validate.
+- Base Git commit: f54309c7d79519348a118f0412133131d3aa21ed.
+
+## 2026-12-23T21:35:12Z — Metadata review batch 045: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch045-audit sql/diagnostics/audit_reviewed_metadata.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 260–262; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch045-audit.
+- Base Git commit: f54309c7d79519348a118f0412133131d3aa21ed.
+
+## 2026-12-23T21:35:12Z — Metadata review batch 045: sql/diagnostics/audit_remaining_dated_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch045-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 260–262; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch045-diagnostic.
+- Base Git commit: f54309c7d79519348a118f0412133131d3aa21ed.
+
+## 2026-12-23T21:35:34Z — Final metadata checkpoint counts and fingerprints
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch045-final sql/diagnostics/audit_metadata_final_checkpoint.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 214–262.
+- Result: SUCCESS (exit 0); runner output in batch045-final.
+- Base Git commit: f54309c7d79519348a118f0412133131d3aa21ed.

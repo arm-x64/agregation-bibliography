@@ -1,0 +1,126 @@
+# Metadata enrichment status
+
+This is a new pass over the reviewed catalogue. Retain the original reviewed dump (2,310 records) as a reproducible baseline. Do not equate missing ISBN with an error: older books, articles, notes and reports may never have had one. A blank edition label does not prove a first edition. A source may intentionally omit details; only enrich the selected bibliographic edition when the evidence identifies it. Do not assign print ISBNs to digital records or reinterpret stock. Never modify raw source citations.
+
+## Final checkpoint — 23 December 2026
+
+The prioritized metadata pass is complete (45 evidence notes, migrations 214–262). All SQL previews, guarded applications and final global checks succeeded. The original dump remains step 213; the results below refer to the isolated test database after replaying the migrations, not to the downloadable archive or any existing user database.
+
+| Indicator | Baseline | Final | Improvement |
+|---|---:|---:|---:|
+| Book records | 2310 | 2310 | 0 |
+| Missing ISBN | 2177 | 1935 | 242 filled |
+| Invalid ISBN format/checksum | 2 | 0 | 2 repaired |
+| Missing year | 1743 | 1690 | 53 filled (net) |
+| Unspecified edition | 2105 | 2033 | 72 filled (net) |
+| Missing publisher | 1038 | 961 | 77 filled (net) |
+| Blank displayed author | 100 | 42 | 58 filled |
+| Explicitly partial author list | 33 | 7 | 26 completed |
+| Unresolved author credits | 7 | 7 | 0 |
+| Author authorities | 1089 | 1178 | 89 net additions |
+| Contributor links | 3327 | 3739 | 412 net additions |
+
+Final checkpoint diagnostic: 3082 raw source rows, 3211 citation links, 564 inventory declarations, 1236 declared copies (not a deduplicated physical count). The protected source and stock data were compared inside the guarded migrations; no merge or inventory reinterpretation was made. The final read-only diagnostic is `sql/diagnostics/audit_metadata_final_checkpoint.sql`.
+
+The remaining 187 dated ISBN candidates include 33 likely physical and 58 edition-labelled (overlapping filters); prior decisions and the 45 evidence notes document the assessed holds. Many other blank fields represent undated generic references, digital formats, older publications, unsigned documents or records with insufficient evidence. This is a prioritized enrichment review, not proof that every missing field across all 2310 records is resolvable.
+
+## Initial and current audit
+
+| Metric | Baseline | After batch 001 | After batch 002 | After batch 003 | After batch 004 | After batch 005 | After batch 006 | After batch 007 | After batch 008 | After batch 009 | After batch 010 | After batch 011 | After batch 012 | After batch 013 | After batch 014 | After batch 015 | After batch 016 | After batch 017 | After batch 018 | After batch 019 | After batch 020 | After batch 021 | After batch 022 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Records | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 | 2310 |
+| Blank ISBN | 2177 | 2172 | 2165 | 2165 | 2165 | 2155 | 2149 | 2146 | 2146 | 2146 | 2138 | 2131 | 2119 | 2115 | 2104 | 2097 | 2090 | 2090 | 2090 | 2086 | 2086 | 2086 | 2084 |
+| Non-empty ISBN failing format/checksum | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| Missing publication year | 1743 | 1743 | 1743 | 1740 | 1735 | 1730 | 1725 | 1717 | 1717 | 1717 | 1710 | 1704 | 1704 | 1704 | 1704 | 1704 | 1704 | 1704 | 1704 | 1700 | 1696 | 1695 | 1690 |
+| Unspecified edition label | 2105 | 2105 | 2105 | 2104 | 2097 | 2092 | 2089 | 2088 | 2088 | 2088 | 2086 | 2083 | 2083 | 2083 | 2083 | 2083 | 2083 | 2083 | 2083 | 2083 | 2083 | 2082 | 2081 |
+| Missing publisher | 1038 | 1038 | 1038 | 1033 | 1014 | 1007 | 989 | 986 | 986 | 986 | 982 | 978 | 978 | 978 | 978 | 978 | 978 | 978 | 978 | 977 | 972 | 971 | 966 |
+| Blank displayed author | 100 | 100 | 100 | 90 | 71 | 64 | 45 | 42 | 42 | 42 | 42 | 42 | 42 | 42 | 42 | 42 | 42 | 42 | 42 | 42 | 42 | 42 | 42 |
+| Partial author list | 33 | 33 | 33 | 33 | 33 | 33 | 33 | 27 | 24 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 22 | 16 | 11 | 10 | 10 | 9 | 9 |
+| Unresolved author credits | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 | 7 |
+
+Fields overlap, so the numbers cannot be added to count records. The baseline contains 110 records with a known year, publisher, author and edition label but missing ISBN, for prioritized review. The audit is repeatable with `sql/diagnostics/audit_reviewed_metadata.sql` (read-only; returns all evidence as JSON as well as counts).
+
+## Applied batches
+
+1. [ISBN validation and enrichment](001_isbn.md), migration `sql/data/214_metadata_isbn.sql`. Five additions and two corrections. Preview and global validation succeeded on the isolated restored archive.
+2. [Seven edition-specific ISBN additions](002_isbn.md), migration `sql/data/215_metadata_isbn.sql`. The Ulmer 933/1026 conflict is held for review; no merge performed.
+3. [Author credits, publishers and dates](003_credits_and_dates.md), migration `sql/data/216_metadata_credits.sql`. Ten author displays, five publishers, three years, one edition label.
+
+4. [CY Cergy Paris Université guide](004_cyu_credits.md), migration `sql/data/217_metadata_cyu_credits.sql`. Nineteen author displays and publishers, five years, seven edition labels; printed and digital records remain distinct.
+
+5. [New verified author identities and format-specific ISBNs](005_new_authorities_and_isbn.md), migration `sql/data/218_metadata_new_authorities.sql`. Three author identities, seven attribution and publisher completions, five dates and editions, ten ISBNs.
+
+6. [Source references and CY credits](006_source_credits.md), migration `sql/data/219_metadata_source_credits.sql`. Nineteen attributions, 18 publishers, five years, three edition labels, six ISBNs.
+
+7. [Complete partial credit lists and correct a mistaken name](007_full_author_lists.md), migration `sql/data/220_metadata_full_author_lists.sql`. Three blank and six partial author lists, one wrong first name corrected, three publishers, eight years, one edition and three ISBNs.
+
+8. [Full H&K Annales author rosters](008_hk_rosters.md), migration `sql/data/221_metadata_hk_rosters.sql`. Three partial lists completed, 29 new identities, 44 links; no other field changed.
+
+9. [Remaining H&K Annales author rosters](009_hk_rosters.md), migration `sql/data/222_metadata_hk_rosters.sql`. Two partial lists completed, five new identities, 27 links; no other field changed.
+
+10. [Eight CY print edition identifications](010_cyu_print.md), migration `sql/data/223_metadata_cyu_print.sql`. Eight ISBNs, seven years, four publishers and two edition labels; authors and source/inventory data unchanged.
+
+11. [Seven further CY print edition identifications](011_cyu_print.md), migration `sql/data/224_metadata_cyu_print.sql`. Seven ISBNs, six years, four publishers, three edition labels; two ISBN collisions documented without merges.
+
+12. [Twelve dated print ISBNs](012_dated_isbn.md), migration `sql/data/225_metadata_dated_isbn.sql`. Twelve ISBNs added and one inaccurate publication year corrected; one ISBN collision and two binding ambiguities documented.
+
+13. [Five format-specific digital ISBNs](013_digital_isbn.md), migration `sql/data/226_metadata_digital_isbn.sql`. Corrects the paper ISBN on 963, and adds four eISBNs; leaves all print records intact.
+
+14. [Eleven dated print ISBNs with source-list checks](014_dated_print.md), migration `sql/data/227_metadata_dated_print.sql`. Guards against online jury references; Demazure digital and Biggs binding ambiguity held.
+
+15. [Seven dated print ISBNs and corrected imprint](015_dated_print.md), migration `sql/data/228_metadata_dated_print.sql`. Gourdon collision and Allaire shared ISBN held.
+
+16. [Seven more dated print ISBNs](016_dated_print.md), migration `sql/data/229_metadata_dated_print.sql`. Foata edition and Zygmund publisher clarified; Katznelson binding and Jacobson I date held.
+
+17. [Six incomplete contributor rosters](017_partial_rosters.md), migration `sql/data/230_metadata_partial_rosters.sql`. 54 links and three new author identities; director and translator roles documented separately.
+
+18. [Five additional contributor rosters](018_partial_rosters.md), migration `sql/data/231_metadata_partial_rosters.sql`. 36 links, 12 new identities; resolved Szpirglas OCR ambiguity using the separate jury row.
+
+19. [Albert roster and four print records](019_albert_and_print.md), migrations `sql/data/232_metadata_albert_roster.sql` then `sql/data/233_metadata_print_identifiers.sql`. Five links, one identity, four ISBNs and years; Risler–Boyer mixed format held.
+
+20. [Imprints and unflagged coauthor omissions](020_imprints_and_coauthors.md), migration `sql/data/234_metadata_imprints_and_coauthors.sql`. Five publishers, four years, three credit links and two new author identities; diagnostic for explicit raw fields found no omissions.
+
+21. [Deschamps–Moulin dated original source](021_deschamps_roster.md), migration `sql/data/235_metadata_deschamps_roster.sql`. Six new links, five authorities, publisher/year/edition, and one partial roster completed. Barreira translator role documented without author change.
+
+22. [Dates in titles and overlooked imprints](022_dated_titles.md), migration `sql/data/236_metadata_dated_titles.sql`. Five publishers, five years, two ISBNs, one edition and one credit; French raw-field audit and dated-title holds.
+
+23. [Unflagged coauthor omissions](023_unflagged_coauthors.md), migration `sql/data/237_metadata_unflagged_coauthors.sql`. Five contributor links on four records, two new authorities; explicit collaborator roles documented.
+
+24. [L3 rosters and author-name conflict verification](024_l3_rosters_and_author_conflicts.md), migration `sql/data/238_metadata_l3_rosters.sql`. Nineteen contributor links, two missing publishers and one series-as-publisher correction. Seven conflicting imported first names verified without authority changes.
+
+25. [Cassini lecture credits](025_cassini_lecture_credits.md), migration `sql/data/239_metadata_cassini_lecture_credits.sql`. Correct volume-specific directors, identify the Rennes volume 1 and complete its chapter roster; ten net links, eight new authorities.
+
+26. [Pearson L2 rosters and remaining partial-source holds](026_l2_rosters_and_partial_holds.md), migration `sql/data/240_metadata_l2_rosters.sql`. Forty contributor links on four records, three publishers, seven explicitly partial records held with reasons.
+
+27. [Dated physical-source ISBN review](027_dated_physical_isbn.md), migration `sql/data/241_metadata_dated_physical_isbn.sql`. Nine ISBNs, two edition labels; initial targeted diagnostic identified 82 likely physical candidates.
+
+28. [Physical print ISBNs and publisher correction](028_dated_physical_isbn.md), migration `sql/data/242_metadata_dated_physical_isbn.sql`. Eight ISBNs, one edition, one corrected publisher.
+
+29. [Dated physical-source ISBNs and overlap holds](029_dated_physical_isbn.md), migration `sql/data/243_metadata_dated_physical_isbn.sql`. Seven ISBNs, edition overlaps documented; 2,060 blank ISBNs, zero invalid.
+
+30. [Physical print identifiers and editorial dates](030_dated_physical_isbn.md), migration `sql/data/244_metadata_dated_physical_isbn.sql`. Thirteen ISBNs and two edition labels; 2,047 blank ISBNs, zero invalid.
+
+31. [Last dated physical-source pass](031_dated_physical_isbn.md), migration `sql/data/245_metadata_dated_physical_isbn.sql`. Twelve ISBNs and one edition label; 33 remaining physical candidates are documented holds.
+32. [Edition-specific identifiers outside the physical-source filter](032_edition_identifiers.md), migration `sql/data/246_metadata_edition_identifiers.sql`. Three ISBNs, including earlier editorially identified 1998 first edition of Kahane–Lemarié-Rieusset. 2,032 missing, zero invalid; retail-format and binding holds.
+33. [Edition-specific identifiers and overlooked contributor links](033_edition_credits_and_identifiers.md), migrations `sql/data/247_metadata_edition_identifiers.sql` and `sql/data/248_metadata_edition_credits.sql`. Three ISBNs and eighteen author links on four other records, with remaining edition-specific holds documented.
+34. [Historical dated print identifiers](034_historical_isbn.md), migration `sql/data/249_metadata_historical_isbn.sql`. Six ISBNs, one edition and one publisher correction; 2,023 blank ISBNs, zero invalid.
+35. [Historical volume-specific identifiers](035_historical_isbn.md), migration `sql/data/250_metadata_historical_isbn.sql`. Twelve ISBNs and three edition labels; 2,011 blank ISBNs, zero invalid.
+36. [Historical identifiers and volume-specific holds](036_historical_isbn.md), migration `sql/data/251_metadata_historical_isbn.sql`. Twelve ISBNs, four edition labels; 1,999 blank ISBNs, zero invalid.
+37. [Historical volume credits and dates](037_historical_credit_corrections.md), migration `sql/data/252_metadata_historical_credit_corrections.sql`. Six ISBNs, three corrected publication years, one edition, two credit replacements and two additions. 1,993 blank ISBNs, zero invalid.
+38. [Historical print identifiers and edition labels](038_historical_isbn.md), migration `sql/data/253_metadata_historical_isbn.sql`. Twelve ISBNs, seven edition labels; 1,981 blank ISBNs, zero invalid.
+39. [Last historical dated review](039_historical_isbn.md), migration `sql/data/254_metadata_historical_isbn.sql`. Seven ISBNs and four edition labels; 1,974 blank ISBNs, zero invalid.
+40. [Modern dated references](040_modern_isbn.md), migration `sql/data/255_metadata_modern_isbn.sql`. Two ISBNs; five holds documented. 1,972 blank ISBNs, zero invalid.
+41. [Modern dated titles and editions](041_modern_isbn.md), migration `sql/data/256_metadata_modern_isbn.sql`. Eight ISBNs, five edition labels; nine holds. 1,964 blank ISBNs, zero invalid.
+42. [Modern editions, identifiers and imprint correction](042_modern_isbn.md), migration `sql/data/257_metadata_modern_isbn.sql`. Six ISBNs, two edition labels and one publisher correction. 1,958 blank ISBNs, zero invalid.
+
+43. [Modern dated titles and media holds](043_modern_isbn.md), migration `sql/data/258_metadata_modern_isbn.sql`. Seven ISBNs, one edition label and one publisher correction; 1,951 blank ISBNs, zero invalid.
+
+44. [Modern dated titles and complete credits](044_modern_isbn_and_credits.md), migrations `sql/data/259_metadata_objectif_credits.sql` and `sql/data/260_metadata_modern_isbn.sql`. Twelve ISBNs, four edition labels, two author links; 1,939 blank ISBNs, zero invalid.
+
+45. [Final dated-reference review](045_final_dated_review.md), migrations `sql/data/261_metadata_pearson_credits.sql` and `sql/data/262_metadata_final_dated_isbn.sql`. Four ISBNs, seven edition labels, seven contributor links.
+
+Restore the baseline in a **new test database**. From the repository root, run `psql -X -v ON_ERROR_STOP=1 -d YOUR_TEST_DB -f sql/data/214_metadata_isbn_preview.sql` to preview without changes; then run the same command with `sql/data/214_metadata_isbn.sql` to apply the tested batch, followed by `sql/10_validate_database.sql`. After 214, preview and apply 215, then 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261 and 262, in that order, validating each. Never rerun an already applied batch; its preconditions fail intentionally.
+
+## Further review
+
+The prioritized review (dated physical/title/edition candidates and targeted credit and raw-imprint checks) is complete. Resume only with new source-specific evidence or a newly scoped enrichment pass. Before choosing any future ISBN, check `data/review/duplicate_edition_holds.md`, per-title notes and original source identities; preserve distinct media, editions and raw citations. Do not infer a missing field or invent a unique stock total. The original 2,310-record archive remains unchanged until a new full export is separately authorized, restored and verified.

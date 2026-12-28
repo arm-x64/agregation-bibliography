@@ -1,0 +1,15 @@
+# Metadata 020: imprint and unflagged coauthor omissions
+
+Base: 4d577dc18aaca653d1c78b76a4721a957de78192. Tested on the isolated 2310-record reviewed database, after 233.
+
+The read-only diagnostic `sql/diagnostics/audit_raw_imprint_omissions.sql` found no missing normalized publisher with a populated raw publisher/Publisher field, and no missing normalized year with a four-digit raw year/Year field. It does not check French header aliases or dates embedded in prose. No changes were made by the diagnostic.
+
+| Book | Previous publisher/year | Verified imprint/year | Credit decision | Evidence |
+|---|---|---|---|---|
+| 9, Élimination : le cas d'une variable | blank / blank | Hermann / 2006 | Add Jean-Pierre Jouanolou, already named in one preserved citation | [Hermann](https://www.editions-hermann.fr/livre/elimination-le-cas-d-une-variable-francois-apery) names both authors, publication 14 November 2006. |
+| 20, Analyse complexe et équations différentielles | blank / blank | EDP Sciences / 2011 | Retain Barreira pending role clarification; Valls is credited differently in catalogues, and the French preview describes translation | [EDP Sciences](https://laboutique.edpsciences.fr/produit/512/9782759812233/Analyse%20complexe%20et%20equations%20differentielles), 2011 first edition; [university catalogue](https://catalogue.univ-mosta.dz/fst/index.php?id=5446&lvl=notice_display). Not the distinct exercises book. |
+| 23, Modélisation stochastique et simulation | blank / blank | Dunod / 2007 | Add Djalil Chafaï; no SMAI author credit added (series editorial role) | [Dunod](https://www.dunod.com/sciences-techniques/modelisation-stochastique-et-simulation-cours-et-applications) and [Chafaï's errata](https://djalil.chafai.net/docs/ModStoSim/errata-bercu-chafai.pdf). Records 502 and 2227 remain separate; not a merge pass. |
+| 26, Algebraic graph theory | blank / blank | Cambridge University Press / blank | Unchanged | [Cambridge publisher](https://www.cambridge.org/core/books/algebraic-graph-theory/6C70471342F19680068C35EF174075DC) confirms both original 1974 and revised versions use the Cambridge imprint; undated citation cannot select edition or year. |
+| 28, Percolation | blank / blank | Cambridge University Press / 2006 | Add Oliver Riordan | [Cambridge publisher](https://www.cambridge.org/core/books/percolation/75F54872F9FE1DFDB2EE95B37E0BC382) gives both authors and 2006 print publication; online 2012 is digitization date. Not Grimmett's separate book. |
+
+No ISBN assigned because format is not specified. Barbe–Ledoux generic title remains unassigned: Belin 1998 and EDP Sciences 2007 are both plausible. No change to source rows, stock, ISBNs, titles or pre-existing author links. Two new author identities, three credit links, five publisher additions and four years, all previously blank. Preview rollback, guarded application, global validation and metadata audit passed. Counts: 2310 records, 3082 raw rows, 3211 source links, 564 stock rows; 1162 authors, 3629 book-author links. The original archive is unchanged.
