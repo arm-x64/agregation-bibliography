@@ -1,5 +1,6 @@
 """Generate reviewed SQL from explicit human-reviewed choices and archived evidence indexes."""
 from pathlib import Path
+from metadata_sql import read_sql, write_pair
 import json,re,sys
 root=Path(sys.argv[1])
 rows=[
@@ -37,14 +38,12 @@ for id,k,i,names,pub,year,edition in rows:
   first,last=name.split('|');credits.append(tup(id,pos,first,last,b['title']))
  fields.append(tup(id,b['title'],None,None,pub,None,year,None,edition))
  c=covers[k][i];notes.append(f"| {id} | {k} | {names.replace('|',' ').replace(';',' / ')} | {pub} | {year or '—'} | {edition or '—'} | [source]({c['catalogue']}) / `{Path(c['cover']).name}` |")
-template=Path('sql/data/216_metadata_credits.sql').read_text()
-template=re.sub(r'(?<=INSERT INTO author_review VALUES\n).*?;',lambda _: ',\n'.join(credits)+';',template,count=1,flags=re.S) if False else template
+template=read_sql('sql/data/216_metadata_credits.sql')
 # SQL literals contain semicolons only in strings; replace the complete block by delimiting next CREATE.
 template=re.sub(r'(INSERT INTO author_review VALUES\n).*?(\nCREATE TEMP TABLE field_review)',lambda m:m[1]+',\n'.join(credits)+';'+m[2],template,count=1,flags=re.S)
 template=re.sub(r'(INSERT INTO field_review VALUES\n).*?(\nCREATE TEMP TABLE before_books)',lambda m:m[1]+',\n'.join(fields)+';'+m[2],template,count=1,flags=re.S)
 template=template.replace("NOT EXISTS (SELECT FROM book_record WHERE book_id=735 AND isbn='9782842251611')","NOT EXISTS (SELECT FROM book_author WHERE book_id=1087)")
-Path('sql/data/217_metadata_cyu_credits.sql').write_text(template)
-Path('sql/data/217_metadata_cyu_credits_preview.sql').write_text(template.replace('COMMIT;','ROLLBACK;'))
+write_pair('sql/data/217_metadata_cyu_credits.sql', template)
 Path('data/review/metadata/004_cyu_credits.md').write_text("""# Batch 004: CY Cergy Paris Université guide
 
 The original archived HTML and its linked cover images in `data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.html` contain evidence absent from the title-only CSV. The print and electronic sections are distinct; p = printed, e = electronic. The original catalogue links and cover names below are retained for audit. OCR is a locator, not an authority; names are matched to existing exact author identities and corroborated by the covers or publisher pages. The original fields were null. No ISBN is assigned in this batch (especially not print identifiers to ebooks).

@@ -1,13 +1,7 @@
 #!/usr/bin/env bash
-# Continue the isolated rehearsal after the Zuily merge.
-set -euo pipefail
-pg=$(realpath "$1"); cluster=$(realpath "$2"); mode="$3"
-export PGHOST=127.0.0.1 PGPORT=55439 PGUSER=postgres PGDATABASE=zuily_merge_test
-unset PGSERVICE PGHOSTADDR
-"$pg/pg_ctl" -D "$cluster" -l "$cluster/rouviere-server.log" -o "-h 127.0.0.1 -k '' -p $PGPORT -c jit=off" -w -t 10 start
-trap '"$pg/pg_ctl" -D "$cluster" -m fast -w stop' EXIT
-PSQL=("$pg/psql" -X -v ON_ERROR_STOP=1)
-case "$mode" in
+source "$(dirname "$0")/review_session.sh" || exit 1
+start_review_cluster "$1" "$2" rouviere
+case "$3" in
  inspect) "${PSQL[@]}" -f sql/diagnostics/find_equivalent_isbn_pairs.sql ;;
  metadata) "${PSQL[@]}" -f sql/diagnostics/find_missing_isbn_duplicates.sql ;;
  *) exit 2 ;;

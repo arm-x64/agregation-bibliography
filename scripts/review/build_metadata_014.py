@@ -1,5 +1,5 @@
-from pathlib import Path
-sql=Path("sql/data/225_metadata_dated_isbn.sql").read_text()
+from metadata_sql import read_sql, write_pair
+sql=read_sql("sql/data/225_metadata_dated_isbn.sql")
 start=sql.index("INSERT INTO review_target VALUES")
 end=sql.index("CREATE TEMP TABLE old_books")
 values="""INSERT INTO review_target VALUES
@@ -17,5 +17,4 @@ values="""INSERT INTO review_target VALUES
 """
 sql=sql[:start]+values+sql[end:]
 sql=sql.replace(" IF EXISTS(SELECT FROM review_target v JOIN book_record b ON b.book_id<>v.id"," IF EXISTS(SELECT FROM review_target v JOIN book_source s ON s.book_id=v.id JOIN import_row i USING(import_row_id) JOIN import_batch b USING(batch_id) WHERE b.source_filename LIKE '%rapport_2026-online.csv') THEN RAISE EXCEPTION 'Digital source must be investigated before print ISBN assignment'; END IF;\n IF EXISTS(SELECT FROM review_target v JOIN book_record b ON b.book_id<>v.id")
-Path("sql/data/227_metadata_dated_print.sql").write_text(sql)
-Path("sql/data/227_metadata_dated_print_preview.sql").write_text(sql.replace("\nCOMMIT;\n","\nROLLBACK;\n"))
+write_pair("sql/data/227_metadata_dated_print.sql", sql)

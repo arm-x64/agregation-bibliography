@@ -1,5 +1,5 @@
-from pathlib import Path
-sql=Path("sql/data/224_metadata_cyu_print.sql").read_text()
+from metadata_sql import read_sql, write_pair
+sql=read_sql("sql/data/224_metadata_cyu_print.sql")
 start=sql.index("INSERT INTO review_target VALUES")
 end=sql.index("CREATE TEMP TABLE old_books")
 values="""INSERT INTO review_target VALUES
@@ -17,5 +17,4 @@ values="""INSERT INTO review_target VALUES
 (1516,'Probabilités : Tome 1','Jean-Yves OUVRARD','Cassini','Cassini',2008,2008,'2e édition','2e édition','9782842251307');
 """
 sql=sql[:start]+values+sql[end:]
-Path("sql/data/225_metadata_dated_isbn.sql").write_text(sql)
-Path("sql/data/225_metadata_dated_isbn_preview.sql").write_text(sql.replace("\nCOMMIT;\n","\nROLLBACK;\n"))
+write_pair("sql/data/225_metadata_dated_isbn.sql", sql)

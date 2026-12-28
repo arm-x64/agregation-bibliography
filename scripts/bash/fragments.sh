@@ -1,11 +1,6 @@
 #!/usr/bin/env bash
-set -euo pipefail
-export PGHOST=$(realpath "$1")
-export PGDATA="$PGHOST/cluster" PGPORT=5432 PGUSER=postgres PGDATABASE=inspected
-unset PGHOSTADDR PGSERVICE
-pg_ctl -l "$PGHOST/server.log" -o "-k '$PGHOST' -h '' -c jit=off" -w start
-trap 'pg_ctl -m fast -w stop' EXIT
-export PGDATABASE=fragments
+source "$(dirname "$0")/author_session.sh" || exit 1
+start_author_cluster "$1" fragments
 if [[ $2 == 530 ]] && ! psql -X -d postgres -At -l | grep "^fragments|"; then
   createdb -T reviewed57_check fragments
 fi

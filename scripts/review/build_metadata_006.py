@@ -1,5 +1,6 @@
 """Generate guarded 219 migration from explicit bibliographic decisions."""
 from pathlib import Path
+from metadata_sql import read_sql, write_pair
 import re, json, sys
 root=Path(sys.argv[1])
 rows=[
@@ -31,13 +32,12 @@ for id,names,pub,year,edition,isbn in rows:
  for pos,name in enumerate(names.split(';'),1):
   first,last=name.split('|');credits.append(tup(id,pos,first,last,b['title']))
  fields.append(tup(id,b['title'],b['publisher'],pub,b['year'],year,b['edition'],edition,isbn))
-template=Path('sql/data/218_metadata_new_authorities.sql').read_text()
+template=read_sql('sql/data/218_metadata_new_authorities.sql')
 for table,vals,next_table in [('new_author',[tup(*n) for n in new_names],'credit_review'),('credit_review',credits,'field_review'),('field_review',fields,'old_books')]:
  template=re.sub(r'(INSERT INTO '+table+r' VALUES)\s+.*?(\nCREATE TEMP TABLE '+next_table+r')',lambda m:m[1]+'\n'+',\n'.join(vals)+';'+m[2],template,count=1,flags=re.S)
 template=template.replace('FROM authors)<>1089','FROM authors)<>1092').replace('FROM book_author)<>3363','FROM book_author)<>3374')
 # Replace final expected counts only.
 template=template.replace('FROM authors)<>1092 THEN','FROM authors)<>1100 THEN').replace('FROM book_author)<>3374 THEN','FROM book_author)<>'+str(3374+len(credits))+' THEN')
 template=template.replace('book_id=1686 AND author_id=810','book_id=1718 AND author_id=810')
-Path('sql/data/219_metadata_source_credits.sql').write_text(template)
-Path('sql/data/219_metadata_source_credits_preview.sql').write_text(template.replace('COMMIT;','ROLLBACK;'))
+write_pair('sql/data/219_metadata_source_credits.sql', template)
 print('notices',len(rows),'credits',len(credits),'new authorities',len(new_names),'ISBN',sum(x[5] is not None for x in rows))

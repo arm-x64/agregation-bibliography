@@ -1,5 +1,5 @@
-from pathlib import Path
-sql = Path("sql/data/223_metadata_cyu_print.sql").read_text()
+from metadata_sql import read_sql, write_pair
+sql = read_sql("sql/data/223_metadata_cyu_print.sql")
 start = sql.index("INSERT INTO review_target VALUES")
 end = sql.index("CREATE TEMP TABLE old_books")
 values = """INSERT INTO review_target VALUES
@@ -12,5 +12,4 @@ values = """INSERT INTO review_target VALUES
 (1693,'Éléments d''analyse réelle : CAPES et agrégation interne de mathématiques','Jean-Étienne ROMBALDI','EDP Sciences','EDP Sciences',2004,2004,NULL,NULL,'9782868836816');
 """
 sql=sql[:start]+values+sql[end:]
-Path("sql/data/224_metadata_cyu_print.sql").write_text(sql)
-Path("sql/data/224_metadata_cyu_print_preview.sql").write_text(sql.replace("\nCOMMIT;\n","\nROLLBACK;\n"))
+write_pair("sql/data/224_metadata_cyu_print.sql", sql)
