@@ -31,3 +31,58 @@ sql -f "$fingerprints" | cmp "$baseline" -
 sql -f sql/diagnostics/review_325_editions.sql > "$out/editions.txt"
 wc -l "$out/editions.txt"
 if [[ ${3:-} == --review-only ]]; then exit 0; fi
+
+apply=sql/data/325_differential_equations.sql
+undo=sql/data/325_differential_equations_undo.sql
+expect_refusal() {
+    local expected=$1 status=0 report="$out/refusal-${BASH_LINENO[0]}-${missing:-na}.txt"
+    shift
+    sql "$@" 2> "$report" || status=$?
+    [[ $status == 3 ]]
+    grep -F "$expected" "$report"
+    sql -f "$fingerprints" | cmp "$baseline" -
+}
+
+fixture=(-v prior=off -v edition=off -v isbn=off -v conflict=off -v disabled=off)
+reject=scripts/tests/325_reject.sql
+mismatch='325: catalogue or edition mismatch'
+duplicate='duplicate key value violates unique constraint'
+expect_refusal '325: missing or edited step 321-324' "${fixture[@]}" -v prior=on -f "$reject"
+expect_refusal "$mismatch" "${fixture[@]}" -v edition=on -f "$reject"
+expect_refusal "$mismatch" "${fixture[@]}" -v isbn=on -f "$reject"
+expect_refusal "$duplicate" "${fixture[@]}" -v conflict=on -f "$reject"
+expect_refusal '325: inactive cycle protection' "${fixture[@]}" -v disabled=on -f "$reject"
+expect_refusal 'Dependency would create a cycle:' "${fixture[@]}" -f "$reject"
+
+sql -f sql/data/325_differential_equations_preview.sql | sort > "$out/preview.txt"
+sql -f "$fingerprints" | cmp "$baseline" -
+sql -f "$apply" | sort | tee "$out/applied.txt" | cmp "$out/preview.txt" -
+sql -f scripts/tests/325_dependency_cycles.sql | grep -Fx '68|6'
+sql -f sql/10_validate_database.sql | tee "$out/validation.txt"
+grep -Fx '2310|24|8|2288|3082|0' "$out/validation.txt"
+[[ $(wc -l < "$out/validation.txt") == 4 ]]
+reference="$baseline"
+baseline="$out/325.fingerprints"
+sql -f "$fingerprints" > "$baseline"
+grep -v '^dependency|' "$reference" > "$out/protected.txt"
+grep -v '^dependency|' "$baseline" | cmp "$out/protected.txt" -
+[[ $(wc -l < "$out/protected.txt") == 22 ]]
+expect_refusal "$duplicate" -f "$apply"
+
+sql -f "$undo"
+sql -f "$fingerprints" | cmp "$reference" -
+sql -f sql/diagnostics/verify_324_catalogue.sql
+echo 'Protected fingerprints and rollback to 324 OK'
+
+sql -f scripts/tests/321_undo_fixture.sql
+sql -f "$fingerprints" > "$out/unrelated.txt"
+sql -f "$apply" -f "$undo" >> "$out/replay.txt"
+sql -f "$fingerprints" | cmp "$out/unrelated.txt" -
+sql -f "$apply" >> "$out/replay.txt"
+for missing in off on; do
+    sql -v missing="$missing" -f scripts/tests/325_undo_fixture.sql
+    baseline="$out/changed-$missing.fingerprints"
+    sql -f "$fingerprints" > "$baseline"
+    expect_refusal '325: missing or edited dependency, undo cancelled' -f "$undo"
+done
+echo 'Unrelated row preserved, edited and incomplete batches protected'

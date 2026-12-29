@@ -46,6 +46,8 @@ A → B means study A before B (`book_id = B`, `prerequisite_id = A`). The dump 
 
 Combined: **22 direct dependencies** (8 essential, 14 recommended), 53 reachable pairs, maximum depth 5, no cycles. Each guide includes sources, preview, apply, tests and undo. Undo in reverse order (324 → 321).
 
+**After restoring 324**, optionally apply [325 · Linear algebra, ODEs and PDEs](docs/325_differential_equations.md) once. It adds Lang → Demailly → Allaire as two recommendations. The resulting graph has 24 direct dependencies (8 essential, 16 recommended), 68 reachable pairs, maximum depth 6 and no cycles. Undo 325 first if applied.
+
 ## Sources and development
 
 - [Original bibliographies](data/original) · [CSV](data/csv) · [Repaired CSV](data/csv_repaired)
