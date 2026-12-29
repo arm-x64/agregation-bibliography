@@ -1,5 +1,7 @@
 """Share SQL between metadata previews and commits. Run from the repository root."""
 import argparse
+import json
+import re
 import subprocess
 from pathlib import Path
 
@@ -14,6 +16,30 @@ def read_sql(path):
         read_sql(path.parent / line[4:].strip()) if line.startswith("\\ir ") else line
         for line in path.read_text(encoding="utf-8").splitlines(keepends=True)
     )
+
+
+def read_audit_evidence(path):
+    evidence = {}
+    for line in Path(path).read_text().splitlines():
+        if 'evidence = "{' in line:
+            record = json.loads(line.split('evidence = "', 1)[1].rsplit('"\t', 1)[0])
+            evidence[record['book_id']] = record
+    return evidence
+
+
+def sql_tuple(*values):
+    def literal(v):
+        return 'NULL' if v is None else str(v) if isinstance(v, int) else "'" + v.replace("'", "''") + "'"
+    return '(' + ','.join(map(literal, values)) + ')'
+
+
+def credit_template(new_names, credits, fields):
+    template = read_sql('sql/data/218_metadata_new_authorities.sql')
+    for table, vals, next_table in [('new_author', [sql_tuple(*n) for n in new_names], 'credit_review'),
+                                   ('credit_review', credits, 'field_review'), ('field_review', fields, 'old_books')]:
+        template = re.sub(r'(INSERT INTO '+table+r' VALUES)\s+.*?(\nCREATE TEMP TABLE '+next_table+r')',
+                          lambda m: m[1]+'\n'+',\n'.join(vals)+';'+m[2], template, count=1, flags=re.S)
+    return template
 
 
 def replace_target_values(sql, values, end_marker="CREATE TEMP TABLE old_books"):

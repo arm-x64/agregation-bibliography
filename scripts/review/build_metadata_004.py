@@ -1,6 +1,6 @@
 """Generate reviewed SQL from explicit human-reviewed choices and archived evidence indexes."""
 from pathlib import Path
-from metadata_sql import read_sql, write_pair
+from metadata_sql import read_audit_evidence, read_sql, sql_tuple as tup, write_pair
 import json,re,sys
 root=Path(sys.argv[1])
 rows=[
@@ -23,14 +23,8 @@ rows=[
 (1711,'e',17,'Jean|FRANCHINI;Jean-Claude|JACQUENS','Ellipses',None,None),
 (1715,'e',21,'Jean-Étienne|ROMBALDI','De Boeck Supérieur',2021,'2e édition'),
 (1720,'e',26,'Michèle|AUDIN','EDP Sciences',None,None)]
-evidence={}
-for line in (root/'batch003/03-audit_reviewed_metadata.log').read_text().splitlines():
- if 'evidence = "{' in line:
-  obj=json.loads(line.split('evidence = "',1)[1].rsplit('"\t',1)[0]); evidence[obj['book_id']]=obj
+evidence=read_audit_evidence(root/"batch003/03-audit_reviewed_metadata.log")
 covers={k:[json.loads(x) for x in (root/file).read_text().splitlines()] for k,file in [('p','cyu-cover-evidence.jsonl'),('e','cyu-ebook-evidence.jsonl')]}
-def lit(v):
- return 'NULL' if v is None else str(v) if isinstance(v,int) else "'"+v.replace("'","''")+"'"
-def tup(*v):return '('+','.join(map(lit,v))+')'
 credits=[];fields=[];notes=[]
 for id,k,i,names,pub,year,edition in rows:
  b=evidence[id];assert all(b[x] is None for x in ('authors','unresolved_authors','isbn','publisher','year','edition')) and not b['additional_authors']

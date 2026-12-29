@@ -30,7 +30,7 @@ The runner verifies each archive against its own SHA-256 and restores each into 
 
 The [graph tests](../scripts/tests/324_dependency_cycles.sql) check the same 22 exact rows (8 essential and 14 recommended), 53 reachable pairs, maximum depth 5 and no cycles on both restores. On the replay database the runner checks eleven expected SQL refusals by exit status and diagnostic. All four rollback points must match before delivery.
 
-Keep the dump, basename-relative checksum and [23 fingerprints](../dump/agregation-enriched-2310-324.fingerprints.txt) together. The SHA-256 identifies one archive. Timestamps can change it on rebuild, so compare the fingerprints for logical reproducibility. The exporter appends to the [execution log](../logs/execution_log.md) and retains the stopped cluster and reports under the printed private path in `/tmp`.
+Keep the dump, basename-relative checksum and [23 fingerprints](../dump/agregation-enriched-2310-324.fingerprints.txt) together. The SHA-256 identifies one archive. Timestamps can change it on rebuild, so compare the fingerprints for logical reproducibility. The exporter writes a separate [per-run audit log](../logs/metadata/) and retains the stopped cluster and reports under the printed private path in `/tmp`.
 
 ## Restore step 320 for replay
 
@@ -55,7 +55,7 @@ Then follow [321](321_analysis_topology.md), [322](322_algebra.md), [323](323_pr
 
 ## Rebuild the enriched archive from step 213
 
-Run the [export script](../scripts/bash/export_metadata_checkpoint_320.sh) from the repository root as a non-root user on Linux with Bash, GNU coreutils, Git, the `C.utf8` locale, PostgreSQL 17 server and client tools, and port 55439 free on loopback. Supply the PostgreSQL binary directory and a **new** output directory. The script starts and stops its own cluster, retains private working files under the printed path in `/tmp`, and appends to the [execution log](../logs/execution_log.md).
+Run the [export script](../scripts/bash/export_metadata_checkpoint_320.sh) from the repository root as a non-root user on Linux with Bash, GNU coreutils, Git, the `C.utf8` locale, PostgreSQL 17 server and client tools, and port 55439 free on loopback. Supply the PostgreSQL binary directory and a **new** output directory. The script starts and stops its own cluster, retains private working files under the printed path in `/tmp`, and writes a separate [per-run audit log](../logs/metadata/).
 
 ```bash
 bash scripts/bash/export_metadata_checkpoint_320.sh /usr/lib/postgresql/17/bin ../export320

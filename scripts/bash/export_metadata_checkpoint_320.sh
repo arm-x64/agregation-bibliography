@@ -1,38 +1,9 @@
 #!/usr/bin/env bash
 # Rebuild from 213 in a new private cluster. Leave all artefacts for inspection.
 set -euo pipefail
-umask 077
-cd "$(dirname "$0")/../.."
-log=logs/execution_log.md
-base=$(git rev-parse HEAD)
-scratch=$(mktemp -d /tmp/catalogue320.XXXXXXXX)
-echo "Private work directory: $scratch"
-started=no
-phase=preflight
-finish() {
-    rc=$?
-    trap - EXIT
-    if [[ $started == yes ]]; then
-        "$pg/pg_ctl" -D "$scratch/cluster" -m fast -w stop || rc=1
-    fi
-    if (( rc == 0 )); then
-        result="SUCCESS (exit 0): 107 migrations, 58 previews, step 320 assertions, protected rows and full restore fingerprints matched. $digest"
-    else
-        result="FAILURE (exit $rc) during $phase. No release. Inspect private logs in $scratch."
-    fi
-    printf -- '- %s UTC — %s\n' "$(date -u '+%F %T')" "$result" >> "$log"
-    exit "$rc"
-}
-printf '\n## %s UTC — Rebuild and restore metadata checkpoint 320\n\n' "$(date -u '+%F %T')" >> "$log"
-printf -- '- Isolated PostgreSQL test, base %s. Command: `bash scripts/bash/export_metadata_checkpoint_320.sh %q %q`. Private logs in %s.\n' "$base" "${1-}" "${2-}" "$scratch" >> "$log"
-trap finish EXIT
-pg=$(realpath "${1:?PostgreSQL 17 bin directory}")
-out=${2:?New output directory relative to repository root or absolute}
-[[ ! -e $out && ! -L $out && $EUID != 0 ]]
-for tool in initdb postgres pg_ctl createdb pg_restore psql pg_dump; do
-    version=$("$pg/$tool" --version)
-    [[ $version == *" 17."* ]]
-done
+source "$(dirname "$0")/metadata_export_session.sh"
+start_checkpoint_export 320 'Rebuild and restore metadata checkpoint 320' no \
+    'SUCCESS (exit 0): 107 migrations, 58 previews, step 320 assertions, protected rows and full restore fingerprints matched.' "$@"
 printf -- '- Tools: %s. Input: dump/agregation-reviewed-2310.dump (213).\n' "$version" >> "$log"
 (cd dump && sha256sum -c agregation-reviewed-2310.dump.sha256)
 shopt -s nullglob
@@ -120,7 +91,4 @@ cmp "$scratch/enriched.validation.txt" "$scratch/restored.validation.txt"
 cat "$scratch/restored.audit.txt"
 phase="checksum and delivery"
 (cd "$scratch" && sha256sum "$name" > "$name.sha256" && sha256sum -c "$name.sha256")
-mkdir -- "$out"
-cp "$scratch/$name" "$scratch/$name.sha256" "$out/"
-(cd "$out" && sha256sum -c "$name.sha256")
-digest=$(cat "$out/$name.sha256")
+deliver_checkpoint "$scratch" "$name"

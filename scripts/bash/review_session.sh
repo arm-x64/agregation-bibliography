@@ -57,3 +57,21 @@ rebuild_from_reviewed_archive() {
     "$pg/pg_restore" --exit-on-error --no-owner --no-acl -d "$PGDATABASE" "$archive"
     apply_reviewed_merges 19 "${4%%_*}" "$4"
 }
+
+# Earlier audit entry points expose progressively more read-only reports.
+audit_duplicate_reports() {
+    local limit=$1 level report
+    shift
+    start_review_cluster "$1" "$2" rouviere
+    case "$3" in
+        inspect)    level=1; report=find_equivalent_isbn_pairs ;;
+        metadata)   level=2; report=find_missing_isbn_duplicates ;;
+        broader)    level=3; report=find_metadata_duplicate_pairs ;;
+        editions)   level=4; report=inspect_next_edition_candidates ;;
+        inventory)  level=5; report=inventory_unresolved_duplicate_candidates ;;
+        provenance) level=6; report=audit_candidate_source_provenance ;;
+        *) return 2 ;;
+    esac
+    (( level <= limit )) || return 2
+    "${PSQL[@]}" -f "sql/diagnostics/$report.sql"
+}

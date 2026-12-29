@@ -1,6 +1,6 @@
 # Execution log guide and historical limitations
 
-The [execution log](execution_log.md) is an append-only record of observed project commands and outcomes. It is useful for audit and historical context, but it is not a single executable replay script.
+The [execution log](execution_log.md) is the frozen historical append-only record of observed project commands and outcomes. It is useful for audit and historical context, but it is not a single executable replay script.
 
 ## Reading the existing log
 
@@ -18,7 +18,7 @@ For every new script, SQL statement, migration or executable check:
 1. Save the complete executable content in the repository before running it.
 2. Review the saved file and execute that file, not an ephemeral copy.
 3. Record the date, time and timezone; purpose; script path; exact command; relevant SQL dependencies; target environment; observed status and outcome; warnings or errors; and commit hash when available.
-4. Append the entry immediately after the execution. Preserve failed and partial attempts as well as successful ones.
+4. Append the entry immediately after the execution to the current per-task log. Use `logs/metadata/` for new metadata lots and exports; preserve the historical aggregate unchanged. Keep failed and partial attempts as well as successful ones.
 5. Never add credentials, passwords or secret connection strings.
 
 These requirements are defined in [AGENTS.md](../AGENTS.md).

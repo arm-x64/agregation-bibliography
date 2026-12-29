@@ -14,5 +14,5 @@ INSERT INTO review_target VALUES
 (727,'Coniques projectives, affines et métriques','Bruno INGRAO',NULL,'Calvage & Mounet',2011,2011,'9782916352121'),
 (733,'L’essentiel en théorie des probabilités','Jean JACOD; Philip PROTTER',NULL,'Cassini',NULL,NULL,'9782842250508'),
 (734,'Éléments de mathématiques discrètes','Mathieu JAUME',NULL,'Ellipses',NULL,2016,'9782340014800');
-SELECT v.id AS candidate,b.book_id AS existing,b.title,b.isbn,b.publication_year FROM review_target v JOIN book b ON b.book_id<>v.id WHERE (length(regexp_replace(b.isbn,'[[:space:]-]','','g'))=10 AND left(regexp_replace(b.isbn,'[[:space:]-]','','g'),9)=substring(v.isbn FROM 4 FOR 9)) OR (length(regexp_replace(b.isbn,'[[:space:]-]','','g'))=13 AND left(regexp_replace(b.isbn,'[[:space:]-]','','g'),12)=left(v.isbn,12)) ORDER BY v.id;
+\ir inspect_existing_isbn.inc
 ROLLBACK;

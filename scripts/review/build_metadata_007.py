@@ -1,7 +1,7 @@
 """Generate batch 220 from explicitly verified full author lists."""
 from pathlib import Path
-from metadata_sql import read_sql, write_pair
-import re,json,sys
+from metadata_sql import credit_template, read_audit_evidence, sql_tuple as tup, write_pair
+import sys
 root=Path(sys.argv[1])
 sage='Alexandre|CASAMAYOU-BOUCAU;Nathann|COHEN;Guillaume|CONNAN;Thierry|DUMONT;Laurent|FOUSSE;François|MALTEY;Matthias|MEULIEN;Marc|MEZZAROBBA;Clément|PERNET;Nicolas M.|THIÉRY;Paul|ZIMMERMANN'
 rows=[
@@ -16,12 +16,7 @@ rows=[
 (2387,'Pierre|LE BARBENCHON;Didier|LESESVRE;Pierre|MONTAGNON;Théo|PIERRON','Dunod',2020,None,None,None),
 ]
 new_names=[('François','PESSAUX'),('Véronique','VIGUIÉ DONZEAU-GOUGE'),('Stéphane','GROGNET'),('Nathann','COHEN'),('Thierry','DUMONT'),('Laurent','FOUSSE'),('Matthias','MEULIEN'),('Marc','MEZZAROBBA'),('Clément','PERNET'),('Nicolas M.','THIÉRY')]
-evidence={}
-for line in (root/'batch006/03-audit_reviewed_metadata.log').read_text().splitlines():
- if 'evidence = "{' in line:
-  obj=json.loads(line.split('evidence = "',1)[1].rsplit('"\t',1)[0]);evidence[obj['book_id']]=obj
-def lit(v): return 'NULL' if v is None else str(v) if isinstance(v,int) else "'"+v.replace("'","''")+"'"
-def tup(*v):return '('+','.join(map(lit,v))+')'
+evidence=read_audit_evidence(root/"batch006/03-audit_reviewed_metadata.log")
 credits=[];fields=[];partial=[]
 for id,names,pub,year,edition,isbn,first_id in rows:
  b=evidence[id];assert b['unresolved_authors'] is None and b['isbn'] is None and b['additional_authors']==(first_id is not None)
@@ -30,9 +25,7 @@ for id,names,pub,year,edition,isbn,first_id in rows:
    partial.append(tup(id,first_id,b['title']));continue
   first,last=name.split('|');credits.append(tup(id,pos,first,last,b['title']))
  fields.append(tup(id,b['title'],b['publisher'],pub,b['year'],year,b['edition'],edition,isbn))
-template=read_sql('sql/data/218_metadata_new_authorities.sql')
-for table,vals,next_table in [('new_author',[tup(*n) for n in new_names],'credit_review'),('credit_review',credits,'field_review'),('field_review',fields,'old_books')]:
- template=re.sub(r'(INSERT INTO '+table+r' VALUES)\s+.*?(\nCREATE TEMP TABLE '+next_table+r')',lambda m:m[1]+'\n'+',\n'.join(vals)+';'+m[2],template,count=1,flags=re.S)
+template=credit_template(new_names,credits,fields)
 template=template.replace('CREATE TEMP TABLE old_books', 'CREATE TEMP TABLE partial_review(id bigint PRIMARY KEY,first_author_id bigint,expected_title text) ON COMMIT DROP;\nINSERT INTO partial_review VALUES\n'+',\n'.join(partial)+';\nCREATE TEMP TABLE old_books',1)
 template=template.replace('FROM authors)<>1089','FROM authors)<>1100').replace('FROM book_author)<>3363','FROM book_author)<>3420')
 template=template.replace('FROM authors)<>1092 THEN','FROM authors)<>1110 THEN').replace('FROM book_author)<>3374 THEN','FROM book_author)<>'+str(3420+len(credits))+' THEN')

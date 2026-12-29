@@ -21,5 +21,5 @@ INSERT INTO review_target VALUES
 (773,'Exercices corrigés de mathématiques posés aux oraux X-ENS','Éric LEICHTNAM; Xavier SCHAUER','Tome 2- Algèbre et géométrie','Ellipses',NULL,NULL,'9782729888343'),
 (774,'Exercices corrigés de mathématiques posés aux oraux X-ENS','Éric LEICHTNAM; Xavier SCHAUER','Tome 3- Analyse 1','Ellipses',NULL,NULL,'9782729801533'),
 (775,'Exercices corrigés de mathématiques posés aux oraux X-ENS','Éric LEICHTNAM; Xavier SCHAUER','Tome 4- Analyse 2','Ellipses',NULL,NULL,'9782729888350');
-SELECT v.id AS candidate,b.book_id AS existing,b.title,b.isbn,b.publication_year FROM review_target v JOIN book b ON b.book_id<>v.id WHERE (length(regexp_replace(b.isbn,'[[:space:]-]','','g'))=10 AND left(regexp_replace(b.isbn,'[[:space:]-]','','g'),9)=substring(v.isbn FROM 4 FOR 9)) OR (length(regexp_replace(b.isbn,'[[:space:]-]','','g'))=13 AND left(regexp_replace(b.isbn,'[[:space:]-]','','g'),12)=left(v.isbn,12)) ORDER BY v.id;
+\ir inspect_existing_isbn.inc
 ROLLBACK;

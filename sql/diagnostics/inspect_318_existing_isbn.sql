@@ -24,5 +24,5 @@ INSERT INTO review_target VALUES
 (1535,'Cours de cryptographie','Gilles ZÉMOR',NULL,'Cassini',2000,2000,'9782842250201','Cassini',NULL),
 (1603,'Mathématiques pour le CAPES et l’agrégation interne','Jean DE BIASI',NULL,'Ellipses',2004,2004,'9782729818555','Ellipses',NULL),
 (3049,'Analyse complexe et applications','Martine QUEFFÉLEC; Hervé QUEFFÉLEC',NULL,'Calvage & Mounet',2017,2017,'9782916352596','Calvage & Mounet',NULL);
-SELECT v.id AS candidate,b.book_id AS existing,b.title,b.isbn,b.publication_year FROM review_target v JOIN book b ON b.book_id<>v.id WHERE (length(regexp_replace(b.isbn,'[[:space:]-]','','g'))=10 AND left(regexp_replace(b.isbn,'[[:space:]-]','','g'),9)=substring(v.isbn FROM 4 FOR 9)) OR (length(regexp_replace(b.isbn,'[[:space:]-]','','g'))=13 AND left(regexp_replace(b.isbn,'[[:space:]-]','','g'),12)=left(v.isbn,12)) ORDER BY v.id;
+\ir inspect_existing_isbn.inc
 ROLLBACK;
