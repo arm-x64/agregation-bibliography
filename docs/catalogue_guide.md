@@ -80,6 +80,8 @@ Use a separate, disposable PostgreSQL 17 cluster for replay. Scripts check speci
 
 To replay steps 71–213 after [the Dubuc rebuild](../scripts/bash/rebuild_dubuc_test.sh), run `bash scripts/bash/review_print_cases.sh /usr/lib/postgresql/17/bin /path/to/stopped-step-70-cluster apply71-213`. This **commits each step** on the disposable cluster. The [step 173 decision](../sql/data/173_fuhrmann.inc) uses different wording from the [archived run](../logs/rehearsals/173/data/173_fuhrmann.inc) in the note on record 669 and the archive entry for 2699. For the published fingerprints and step 320 export, start from the step 213 dump.
 
+The read-only `sql/diagnostics/inspect_*_merge.sql` reports retain their original paths; run them with `psql -X -v ON_ERROR_STOP=1 -f` so the shared relative `\ir` includes resolve. The `inspect` mode of the Bash review commands uses this entry point.
+
 The [execution-log guide](../logs/README.md) explains the provenance of the historical log and the limits of early entries.
 
 ## Browse and edit linked authors

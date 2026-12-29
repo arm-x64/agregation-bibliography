@@ -16,6 +16,12 @@ def read_sql(path):
     )
 
 
+def replace_target_values(sql, values, end_marker="CREATE TEMP TABLE old_books"):
+    """Replace the target insert block without rebuilding the surrounding guards."""
+    start_marker = values.split("\n", 1)[0]
+    return sql[:sql.index(start_marker)] + values + sql[sql.index(end_marker):]
+
+
 def preview(path):
     return path.with_name(path.stem + "_preview.sql")
 

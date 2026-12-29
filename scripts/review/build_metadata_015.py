@@ -1,7 +1,5 @@
-from metadata_sql import read_sql, write_pair
+from metadata_sql import read_sql, replace_target_values, write_pair
 sql=read_sql("sql/data/227_metadata_dated_print.sql")
-start=sql.index("INSERT INTO review_target VALUES")
-end=sql.index("CREATE TEMP TABLE old_books")
 values="""INSERT INTO review_target VALUES
 (1470,'Algèbre linéaire : Réduction des endomorphismes','Roger MANSUY; Rached MNEIMNÉ','De Boeck','Vuibert',2016,2016,'2e édition','2e édition','9782311404050'),
 (2219,'Probability: Theory and Examples','Rick DURRETT','Cambridge University Press','Cambridge University Press',2019,2019,'5th edition','5th edition','9781108473682'),
@@ -11,5 +9,5 @@ values="""INSERT INTO review_target VALUES
 (3089,'Algebra','Serge LANG','Springer','Springer',2002,2002,'Revised 3rd ed.','Revised 3rd ed.','9780387953854'),
 (3115,'Topology from the Differentiable Viewpoint','John W. MILNOR','Princeton','Princeton',1997,1997,'Revised reprint','Revised reprint','9780691048338');
 """
-sql=sql[:start]+values+sql[end:]
+sql = replace_target_values(sql, values)
 write_pair("sql/data/228_metadata_dated_print.sql", sql)

@@ -1,7 +1,5 @@
-from metadata_sql import read_sql, write_pair
+from metadata_sql import read_sql, replace_target_values, write_pair
 sql=read_sql("sql/data/225_metadata_dated_isbn.sql")
-start=sql.index("INSERT INTO review_target VALUES")
-end=sql.index("CREATE TEMP TABLE old_books")
 values="""INSERT INTO review_target VALUES
 (833,'Differential Geometry and Its Applications','John OPREA','Prentice hall','Prentice hall',1997,1997,'1re édition','1re édition','9780133407389'),
 (937,'Cours d’Analyse Mathématique de l’Agrégation','Jacques VAUTHIER; Jean-Jacques PRAT','Masson','Masson',1994,1994,'2e édition','2e édition','9782225844508'),
@@ -15,6 +13,6 @@ values="""INSERT INTO review_target VALUES
 (2220,'Probability and Measure','Patrick BILLINGSLEY','Wiley','Wiley',1995,1995,'3rd edition','3rd edition','9780471007104'),
 (3037,'Cours de mathématiques, tome 2 : Analyse','Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS','Dunod','Dunod',1977,1977,'4e édition','4e édition','9782040071356');
 """
-sql=sql[:start]+values+sql[end:]
+sql = replace_target_values(sql, values)
 sql=sql.replace(" IF EXISTS(SELECT FROM review_target v JOIN book_record b ON b.book_id<>v.id"," IF EXISTS(SELECT FROM review_target v JOIN book_source s ON s.book_id=v.id JOIN import_row i USING(import_row_id) JOIN import_batch b USING(batch_id) WHERE b.source_filename LIKE '%rapport_2026-online.csv') THEN RAISE EXCEPTION 'Digital source must be investigated before print ISBN assignment'; END IF;\n IF EXISTS(SELECT FROM review_target v JOIN book_record b ON b.book_id<>v.id")
 write_pair("sql/data/227_metadata_dated_print.sql", sql)

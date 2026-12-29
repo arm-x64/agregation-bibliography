@@ -1,7 +1,5 @@
-from metadata_sql import read_sql, write_pair
+from metadata_sql import read_sql, replace_target_values, write_pair
 sql=read_sql("sql/data/230_metadata_partial_rosters.sql")
-start=sql.index("INSERT INTO roster_target VALUES")
-end=sql.index("CREATE TEMP TABLE old_books")
 values="""INSERT INTO roster_target VALUES
 (376,'Mathématiques L1','Jean-Pierre MARCO; Laurent LAZZARINI; Hassan BOUALEM; Robert BROUZET et al.'),
 (499,'Math L2, Cours complet avec 700 tests et exercices corrigés','Joël BENOIST et al.'),
@@ -16,6 +14,6 @@ INSERT INTO roster_credit VALUES
 (1033,1,'Hassan','BOUALEM'),(1033,2,'Robert','BROUZET'),(1033,3,'Bernhard','ELSNER'),(1033,4,'Laurent','KACZMAREK'),(1033,5,'Denis','PENNEQUIN'),
 (1081,1,'Aviva','SZPIRGLAS'),(1081,2,'François','ARNAULT'),(1081,3,'Gilles','BAILLY-MAÎTRE'),(1081,4,'Yves','BENJAMIN'),(1081,5,'Philippe','DU BOIS'),(1081,6,'Lionel','DUCOS'),(1081,7,'Aurélien','GALATEAU'),(1081,8,'Henri','LOMBARDI'),(1081,9,'Cécile','POIRIER'),(1081,10,'Claude','QUITTÉ'),(1081,11,'Maxime','REBOUT'),(1081,12,'Matthieu','ROMAGNY'),(1081,13,'Julien','ROQUES');
 """
-sql=sql[:start]+values+sql[end:]
+sql = replace_target_values(sql, values)
 sql=sql.replace("authors)<>1144","authors)<>1147").replace("book_author)<>3531","book_author)<>3585")
 write_pair("sql/data/231_metadata_partial_rosters.sql", sql)

@@ -1,86 +1,38 @@
 WITH normalized_books AS (
     SELECT
-        book_id,
-        NULLIF(
-            REGEXP_REPLACE(UPPER(isbn), '[-[:space:]]', '', 'g'),
-            ''
-        ) AS normalized_isbn,
-        NULLIF(
-            LOWER(TRIM(REGEXP_REPLACE(title, '\s+', ' ', 'g'))),
-            ''
-        ) AS normalized_title,
-        NULLIF(
-            LOWER(TRIM(REGEXP_REPLACE(authors, '\s+', ' ', 'g'))),
-            ''
-        ) AS normalized_authors,
+        NULLIF(REGEXP_REPLACE(UPPER(isbn), '[-[:space:]]', '', 'g'), '') AS isbn_key,
+        NULLIF(LOWER(TRIM(REGEXP_REPLACE(title, '\s+', ' ', 'g'))), '') AS title_key,
+        NULLIF(LOWER(TRIM(REGEXP_REPLACE(authors, '\s+', ' ', 'g'))), '') AS authors_key,
         publication_year,
-        LOWER(TRIM(publisher)) AS normalized_publisher,
-        LOWER(TRIM(edition_label)) AS normalized_edition,
-        LOWER(TRIM(volume)) AS normalized_volume
+        LOWER(TRIM(publisher)) AS publisher_key,
+        LOWER(TRIM(edition_label)) AS edition_key,
+        LOWER(TRIM(volume)) AS volume_key
     FROM public.book
 ),
 duplicate_groups AS (
     SELECT
-        '1. Same ISBN' AS match_type,
+        CASE
+            WHEN GROUPING(isbn_key) = 0 THEN '1. Same ISBN'
+            WHEN GROUPING(publisher_key) = 0 THEN '2. Same title, authors, publisher, year, edition and volume'
+            WHEN GROUPING(publication_year) = 0 THEN '3. Same title, authors and year'
+            WHEN GROUPING(authors_key) = 0 THEN '4. Same title and authors'
+            ELSE '5. Same title only'
+        END AS match_type,
         COUNT(*) AS occurrences
     FROM normalized_books
-    WHERE normalized_isbn IS NOT NULL
-    GROUP BY normalized_isbn
-    HAVING COUNT(*) > 1
- 
-    UNION ALL
- 
-    SELECT
-        '2. Same title, authors, publisher, year, edition and volume',
-        COUNT(*)
-    FROM normalized_books
-    WHERE normalized_title IS NOT NULL
-      AND normalized_authors IS NOT NULL
-    GROUP BY
-        normalized_title,
-        normalized_authors,
-        normalized_publisher,
-        publication_year,
-        normalized_edition,
-        normalized_volume
-    HAVING COUNT(*) > 1
- 
-    UNION ALL
- 
-    SELECT
-        '3. Same title, authors and year',
-        COUNT(*)
-    FROM normalized_books
-    WHERE normalized_title IS NOT NULL
-      AND normalized_authors IS NOT NULL
-    GROUP BY
-        normalized_title,
-        normalized_authors,
-        publication_year
-    HAVING COUNT(*) > 1
- 
-    UNION ALL
- 
-    SELECT
-        '4. Same title and authors',
-        COUNT(*)
-    FROM normalized_books
-    WHERE normalized_title IS NOT NULL
-      AND normalized_authors IS NOT NULL
-    GROUP BY
-        normalized_title,
-        normalized_authors
-    HAVING COUNT(*) > 1
- 
-    UNION ALL
- 
-    SELECT
-        '5. Same title only',
-        COUNT(*)
-    FROM normalized_books
-    WHERE normalized_title IS NOT NULL
-    GROUP BY normalized_title
-    HAVING COUNT(*) > 1
+    GROUP BY GROUPING SETS (
+        (isbn_key),
+        (title_key, authors_key, publisher_key, publication_year, edition_key, volume_key),
+        (title_key, authors_key, publication_year),
+        (title_key, authors_key),
+        (title_key)
+    )
+    -- GROUPING distinguishes an absent grouping key from a genuinely NULL value.
+    HAVING COUNT(*) > 1 AND CASE
+        WHEN GROUPING(isbn_key) = 0 THEN isbn_key IS NOT NULL
+        WHEN GROUPING(authors_key) = 0 THEN title_key IS NOT NULL AND authors_key IS NOT NULL
+        ELSE title_key IS NOT NULL
+    END
 )
 SELECT
     match_type,
