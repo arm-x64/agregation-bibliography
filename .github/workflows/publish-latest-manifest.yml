@@ -1,0 +1,68 @@
+name: Publish latest catalogue manifest
+on:
+  push:
+    branches: [work]
+    paths:
+      - "dump/agregation-enriched-2310-*.dump"
+      - "dump/agregation-enriched-2310-*.dump.sha256"
+      - "dump/agregation-enriched-2310-*.fingerprints.txt"
+  workflow_dispatch:
+  schedule:
+    - cron: "*/15 * * * *"
+permissions:
+  contents: write
+concurrency:
+  group: catalogue-latest-manifest
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: work
+      - name: Verify and select newest complete archive
+        id: release
+        shell: bash
+        run: |
+          set -euo pipefail
+          best=""
+          for archive in dump/agregation-enriched-2310-*.dump; do
+            [[ -f "$archive" ]] || continue
+            base="${archive%.dump}"
+            checkpoint="${base##*-}"
+            [[ "$checkpoint" =~ ^[0-9]+$ ]] || continue
+            [[ -f "$archive.sha256" && -f "$base.fingerprints.txt" ]] || continue
+            (cd dump && sha256sum -c "$(basename "$archive").sha256")
+            if [[ -z "$best" || "$checkpoint" -gt "$best" ]]; then best="$checkpoint"; fi
+          done
+          [[ -n "$best" ]]
+          echo "checkpoint=$best" >> "$GITHUB_OUTPUT"
+      - name: Write stable manifest
+        env:
+          CHECKPOINT: ${{ steps.release.outputs.checkpoint }}
+        run: |
+          python3 - <<'PY'
+          import datetime, hashlib, json, os, pathlib
+          checkpoint=int(os.environ["CHECKPOINT"])
+          stem=f"agregation-enriched-2310-{checkpoint}"
+          archive=pathlib.Path("dump")/f"{stem}.dump"
+          checksum=pathlib.Path("dump")/f"{stem}.dump.sha256"
+          fingerprints=pathlib.Path("dump")/f"{stem}.fingerprints.txt"
+          expected=checksum.read_text().split()[0]
+          actual=hashlib.sha256(archive.read_bytes()).hexdigest()
+          if actual != expected: raise SystemExit("SHA-256 mismatch")
+          data={"schema_version":1,"checkpoint":checkpoint,"archive":archive.as_posix(),
+                "sha256":actual,"fingerprints":fingerprints.as_posix(),"books":2310,
+                "postgresql_major":17,
+                "published_at":datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds")}
+          pathlib.Path("catalogue-latest.json").write_text(json.dumps(data,indent=2)+"\n")
+          PY
+      - name: Commit manifest if changed
+        run: |
+          if git diff --quiet -- catalogue-latest.json; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalogue-latest.json
+          git commit -m "Publish latest catalogue manifest"
+          git push
