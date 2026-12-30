@@ -10,6 +10,8 @@ A catalogue of books for the French agrégation de mathématiques, with source c
 
 It contains 2,310 books, 1,203 authors, 3,865 contributor links, 3,211 citations and 564 inventory rows (1,236 recorded copies). It includes the study prerequisites through step 325. [Earlier snapshots](docs/catalogue_guide.md#historical-checkpoints-and-review) remain available for replay.
 
+After restoring and verifying step 325, [apply step 326](docs/326_candidates.md) to add six reviewed print editions and their sources (2,316 books). The four uncertain candidates remain under review.
+
 ## Restore the enriched catalogue
 
 Run from the repository root against a local PostgreSQL 17 server. Use an unused database name and a role allowed to create databases. Check connection settings first.
