@@ -6,11 +6,11 @@ A catalogue of books for the French agrégation de mathématiques, with source c
 
 ## Which catalogue do I get?
 
-**[Download the enriched PostgreSQL 17 dump (step 325)](dump/agregation-enriched-2310-325.dump)** · [SHA-256](dump/agregation-enriched-2310-325.dump.sha256)
+**[Download the enriched PostgreSQL 17 dump (step 326)](dump/agregation-enriched-2316-326.dump)** · [SHA-256](dump/agregation-enriched-2316-326.dump.sha256)
 
-It contains 2,310 books, 1,203 authors, 3,865 contributor links, 3,211 citations and 564 inventory rows (1,236 recorded copies). It includes the study prerequisites through step 325. [Earlier snapshots](docs/catalogue_guide.md#historical-checkpoints-and-review) remain available for replay.
+It contains 2,316 books, 1,214 authors, 3,876 contributor links, 3,217 citations and 564 inventory rows (1,236 recorded copies). It includes the study prerequisites through step 325. [Earlier snapshots](docs/catalogue_guide.md#historical-checkpoints-and-review) remain available for replay.
 
-After restoring and verifying step 325, [apply step 326](docs/326_candidates.md) to add six reviewed print editions and their sources (2,316 books). The four uncertain candidates remain under review.
+[Step 326](docs/326_candidates.md) is already included. It adds six reviewed print editions. The four uncertain candidates remain under review. [Latest manifest](catalogue-latest.json) · [23 fingerprints](dump/agregation-enriched-2316-326.fingerprints.txt)
 
 ## Restore the enriched catalogue
 
@@ -18,20 +18,20 @@ Run from the repository root against a local PostgreSQL 17 server. Use an unused
 
 ```bash
 set -o pipefail
-(cd dump && sha256sum -c agregation-enriched-2310-325.dump.sha256) &&
-createdb -T template0 agregation_enriched_325 &&
+(cd dump && sha256sum -c agregation-enriched-2316-326.dump.sha256) &&
+createdb -T template0 agregation_enriched_326 &&
 pg_restore --single-transaction --no-owner --no-acl \
-  -d agregation_enriched_325 dump/agregation-enriched-2310-325.dump &&
-psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_325 \
-  -f sql/diagnostics/verify_325_catalogue.sql \
+  -d agregation_enriched_326 dump/agregation-enriched-2316-326.dump &&
+psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_326 \
+  -f sql/diagnostics/verify_326_catalogue.sql \
   -f sql/10_validate_database.sql \
   -f sql/diagnostics/audit_metadata_final_checkpoint.sql &&
-psql -XqAt -v ON_ERROR_STOP=1 -d agregation_enriched_325 \
+psql -XqAt -v ON_ERROR_STOP=1 -d agregation_enriched_326 \
   -f sql/diagnostics/reviewed_catalogue_fingerprints.sql |
-  cmp dump/agregation-enriched-2310-325.fingerprints.txt -
+  cmp dump/agregation-enriched-2316-326.fingerprints.txt -
 ```
 
-Browse the `public.book` view in DBeaver or pgAdmin. To check the published dump against a fresh replay, [rebuild step 325 from step 324](docs/catalogue_guide.md#rebuild-step-325-from-step-324). The [catalogue guide](docs/catalogue_guide.md) also covers earlier snapshots, metadata audits and linked author editing.
+Browse the `public.book` view in DBeaver or pgAdmin. To check the published dump against a fresh replay, [rebuild step 326 from step 325](docs/catalogue_guide.md#rebuild-step-326-from-step-325). The [catalogue guide](docs/catalogue_guide.md) also covers earlier snapshots, metadata audits and linked author editing.
 
 ## Study roadmap
 
@@ -47,7 +47,7 @@ A → B means study A before B (`book_id = B`, `prerequisite_id = A`). The dump 
 | [324](docs/324_numerical_optimization.md) | Numerical analysis and optimization |
 | [325](docs/325_differential_equations.md) | Linear algebra, ODEs and PDEs |
 
-Combined: **24 direct dependencies** (8 essential, 16 recommended), 68 reachable pairs, maximum depth 6, no cycles. Each guide includes sources, preview, apply, tests and undo. Undo in reverse order (325 → 321). Step 325 adds Lang → Demailly → Allaire as two recommendations.
+Combined: **24 direct dependencies** (8 essential, 16 recommended), 68 reachable pairs, maximum depth 6, no cycles. Each guide includes sources, preview, apply, tests and undo. Undo in reverse order (326 → 321). Step 325 adds Lang → Demailly → Allaire as two recommendations.
 
 ## Sources and development
 

@@ -1,0 +1,57 @@
+"""Build the public manifest from the newest complete release on a full Git checkout."""
+import datetime
+import hashlib
+import json
+from pathlib import Path
+import re
+import subprocess
+import sys
+
+
+def latest():
+    releases = {}
+    for archive in Path("dump").glob("agregation-enriched-*-*.dump"):
+        match = re.fullmatch(r"agregation-enriched-([1-9]\d*)-([1-9]\d*)\.dump", archive.name)
+        if not match:
+            continue
+        books, step = map(int, match.groups())
+        checksum = archive.with_suffix(".dump.sha256")
+        fingerprints = archive.with_suffix(".fingerprints.txt")
+        if not (checksum.is_file() and fingerprints.is_file()):
+            continue
+        if step in releases:
+            raise ValueError(f"Ambiguous checkpoint {step}")
+        releases[step] = books, archive, checksum, fingerprints
+
+    step = max(releases)
+    books, archive, checksum, fingerprints = releases[step]
+    sha = hashlib.sha256(archive.read_bytes()).hexdigest()
+    if checksum.read_text().split() != [sha, archive.name]:
+        raise ValueError(f"Invalid digest or filename for {archive}")
+    rows = [line.split("|") for line in fingerprints.read_text().splitlines()]
+    for table in ("book", "book_record"):
+        if [row[1] for row in rows if row[0] == table] != [str(books)]:
+            raise ValueError(f"Unexpected {table} count")
+    paths = [archive, checksum, fingerprints]
+    subprocess.run(["git", "diff", "--quiet", "HEAD", "--", *paths], check=True)
+    commit, timestamp = subprocess.check_output(
+        ["git", "log", "-1", "--format=%H %ct", "--", *paths], text=True
+    ).split()
+    published = datetime.datetime.fromtimestamp(int(timestamp), datetime.timezone.utc)
+    return dict(schema_version=1, checkpoint=step, archive=archive.as_posix(), sha256=sha,
+                fingerprints=fingerprints.as_posix(), books=books, postgresql_major=17,
+                published_at=published.strftime("%Y-%m-%dT%H:%M:%SZ"), source_commit=commit)
+
+
+if __name__ == "__main__":
+    data = latest()
+    path = Path("catalogue-latest.json")
+    if path.exists() and json.loads(path.read_text())["checkpoint"] > data["checkpoint"]:
+        raise ValueError("Refusing to downgrade the manifest")
+    output = json.dumps(data, indent=2) + "\n"
+    if sys.argv[1:] == ["--stdout"]:
+        print(output, end="")
+    elif len(sys.argv) == 1:
+        path.write_text(output)
+    else:
+        raise SystemExit("usage: catalogue_manifest.py [--stdout]")

@@ -1,6 +1,6 @@
 # 326 · Six éditions issues de la revue 325
 
-La migration porte le catalogue de **2 310 à 2 316 notices**. Le [CSV du 30 décembre](../data/review/ouvrages-candidats-325.csv) et le [dossier de recherche](325_candidates.md) restent intacts. Le dump et le manifeste publiés restent au 325.
+La migration porte le catalogue de **2 310 à 2 316 notices**. Le [CSV du 30 décembre](../data/review/ouvrages-candidats-325.csv) et le [dossier de recherche](325_candidates.md) restent intacts. Le [dump publié](../README.md) contient déjà cette migration.
 
 ## Éditions vérifiées le 30 décembre 2026
 
@@ -46,7 +46,7 @@ Le [pilote](../scripts/bash/restore_326_test.sh) vérifie le dump 325 et ses 23 
 
 ## Utiliser la migration séparément
 
-Sur une [restauration 325 vérifiée](../README.md#restore-the-enriched-catalogue), avec le rôle propriétaire des tables et des séquences, exécuter depuis la racine du dépôt. Garder le fichier CSV dans sa forme publiée, avec BOM et fins de ligne CRLF. L’aperçu annule sa transaction, y compris les allocations d’identifiants.
+Sur une [restauration 325 vérifiée](catalogue_guide.md#rebuild-step-325-from-step-324), avec le rôle propriétaire des tables et des séquences, exécuter depuis la racine du dépôt. Garder le fichier CSV dans sa forme publiée, avec BOM et fins de ligne CRLF. L’aperçu annule sa transaction, y compris les allocations d’identifiants.
 
 ```bash
 psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_325 -f sql/data/326_candidates_preview.sql

@@ -68,6 +68,7 @@ if [[ ${3:-} == --export ]]; then
     name=agregation-enriched-2316-326
     sql -f sql/diagnostics/verify_326_catalogue.sql
     sql -f sql/diagnostics/audit_reviewed_metadata.sql > "$out/metadata.txt"
+    sql -f scripts/tests/326_replay_imports.sql > "$out/imports.txt"
     "$pg/pg_dump" -Fc --no-owner --no-acl -d test326 -f "$out/$name.dump"
     (cd "$out" && sha256sum "$name.dump" > "$name.dump.sha256" && sha256sum -c "$name.dump.sha256")
     cp "$after" "$out/$name.fingerprints.txt"
@@ -82,7 +83,11 @@ if [[ ${3:-} == --export ]]; then
         "${restored[@]}" -f scripts/tests/325_dependency_cycles.sql | grep -Fx '68|6'
         "${restored[@]}" -f scripts/tests/326_sources.sql | python3 -B scripts/tests/326_sources.py
         "${restored[@]}" -f sql/10_validate_database.sql | cmp "$out/validation.txt" -
-        "${restored[@]}" -f sql/diagnostics/audit_metadata_final_checkpoint.sql | cmp "$out/audit.txt" -
+        "${restored[@]}" -f sql/diagnostics/audit_metadata_final_checkpoint.sql > "$out/$db.audit"
+        # Compare the import digest against this archive, then compare actual rows across runs.
+        grep -Fx "imports|$(grep '^import_row|' "$dir/$name.fingerprints.txt" | cut -d'|' -f3)" "$out/$db.audit"
+        diff -I '^imports|' "$out/audit.txt" "$out/$db.audit"
+        "${restored[@]}" -f scripts/tests/326_replay_imports.sql | cmp "$out/imports.txt" -
         "${restored[@]}" -f sql/diagnostics/audit_reviewed_metadata.sql | cmp "$out/metadata.txt" -
         "${restored[@]}" -f "$fingerprints" > "$out/$db.txt"
         cmp "$dir/$name.fingerprints.txt" "$out/$db.txt"
