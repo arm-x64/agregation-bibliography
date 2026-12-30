@@ -29,6 +29,8 @@ The [inspection](../scripts/review/roadmap_differential_equations.py) checks end
 
 No new notices, guessed ISBNs or links to homonyms. These external prerequisites are not assigned to a different author by analogy.
 
+See the [ten candidate records](../data/review/ouvrages-candidats-325.csv) and [edition checks](325_candidates.md) for title variants, sources and unresolved identifications. These records are outside the catalogue.
+
 ## Preview, apply, test and undo
 
 From the repository root, use the database restored using the historical 324 procedure above. The preview runs the same body and rolls it back. The graph test expects a clean 324 plus 325.
