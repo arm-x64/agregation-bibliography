@@ -63,6 +63,40 @@ grep -Ev "$changed" "$baseline" > "$out/protected.txt"
 grep -Ev "$changed" "$after" | cmp "$out/protected.txt" -
 [[ $(wc -l < "$out/protected.txt") == 14 ]]
 
+# Export before destructive fixtures. Only the wrapper delivers a successful run.
+if [[ ${3:-} == --export ]]; then
+    name=agregation-enriched-2316-326
+    sql -f sql/diagnostics/verify_326_catalogue.sql
+    sql -f sql/diagnostics/audit_reviewed_metadata.sql > "$out/metadata.txt"
+    "$pg/pg_dump" -Fc --no-owner --no-acl -d test326 -f "$out/$name.dump"
+    (cd "$out" && sha256sum "$name.dump" > "$name.dump.sha256" && sha256sum -c "$name.dump.sha256")
+    cp "$after" "$out/$name.fingerprints.txt"
+
+    verify_archive() {
+        local db=$1 dir=$2
+        local -a restored=("$pg/psql" -XqAt -v ON_ERROR_STOP=1 -d "$db")
+        (cd "$dir" && sha256sum "$name.dump" | cmp "$name.dump.sha256" -)
+        "$pg/createdb" -T template0 "$db"
+        "$pg/pg_restore" -1 --no-owner --no-acl -d "$db" "$dir/$name.dump"
+        "${restored[@]}" -f sql/diagnostics/verify_326_catalogue.sql
+        "${restored[@]}" -f scripts/tests/325_dependency_cycles.sql | grep -Fx '68|6'
+        "${restored[@]}" -f scripts/tests/326_sources.sql | python3 -B scripts/tests/326_sources.py
+        "${restored[@]}" -f sql/10_validate_database.sql | cmp "$out/validation.txt" -
+        "${restored[@]}" -f sql/diagnostics/audit_metadata_final_checkpoint.sql | cmp "$out/audit.txt" -
+        "${restored[@]}" -f sql/diagnostics/audit_reviewed_metadata.sql | cmp "$out/metadata.txt" -
+        "${restored[@]}" -f "$fingerprints" > "$out/$db.txt"
+        cmp "$dir/$name.fingerprints.txt" "$out/$db.txt"
+        # Each independent replay timestamps the new batch and its six rows.
+        grep -Ev '^(import_batch|import_row)\|' "$out/$db.txt" > "$out/$db.stable"
+        grep -Ev '^(import_batch|import_row)\|' "$after" | cmp "$out/$db.stable" -
+        echo "$db: validation, audits and 23 published fingerprints OK"
+    }
+    verify_archive restored326 "$out"
+    if [[ -e dump/$name.dump || -e dump/$name.dump.sha256 || -e dump/$name.fingerprints.txt ]]; then
+        verify_archive published326 dump
+    fi
+fi
+
 expect_refusal duplicate '326: batch already imported' "$after" -f "$apply"
 for problem in notes source missing extra shared; do
     message='326: missing or edited batch data'
