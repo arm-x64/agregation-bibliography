@@ -25,6 +25,6 @@ These requirements are defined in [AGENTS.md](../AGENTS.md).
 
 ## Reproducing the reviewed catalogue
 
-For the catalogue with prerequisites, verify the [step 324 checksum](../dump/agregation-enriched-2310-324.dump.sha256) and restore the [PostgreSQL 17 dump](../dump/agregation-enriched-2310-324.dump) as described in the README. The [catalogue guide](../docs/catalogue_guide.md) covers earlier snapshots and reproducible exports.
+For the catalogue with prerequisites, verify the [step 325 checksum](../dump/agregation-enriched-2310-325.dump.sha256) and restore the [PostgreSQL 17 dump](../dump/agregation-enriched-2310-325.dump) as described in the README. The [catalogue guide](../docs/catalogue_guide.md) covers earlier snapshots and reproducible exports.
 
 Historical replay is optional and requires the appropriate verified checkpoint. The 2,509-record historical snapshot, the 2,496-record editorial checkpoint and the 2,310-record reviewed dump are different states; do not substitute one for another. Use the scripts and starting-state checks documented in the [repository README](../README.md).

@@ -1,6 +1,6 @@
 # Step 325 · Linear algebra, ODEs and PDEs
 
-Apply once **after** the [published 324 restore and fingerprint check](../README.md#restore-the-enriched-catalogue). The archive stays at 324. This step adds two recommendations to the existing 2,310 records.
+Already included in the [current 325 archive](../README.md#restore-the-enriched-catalogue); do not reapply it. For manual replay, apply once **after** the [historical 324 restore and fingerprint check](catalogue_guide.md#restore-step-324-for-replay). This step adds two recommendations to the existing 2,310 records.
 
 ## A reading path through three catalogue editions
 
@@ -31,7 +31,7 @@ No new notices, guessed ISBNs or links to homonyms. These external prerequisites
 
 ## Preview, apply, test and undo
 
-From the repository root, use the database restored as in the README. The preview runs the same body and rolls it back. The graph test expects a clean 324 plus 325.
+From the repository root, use the database restored using the historical 324 procedure above. The preview runs the same body and rolls it back. The graph test expects a clean 324 plus 325.
 
 ```bash
 psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_324 -f sql/data/325_differential_equations_preview.sql
@@ -57,4 +57,4 @@ bash scripts/bash/restore_325_test.sh /usr/lib/postgresql/17/bin ../test325
 
 The [combined test](../scripts/tests/325_dependency_cycles.sql) checks study order, exact edges, closure, depths and cycle rejection across all five steps. On the clean graph, Demailly gains three ancestors. Allaire, Hiriart-Urruty and Bonnans et al. each gain four. Rombaldi already reached Allaire through Brézis and is counted once. This gives **68 reachable pairs** (53 + 3 + 3 × 4), **24 direct edges** (8 essential and 16 recommended), depth 6 and no cycles.
 
-The [execution log](../logs/metadata/325_execution.md) records the checksum, restore, nine expected refusals, preview, application, rollback and preservation checks. The disposable cluster ends with deliberately altered test fixtures. Do not export it.
+The [execution log](../logs/metadata/325_execution.md) records the checksum, restore, nine expected refusals, preview, application, rollback and preservation checks. The disposable cluster ends with deliberately altered test fixtures. Do not export it. Use the [325 rebuild procedure](catalogue_guide.md#rebuild-step-325-from-step-324) to capture and verify the clean archive before those changes.

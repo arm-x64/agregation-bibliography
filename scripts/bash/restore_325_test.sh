@@ -67,7 +67,44 @@ sql -f "$fingerprints" > "$baseline"
 grep -v '^dependency|' "$reference" > "$out/protected.txt"
 grep -v '^dependency|' "$baseline" | cmp "$out/protected.txt" -
 [[ $(wc -l < "$out/protected.txt") == 22 ]]
+[[ $(wc -l < "$baseline") == 23 ]]
+grep -Fx 'dependency|24|92d447d70342d5400669474584950183' "$baseline"
 expect_refusal "$duplicate" -f "$apply"
+
+# Export the clean replay before undo and persistent fixture changes.
+if [[ ${3:-} == --export ]]; then
+    name=agregation-enriched-2310-325
+    sql -f sql/diagnostics/verify_325_catalogue.sql
+    sql -f sql/diagnostics/audit_metadata_final_checkpoint.sql > "$out/audit.txt"
+    sql -f sql/diagnostics/audit_reviewed_metadata.sql > "$out/metadata.txt"
+    "$pg/pg_dump" -Fc --no-owner --no-acl -d test325 -f "$out/$name.dump"
+    (cd "$out" && sha256sum "$name.dump" > "$name.dump.sha256" && sha256sum -c "$name.dump.sha256")
+
+    verify_archive() {
+        local db=$1 archive=$2 report=$3
+        local -a restored=("$pg/psql" -XqAt -v ON_ERROR_STOP=1 -d "$db")
+        "$pg/createdb" -T template0 "$db"
+        "$pg/pg_restore" --single-transaction --no-owner --no-acl -d "$db" "$archive"
+        "${restored[@]}" -f sql/diagnostics/verify_325_catalogue.sql
+        "${restored[@]}" -f scripts/tests/325_dependency_cycles.sql | grep -Fx '68|6'
+        "${restored[@]}" -f sql/10_validate_database.sql | cmp "$out/validation.txt" -
+        "${restored[@]}" -f sql/diagnostics/audit_metadata_final_checkpoint.sql | cmp "$out/audit.txt" -
+        "${restored[@]}" -f sql/diagnostics/audit_reviewed_metadata.sql | cmp "$out/metadata.txt" -
+        "${restored[@]}" -f "$fingerprints" > "$report"
+        cmp "$baseline" "$report"
+        echo "$db: validation, audits and fingerprints match the clean replay"
+    }
+    verify_archive restored325 "$out/$name.dump" "$out/$name.fingerprints.txt"
+
+    # Allow an initial build, but never silently accept an incomplete release.
+    if [[ -e dump/$name.dump || -e dump/$name.dump.sha256 || -e dump/$name.fingerprints.txt ]]; then
+        (cd dump && sha256sum "$name.dump" | cmp "$name.dump.sha256" -)
+        cat "dump/$name.dump.sha256"
+        verify_archive published325 "dump/$name.dump" "$out/published325.fingerprints.txt"
+        cmp "dump/$name.fingerprints.txt" "$out/published325.fingerprints.txt"
+    fi
+    cat "$out/audit.txt"
+fi
 
 sql -f "$undo"
 sql -f "$fingerprints" | cmp "$reference" -
