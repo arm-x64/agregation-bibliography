@@ -43,7 +43,7 @@ jobs:
           CHECKPOINT: ${{ steps.release.outputs.checkpoint }}
         run: |
           python3 - <<'PY'
-          import datetime, hashlib, json, os, pathlib
+          import datetime, hashlib, json, os, pathlib, subprocess
           checkpoint=int(os.environ["CHECKPOINT"])
           stem=f"agregation-enriched-2310-{checkpoint}"
           archive=pathlib.Path("dump")/f"{stem}.dump"
@@ -52,7 +52,7 @@ jobs:
           expected=checksum.read_text().split()[0]
           actual=hashlib.sha256(archive.read_bytes()).hexdigest()
           if actual != expected: raise SystemExit("SHA-256 mismatch")
-          source_commit = os.popen(f"git log -1 --format=%H -- {archive} {checksum} {fingerprints}").read().strip()
+          source_commit = subprocess.check_output(["git","log","-1","--format=%H","--",str(archive),str(checksum),str(fingerprints)],text=True).strip()
           if len(source_commit) != 40: raise SystemExit("Unable to resolve archive source commit")
           data={"schema_version":1,"checkpoint":checkpoint,"source_commit":source_commit,"archive":archive.as_posix(),
                 "sha256":actual,"fingerprints":fingerprints.as_posix(),"books":2310,
