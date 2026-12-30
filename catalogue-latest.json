@@ -6,5 +6,6 @@
   "fingerprints": "dump/agregation-enriched-2310-325.fingerprints.txt",
   "books": 2310,
   "postgresql_major": 17,
-  "published_at": "2026-12-30"
+  "published_at": "2026-12-30",
+  "source_commit": "3e1a08ca94dfb1edd74f78da85ee8ca0cf68df88"
 }
