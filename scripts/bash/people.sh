@@ -1,11 +1,6 @@
 #!/usr/bin/env bash
-set -euo pipefail
-export PGHOST=$(realpath "$1")
-export PGDATA="$PGHOST/cluster" PGPORT=5432 PGUSER=postgres PGDATABASE=inspected
-unset PGHOSTADDR PGSERVICE
-pg_ctl -l "$PGHOST/server.log" -o "-k '$PGHOST' -h '' -c jit=off" -w start
-trap 'pg_ctl -m fast -w stop' EXIT
-export PGDATABASE=restored_links
+source "$(dirname "$0")/author_session.sh" || exit 1
+start_author_cluster "$1" restored_links
 psql -X -At -v ON_ERROR_STOP=1 -f sql/diagnostics/people.sql
 if [[ ${2:-} == apply ]]; then
     export PGDATABASE="$3"

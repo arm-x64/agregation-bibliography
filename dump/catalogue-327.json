@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "checkpoint": 327,
+  "archive": "dump/agregation-enriched-2316-327.dump",
+  "sha256": "393cae7a899afbf0284b33d6101c4f3218ba90f1df910df2f9cbdc0c88e479c5",
+  "fingerprints": "dump/agregation-enriched-2316-327.fingerprints.txt",
+  "books": 2316,
+  "postgresql_major": 17,
+  "published_at": "2026-12-31T09:25:30Z",
+  "source_commit": "672196ddc7c3d0009d07369c8ca84b8c54d7ddb6"
+}

@@ -1,0 +1,5 @@
+# Algèbre et calcul formel — Ellipses
+
+Le jury cite Foissy et Ninet sans date aux [pages 167 et 188](https://agreg.org/data/uploads/rapports/rapport_2026.pdf#page=167). Décision éditoriale de conserver séparément 656, papier [2017](https://www.editions-ellipses.fr/fr/accueil/4261-algebre-et-calcul-formel-a-agregation-de-mathematiques-option-c-9782340016682.html), et 982, numérique [2023](https://www.editions-ellipses.fr/fr/accueil/14799-algebre-et-calcul-formel-agregation-de-mathematiques-option-c-2e-edition-9782340078567.html). Le jury ne mentionne pas Odile Fleury. Son crédit sur 982 suit la deuxième édition et reprend son identifiant et sa position de 1006, conservée séparément. Vérifier le support de 1006 avant tout rapprochement avec 982, hors audit automatique.
+
+PostgreSQL 17 isolé, aperçu annulé, application et validation globale réussis. Une citation par fiche, deux exemplaires sur 656. Toujours 2 348 fiches, 3 082 imports, 3 211 liens, 564 lignes de stock, 1 236 exemplaires quantifiés et zéro dépendance. Voir le [journal](execution_log.md), Foissy 168.

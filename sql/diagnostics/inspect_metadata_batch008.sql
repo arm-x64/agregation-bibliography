@@ -1,0 +1,3 @@
+SELECT author_id,first_name,last_name,suffix FROM authors WHERE lower(last_name) ~ 'auf ort|aufort|barrier|bridoux|cornet|danjean|fiszka|houdaigoui|^jean$|vourc|leclercq|limoges|monm.ge|moutte|profeta|puyhaubert|ravat|vermande|chevalier|faug.re|llorca|metzger|soenen|wiel|yjjou|andreani|assakaf|bonnet|gauthier|niclas|starynk' ORDER BY last_name,first_name;
+SELECT count(*) AS authors_count,(SELECT count(*) FROM book_author) AS credit_count FROM authors;
+SELECT b.book_id,b.title,b.authors,b.publisher,b.publication_year,b.edition_label,b.isbn,a.author_id,a.position FROM book b LEFT JOIN book_author a USING(book_id) WHERE b.book_id IN (1878,1879,1880,1881,1882) ORDER BY b.book_id,a.position;

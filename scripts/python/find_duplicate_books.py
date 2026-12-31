@@ -159,8 +159,8 @@ def main() -> None:
         if book["title_key"]:
             by_title[book["title_key"]].append(book)
 
-    merges: list[dict] = []
-    review: list[dict] = []
+    merges: list[tuple[dict, dict]] = []
+    review: list[tuple[dict, dict]] = []
 
     for title_key, group in by_title.items():
         if len(group) < 2:
@@ -183,20 +183,13 @@ def main() -> None:
                 clusters.append([book])
 
         for cluster in clusters:
-            if len(cluster) > 1:
-                survivor = cluster[0]
-                for duplicate in cluster[1:]:
-                    merges.append({"survivor": survivor, "duplicate": duplicate,
-                                   "reason": "same title, compatible authors, no conflict"})
+            merges.extend((cluster[0], duplicate) for duplicate in cluster[1:])
 
         # Weaker evidence: same title where an author is missing on one side only.
         authored = [b for b in group if b["surnames"]]
         unauthored = [b for b in group if not b["surnames"]]
-        if authored and unauthored:
-            for anon in unauthored:
-                for other in authored:
-                    if compatible(anon, other):
-                        review.append({"a": other, "b": anon, "reason": "same title, author missing on one record"})
+        review.extend((other, anon) for anon in unauthored for other in authored
+                      if compatible(anon, other))
 
     review_dir.mkdir(parents=True, exist_ok=True)
 
@@ -208,27 +201,23 @@ def main() -> None:
             f"{prefix}_edition": book["edition_raw"] or "", f"{prefix}_isbn": book["isbn"],
         }
 
-    with open(review_dir / "duplicate_merges.csv", "w", encoding="utf-8", newline="") as out:
-        fieldnames = ["survivor_id", "duplicate_id", "reason"]
-        fieldnames += [f"{p}_{f}" for p in ("survivor", "duplicate")
+    def write_report(filename, rows, left, right, reason):
+        fieldnames = [f"{left}_id", f"{right}_id", "reason"]
+        fieldnames += [f"{p}_{f}" for p in (left, right)
                        for f in ("title", "volume", "authors", "publisher", "year", "edition", "isbn")]
-        writer = csv.DictWriter(out, fieldnames=fieldnames, extrasaction="ignore")
-        writer.writeheader()
-        for merge in sorted(merges, key=lambda m: (m["survivor"]["id"], m["duplicate"]["id"])):
-            writer.writerow({"survivor_id": merge["survivor"]["id"], "duplicate_id": merge["duplicate"]["id"],
-                             "reason": merge["reason"], **describe("survivor", merge["survivor"]),
-                             **describe("duplicate", merge["duplicate"])})
+        with open(review_dir / filename, "w", encoding="utf-8", newline="") as out:
+            writer = csv.DictWriter(out, fieldnames=fieldnames, extrasaction="ignore")
+            writer.writeheader()
+            for a, b in rows:
+                writer.writerow({"reason": reason, **describe(left, a), **describe(right, b)})
 
-    with open(review_dir / "duplicate_review.csv", "w", encoding="utf-8", newline="") as out:
-        fieldnames = ["a_id", "b_id", "reason"] + [f"{p}_{f}" for p in ("a", "b")
-                       for f in ("title", "volume", "authors", "publisher", "year", "edition", "isbn")]
-        writer = csv.DictWriter(out, fieldnames=fieldnames, extrasaction="ignore")
-        writer.writeheader()
-        for item in review:
-            writer.writerow({"a_id": item["a"]["id"], "b_id": item["b"]["id"], "reason": item["reason"],
-                             **describe("a", item["a"]), **describe("b", item["b"])})
+    merges.sort(key=lambda pair: (pair[0]["id"], pair[1]["id"]))
+    write_report("duplicate_merges.csv", merges, "survivor", "duplicate",
+                 "same title, compatible authors, no conflict")
+    write_report("duplicate_review.csv", review, "a", "b",
+                 "same title, author missing on one record")
 
-    duplicates = {m["duplicate"]["id"] for m in merges}
+    duplicates = {duplicate["id"] for _, duplicate in merges}
     print(f"books: {len(books)}")
     print(f"proposed merges: {len(merges)} (books that would disappear: {len(duplicates)}; "
           f"books left: {len(books) - len(duplicates)})")

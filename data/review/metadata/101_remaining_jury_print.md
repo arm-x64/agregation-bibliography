@@ -1,0 +1,29 @@
+# 101 — Remaining physical jury entries and four Princeton volumes
+
+Physical catalogue rows examined against independent publisher and institutional records, along with [2019 jury report](https://www.devenirenseignant.gouv.fr/media/8945/download), pp. 87–91. No stock or imported citation change.
+
+| ID | Evidence and decision |
+|---|---|
+| 1032 | [Author's publication list](https://perso.ens-lyon.fr/bruno.salvy/publications/) and [Bostan](https://specfun.inria.fr/bostan/index-en.html), 2017 self-published physical work by the seven existing authors. Print ISBN 9791069909472; free HAL version distinct. |
+| 1036–1037 | Ellipses exact [volume 1](https://www.editions-ellipses.fr/fr/accueil/2726-algebre-1-ensembles-fondamentaux-arithmetique-polynomes-9782729845087.html) (1995), [volume 2](https://www.editions-ellipses.fr/fr/accueil/11399-algebre-2-espaces-vectoriels-matrices-systemes-lineaires-9782729896898.html) (1996), separate print ISBNs. |
+| 1045 | [Ellipses](https://www.editions-ellipses.fr/fr/accueil/11627-modelisation-a-l-oral-de-l-agregation-calcul-scientifique-9782729859312.html), [Publimath](https://publimath.fr/mcs99012/) original print 1999, retailer also labels 2000, year held. Dumas book, not Dugac or course materials. |
+| 1048 | [Ellipses](https://www.editions-ellipses.fr/fr/accueil/4583-groupes-et-geometrie-pour-l-agregation-9782340028432.html) Garnier 2018 print; digital ISBN excluded. |
+| 1050 | [University record](https://maktabati.univ-usto.dz/pmb_centrale/index.php?id=15588&lvl=author_see), and [Ellipses collection page](https://www.editions-ellipses.fr/fr/386-annales-ensi-conccommuns?page=2) identify exact volume 1 Analyse. ISBN same, dates 1986/1992 differ; leave date held. |
+| 1058 | [Cassini](https://store.cassini.fr/gb/enseignement-des-mathematiques/39-mathematiques-d-ecole-nombres-mesures-et-geometrie.html?s=sto5-62-35), [APMEP](https://www.apmep.fr/MATHEMATIQUES-D-ECOLE-Nombres-9641). Exact Perrin title, normalized publisher corrected only; raw OCR runs into following title with Ellipses. Two print identifiers, no date/ISBN selected. |
+| 1062 | [Springer](https://link.springer.com/book/10.1007/978-1-4757-2956-6) original hardcover matches historical jury identifier 9780387982212; 1997 release vs 1998 copyright, date held, paperback/ebook distinct. |
+| 1065 | [Ellipses](https://www.editions-ellipses.fr/fr/accueil/8651-newton-implique-kepler-methodes-geometriques-elementaires-pour-l-enseignement-superieur-en-mathematiques-9782340022041.html), 2017. |
+| 1070 | [OUP](https://academic.oup.com/book/53793), original 2001; binding unspecified, no ISBN. |
+| 1071 | [University catalogue](https://pmb.univ-guelma.dz/pmbmism/opac_css/index.php?dcote=&id=27&lcote=0&location=1&lvl=section_see&main=&nb_per_page_custom=100&nbr_lignes=4946&nc=0&page=26&plettreaut=&ssub=0) corroborates historical identifier and existing year 2001. |
+| 1072 | [2017 print listing](https://www.decitre.fr/livres/agregation-interne-algebre-generale-algebre-lineaire-et-un-peu-de-geometrie-9782916352350.html), corroborates historic jury ISBN. Distinct from online notes. |
+| 1073 | [University library](https://maktabati.univ-usto.dz/pmb_gm/index.php?id=8045&lvl=notice_display) and [Chlef](https://bu.univ-chlef.dz/index.php?id=135841&lvl=author_see) exact 2001 title. |
+| 1074 | [Author](https://math.mit.edu/~rstan/ec/) original Wadsworth & Brooks/Cole 1986; [Columbia course bibliography](https://www.math.columbia.edu/~bayer/S02/combinatorics/) exact hardcover ISBN-10 0534065465, valid equivalent ISBN-13 9780534065461. Historical ISBN-13 final digit invalid, rejected preview. No Cambridge reprint assignment. |
+| 1075–1078 | Princeton's distinct four books: [Functional Analysis](https://press.princeton.edu/books/hardcover/9780691113876/functional-analysis), [Complex Analysis](https://press.princeton.edu/books/hardcover/9780691113852/complex-analysis), [Fourier Analysis](https://press.princeton.edu/books/hardcover/9780691113845/fourier-analysis), [Real Analysis](https://press.princeton.edu/books/hardcover/9780691113869/real-analysis). All identify coauthor Rami Shakarchi: reuse authority already linked on 357, retain Stein. 1075 date held 2011/2012. 1076 date only (ISBN on 1529). 1077 2003, 1078 2005, exact print identifiers; no ebook. |
+| 1081 | [University catalogue](https://pmb.univ-batna2.dz/opac_css/index.php?dcote=&id=24&lcote=3&location=7&lvl=section_see&main=&nb_per_page_custom=100&nbr_lignes=1465&page=8&plettreaut=&ssub=0), 2009, ISBN on 1097; year only. |
+| 1535 | [University catalogue](https://bu.univ-chlef.dz/index.php?id=136899&lvl=author_see), Cassini, 2000, print ISBN. |
+
+The initial preview detected equivalents already assigned 1472→1018, 1603→1651, 3049→1019. Existing years already present, no new metadata assigned. A second preview rejected invalid Stanley identifier, corrected only using independently identified original ISBN-10. Both failed previews and diagnostic preserved.
+
+Held for separate examination: 961 publisher identifies sole author Claude Zuily, but source lists Queffélec too; resolve exact work with a guarded credit correction (raw retained); 1029 uncertain edition/roster; 1031, 1052 binding; 1033 different Pearson L1 ISBNs and incomplete roster; 1041/1043/1046 editions; 1053 later editions; 1054 no exact catalogue; 1056/1057 Cassini numbered volume editions; 1060 multiple editions; 1064 source lacks Risler; 1079 editions; 1083 historic ID but additional editions; 1084 2007 vs 2008 edition, ISBN on 1634; 1085 binding; 1320 prior hold. No assumptions in these cases.
+
+Revised rollback preview, apply, global validation and both audits succeeded. Historical aggregate unchanged on remote; [execution evidence](../../../logs/metadata/318_execution.md) separate. 2,310 notices preserved; four new links to an existing author authority.
+

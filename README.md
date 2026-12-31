@@ -1,218 +1,67 @@
-# Awesome French Agrégation Bibliography
+# French Agrégation Mathematics Bibliography
 
-An awesome agrégation bibliography and study-roadmap project for mathematics and related subjects.
+A catalogue of books for the French agrégation de mathématiques, with source citations, inventory and study prerequisites.
 
-See more at [wiki.invariant.fun/](https://wiki.invariant.fun/doku.php?)
+[Browse topics and books](data/md/mathematics-roadmap-topics.md) · [Study roadmap](data/svg/mathematics-roadmap.drawio.svg) · [Project wiki](https://wiki.invariant.fun/doku.php?id=mathematique)
 
-TL;DR : Some Generative Artificial Intelligence (gAI) is used to facilitate document processing while retaining human supervision over the graph's epistemic structure.
+## Which catalogue do I get?
 
-The repository combines:
+**[Download the enriched PostgreSQL 17 dump (step 330)](dump/agregation-enriched-2320-330.dump)** · [SHA-256](dump/agregation-enriched-2320-330.dump.sha256)
 
-- a visual bibliography graph;
-- a text version of the mathematics topics and references;
-- original CSV bibliographies;
-- a PostgreSQL data model for cataloguing editions and study dependencies.
+It contains 2,320 books, 1,222 authors, 3,884 contributor links, 3,221 citations and 564 inventory rows (1,236 recorded copies). [Step 330](docs/330_study_paths.md) connects books 3211–3214 to the study graph. [Earlier snapshots](docs/catalogue_guide.md#historical-checkpoints-and-review) remain available for replay.
 
-The project is in progress. Some files provide the roadmap, while the database schema and validation tools are still being completed and populated.
+[Step 329](docs/329_candidates.md) adds four print editions after the [six in step 326](docs/326_candidates.md). The diagram specifies no editions. The original Pinsky title remains uncertain. [Latest manifest](catalogue-latest.json) · [23 fingerprints](dump/agregation-enriched-2320-330.fingerprints.txt)
 
-## Roadmap
+For the study graph **before subject enrichment**, use [checkpoint 327](dump/agregation-enriched-2316-327.dump) (2,316 books, 3,217 citations and 32 dependencies). [SHA-256](dump/agregation-enriched-2316-327.dump.sha256) · [23 fingerprints](dump/agregation-enriched-2316-327.fingerprints.txt) · [Historical manifest](dump/catalogue-327.json) · [Restore and verify 327](docs/catalogue_guide.md#restore-and-verify-step-327)
 
-The bibliography graph represents reference books as nodes and prerequisites as arrows.
+## Restore the enriched catalogue
 
-![Mathematics roadmap](data/svg/mathematics-roadmap.drawio.svg)
-
-In the graph, an arrow from A to B means that A is a prerequisite for B. In other words, you should study A before B. Colours distinguish topic types such as *Optional*, *Mandatory*, and the Agrégation.
-
-When choosing between books for the same topic, compare the preface, introduction, table of contents, level of detail, and presentation order.
-
-### Limitation
-
-The current roadmap is truncated at a bibliography and dependency depth of 2: prerequisites are displayed up to two levels away from the reference book being considered. This is a practical stopping criterion for the initial version, not a claim that deeper references or prerequisites do not exist. The depth limit may be extended as the bibliography or dependency graph are developed.
-
-## Original bibliography data
-
-The `data/original` directory contains original data used as source bibliographies preserved for later import and manual review. They are then processed to a Comma-Separated value format.
-
-### Methodology / Data collection and processing
-
-TL;DR : Some Artificial Intelligence (AI) is used to facilitate document processing while retaining human control over the graph's epistemic structure.
-
-The approach has three distinct stages, which are worth making explicit :
-
-1. Corpus acquisition: collecting PDF and HTML documents containing bibliographic references.
-  * The initial corpus consists of bibliographic documents associated with the French Agrégation, collected from PDF and HTML sources. These documents constitute the primary material from which the bibliographic graph is progressively constructed. See more at [wiki.invariant.fun/](https://wiki.invariant.fun/doku.php?id=mathematique)
-2. Assisted linguistic processing (TAL/NLP): using ChatGPT and Microsoft Copilot to identify, extract, normalise and structure bibliographic information.
-  * This stage facilitates the conversion of heterogeneous documentary sources into structured bibliographic data. AI-generated extractions are treated as working material and remain subject to human verification.
-3. Human-validated graph construction: manually establishing, checking and encoding the dependencies between references.
-  * The relationships between bibliographic entries are subsequently established and encoded manually. This includes identifying citation relationships, references to primary and secondary sources, intellectual dependencies and relevant contextual connections. The resulting graph is therefore not an automatically generated network of AI-inferred associations, but a manually constructed and validated relational structure informed by AI-assisted document processing.
-4. Iterative graph expansion
-  * Starting from the official Agrégation bibliography, the graph is progressively expanded through the identification of references contained in the initially collected documents and in subsequently discovered sources. This iterative process aims to construct a reflexive-transitive closure of the initial bibliographic corpus, subject to explicit relevance and verification criteria.
-
-See more at [wiki.invariant.fun/](https://wiki.invariant.fun/doku.php?id=mathematique)
-
-## PostgreSQL database
-
-The database has one central table, `book`, where **each edition (and each volume of a set) is its own row**:
-
-- `book`: title, volume, authors, publisher, edition label, year, ISBN (optional, not unique), subject;
-- `dependency`: `book_id` depends on `prerequisite_id`, either `ESSENTIAL` or `RECOMMENDED`;
-- `exam`, `location` and `book_availability`: one exam center per exam (Mathematics today; others can be added), other libraries, your own books, online access, and how many copies of each book exist where;
-- `import_batch`, `import_row` and `book_source`: the raw CSV rows (as JSONB) and the books each row produced.
-
-The dependency graph is directed and acyclic:
-
-```text
-dependent book -> prerequisite book
-```
-
-A PostgreSQL trigger rejects changes that would introduce a cycle. Keys are generated; ISBN is plain text and is never used as a key.
-
-The design, the CSV mapping workflow and the analysis views are documented in [database design](docs/database_design.md).
-
-### Codespaces and Docker
-
-Open the repository in a GitHub Codespace or a Dev Container to build the included single-container development image. It includes PostgreSQL 16, Python 3.14, uv and PowerShell. On the first start it creates `agregation_bibliography` and runs SQL scripts `01`–`08`; CSV data is not imported automatically. The database is stored in a per-dev-container Docker volume, so it survives container rebuilds while that volume exists. A Codespaces full rebuild or deletion can remove the volume; keep separate backups.
-
-The development container uses trust authentication and listens only on a Unix socket inside the container. It is for local development, not production; do not expose its database socket or change it to listen on a network without configuring authentication.
-
-From the container terminal, import a CSV and load its books:
+Run from the repository root against a local PostgreSQL 17 server. Use an unused database name and a role allowed to create databases. Check connection settings first.
 
 ```bash
-uv run --locked python scripts/python/import_csv.py data/csv/agreg.skyhost.eu__bibliographie.csv
-psql -v ON_ERROR_STOP=1 -f sql/09_load_books_from_import.sql
-psql -v ON_ERROR_STOP=1 -f sql/10_validate_database.sql
+set -o pipefail
+(cd dump && sha256sum -c agregation-enriched-2320-330.dump.sha256) &&
+createdb -T template0 agregation_enriched_330 &&
+pg_restore --single-transaction --no-owner --no-acl \
+  -d agregation_enriched_330 dump/agregation-enriched-2320-330.dump &&
+psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_330 \
+  -f scripts/tests/330_dependency_cycles.sql \
+  -f sql/10_validate_database.sql \
+  -f sql/diagnostics/audit_metadata_final_checkpoint.sql &&
+psql -XqAt -v ON_ERROR_STOP=1 -d agregation_enriched_330 \
+  -f sql/diagnostics/reviewed_catalogue_fingerprints.sql |
+  cmp dump/agregation-enriched-2320-330.fingerprints.txt -
 ```
 
-For standalone Docker use, build the same image and provide a PostgreSQL password at runtime:
+The graph test rolls back its trial writes. It expects 90 reachable pairs and depth 6. The final comparison is silent on success. Browse `public.book` in DBeaver or pgAdmin. To check the published dump against a fresh replay, [rebuild step 330 from step 329](docs/catalogue_guide.md#rebuild-step-330-from-step-329).
 
-```bash
-docker build -t agregation-bibliography .
-# Set POSTGRES_PASSWORD in your shell without committing it, then:
-docker run -d --name agregation-bibliography -e POSTGRES_PASSWORD \
-  -v agregation-bibliography-data:/var/lib/postgresql/data agregation-bibliography
-docker exec -it agregation-bibliography psql
-```
+## Study roadmap
 
-Both modes initialize the schema only when the data volume is empty. Existing volumes retain their data and must be upgraded with the migrations below when appropriate. For the PowerShell test suite inside the container, set `PGPASSWORD` to a nonempty placeholder for its prerequisite check and use `-PgHost /var/run/postgresql -User postgres`.
+[Open the diagram](data/svg/mathematics-roadmap.drawio.svg) · [Draw.io source](data/drawio/mathematics-roadmap.drawio)
 
-### SQL scripts
+A → B means study A before B (`book_id = B`, `prerequisite_id = A`). The dump already includes all seven graph steps below. **Do not reapply them.** To replay them in order, start with the [step 320 restore](docs/catalogue_guide.md#restore-step-320-for-replay).
 
-Run these in numbered order in a PostgreSQL database:
+| Step | Topic |
+| --- | --- |
+| [321](docs/321_analysis_topology.md) | Analysis and topology |
+| [322](docs/322_algebra.md) | Algebra and number theory |
+| [323](docs/323_probability.md) | Combinatorics, probability and statistics |
+| [324](docs/324_numerical_optimization.md) | Numerical analysis and optimization |
+| [325](docs/325_differential_equations.md) | Linear algebra, ODEs and PDEs |
+| [327](docs/327_study_paths.md) | Study paths for the six editions added in step 326 |
+| [330](docs/330_study_paths.md) | Study paths for the four editions added in step 329 |
 
-1. [Create books](sql/01_create_book.sql)
-2. [Create dependencies](sql/02_create_dependency.sql)
-3. [Prevent dependency cycles](sql/03_prevent_dependency_cycles.sql)
-4. [Create locations and availability](sql/04_create_location_and_availability.sql)
-5. [Create import staging tables](sql/05_create_import_staging.sql)
-6. [Map CSV columns to a common shape (view)](sql/06_create_import_book_candidate_view.sql)
-7. [Create graph analysis views](sql/07_create_analysis_views.sql)
-8. [Create availability views](sql/08_create_availability_views.sql)
-9. [Create books and copies from imported rows](sql/09_load_books_from_import.sql), **after** loading the CSV files
-10. [Validate the database](sql/10_validate_database.sql), read-only
+The graph has **38 direct dependencies** (19 essential, 19 recommended), 90 reachable pairs, maximum depth 6 and no cycles. To return to 329, run the [guarded undo](sql/data/330_study_paths_undo.sql) on a copy and compare the [329 fingerprints](dump/agregation-enriched-2320-329.fingerprints.txt).
 
-This sequence numbers only the current top-level schema and loading scripts. Upgrade scripts, data corrections, and diagnostics live in their own subdirectories and have independent numbering.
+### Subject coverage after step 327
 
-[sql/diagnostics/](sql/diagnostics) contains read-only queries to inspect the imported data, review rows that need attention, and find duplicates.
+[Step 328](docs/328_subjects.md) fills the 13 missing subjects among the 28 linked books. It brings the catalogue to 674 books with a subject. Step 329 adds four more with a subject, for 678 classified books and 1,642 without one. Both steps are included in the download. [Reviewed CSV](data/review/domaines-328.csv) · [Test log](logs/metadata/328_execution.md)
 
-#### Miscellaneous SQL scripts
+## Sources and development
 
-[sql/misc/](sql/misc) contains additional SQL scripts that were generated by ChatGP outside the main workflow in DBVeaver. They are not part of the main schema or loading sequence, but may be useful for reference or ad-hoc queries. The goals of these scripts are to provide examples of how to query the database, demonstrate specific features, or perform specific tasks that are not covered by the main scripts. They may include queries for data analysis, reporting, or troubleshooting. Mainly for reference, they are not guaranteed to be complete or consistent with the main schema and loading scripts.  
+- [Original bibliographies](data/original) · [CSV](data/csv) · [Repaired CSV](data/csv_repaired)
+- [Database design](docs/database_design.md) · [Migrations](sql/migrations) · [Data corrections](sql/data)
+- [Deduplication results](data/review/deduplication-status-2026-12-20.md) · [Metadata and edition notes](data/review/duplicate_edition_holds.md) · [Execution logs](logs/README.md)
+- [Catalogue guide](docs/catalogue_guide.md) · [Contribution instructions](AGENTS.md)
 
-#### Running a single SQL script
-
-```powershell
-"C:\Program Files\PostgreSQL\19\bin\psql.exe" -U postgres -X -v ON_ERROR_STOP=1 -d agregation-bibliography -f "C:\Users\arm-x64\Documents\agregation-bibliography\sql\data\06_resolve_missing_titles.sql" 
-```
-
-The above command runs a single SQL script in a PostgreSQL database. Adjust the path to `psql.exe`, the username (-U) and the script file (-f) as needed.
-
-### Example setup
-
-From the repository root:
-
-```bash
-createdb agregation_bibliography
-
-for n in 01 02 03 04 05 06 07 08; do
-  psql -d agregation_bibliography -v ON_ERROR_STOP=1 -f sql/${n}_*.sql
-done
-
-# Load each CSV into staging (see scripts/python/import_csv.py), then:
-psql -d agregation_bibliography -f sql/09_load_books_from_import.sql
-psql -d agregation_bibliography -f sql/10_validate_database.sql
-psql -d agregation_bibliography -f sql/diagnostics/review_import_mismatches.sql
-```
-
-Once dependencies are entered, see which foundations unlock the most books and whether you can use them on exam day:
-
-```sql
-SELECT book_id, title, volume, total_dependents, exam_day_copies, exam_day_status
-FROM book_study_candidates
-WHERE exam = 'Mathematics' AND total_prerequisites = 0 AND total_dependents > 0
-LIMIT 10;
-```
-
-### Upgrading an existing database
-
-A database created with the former `work`/`edition` schema can be upgraded in place with `001`. The staged CSV rows are kept; the old catalogue tables are dropped. `001` builds the current schema, so it replaces `002` and `003`. A database already on the book model only needs the later migrations in `sql/migrations/`, in numeric order: `002_add_location_address.sql` (address and phone on locations) and `003_add_exam.sql` (one exam center per exam).
-
-```bash
-psql -d agregation_bibliography -v ON_ERROR_STOP=1 -f sql/migrations/001_simplify_to_book_model.sql
-psql -d agregation_bibliography -f sql/09_load_books_from_import.sql
-```
-
-### Backups
-
-Database backups are stored locally in `backups/`, which is ignored by Git. Dumps contain database data and may be sensitive. Take a backup before any change to the real database:
-
-```powershell
-$env:PGPASSWORD = '<password>'
-./scripts/powershell/backup_database.ps1      # writes backups/<database>_<timestamp>.sql
-```
-
-The PowerShell scripts work on Windows, macOS, and Linux with PowerShell 7+ and PostgreSQL client tools (`psql` and `pg_dump`) on `PATH`. They use the same `agregation_bibliography` database name as the setup commands above. The connection user defaults to libpq's normal behavior; set `PGUSER` or pass `-User` to choose another user.
-
-To restore, create an empty database and run `psql -d <db> -f backups/<file>.sql`.
-
-### Testing the SQL
-
-[scripts/powershell/test_schema.ps1](scripts/powershell/test_schema.ps1) installs the schema on throw-away databases, checks the cycle trigger, the availability logic and the loader, and tests the migration on a copy of your database. Your real database is only read.
-
-```powershell
-$env:PGPASSWORD = '<password>'
-./scripts/powershell/test_schema.ps1
-```
-
-## Editing the graphical roadmap
-
-- [Editable Draw.io graph](data/drawio/mathematics-roadmap.drawio)
-- [Rendered SVG graph](data/svg/mathematics-roadmap.drawio.svg)
-- [Text bibliography](data/md/mathematics-roadmap-topics.md)
-
-Open [the editable Draw.io file](data/drawio/mathematics-roadmap.drawio) in [diagrams.net](https://app.diagrams.net/), edit the graph, and export the SVG. Keep the SVG and editable source under `data/drawio/` and `data/svg/` and update this README if their locations change.
-
-NB:
-* These were present in the first iteration of the code as a support, and should be considered neither complete nor consitent.
-* This will be removed at some point.
-
-## Next steps
-
-* CSV import,
-* Develop graph analysis queries,
-* An minimal viable program to select, view, modify nodes and edges into the database.
-
-## Linked author catalog
-
-The linked dump already includes migration 006. To upgrade the reviewed
-2,509-book snapshot in dump/ instead, back it up and run
-`psql -X -d your_database -f sql/migrations/006_authors.sql` from the repository root.
-This one-time migration expects the reviewed credits from batches 00–02.
-Use the earlier schema for historical cleanup scripts that write book.authors.
-
-- Edit first_name, last_name and optional suffix or notes in **authors**.
-  One edit affects every linked book. Check for homonyms before sharing an ID.
-- Edit book metadata in **book_record**. Use **book_author** to connect book_id
-  and author_id with positions starting at 1. Set additional_authors for incomplete lists.
-- Browse **book** for the formatted credit. It is a view. New imports and ambiguous
-  credits stay in unresolved_authors until reviewed. Clear that field when linking the
-  reviewed people. Missing names stay null. Never add “et al.” as a person.
+ChatGPT and Microsoft Copilot assisted with extraction and normalisation; catalogue and prerequisite decisions are reviewed against source evidence.

@@ -678,7 +678,8 @@ all entries: `68a0db10d6ee2e5096fafbd939d79b5827ccf849` (all changes uncommitted
 - **Script:** `sql/diagnostics/review_import_mismatches.sql` (updated to also show `source_url_raw`; by mistake first written as a second file `review_import_mismatches_tmp.sql`, which was never executed and was moved over the original, so no stray file remains), via `scripts/powershell/run_sql.ps1`.
 - **Command:** `$env:PGPASSWORD='...'; .\scripts\powershell\run_sql.ps1 sql\diagnostics\review_import_mismatches.sql -Database agregation-bibliography -User postgres -PsqlPath '<pg>\psql.exe'`
 - **Environment:** production (read-only `SELECT`).
-- **Result:** SUCCESS, exit 0. 5 rows, all with no title in the source: `perso.ens-rennes…ref.csv` rows 21–23 (authors Carton; Cormen; Lassaigne et Rougemont), `lauragaymath…` row 2 (Al Fakir), `newmegamaths…` row 117 (the orphan "2022"). Left `REVIEW_REQUIRED`; nothing invented.
+- **Result:** SUCCESS, exit 0. 5 rows, all with no title in the source: `perso.ens-rennes…ref.csv` rows 21–23 (authors Carton; Cormen; Lassaigne et Rougemont), `
+` row 2 (Al Fakir), `newmegamaths…` row 117 (the orphan "2022"). Left `REVIEW_REQUIRED`; nothing invented.
 - **Git commit (HEAD):** `22e335c03df662ffc31bddda5d34341e7bd1a8e5` (changes uncommitted).
 
 ## 2026-12-19 09:06:58 UTC — Offline duplicate mapping check
@@ -6259,3 +6260,2990 @@ audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventor
 ```
 candidate_pairs=85 candidate_groups=61 distinct_records=135 equivalent_isbn_pairs=0
 ```
+
+## 2026-12-21 UTC @ 9c621ad — Castleman 154, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 154_castleman > /workspace/castleman154test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/154_castleman_{preview,apply}.sql, 154_castleman.inc, verified_print_pair.inc, sql/diagnostics/{check_154_castleman.inc,verify_154_castleman.sql}, sql/10_validate_database.sql. 2359 → 2358 fiches. ROLLBACK puis COMMIT puis contrôle en lecture seule. 563 | Digital image processing | 1996 | 2 citations | 1 exemplaire.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end154 > /workspace/end154stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=84 candidate_groups=60 distinct_records=133 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ a439560 — Childs 155, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 155_childs > /workspace/childs155test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/155_childs_{preview,apply}.sql, 155_childs.inc, sql/diagnostics/{check_155_childs.inc,years_155_childs.inc,verify_155_childs.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle en lecture seule. 575 NULL → 2009, 2620 NULL → 1995. 2358 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end155 > /workspace/end155stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=83 candidate_groups=59 distinct_records=131 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ 8d2ad80 — Cohn 156, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 156_cohn > /workspace/cohn156test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/156_cohn_{preview,apply}.sql, 156_cohn.inc, verified_print_pair.inc, sql/diagnostics/{check_156_cohn.inc,verify_156_cohn.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle en lecture seule. 583 | Algebra Volume 1 | 1982 | 2 citations | 1 exemplaire. 2358 → 2357 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end156 > /workspace/end156stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=82 candidate_groups=58 distinct_records=129 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ 7fa942a — Combrouze 157, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 157_combrouze > /workspace/combrouze157test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/157_combrouze_{preview,apply}.sql, 157_combrouze.inc, verified_print_pair.inc, sql/diagnostics/{check_157_combrouze.inc,verify_157_combrouze.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle en lecture seule. 589 | tome 1 | 1993 | 2 citations | 1 exemplaire. 2357 → 2356 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end157 > /workspace/end157stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=81 candidate_groups=57 distinct_records=127 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ 2915d11 — Cottrell 158, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 158_cottrell > /workspace/cottrell158test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/158_cottrell_{preview,apply}.sql, 158_cottrell.inc, sql/diagnostics/{check_158_cottrell.inc,years_158_cottrell.inc,verify_158_cottrell.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle en lecture seule. 591 NULL → 2016, 2633 NULL → 2005. 2356 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end158 > /workspace/end158stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=80 candidate_groups=56 distinct_records=125 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ 72e433a — Coxeter 159, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 159_coxeter > /workspace/coxeter159test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/159_coxeter_{preview,apply}.sql, 159_coxeter.inc, verified_print_pair.inc, sql/diagnostics/{check_159_coxeter.inc,verify_159_coxeter.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle en lecture seule. 595 | 2e édition | 1989 | 2 citations | 1 exemplaire. 2356 → 2355 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end159 > /workspace/end159stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=79 candidate_groups=55 distinct_records=123 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ f24b68c — Dacunha-Castelle 160, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 160_dacunha > /workspace/dacunha160test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/160_dacunha_{preview,apply}.sql, 160_dacunha.inc, verified_print_pair.inc, sql/diagnostics/{check_160_dacunha.inc,verify_160_dacunha.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle en lecture seule. 596 | 2e édition revue et augmentée | 1970 | 2 citations | 1 exemplaire. 2355 → 2354 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end160 > /workspace/end160stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=78 candidate_groups=54 distinct_records=121 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ cd22d97 — Paul Deheuvels 161, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 161_deheuvels > /workspace/deheuvels161test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/161_deheuvels_{preview,apply}.sql, 161_deheuvels.inc, verified_print_pair.inc, sql/diagnostics/{check_161_deheuvels.inc,verify_161_deheuvels.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle en lecture seule. 601 | PUF | 1980 | 2 citations | 4 exemplaires. 2645 | Que-sais-je? PUF | 1986 | 1 citation. 2354 → 2353 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end161 > /workspace/end161stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=77 candidate_groups=53 distinct_records=119 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ abd6fc3 — René Deheuvels 162, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 162_rene_deheuvels > /workspace/rene162test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/162_rene_deheuvels_{preview,apply}.sql, 162_rene_deheuvels.inc, verified_print_pair.inc, sql/diagnostics/{check_162_rene_deheuvels.inc,verify_162_rene_deheuvels.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle en lecture seule. 602 | 3e édition | 1981 | 2 citations | 3 exemplaires. 2353 → 2352 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end162 > /workspace/end162stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=76 candidate_groups=52 distinct_records=117 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ c016322 — Dieudonné 163, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 163_dieudonne > /workspace/dieudonne163test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/163_dieudonne_{preview,apply}.sql, 163_dieudonne.inc, verified_print_pair.inc, sql/diagnostics/{check_163_dieudonne.inc,verify_163_dieudonne.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle en lecture seule. 615 | 3e édition corrigée et augmentée | 1968 | 2 citations | 4 exemplaires. 2352 → 2351 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end163 > /workspace/end163stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=75 candidate_groups=51 distinct_records=115 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ e1152b5 — Calcul infinitésimal 164, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 164_calcul > /workspace/calcul164test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/164_calcul_{preview,apply}.sql, 164_calcul.inc, verified_print_pair.inc, sql/diagnostics/{check_164_calcul.inc,verify_164_calcul.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle en lecture seule. 616 | 1992 | 6 citations | 2 exemplaires. 2351 → 2350 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end164 > /workspace/end164stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=74 candidate_groups=50 distinct_records=113 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ d8f4b4c — Groupes classiques 165, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 165_groupes > /workspace/groupes165test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/165_groupes_{preview,apply}.sql, 165_groupes.inc, verified_print_pair.inc, sql/diagnostics/{check_165_groupes.inc,verify_165_groupes.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle en lecture seule. 617 | 3e édition revue et corrigée | 1967 | 2 citations | 1 exemplaire. 2350 → 2349 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end165 > /workspace/end165stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=73 candidate_groups=49 distinct_records=111 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ 301a278 — Ferrier 166, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 166_ferrier > /workspace/ferrier166test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/166_ferrier_{preview,apply}.sql, 166_ferrier.inc, verified_print_pair.inc, sql/diagnostics/{check_166_ferrier.inc,verify_166_ferrier.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle en lecture seule. 650 | 2e édition revue et augmentée | 1994 | 2 citations | 2 exemplaires. 2349 → 2348 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end166 > /workspace/end166stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=72 candidate_groups=48 distinct_records=109 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ 3eb9320 — Filbet 167, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 167_filbet > /workspace/filbet167test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/167_filbet_{preview,apply}.sql, 167_filbet.inc, sql/diagnostics/{check_167_filbet.inc,verify_167_filbet.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle. 651 NULL → 2013, 2e édition. 981 inchangée. 2348 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end167 > /workspace/end167stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=72 candidate_groups=48 distinct_records=109 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ 7d74992 — Foissy 168, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 168_foissy > /workspace/foissy168test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/168_foissy_{preview,apply}.sql, 168_foissy.inc, sql/diagnostics/{check_168_foissy.inc,verify_168_foissy.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle. 656 → 2017, 982 → 2023 avec Odile Fleury, 1006 inchangée. 2348 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end168 > /workspace/end168stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=71 candidate_groups=47 distinct_records=107 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ 05c2448 — Algèbre 1, étape 169, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 169_algebre1 > /workspace/algebre169test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/169_algebre1_{preview,apply}.sql, 169_algebre1.inc, verified_print_pair.inc, sql/diagnostics/{check_169_algebre1.inc,verify_169_algebre1.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle. 659 | 2001 | 2 citations | 7 exemplaires. 3018 | 2007 | 3 citations. 2348 → 2347 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end169 > /workspace/end169stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=68 candidate_groups=46 distinct_records=104 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ 8fb4b6f — Analyse 1, étape 170, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 170_analyse1 > /workspace/analyse170test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/170_analyse1_{preview,apply}.sql, 170_analyse1.inc, sql/diagnostics/{check_170_analyse1.inc,verify_170_analyse1.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle. 662 NULL → 2003, 1re édition. 3019 inchangée. 2347 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end170 > /workspace/end170stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=67 candidate_groups=45 distinct_records=102 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ ffa5ad1 — Analyse 2, étape 171, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 171_analyse2 > /workspace/analyse171test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/171_analyse2_{preview,apply}.sql, 171_analyse2.inc, sql/diagnostics/{check_171_analyse2.inc,verify_171_analyse2.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle. 663 NULL → 2005, 1re édition. 3020 inchangée. 2347 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end171 > /workspace/end171stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=66 candidate_groups=44 distinct_records=100 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ 93bd909 — Fresnel 172, PostgreSQL 17 isolé
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 172_fresnel > /workspace/fresnel172test.txt 2>&1`
+
+SUCCESS exit 0. sql/data/172_fresnel_{preview,apply}.sql, 172_fresnel.inc, verified_print_pair.inc, sql/diagnostics/{check_172_fresnel.inc,verify_172_fresnel.sql}, sql/10_validate_database.sql. ROLLBACK puis COMMIT et contrôle. 667 | 2010 | 4 citations | 1 exemplaire. 2696 | 1996 | 1 citation. 2347 → 2346 fiches.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end172 > /workspace/end172stats.txt 2>&1`
+
+SUCCESS exit 0. scripts/bash/audit_remaining_duplicates.sh inventory et inspect, scripts/python/summarize_duplicate_inventory.py. candidate_pairs=63 candidate_groups=43 distinct_records=97 equivalent_isbn_pairs=0
+
+## 2026-12-21 UTC @ fbf88ca — Reconstitution et inspection Fuhrmann 173
+
+`bash scripts/bash/rebuild_fuhrmann_checkpoint.sh /tmp/biblio-pg17/deb/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/delivery/bibliographie-agregation-postgresql17-2496.dump /tmp/fuhrmann-checkpoint > /tmp/fuhrmann-replay.log 2>&1`
+
+SUCCESS. PostgreSQL 17.12 isolé : archive vérifiée (SHA-256 e0fb661bc1efdaeff77deb5fdd20f4e3083d2562ece711ecb5e2364552266a3a), scripts 19–172 rejoués, vérification Fresnel et validation globale passées. `sql/diagnostics/inspect_173_fuhrmann.sql` confirme 2 346 fiches avant fusion et deux citations distinctes ; seul 669 a un exemplaire.
+
+`bash scripts/bash/review_print_cases.sh /tmp/biblio-pg17/deb/usr/lib/postgresql/17/bin /tmp/fuhrmann-checkpoint verify 173_fuhrmann > /tmp/fuhrmann-test.log 2>&1`
+
+SUCCESS (0). Aperçu annulé puis application validée, contrôle en lecture seule et validation globale. Dépendances : `sql/data/173_fuhrmann_{preview,apply}.sql`, `173_fuhrmann.inc`, `verified_print_pair.inc`, `sql/diagnostics/{check_173_fuhrmann.inc,verify_173_fuhrmann.sql}`, `sql/10_validate_database.sql`. 669 : Springer 1996, 1re édition, deux citations, un exemplaire ; 2699 archivée. 2 346 → 2 345 fiches, inventaire et imports identiques.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /tmp/biblio-pg17/deb/usr/lib/postgresql/17/bin /tmp/fuhrmann-checkpoint /tmp/fuhrmann-audit > /tmp/fuhrmann-audit.log 2>&1`
+
+SUCCESS (0). `scripts/bash/audit_remaining_duplicates.sh` (inventory, inspect) et `scripts/python/summarize_duplicate_inventory.py` : candidate_pairs=62 candidate_groups=42 distinct_records=95 equivalent_isbn_pairs=0.
+
+### 2026-12-21 — Essai indépendant Fuhrmann sur copie PostgreSQL 17
+
+Base fbf88ca. Les trois fichiers SQL preview, apply et verify et les dépendances sont identiques à ceux de e8c7cee. Pour reproduire cet essai uniquement, utiliser les deux inclusions de `logs/rehearsals/173/` à leurs chemins relatifs sous `sql/` sur une copie de travail avant fusion. Le motif d'archivage diffère et le contrôle publié vérifie en plus l'éditeur et la localisation.
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 173_fuhrmann > /workspace/fuhrmann173test.txt 2>&1`
+
+SUCCESS (0). Aperçu annulé, application protégée, contrôle et validation globale. 2699 archivée, 669 conservée (1996, 2 citations, 1 exemplaire). 2346 → 2345 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end173 > /workspace/end173stats.txt 2>&1`
+
+SUCCESS (0). Inventaire et inspection, 62 paires, 42 groupes, 95 fiches, aucune paire à ISBN équivalents.
+
+Premier pull bloqué par les fichiers locaux non suivis. Après déplacement des fichiers, avance rapide vers e8c7cee sans réappliquer la fusion.
+
+### 2026-12-21 — Gallouët et Herbin, étape 174
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 174_gallouet > ../test174.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé sur ede09a0. Scripts relus avant exécution, sql/data/174_gallouet_{preview,apply}.sql et 174_gallouet.inc, sql/diagnostics/check_174_gallouet.inc et verify_174_gallouet.sql, sql/10_validate_database.sql. ROLLBACK puis COMMIT, contrôle et validation globale. 672 datée de 2013, 3022 inchangée. 2345 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+Lecture PDF suivante avec pdftotext -layout, jury 168 et 188, Poly-Agreg 536. Échec d’ouverture du motif agreg.skyhost*pdf, lecture réussie avec agreg.skyost*pdf page 9.
+
+### 2026-12-21 — Garet et Kurtzmann, 175 sur f68d893
+
+Lecture PDF avec pdftotext -layout (Ozindy 2, Animathor 11, Riche 2, agreg-maths 5, jury 169, Newmegamaths 44 et Rennes D 4), réussie.
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 175_garet > ../test175.txt 2>&1`
+
+SUCCESS (0). Copie PostgreSQL 17. sql/data/175_garet_{preview,apply}.sql et 175_garet.inc, sql/diagnostics/verify_175_garet.sql, sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2344 fiches dont 3204 numérique, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires et zéro dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end175 > ../stats175.txt 2>&1`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 60 paires dont six déjà tranchées, 42 groupes, 93 fiches et zéro paire à ISBN équivalents.
+
+### 2026-12-21 — Godement 176 sur deb3f30
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 176_godement > ../test176.txt 2>&1`
+
+SUCCESS (0). Copie PostgreSQL 17, sql/data/176_godement_{preview,apply}.sql et 176_godement.inc, sql/diagnostics/verify_176_godement.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2342 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end176`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 57 paires, 41 groupes, 90 fiches, aucun ISBN équivalent.
+
+Lecture pdftotext -layout réussie pour Golub et Van Loan (jury 169, Rennes D 4, interne 2020 p. 55). Recherche locale *2020* sans résultat dans data/original/pdf, fichier retrouvé dans ../jury2020.pdf.
+
+### 2026-12-21 — Golub et Van Loan 177 sur db0121a
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 177_golub > ../test177.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé. sql/data/177_golub_{preview,apply}.sql et 177_golub.inc, sql/diagnostics/verify_177_golub.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2341 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires et aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end177`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 56 paires dont six tranchées, 40 groupes, 88 fiches et zéro paire à ISBN équivalents.
+
+Lecture réussie de Hardy et Wright par pdftotext -layout (jury 2026 p. 171, Rennes H p. 1 et deux consultations du rapport interne 2020).
+
+### 2026-12-21 — Hardy et Wright 178, base b0a6380
+
+Commandes depuis la racine avec PG=/workspace/scratch/pg/usr/lib/postgresql/17/bin et DB=/workspace/dubtest (copie PostgreSQL 17).
+
+- SUCCESS (0) `bash scripts/bash/review_print_cases.sh "$PG" "$DB" verify 178_hardy > ../test178.txt 2>&1` puis SUCCESS (0) `bash scripts/bash/audit_tauvel_checkpoint.sh "$PG" "$DB" /workspace/end178`. Essai B, 2340 fiches, 55 paires. Scripts exacts déplacés depuis sql/ vers logs/rehearsals/178B/ après changement de décision.
+- SUCCESS (0) `bash logs/rehearsals/178B/restore.sh "$PG" "$DB" restore` avec restore.sql. Retour à 2736 avec deux crédits et sa citation, retrait de la fusion d’essai, deux années nulles contrôlées.
+- SUCCESS (0) `bash scripts/bash/review_print_cases.sh "$PG" "$DB" verify 178_hardy > ../test178C.txt 2>&1`. Option C, sql/data/178_hardy_{preview,apply}.sql et 178_hardy.inc, sql/diagnostics/verify_178_hardy.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2341 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+- SUCCESS (0) `bash scripts/bash/audit_tauvel_checkpoint.sh "$PG" "$DB" /workspace/end178C`. Les deux audits utilisent audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 55 paires, 39 groupes, 86 fiches, zéro paire à ISBN équivalents. Hardy absent.
+- pdftotext -layout réussi pour Kahane, jury externe p. 172, Rennes H p. 2, jury interne 2020 (extraction et localisation p. 56).
+
+### 2026-12-21 — Kahane et Lemarié-Rieusset 179 sur ab79e42
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 179_kahane > ../test179.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/179_kahane_{preview,apply}.sql et 179_kahane.inc, sql/diagnostics/verify_179_kahane.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2341 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, zéro dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end179`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 54 paires, 38 groupes, 84 fiches, zéro paire à ISBN équivalents. Recherche KAHANE sans résultat attendu dans cet inventaire.
+
+Lecture pdftotext -layout pour Ketrane et Elineau, jury 2026 p. 172, Newmegamaths p. 44 puis localisation et lecture p. 11–12. Aucun résultat pour Ketrane dans le rapport interne 2020.
+
+### 2026-12-21 — Ketrane et Elineau 180 sur 5930e5c
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 180_ketrane > ../test180.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/180_ketrane_{preview,apply}.sql et 180_ketrane.inc, sql/diagnostics/verify_180_ketrane.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2340 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end180`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 53 paires, 37 groupes, 82 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Krivine (jury externe 2026 p. 173, Rennes H p. 2, jury interne 2020).
+
+### 2026-12-21 — Krivine 181 sur a4f2f2a
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 181_krivine > ../test181.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/181_krivine_{preview,apply}.sql et 181_krivine.inc, sql/diagnostics/verify_181_krivine.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2339 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end181`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 52 paires, 36 groupes, 80 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Lang (jury externe 2026 p. 173, Rennes H p. 2, jury interne 2020).
+
+### 2026-12-21 — Lang 182 sur 3a1d02f
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 182_lang > ../test182.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/182_lang_{preview,apply}.sql et 182_lang.inc, sql/diagnostics/verify_182_lang.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2338 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end182`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 51 paires, 35 groupes, 78 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Lothaire (jury externe 2026 p. 175, Rennes H p. 3, jury interne 2020 avec localisation p. 59).
+
+### 2026-12-21 — Lothaire 183 sur f006829
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 183_lothaire > ../test183.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/183_lothaire_{preview,apply}.sql et 183_lothaire.inc, sql/diagnostics/verify_183_lothaire.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2337 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end183`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 50 paires, 34 groupes, 76 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Macki et Strauss (jury externe 2026 p. 175, Rennes H p. 3, jury interne 2020 avec localisation p. 59).
+
+### 2026-12-21 — Macki et Strauss 184 sur 6e781ef
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 184_macki > ../test184.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/184_macki_{preview,apply}.sql et 184_macki.inc, sql/diagnostics/verify_184_macki.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2336 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end184`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 49 paires, 33 groupes, 74 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Le théorème de Gödel (jury externe 2026 p. 177, Rennes N p. 1, jury interne 2020 p. 60).
+
+### 2026-12-21 — Nagel et al. 185 sur f681550
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 185_nagel > ../test185.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/185_nagel_{preview,apply}.sql et 185_nagel.inc, sql/diagnostics/verify_185_nagel.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2335 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end185`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 48 paires, 32 groupes, 72 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Neveu (jury externe 2026 p. 178, Rennes N p. 1 puis vérification des lignes adjacentes). Recherche Neveu sans correspondance dans le texte du rapport interne 2020.
+
+### 2026-12-21 — Neveu 186 sur 14253a5
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 186_neveu > ../test186.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/186_neveu_{preview,apply}.sql et 186_neveu.inc, sql/diagnostics/verify_186_neveu.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. Titre au pluriel contrôlé. 2334 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end186`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 47 paires, 31 groupes, 70 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Oprea (jury externe 2026 p. 178, Rennes N p. 1, jury interne 2020 p. 61).
+
+### 2026-12-21 — Oprea 187 sur b6be0b5
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 187_oprea > ../test187.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/187_oprea_{preview,apply}.sql et 187_oprea.inc, sql/diagnostics/verify_187_oprea.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. Titre complet contrôlé. 2333 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end187`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 46 paires, 30 groupes, 68 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Analyse matricielle (jury externe 2026 p. 181–189, Rennes N p. 2, agreg-maths p. 9, Thomine p. 5, jury interne 2020 avec localisation p. 63).
+
+### 2026-12-21 — Rombaldi 188 sur b5b745d
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 188_rombaldi > ../test188.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/188_rombaldi_{preview,apply}.sql et 188_rombaldi.inc, sql/diagnostics/verify_188_rombaldi.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2332 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end188`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 44 paires, 30 groupes, 67 fiches, zéro paire à ISBN équivalents. Les trois paires initiales disparaissent. Nouvelle paire 994–1021 après restitution du titre complet.
+
+Lecture pdftotext -layout réussie pour les Thèmes (jury externe 2026 p. 181 et Newmegamaths p. 45 avec seconde lecture, Rennes N p. 2, Naereen p. 8, Nouméa p. 2, jury interne 2020 p. 63).
+
+Contrôle de l’inventaire end188 après publication et deux lectures pdftotext -layout de Skyost (p. 16), réussies. Correction du bilan de l’étape 188, 44 paires dont six déjà tranchées. Aucune nouvelle opération SQL.
+
+### 2026-12-21 — Rombaldi 189 sur a3eba99
+
+Deux lectures pdftotext -layout réussies du rapport externe 2026 p. 187–190, section 5.2.
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 189_rombaldi > ../test189.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/189_rombaldi_{preview,apply}.sql et 189_rombaldi.inc, sql/diagnostics/verify_189_rombaldi.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2332 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end189`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 44 paires dont sept tranchées, 30 groupes, 67 fiches, zéro paire à ISBN équivalents.
+
+### 2026-12-21 — Thèmes de Rombaldi 190 sur 3638e14
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 190_themes > ../test190.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/190_themes_{preview,apply}.sql et 190_themes.inc, sql/diagnostics/verify_190_themes.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2331 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end190`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 43 paires dont sept tranchées, 29 groupes, 65 fiches, zéro paire à ISBN équivalents.
+
+### Rudin — examen de 892 et 2871
+
+Lecture réussie avec pdftotext -layout du jury externe 2026 p. 182, de Rennes N p. 2 et du rapport interne 2020, recherche Rudin. Masson sans date, ouvrage anglais distinct. Aucune opération SQL.
+
+### 2026-12-21 — Rudin 191 sur 1d220af
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 191_rudin > ../test191.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/191_rudin_{preview,apply}.sql et 191_rudin.inc, sql/diagnostics/verify_191_rudin.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2330 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end191`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 42 paires dont sept tranchées, 28 groupes, 63 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Saint Raymond (jury externe 2026 p. 182, Poly-Agreg p. 537, rapport interne 2020 avec localisation puis contrôle p. 63).
+
+### 2026-12-21 — Saint Raymond 192 sur 61a014d
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 192_saint_raymond > ../test192.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/192_saint_raymond_{preview,apply}.sql et 192_saint_raymond.inc, sql/diagnostics/verify_192_saint_raymond.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2330 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end192`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 41 paires dont sept tranchées, 27 groupes, 61 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Serre (jury externe 2026 p. 183, Rennes N p. 3, jury interne 2020, Scribd p. 1, agreg-maths p. 10, malle Lyon p. 17, Coin des maths p. 361, Minerve p. 3 et Naereen p. 6).
+
+### 2026-12-21 — Serre 193 sur f646bc6
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 193_serre > ../test193.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/193_serre_{preview,apply}.sql et 193_serre.inc, sql/diagnostics/verify_193_serre.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2329 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end193`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 38 paires dont sept tranchées, 26 groupes, 58 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout pour Tauvel. Jury 2026 p. 185, Rennes N p. 3, Lyon p. 17, NewMegaMaths p. 46 et jury interne 2020 p. 65 vérifiés. Échec du motif antoinebarrier*pdf (plusieurs fichiers), reprise réussie avec antoinebarrier*agreg_lecons.pdf p. 243.
+
+### Tauvel 194 — Fusion de 917 dans 1320 sous 2007
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 194_tauvel > ../test194.txt 2>&1` puis `bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end194`
+
+SUCCESS (0 pour chaque commande). PostgreSQL 17 isolé, sql/data/194_tauvel_{preview,apply}.sql et 194_tauvel.inc, sql/diagnostics/verify_194_tauvel.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2328 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance. audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 35 paires, 26 groupes, 57 fiches, zéro paire à ISBN équivalents.
+Contrôle des deux exemplaires réussi.
+
+### Tauvel 195 — Fusion de 2896 dans 2505 sous 1995, distincte de 1320
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 195_tauvel > ../test195.txt 2>&1` puis `bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end195`
+
+SUCCESS (0 pour chaque commande). PostgreSQL 17 isolé, sql/data/195_tauvel_{preview,apply}.sql et 195_tauvel.inc, sql/diagnostics/verify_195_tauvel.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2327 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance. audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 33 paires, 25 groupes, 54 fiches, zéro paire à ISBN équivalents.
+Lecture pdftotext -layout réussie pour Tisseron, jury 2026 p. 185, Rennes N p. 4, NewMegaMaths p. 46 et jury interne 2020 avec localisation p. 65.
+
+### Tisseron 196 sur 2ea150d
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 196_tisseron > ../test196.txt 2>&1`
+
+SUCCESS (0). PostgreSQL 17 isolé, sql/data/196_tisseron_{preview,apply}.sql et 196_tisseron.inc, sql/diagnostics/verify_196_tisseron.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2326 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end196`
+
+SUCCESS (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 30 paires dont sept tranchées, 24 groupes, 51 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout du jury 2026 p. 185, Rennes N p. 4 et jury interne 2020 réussie. Tissier sans année.
+
+### Tissier 197 sur 6cc6567
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 197_tissier`
+
+1. Échec (3, ../test197.txt). Unexpected Tissier baseline, aperçu interrompu sans modification.
+2. Même échec après ajout du SELECT de diagnostic. Espacement différent avant les deux-points sur 2904.
+3. Succès (0, ../test197b.txt) après normalisation dans la comparaison seule. PostgreSQL 17 isolé, sql/data/197_tissier_{preview,apply}.sql et 197_tissier.inc, sql/diagnostics/verify_197_tissier.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2325 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end197`
+
+Succès (0). inventory, inspect et synthèse. 29 paires dont sept tranchées, 23 groupes, 49 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Ulmer, jury 2026 p. 186, agreg-maths.fr et Antoine Barrier p. 243.
+
+### Ulmer 198 sur c07c218
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 198_ulmer > ../test198.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/198_ulmer_{preview,apply}.sql et 198_ulmer.inc, sql/diagnostics/verify_198_ulmer.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2325 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end198`
+
+Succès (0). inventory, inspect et synthèse. 28 paires dont sept tranchées, 22 groupes, 47 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Vauthier et Prat, jury 2026 p. 186, Rennes N p. 4 et jury interne 2020 (9782225844508).
+
+### Vauthier et Prat 199 sur 2ae9288
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 199_vauthier > ../test199.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/199_vauthier_{preview,apply}.sql et 199_vauthier.inc, sql/diagnostics/verify_199_vauthier.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2324 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end199`
+
+Succès (0). inventory, inspect et synthèse. 27 paires dont sept tranchées, 21 groupes, 45 fiches, zéro paire à ISBN équivalents.
+
+pdftotext -layout pour Vergnaud, jury 2026 p. 186 à 189 réussi. Recherche grep dans le jury interne 2020 sans résultat (1).
+
+### Vergnaud 200 sur a5a6ca3
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 200_vergnaud > ../test200.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/200_vergnaud_{preview,apply}.sql et 200_vergnaud.inc, sql/diagnostics/verify_200_vergnaud.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2324 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end200`
+
+Succès (0). inventory, inspect et synthèse. 27 paires dont huit tranchées, 21 groupes, 45 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Wagschal, jury 2026 p. 186, Lamboley p. 537 et jury interne 2020.
+
+### Wagschal 201 sur b76e1f0
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 201_wagschal > ../test201.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/201_wagschal_{preview,apply}.sql et 201_wagschal.inc, sql/diagnostics/verify_201_wagschal.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2323 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end201`
+
+Succès (0). inventory, inspect et synthèse. 26 paires dont huit tranchées, 20 groupes, 43 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Bickel et Doksum, jury 2026 p. 157, Rennes A p. 3 et jury interne 2020 p. 47. Clé ISBN-13 du jury interne invalide.
+
+### Bickel et Doksum 202 sur 8c7f013
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 202_bickel > ../test202.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/202_bickel_{preview,apply}.sql et 202_bickel.inc, sql/diagnostics/verify_202_bickel.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2322 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end202`
+
+Succès (0). inventory, inspect et synthèse. 25 paires dont huit tranchées, 19 groupes, 41 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Biggs, jury 2026 p. 158, Rennes A p. 3 et jury interne 2020 p. 47.
+
+### Biggs 203 sur e724dc6
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 203_biggs > ../test203.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/203_biggs_{preview,apply}.sql et 203_biggs.inc, sql/diagnostics/verify_203_biggs.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2321 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end203`
+
+Succès (0). inventory, inspect et synthèse. 24 paires dont huit tranchées, 18 groupes, 39 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Modern Computer Algebra, jury 2026 p. 169, UPMC p. 1, N. Thiéry p. 4 et jury interne 2020 p. 54.
+
+### Von zur Gathen et Gerhard 204 sur 7a019a4
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 204_gathen > ../test204.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/204_gathen_{preview,apply}.sql et 204_gathen.inc, sql/diagnostics/verify_204_gathen.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2320 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end204`
+
+Succès (0). inventory, inspect et synthèse. 23 paires dont huit tranchées, 17 groupes, 37 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Samuel, jury 2026 p. 183, NewMegaMaths p. 45, Rennes N p. 2 et jury interne 2020.
+
+### Samuel 205 sur 08588e6
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 205_samuel > ../test205.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/205_samuel_{preview,apply}.sql et 205_samuel.inc, sql/diagnostics/verify_205_samuel.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2318 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end205`
+
+Succès (0). inventory, inspect et synthèse. 20 paires dont huit tranchées, 16 groupes, 34 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Skandalis, jury 2026 p. 184, Rennes N p. 3 et jury interne 2020 p. 64.
+
+### Skandalis 206 sur 93bd91d
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 206_skandalis > ../test206.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/206_skandalis_{preview,apply}.sql et 206_skandalis.inc, sql/diagnostics/verify_206_skandalis.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2317 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end206`
+
+Succès (0). inventory, inspect et synthèse. 19 paires dont huit tranchées, 15 groupes, 32 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Szpirglas, jury 2026 p. 184, Rennes N p. 3 et jury interne 2020 p. 64.
+
+### Szpirglas 207 sur 6710dfd
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 207_szpirglas > ../test207.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/207_szpirglas_{preview,apply}.sql et 207_szpirglas.inc, sql/diagnostics/verify_207_szpirglas.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2316 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end207`
+
+Succès (0). inventory, inspect et synthèse. 18 paires dont huit tranchées, 14 groupes, 30 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Tauvel, jury 2026 p. 184, Antoine Barrier p. 243 et jury interne 2020 p. 64.
+
+### Tauvel 208 sur 8ffd4d1
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 208_tauvel > ../test208.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/208_tauvel_{preview,apply}.sql et 208_tauvel.inc, sql/diagnostics/verify_208_tauvel.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2315 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end208`
+
+Succès (0). inventory, inspect et synthèse. 15 paires dont huit tranchées, 14 groupes, 29 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Tauvel, Coin des maths p. 361 et Rennes N p. 3.
+
+### Tauvel 209 sur 3e59f9b
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 209_tauvel > ../test209.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/209_tauvel_{preview,apply}.sql et 209_tauvel.inc, sql/diagnostics/verify_209_tauvel.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2314 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end209`
+
+Succès (0). inventory, inspect et synthèse. 13 paires, 13 groupes, 26 fiches, zéro paire à ISBN équivalents. Correction du bilan précédent, 1084–1634 était déjà tranchée dans duplicate_edition_holds.md. Neuf maintiens séparés et quatre paires ouvertes.
+
+Lecture pdftotext -layout réussie pour Tauvel et Whittaker, jury 2026 p. 184 et 186, Coin des maths p. 361, Rennes N p. 4 et jury interne 2020 p. 64. Les recherches grep Whittaker et modern analysis dans le jury interne 2020 ne donnent aucun résultat (1).
+
+### Whittaker et Watson 210 sur 09fd99b
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 210_whittaker > ../test210.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/210_whittaker_{preview,apply}.sql et 210_whittaker.inc, sql/diagnostics/verify_210_whittaker.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2313 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end210`
+
+Succès (0). inventory, inspect et synthèse. 12 paires dont neuf tranchées, 12 groupes, 24 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Wilf, jury 2026 p. 187, Rennes N p. 4 et jury interne 2020.
+
+### Wilf 211 sur 387fad1
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 211_wilf > ../test211.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/211_wilf_{preview,apply}.sql et 211_wilf.inc, sql/diagnostics/verify_211_wilf.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2312 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end211`
+
+Succès (0). inventory, inspect et synthèse. 11 paires dont neuf tranchées, 11 groupes, 22 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Zémor, jury 2026 p. 187, Rennes N p. 5, Barrier p. 243, Lyon p. 18 et agreg-maths.fr p. 16. Recherche du titre dans le jury interne 2020 sans résultat (grep 1).
+
+### Zémor 212 sur 20336b2
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 212_zemor > ../test212.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/212_zemor_{preview,apply}.sql et 212_zemor.inc, sql/diagnostics/verify_212_zemor.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2311 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end212`
+
+Succès (0). inventory, inspect et synthèse. 10 paires dont neuf tranchées, 10 groupes, 20 fiches, zéro paire à ISBN équivalents.
+
+Lecture pdftotext -layout réussie pour Lelong-Ferrand et Arnaudiès, Rennes H p. 3, Lamboley p. 536 et agreg-maths.fr p. 27.
+
+### Lelong-Ferrand et Arnaudiès 213 sur 6e4b011
+
+`bash scripts/bash/review_print_cases.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest verify 213_lelong > ../test213.txt 2>&1`
+
+Succès (0). PostgreSQL 17 isolé, sql/data/213_lelong_{preview,apply}.sql et 213_lelong.inc, sql/diagnostics/verify_213_lelong.sql et sql/10_validate_database.sql. ROLLBACK puis COMMIT et validation. 2310 fiches, 3082 imports, 3211 liens, 564 lignes, 1236 exemplaires, aucune dépendance.
+
+`bash scripts/bash/audit_tauvel_checkpoint.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest /workspace/end213`
+
+Succès (0). audit_remaining_duplicates.sh inventory et inspect, summarize_duplicate_inventory.py. 9 paires déjà tranchées, 9 groupes, 18 fiches, zéro paire à ISBN équivalents.
+
+### README review on 956e1d8
+
+PostgreSQL 17 archive inspection from the repository root, read-only.
+
+- `pg_restore -l dump/agregation-authors-1797767456.dump` succeeded. PostgreSQL 17.12 archive with the original book table.
+- `pg_restore -a -t book -f - dump/agregation-authors-1797767456.dump | grep -c '^[0-9]'` succeeded. 2509 data rows.
+- Compared README destinations with tracked paths. All 34 local links resolved. Markdown whitespace check passed. No database restore or migration executed.
+
+### Reviewed catalogue export on 0a95b68
+
+`bash scripts/bash/export_reviewed_catalogue.sh /workspace/scratch/pg/usr/lib/postgresql/17/bin /workspace/dubtest dump/agregation-reviewed-2310.dump`
+
+Attempt 1 failed (3). Source checks verify_213_lelong.sql and 10_validate_database.sql passed. reviewed_catalogue_fingerprints.sql failed on authors_author_id_seq because sequences lack a composite row type. Cluster stopped before export.
+
+Attempt 2, same command, failed (1). After wrapping sequence reads in a subquery, export and restore passed SQL checks but cmp reported a difference at line 3. No archive published.
+
+Attempt 3, same command, succeeded (0). The sole prior mismatch was authors_author_id_seq. Compared last_value and is_called for sequences, excluding internal WAL log_cnt. All public table contents, book view and sequence states matched following single-transaction restore to a fresh database. Both databases passed sql/diagnostics/verify_213_lelong.sql and sql/10_validate_database.sql. 2310 books, 1089 authors, 3327 credits, 3082 imports, 3211 source links, 564 holdings, 1236 copies. SHA-256 verified against dump/agregation-reviewed-2310.dump.sha256. Verification databases remain in the stopped test cluster.
+
+## 2026-12-22 19:26:37 UTC — Create isolated reviewed-2310 test database
+Purpose: create a local test database. Script: `sql/misc/CreateReviewed2310TestDatabase.sql`. Command: DBeaver SQL editor Ctrl+Enter on `CREATE DATABASE agregation_reviewed_2310_test_20261222;` via PostgreSQL@localhost. Dependencies: PostgreSQL 19; no related SQL files. Environment: local test, localhost:5432. Result: SUCCESS; DDL executed, 0 updated rows, 3.722 s, finished 19:26:41 UTC. No error shown; DBeaver supplied no process exit code. Archive not yet restored. Git commit: not recorded; script is uncommitted.
+
+## 2026-12-22 19:27:26 UTC — Restore reviewed archive. 
+
+Script: `scripts/powershell/restore_reviewed_2310_test.ps1`. Command: `.\scripts\powershell\restore_reviewed_2310_test.ps1` from repository root in PowerShell. Dependencies: PostgreSQL 19 pg_restore and verified `agregation-reviewed-2310.dump`. Environment: local test, `agregation_reviewed_2310_test_20261222` on localhost:5432. Result: SUCCESS, pg_restore exit code 0; tables, data, indexes and constraints processed, with single transaction and no owner or privileges. No error shown. Finished about 19:27:42 UTC. Git commit: not recorded; script uncommitted.
+
+## 2026-12-22 19:29:25 UTC — Count restored records
+Purpose: count restored fiches. Script: `sql/misc/CountReviewed2310Test.sql`. Command: DBeaver Ctrl+Enter on the saved SQL. Dependencies: PostgreSQL 19 and restored archive. Target: local test database `agregation_reviewed_2310_test_20261222` at localhost:5432. Result: SUCCESS, 1 row: database confirmed, 2,310 fiches. No error shown; DBeaver supplied no process exit code. Git commit not recorded; script uncommitted.
+
+## 2026-12-22 19:30:36 UTC — Inspecter la série Caldero
+Script: `sql/diagnostics/inspect_129_caldero_series.sql`. Command: DBeaver Alt+X (entire saved script). Purpose: inspect records, authors, sources and availability. Dependency: restored archive, PostgreSQL 19. Target: local test `agregation_reviewed_2310_test_20261222`. SUCCESS: 3 statements, 0 updates, 10 rows; 0.196 s total, no error shown. DBeaver supplied no exit code. Git commit not recorded.
+
+
+## 2026-12-22 19:32:59 UTC — Inspect reviewed sample
+Script: `sql/diagnostics/inspect_reviewed_2310_sample.sql`. Command: DBeaver Alt+X (entire saved script). Purpose: inspect authors, source citations and availability for books 547, 548, 1102 and 2237. Dependencies: restored archive, PostgreSQL 19. Target: local test database `agregation_reviewed_2310_test_20261222` on localhost:5432. Result: SUCCESS; 5 statements, 0 updates, 0.153 s total, no error shown. Availability returned 3 copies each for 547 and 548; total unverified. Git commit not recorded; script uncommitted. DBeaver supplied no process exit code.
+
+
+## 2026-12-23 — Metadata review environment preparation
+
+- Command: `apt-get install -y postgresql-17 postgresql-client-17` (cloud test environment).
+- Result: FAILURE (exit 100). Package installation requires root; no database modified. Use relocatable PostgreSQL binaries in a scratch directory instead.
+- Starting repository: d8a0995ecf5af0450a74c170e5e9e79f61eb5c31.
+
+- Script: `scripts/bash/prepare_metadata_review_pg17.sh`; command: `bash scripts/bash/prepare_metadata_review_pg17.sh /tmp/bib-metadata-pg17`; result: PARTIAL (exit 1).
+- SHA-256 verified; PostgreSQL 17.12 binaries extracted and isolated cluster initialized. Server startup failed: Unix-domain socket creation not permitted. No production connection. Use standalone backend for offline audit.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/audit dump/agregation-reviewed-2310.dump sql/diagnostics/audit_reviewed_metadata.sql`.
+- Result: SUCCESS (exit 0). Restored the checksum-verified archive offline; read-only audit returned 2,310 records, 2,177 without ISBN, 1,743 without year, 2,105 without edition label, 1,038 without publisher, 100 without displayed author, 33 partial author lists, 7 unresolved author credits. Two recorded ISBNs failed checksum (791, 1013). All citation data exported for review. No database update.
+- Command: `python3 scripts/review/list_metadata_source_candidates.py /tmp/bib-metadata-pg17/audit/01-audit_reviewed_metadata.log > /tmp/bib-metadata-pg17/source_candidates.jsonl`.
+- Result: SUCCESS (exit 0). All 2,310 records parsed. None of the four blank fields (ISBN, year, edition, publisher) had non-empty values under the checked explicit source keys. External verification is needed; no update inferred.
+- Command: `python3 scripts/review/prioritize_metadata.py /tmp/bib-metadata-pg17/audit/01-audit_reviewed_metadata.log > /tmp/bib-metadata-pg17/prioritized.txt`.
+- Result: SUCCESS (exit 0). 110 dated edition candidates lacking ISBN and 7 unresolved author credits; these are triage candidates, not automatic changes.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch001 sql/data/214_metadata_isbn_preview.sql sql/data/214_metadata_isbn.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`.
+- Result: SUCCESS (exit 0), 23 Dec 2026 09:29 UTC. Preview rolled back, application committed to isolated offline cluster only, global validation returned no error rows. Seven ISBNs changed; 2,172 blank ISBNs, zero invalid ISBNs by checksum. Exact protected table fingerprints (sources, inventory, authors and credits) unchanged. All other book fields unchanged. Archive on work remains the original historical checkpoint, replay 214 to obtain metadata batch 001.
+
+## 2026-12-23 — Metadata batch 002
+
+- Prepared isolated PostgreSQL 17 review against work 28b5c0674e1271017d58e0a8027614109d03aea0, continuing the already applied batch 214.
+- Command: `python3 scripts/review/build_metadata_batch002.py`; SUCCESS (exit 0). Generated guarded `sql/data/215_metadata_isbn.sql` and rollback preview from the tested batch 214 guard. Authority records in `data/review/metadata/002_isbn.md`.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch002 sql/data/215_metadata_isbn_preview.sql sql/data/215_metadata_isbn.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. FAILURE (runner exit 1), 09:42 UTC. Preview stopped before updating because ISBN-13 9782340057241 (proposed for 933) already exists as equivalent ISBN-10 2340057248 on 1026. Original attempted scripts preserved under `logs/rehearsals/215_metadata_isbn_rejected/`. No merge or database update.
+- Command: `python3 scripts/review/build_metadata_batch002.py`; SUCCESS (exit 0). Regenerated preview and application excluding 933 for separate editorial review.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch002-revised sql/data/215_metadata_isbn_preview.sql sql/data/215_metadata_isbn.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0), 09:43 UTC. Preview rolled back, seven additions applied. 2,310 records, 2,165 missing ISBN, zero checksum-invalid ISBN; protected source/stock/author fingerprints and all non-ISBN book fields unchanged, global integrity checks passed with no error rows.
+
+## 2026-12-23 — Metadata batch 003
+
+- Work base: 7cac122620e7c5059aeaec39a4a895d41573a7b5.
+- Command: `python3 scripts/review/prioritize_missing_fields.py /tmp/bib-metadata-pg17/batch002-revised/03-audit_reviewed_metadata.log > /tmp/bib-metadata-pg17/missing-fields.txt`.
+- Result: SUCCESS. Prioritized blank author credits and records already carrying ISBNs but lacking publisher, date or author. Read-only evidence extraction.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch003 sql/data/216_metadata_credits_preview.sql sql/data/216_metadata_credits.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0). Preview rolled back, application verified, global validation returned no error rows. Ten blank book-author displays filled via 13 links to existing authors; five publishers, three years and one edition label filled. 2,310 records, 90 blank author displays, 1,033 missing publishers, 1,740 missing years, 2,104 unspecified edition labels, 2,165 missing ISBN and zero invalid ISBN. Source, inventory and existing author identities/credits protected, all matched.
+
+## 2026-12-23 — Metadata batch 004
+
+- Work base: e6c6c292403ac1c66cd7acad04b0afb5fc8c3a1c.
+- CYU catalogue links in the archived guide returned an access challenge or search-tool retrieval failure; no attempt to bypass it.
+- Commands: `python3 scripts/review/extract_cyu_cover_evidence.py data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.html --ocr > /tmp/bib-metadata-pg17/cyu-cover-evidence.jsonl` and same without `--ocr` to `/tmp/bib-metadata-pg17/cyu-cover-links.jsonl`. SUCCESS (exit 0), 47 distinct archived print-guide cover links extracted; OCR is review evidence, not an automatic update.
+
+- Command: `OMP_THREAD_LIMIT=1 python3 scripts/review/extract_cyu_ebook_evidence.py data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.html --ocr > /tmp/bib-metadata-pg17/cyu-ebook-evidence.jsonl`. Exit 0; 27 exact ebook links, 24 OCR processes succeeded, 3 unreadable images. No database changes.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch004-diagnostic sql/diagnostics/inspect_cyu_metadata_credits.sql`. Exit 0; exact existing author authorities and missing fields confirmed; read-only.
+- Command: `python3 scripts/review/build_metadata_004.py /tmp/bib-metadata-pg17`. Exit 0; generated batch 217 and preview, with 19 notices, 23 new links to existing author identities, 19 publishers, 5 dates, 7 edition labels.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch004 sql/data/217_metadata_cyu_credits_preview.sql sql/data/217_metadata_cyu_credits.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. Exit 0; all four scripts SUCCESS. Preview rolled back; application committed in isolated PostgreSQL 17 test copy. Validation and protected-data fingerprints passed. 2310 books, 3082 raw rows, 3211 citation links, 564 stock rows unchanged. 71 missing displayed authors, 1014 missing publisher, 1735 missing year, 2097 missing edition, 2165 missing ISBN, zero invalid ISBN. No live database change.
+
+## 2026-12-23 — Metadata batch 005
+
+- Work base: 6a6f5bd993bb083bf442ee45cdd555301011f9a1; fetched and matched the local tested batch 004 tree.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch005-diagnostic sql/diagnostics/inspect_metadata_batch005.sql`. SUCCESS (exit 0), 23 Dec 2026 UTC: read-only comparison of prior authorities, target records and equivalent ISBNs.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch005 sql/data/218_metadata_new_authorities_preview.sql sql/data/218_metadata_new_authorities.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0), 23 Dec 2026 UTC. Preview rolled back (identity sequence may advance, as normal in PostgreSQL); migration applied solely to isolated PG17 test cluster; validation and audit succeeded. Three new distinct authorities, 11 author links on seven blank-author records, seven publishers, five years, five edition labels, ten ISBNs. 2,310 records, 3,082 raw rows, 3,211 citation links and 564 inventory rows unchanged. 2,155 blank ISBNs, zero invalid ISBNs, 64 author blanks, 1,007 missing publishers, 1,730 missing years, 2,092 edition labels unspecified. All previous author identities and links preserved. No production changes.
+- Command: `python3 scripts/review/update_metadata_status_005.py`. SUCCESS (exit 0): Updated metadata status with observed totals and replay order.
+
+## 2026-12-23 — Metadata batch 006
+
+- Work base: e9e638bb29e344af4a47d2c9aff4fa15940ed85a; fetched and matched batch 005 tested tree.
+- Command: `sh scripts/review/extract_metadata_006_sources.sh /tmp/bib-metadata-pg17/source006`. SUCCESS (exit 0), 23 Dec 2026 UTC: three original archived PDFs converted to text for source-key review; no database changes.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch006-diagnostic sql/diagnostics/inspect_metadata_batch006.sql`. SUCCESS (exit 0), 23 Dec 2026 UTC: checked possible author matches and candidate ISBN collisions; read-only.
+- Command: `python3 scripts/review/build_metadata_006.py /tmp/bib-metadata-pg17`. SUCCESS (exit 0): generated guarded SQL and preview from explicit source decisions.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch006 sql/data/219_metadata_source_credits_preview.sql sql/data/219_metadata_source_credits.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0), 23 Dec 2026 UTC. Preview rolled back (identity sequences may advance); migration applied solely to isolated PG17 cluster; validation and audit succeeded. 19 previously blank author displays, eight new author authorities, 46 credit links, 18 publishers, five years, three editions, six ISBNs. 2,310 records, 3,082 raw rows, 3,211 citation links and 564 inventory rows unchanged. 45 missing author displays, 989 missing publishers, 1,725 missing years, 2,089 unspecified editions, 2,149 missing ISBN, zero invalid ISBN. No changes to previous authors or credit links.
+- Command: `python3 scripts/review/update_metadata_status_006.py`. SUCCESS (exit 0): Updated metadata status with observed totals and replay order.
+
+## 2026-12-23 — Metadata batch 007
+
+- Work base: 0b4236e908b98f314bc705cc5de453fc2df7888d; fetched and matched batch 006 tested tree.
+- The Patrois original archived index was inspected. Four linked unsigned documents were inaccessible from web retrieval (analyse-matricielle, berlekamp, ceva-menelaüs, réduction-jordan); the archive contains only the index and stylesheet, not their PDFs. No speculative authors assigned.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch007-diagnostic sql/diagnostics/inspect_metadata_batch007.sql`. SUCCESS (exit 0), 23 Dec 2026 UTC: checked author identities and current partial credit order, ISBN collision candidates; read-only.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch007-sage sql/diagnostics/inspect_sage_authorities_007.sql`. SUCCESS (exit 0): checked 2013 Sage book author authorities, both records' original credits and publishers; read-only.
+- Command: `python3 scripts/review/build_metadata_007.py /tmp/bib-metadata-pg17`. SUCCESS (exit 0): generated guarded SQL and preview for blank and partial credits, preserving prior credit rows and identities.
+- Command: `python3 scripts/review/build_metadata_007.py /tmp/bib-metadata-pg17`. SUCCESS (exit 0): review caught partial-flag assertion placed before updating; preserved first generated version in logs/rehearsals/220_precheck_review and regenerated with assertion after update. No database execution of initial version.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch007 sql/data/220_metadata_full_author_lists_preview.sql sql/data/220_metadata_full_author_lists.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. FAILURE (runner exit 1), 23 Dec 2026 10:46 UTC. Guard rejected possible initial-match author authority before any changes. Application not run; will use read-only inspection.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch007-similar sql/diagnostics/inspect_metadata_007_initial_match.sql`. SUCCESS (exit 0), read-only initial-match diagnostic.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch007-lebreton sql/diagnostics/inspect_lebreton_authority_007.sql`. SUCCESS (exit 0): check all links of authority 565 (Rémi Lebreton) before correction.
+- Initial-match diagnostic found that authority 565 was incorrectly named Rémi Lebreton; its only two links (1032 and 1110) are for the same Bostan et al. work, fourth author. Inria's official roster and the author's LIRMM publication list identify Romain Lebreton. Avoid a duplicate authority; correct first name in place, keep both prior links, and add newly verified link for 968. All other authorities remain unchanged.
+- Command: `python3 scripts/review/build_metadata_007.py /tmp/bib-metadata-pg17`. SUCCESS (exit 0): regenerated migration with explicit guarded correction and ten new authorities (rehearsal preserved).
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch007-revised sql/data/220_metadata_full_author_lists_preview.sql sql/data/220_metadata_full_author_lists.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0), 23 Dec 2026 UTC: preview rolled back (identity sequences may advance), applied to isolated PG17 cluster, global validation and audit succeeded. Three missing author displays and six partial lists completed, ten author authorities inserted, 40 credit links added, authority 565 first name corrected without changing any prior credit links. Three publishers, eight years, one edition and three ISBNs added. 2,310 records, 3,082 raw rows, 3,211 citation links and 564 inventory rows unchanged. 42 missing author displays, 27 partial, seven unresolved; 986 missing publishers, 1,717 missing years, 2,088 unspecified editions, 2,146 missing ISBN, zero invalid ISBN. No production changes.
+- Command: `python3 scripts/review/update_metadata_status_007.py`. SUCCESS (exit 0): Updated metadata status with observed totals and replay order.
+
+## 2026-12-23 — Metadata batch 008
+
+- Work base: 1b0bf8d24600921facc44ac14c80aaa0a365b7a0; fetched and matched batch 007 tested tree.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch008-diagnostic sql/diagnostics/inspect_metadata_batch008.sql`. SUCCESS (exit 0), 23 Dec 2026 UTC: verified H&K target ISBNs, initial author links and candidate existing author names; read-only.
+- Command: `python3 scripts/review/build_metadata_008.py`. SUCCESS (exit 0): generated guarded H&K roster migration and rollback preview from the exact publisher rosters and previously stored ISBNs.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch008 sql/data/221_metadata_hk_rosters_preview.sql sql/data/221_metadata_hk_rosters.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0), 23 Dec 2026 UTC: preview rolled back (identity sequence may advance), migration applied only to isolated PG17 test; all validations succeeded. Three H&K partial rosters fully completed using official edition-specific lists, 29 author identities and 44 new links; existing Barrier relationships preserved, positions corrected to publisher order. 2310 records, 3082 raw rows, 3211 citation links, 564 stock rows unchanged. 24 partial author lists, 42 blank author displays, seven unresolved. All ISBN/publisher/year/edition values unchanged; zero invalid ISBN.
+- Command: `python3 scripts/review/update_metadata_status_008.py`. SUCCESS (exit 0): Updated metadata status with observed totals and replay order.
+
+## 2026-12-23 — Metadata batch 009
+
+- Work base: 6781dda5667a2fe38cffff1ac0fb6b22b119d360; fetched and matched batch 008 tested tree.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch009-diagnostic sql/diagnostics/inspect_metadata_batch009.sql`. SUCCESS (exit 0), 23 Dec 2026 UTC: checked remaining H&K edition-specific rosters, existing authority matches and relationship preconditions; read-only.
+- Command: `python3 scripts/review/build_metadata_009.py`. SUCCESS (exit 0): generated guarded SQL and preview for the two newly verified H&K publisher rosters, preserving prior credits and verifying ISBN and year preconditions.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch009 sql/data/222_metadata_hk_rosters_preview.sql sql/data/222_metadata_hk_rosters.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0), 23 Dec 2026 UTC: preview rolled back (identity sequences may advance), isolated PG17 application and integrity checks succeeded. Two complete author lists; 5 new author identities, 27 new credit links. Original Barrier links retained and positions corrected to publisher order. 2310 books, 3082 raw rows, 3211 citation links, 564 stock rows intact. Partial credits 24→22, other metadata counts unchanged; no invalid ISBN.
+- Command: `python3 scripts/review/update_metadata_status_009.py`. SUCCESS (exit 0): Updated metadata status with observed totals and replay order.
+
+## 2026-12-23 — Metadata batch 010
+
+- Work base: 2534b07db2a0a52121ab2693376c1899ef58be31; fetched and matched batch 009 tested tree.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch010-diagnostic sql/diagnostics/inspect_metadata_batch010.sql`. SUCCESS (exit 0), 11:36 UTC, isolated test: eight CY print title/credit and old field preconditions confirmed; no equivalent ISBN in existing catalogue.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch010 sql/data/223_metadata_cyu_print_preview.sql sql/data/223_metadata_cyu_print.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0), 11:37 UTC: rollback preview and guarded application on isolated PostgreSQL 17, global validation and audit succeeded. Eight ISBNs, seven publication years, four publishers and two edition labels filled. 2,310 records, 3,082 raw rows, 3,211 citation links, 564 stock rows, 1,144 authorities and 3,531 credit links unchanged. Missing ISBN 2,138; invalid ISBN zero; missing year 1,710; unspecified edition 2,086; missing publisher 982; missing author 42; partial 22; unresolved 7. Original dump unchanged.
+- Command: `python3 scripts/review/update_metadata_status_010.py`. SUCCESS (exit 0): updated metadata status with observed totals and replay order.
+
+## 2026-12-23 — Metadata batch 011
+
+- Work base: 147081402eb78a5208b9a27ff16482441b2eaa3c; fetched and matched batch 010 tested tree.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch011-diagnostic sql/diagnostics/inspect_metadata_batch011.sql`. SUCCESS (exit 0), 11:50 UTC, isolated test: nine CY print titles inspected; two ISBN equivalents already exist (1679/959 and 1692/597), held without merge.
+- Command: `python3 scripts/review/build_metadata_011.py`. SUCCESS (exit 0): generated guarded SQL and rollback preview for seven distinct CY print identifiers, excluding both collisions.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch011 sql/data/224_metadata_cyu_print_preview.sql sql/data/224_metadata_cyu_print.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0), 11:50 UTC: rollback preview and guarded application on isolated PostgreSQL 17, global validation and audit succeeded. Seven ISBNs, six publication years, four publishers and three edition labels filled. 2,310 records, 3,082 raw rows, 3,211 citation links, 564 stock rows, 1,144 authorities and 3,531 credit links unchanged. Missing ISBN 2,131; invalid ISBN zero; missing year 1,704; unspecified edition 2,083; missing publisher 978; missing author 42; partial 22; unresolved 7. Original dump unchanged.
+- Command: `python3 scripts/review/update_metadata_status_011.py`. SUCCESS (exit 0): updated metadata status with observed totals and replay order.
+
+## 2026-12-23 — Metadata batch 012
+
+- Work base: ec9a92990a701c0272928991fa4a55c2fcb4d733; fetched and matched batch 011 tested tree.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch012-diagnostic sql/diagnostics/inspect_metadata_batch012.sql`. SUCCESS (exit 0), 12:08 UTC, isolated test: thirteen candidate records inspected; ISBN-equivalent collision 982/1006 (2340078563) held without merge.
+- Command: `python3 scripts/review/build_metadata_012.py`. SUCCESS (exit 0): generated guarded SQL and preview for twelve dated print editions, excluding 982/1006 and ambiguous binding cases 583 and 714.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch012 sql/data/225_metadata_dated_isbn_preview.sql sql/data/225_metadata_dated_isbn.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0), 12:08 UTC: rollback preview and guarded application on isolated PostgreSQL 17, global validation and audit succeeded. Twelve ISBNs added and one publication year corrected. 2,310 records, 3,082 raw rows, 3,211 citation links, 564 stock rows, 1,144 authorities and 3,531 credit links unchanged. Missing ISBN 2,119; invalid ISBN zero; missing year 1,704; unspecified edition 2,083; missing publisher 978; missing author 42; partial 22; unresolved 7. Original dump unchanged.
+- Command: `python3 scripts/review/update_metadata_status_012.py`. SUCCESS (exit 0): updated metadata status with observed totals and replay order.
+
+## 2026-12-23 — Metadata batch 013
+
+- Work base: 5450b07b09d68063e1994df53dd03cbdedfb41d9; fetched and matched batch 012 tested tree.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch013-diagnostic sql/diagnostics/inspect_metadata_batch013.sql`. SUCCESS (exit 0), 12:15 UTC, isolated test: verified the prior format-specific decisions (142, 167, 168, 175, 188/189 and 200), 963's incorrect print ISBN, distinct paper records, source rows, no stock on digital targets and no equivalent proposed digital ISBN anywhere else.
+- Command: `python3 scripts/review/build_metadata_013.py`. SUCCESS (exit 0): generated guarded SQL and preview for five digital ISBNs, replacing the incorrect format for 963, and checking known separate paper records.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch013 sql/data/226_metadata_digital_isbn_preview.sql sql/data/226_metadata_digital_isbn.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0), 12:14 UTC: rollback preview and guarded application on isolated PostgreSQL 17, global validation and audit succeeded. Replaced 963's print ISBN with the correct digital ISBN, four missing eISBNs added. 2,310 records, 3,082 raw rows, 3,211 citation links, 564 stock rows, 1,144 authorities and 3,531 credit links unchanged. Missing ISBN 2,115; invalid ISBN zero; other counts unchanged. Original dump unchanged.
+- Command: `python3 scripts/review/update_metadata_status_013.py`. SUCCESS (exit 0): updated metadata totals, replay order and prior-media-decision checks.
+
+## 2026-12-23 — Metadata batch 014
+
+- Work base: 0e286cfbd69ab28ba599d99e978c71089779ab8a; fetched and matched batch 013 tested tree.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch014-diagnostic sql/diagnostics/inspect_metadata_batch014.sql`. SUCCESS (exit 0), 12:24 UTC, isolated test: verified target values and original source lists, detected one existing equivalent print ISBN on Demazure 607; 1109 includes online jury reference, hold without merge or print ISBN assignment.
+- Command: `python3 scripts/review/build_metadata_014.py`. SUCCESS (exit 0): generated guarded SQL and preview for eleven dated print bibliographic editions; excludes Demazure 1109 and Biggs binding ambiguity. Added source-list guard for online jury references.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch014 sql/data/227_metadata_dated_print_preview.sql sql/data/227_metadata_dated_print.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`. SUCCESS (exit 0), 12:24 UTC: rollback preview and guarded application on isolated PostgreSQL 17, global validation and audit succeeded. Eleven ISBNs added; every other field unchanged. 2,310 records, 3,082 raw rows, 3,211 citation links, 564 stock rows, 1,144 authorities and 3,531 credit links unchanged. Missing ISBN 2,104; invalid ISBN zero. Original dump unchanged.
+- Command: `python3 scripts/review/update_metadata_status_014.py`. SUCCESS (exit 0): updated metadata totals and replay order.
+
+## 2026-12-23T12:38:38Z — Metadata 015 source and collision diagnostic
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch015diag sql/diagnostics/inspect_metadata_batch015.sql`. Isolated PostgreSQL 17 review; exit 0. Read-only target, source-list and ISBN-equivalence inspection; base f4e0f9e.
+
+## 2026-12-23T12:38:56Z — Build metadata 015 SQL
+
+- Command: `python3 scripts/review/build_metadata_015.py`. Base f4e0f9e; exit 0. Generated 228 preview and apply from checked 227 guard template.
+
+## 2026-12-23T12:39:01Z — Metadata 015: sql/data/228_metadata_dated_print_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch015-228_metadata_dated_print_preview sql/data/228_metadata_dated_print_preview.sql`. Isolated PostgreSQL 17 review; base f4e0f9e; exit 0.
+
+## 2026-12-23T12:39:02Z — Metadata 015: sql/data/228_metadata_dated_print.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch015-228_metadata_dated_print sql/data/228_metadata_dated_print.sql`. Isolated PostgreSQL 17 review; base f4e0f9e; exit 0.
+
+## 2026-12-23T12:39:02Z — Metadata 015: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch015-10_validate_database sql/10_validate_database.sql`. Isolated PostgreSQL 17 review; base f4e0f9e; exit 0.
+
+## 2026-12-23T12:39:03Z — Metadata 015: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch015-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 review; base f4e0f9e; exit 0.
+
+## 2026-12-23T12:39:25Z — Update metadata status 015
+
+- Command: `python3 scripts/review/update_metadata_status_015.py`; exit 0. Audited 2310 records, 2097 missing ISBN, zero invalid ISBN. Preview, apply, global validation and metadata audit all successful; isolated test only. Base f4e0f9e.
+
+## 2026-12-23T13:00:54Z — Metadata 016 source and collision diagnostic
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch016diag sql/diagnostics/inspect_metadata_batch016.sql`. Isolated PostgreSQL 17 review; exit 0. Read-only target, source-list and ISBN-equivalence inspection; base 397d0bd.
+
+## 2026-12-23T13:01:03Z — Build metadata 016 SQL
+
+- Command: `python3 scripts/review/build_metadata_016.py`. Base 397d0bd; exit 0. Generated 229 preview and apply from checked 228 guard template.
+
+## 2026-12-23T13:01:08Z — Metadata 016: sql/data/229_metadata_dated_print_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch016-229_metadata_dated_print_preview sql/data/229_metadata_dated_print_preview.sql`. Isolated PostgreSQL 17 review; base 397d0bd; exit 0.
+
+## 2026-12-23T13:01:09Z — Metadata 016: sql/data/229_metadata_dated_print.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch016-229_metadata_dated_print sql/data/229_metadata_dated_print.sql`. Isolated PostgreSQL 17 review; base 397d0bd; exit 0.
+
+## 2026-12-23T13:01:09Z — Metadata 016: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch016-10_validate_database sql/10_validate_database.sql`. Isolated PostgreSQL 17 review; base 397d0bd; exit 0.
+
+## 2026-12-23T13:01:10Z — Metadata 016: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch016-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 review; base 397d0bd; exit 0.
+
+## 2026-12-23T13:01:34Z — Update metadata status 016
+
+- Command: `python3 scripts/review/update_metadata_status_016.py`; exit 0. Audited 2310 records, 2090 missing ISBN, zero invalid ISBN. Preview, apply, global validation and metadata audit all successful; isolated test only. Base 397d0bd.
+
+## 2026-12-23T13:16:38Z — Metadata 017 author identities and source diagnostic
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch017diag sql/diagnostics/inspect_metadata_batch017.sql`. Isolated PostgreSQL 17 review; exit 1. Read-only target, authority, source-list and ISBN-equivalence inspection; base 79b7fa8.
+
+- Diagnostic failed: column additional_authors is not exposed by book view; original SQL preserved in logs/rehearsals/metadata017. Runner exit was nonzero despite backend exit 0. No update executed.
+
+## 2026-12-23T13:16:44Z — Corrected metadata 017 author identities diagnostic
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch017diag2 sql/diagnostics/inspect_metadata_batch017.sql`. Isolated PostgreSQL 17 review; exit 0. Read-only target, authority, source-list and ISBN-equivalence inspection; base 79b7fa8.
+
+## 2026-12-23T13:16:53Z — Metadata 017 related roster diagnostic
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch017rosters sql/diagnostics/inspect_metadata_batch017_rosters.sql`. Isolated PostgreSQL 17 review; exit 0. Read-only related records and credit IDs, base 79b7fa8.
+
+## 2026-12-23T13:17:51Z — Metadata 017 preview
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch017preview sql/data/230_metadata_partial_rosters_preview.sql`. Isolated PostgreSQL 17 review; base 79b7fa8; exit 0. Preview rollback only.
+
+## 2026-12-23T13:17:56Z — Metadata 017: sql/data/230_metadata_partial_rosters.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch017-230_metadata_partial_rosters sql/data/230_metadata_partial_rosters.sql`. Isolated PostgreSQL 17 review; base 79b7fa8; exit 0.
+
+## 2026-12-23T13:17:56Z — Metadata 017: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch017-10_validate_database sql/10_validate_database.sql`. Isolated PostgreSQL 17 review; base 79b7fa8; exit 0.
+
+## 2026-12-23T13:17:57Z — Metadata 017: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch017-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 review; base 79b7fa8; exit 0.
+
+## 2026-12-23T13:18:19Z — Update metadata status 017
+
+- Command: `python3 scripts/review/update_metadata_status_017.py`; exit 0. Audited 2310 records, 16 partial lists (was 22); 3 new authorities, 54 added links. Preview, apply, global validation and metadata audit all successful; isolated test only. Base 79b7fa8.
+
+## 2026-12-23T13:31:36Z — Metadata 018 author identities and source diagnostic
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch018diag sql/diagnostics/inspect_metadata_batch018.sql`. Isolated PostgreSQL 17 review; exit 0. Read-only target, authority and source-list inspection; base 8622350.
+
+## 2026-12-23T13:31:56Z — Build metadata 018 roster scripts
+
+- Command: `python3 scripts/review/build_metadata_018.py`; exit 0. Generated 231 preview and apply from checked 230 template; base 8622350.
+
+## 2026-12-23T13:32:09Z — Metadata 018 preview
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch018preview sql/data/231_metadata_partial_rosters_preview.sql`. Isolated PostgreSQL 17 review; base 8622350; exit 0. Preview rollback only.
+
+## 2026-12-23T13:32:15Z — Metadata 018: sql/data/231_metadata_partial_rosters.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch018-231_metadata_partial_rosters sql/data/231_metadata_partial_rosters.sql`. Isolated PostgreSQL 17 review; base 8622350; exit 0.
+
+## 2026-12-23T13:32:16Z — Metadata 018: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch018-10_validate_database sql/10_validate_database.sql`. Isolated PostgreSQL 17 review; base 8622350; exit 0.
+
+## 2026-12-23T13:32:17Z — Metadata 018: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch018-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 review; base 8622350; exit 0.
+
+## 2026-12-23T13:32:40Z — Update metadata status 018
+
+- Command: `python3 scripts/review/update_metadata_status_018.py`; exit 0. Audited 2310 records, 11 partial lists (was 16); 12 new authorities, 36 added links. Preview, apply, global validation and metadata audit all successful; isolated test only. Base 8622350.
+
+## 2026-12-23T13:52:55Z — Metadata 019 author, print source and ISBN diagnostic
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019diag sql/diagnostics/inspect_metadata_batch019.sql`. Isolated PostgreSQL 17 review; exit 0. Read-only target, authority, source-list and ISBN-equivalence inspection; base 9474f61.
+
+## 2026-12-23T13:53:15Z — Build metadata 019 scripts
+
+- Command: `python3 scripts/review/build_metadata_019.py`; exit 0. Generated 232 and 233 preview/apply from checked 231 and 229 templates; base 9474f61.
+
+## 2026-12-23T13:53:22Z — Metadata 019: sql/data/232_metadata_albert_roster_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019-232_metadata_albert_roster_preview-1798034002470147132 sql/data/232_metadata_albert_roster_preview.sql`. Isolated PostgreSQL 17 review; base 9474f61; exit 0.
+
+## 2026-12-23T13:53:23Z — Metadata 019: sql/data/232_metadata_albert_roster.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019-232_metadata_albert_roster-1798034002758609503 sql/data/232_metadata_albert_roster.sql`. Isolated PostgreSQL 17 review; base 9474f61; exit 0.
+
+## 2026-12-23T13:53:23Z — Metadata 019: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019-10_validate_database-1798034003120141709 sql/10_validate_database.sql`. Isolated PostgreSQL 17 review; base 9474f61; exit 0.
+
+## 2026-12-23T13:53:23Z — Metadata 019: sql/data/233_metadata_print_identifiers_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019-233_metadata_print_identifiers_preview-1798034003286160804 sql/data/233_metadata_print_identifiers_preview.sql`. Isolated PostgreSQL 17 review; base 9474f61; exit 0.
+
+## 2026-12-23T13:53:23Z — Metadata 019: sql/data/233_metadata_print_identifiers.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019-233_metadata_print_identifiers-1798034003607825415 sql/data/233_metadata_print_identifiers.sql`. Isolated PostgreSQL 17 review; base 9474f61; exit 0.
+
+## 2026-12-23T13:53:24Z — Metadata 019: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019-10_validate_database-1798034003954148482 sql/10_validate_database.sql`. Isolated PostgreSQL 17 review; base 9474f61; exit 0.
+
+## 2026-12-23T13:53:25Z — Metadata 019: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch019-audit_reviewed_metadata-1798034004048455593 sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 review; base 9474f61; exit 0.
+
+## 2026-12-23T13:53:48Z — Update metadata status 019
+
+- Command: `python3 scripts/review/update_metadata_status_019.py`; exit 0. Audited 2310 records, 10 partial lists (was 11); one new authority, five added links, four ISBNs and years. Both previews, applications, global validations and audit passed; isolated test only. Base 9474f61.
+
+## 2026-12-23T14:09Z — Metadata 020: explicit raw imprint omissions
+
+- Script: `sql/diagnostics/audit_raw_imprint_omissions.sql`.
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch020-raw-imprint sql/diagnostics/audit_raw_imprint_omissions.sql`.
+- Isolated PostgreSQL 17 review, base 4d577dc; SUCCESS, exit 0. No records with missing normalized publisher and nonempty explicit raw publisher, or missing year and four-digit explicit raw year. No rows updated. Raw title/citation prose not assessed by this diagnostic.
+
+## 2026-12-23T14:10Z — Metadata 020: preview of imprint and coauthor completions
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch020-234-preview sql/data/234_metadata_imprints_and_coauthors_preview.sql`.
+- Isolated PostgreSQL 17 review; base 4d577dc; SUCCESS, exit 0. Five records previewed; preservation and precondition guards passed; rollback.
+
+## 2026-12-23T14:11Z — Metadata 020: apply imprint and coauthor completions
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch020-234-apply sql/data/234_metadata_imprints_and_coauthors.sql`.
+- Isolated PostgreSQL 17 review; base 4d577dc; SUCCESS, exit 0. Five publishers, four years, three credit links, two new author identities. No source or stock change.
+
+## 2026-12-23T14:11Z — Metadata 020: global validation
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch020-validate sql/10_validate_database.sql`.
+- Isolated PostgreSQL 17 review; base 4d577dc; SUCCESS, exit 0.
+
+## 2026-12-23T14:11Z — Metadata 020: metadata audit
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch020-audit sql/diagnostics/audit_reviewed_metadata.sql`.
+- Isolated PostgreSQL 17 review; base 4d577dc; SUCCESS, exit 0. 2310 books; 1696 missing year; 972 missing publisher; 2086 blank ISBN; no invalid ISBN; 10 partial author lists unchanged.
+
+## 2026-12-23T14:11Z — Update metadata status 020
+
+- Command: `python3 scripts/review/update_metadata_status_020.py`; SUCCESS, exit 0. Recorded batch 234 and audited counts; base 4d577dc. No database changes in this script.
+
+## 2026-12-23T14:16:08Z — Metadata 021: inspect 403 and authorities
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch021-inspect sql/diagnostics/inspect_metadata_403.sql` (read-only). Isolated PostgreSQL 17 review; base fcc5983; SUCCESS, exit 0. Exact sole Agreg-maths source confirmed; 403 has blank imprint/year/edition/ISBN and two director credits, partial flag true. Existing Serge Nicolas authority matches; others checked in guard.
+
+## 2026-12-23T14:16:08Z — Metadata 021: build migration 235
+
+- Command: `python3 scripts/review/build_metadata_235.py`; dependencies 232 SQL. SUCCESS, exit 0, generated guarded migration and preview. Base fcc5983, no database writes.
+
+## 2026-12-23T14:16:14Z — Metadata 021: preview migration 235
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch021-preview sql/data/235_metadata_deschamps_roster_preview.sql`. Isolated PostgreSQL 17 review; base fcc5983; SUCCESS, exit 0.
+
+## 2026-12-23T14:16:23Z — Metadata 021: apply migration 235
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch021-apply sql/data/235_metadata_deschamps_roster.sql`. Isolated PostgreSQL 17 review; base fcc5983; SUCCESS, exit 0.
+
+## 2026-12-23T14:16:24Z — Metadata 021: global validation
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch021-validate sql/10_validate_database.sql`. Isolated PostgreSQL 17 review; base fcc5983; SUCCESS, exit 0.
+
+## 2026-12-23T14:16:25Z — Metadata 021: metadata audit
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch021-audit sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 review; base fcc5983; SUCCESS, exit 0.
+
+## 2026-12-23T14:16:48Z — Update metadata status 021
+
+- Command: `python3 scripts/review/update_metadata_status_021.py`; SUCCESS, exit 0. Recorded batch 235, 2310 records, 9 partial lists, 1695 missing year, 971 missing publisher, 2082 unspecified edition. Base fcc5983.
+
+## 2026-12-23T14:25:55Z — Metadata 022: French headers and title tokens
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch022-raw-fr sql/diagnostics/audit_raw_imprint_omissions_fr.sql`. Isolated PostgreSQL 17 review; base 74743e2; SUCCESS, exit 0. Read-only, no changes.
+
+## 2026-12-23T14:27:09Z — Metadata 022: preview migration 236
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch022-preview sql/data/236_metadata_dated_titles_preview.sql`. Isolated PostgreSQL 17 review; base 74743e2; SUCCESS, exit 0.
+
+## 2026-12-23T14:27:20Z — Metadata 022: apply migration 236
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch022-apply sql/data/236_metadata_dated_titles.sql`. Isolated PostgreSQL 17 review; base 74743e2; SUCCESS, exit 0. Seven targets, five publishers, five years, one edition, two ISBNs and one existing-author credit; preservation guards passed.
+
+## 2026-12-23T14:27:20Z — Metadata 022: global validation
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch022-validate sql/10_validate_database.sql`. Isolated PostgreSQL 17 review; base 74743e2; SUCCESS, exit 0.
+
+## 2026-12-23T14:27:22Z — Metadata 022: metadata audit
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch022-audit sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 review; base 74743e2; SUCCESS, exit 0.
+
+## 2026-12-23T14:27:51Z — Update metadata status 022
+
+- Command: `python3 scripts/review/update_metadata_status_022.py`; SUCCESS, exit 0. Recorded batch 236 and audited counts; base 74743e2.
+
+## 2026-12-23T14:45:52Z — Audit unflagged coauthor references
+
+- Script: `sql/diagnostics/audit_unflagged_coauthors.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch023-coauthors sql/diagnostics/audit_unflagged_coauthors.sql`. Isolated PostgreSQL 17 review after 236; exit 0. Read-only candidate diagnostic; punctuation is not proof of coauthorship. Base 7c8f520.
+
+## 2026-12-23T14:46:17Z — Inspect coauthor authorities and original citations
+
+- Script: `sql/diagnostics/inspect_unflagged_coauthor_targets.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch023-targets sql/diagnostics/inspect_unflagged_coauthor_targets.sql`. PostgreSQL 17 isolated after 236; exit 0. Read-only authority and citation checks; base 7c8f520.
+
+## 2026-12-23T14:46:42Z — Preview coauthor additions
+
+- Script: `sql/data/237_metadata_unflagged_coauthors_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch023 sql/data/237_metadata_unflagged_coauthors_preview.sql`. PostgreSQL 17 isolated after 236; exit 0. Base 7c8f520. Guarded rollback preview.
+
+## 2026-12-23T14:46:47Z — Coauthor batch 237: 237_metadata_unflagged_coauthors.sql
+
+- Script: `sql/data/237_metadata_unflagged_coauthors.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch023-237_metadata_unflagged_coauthors sql/data/237_metadata_unflagged_coauthors.sql`. PostgreSQL 17 isolated after 236; exit 0. Base 7c8f520.
+
+## 2026-12-23T14:46:48Z — Coauthor batch 237: 10_validate_database.sql
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch023-10_validate_database sql/10_validate_database.sql`. PostgreSQL 17 isolated after 236; exit 0. Base 7c8f520.
+
+## 2026-12-23T14:46:49Z — Coauthor batch 237: audit_reviewed_metadata.sql
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch023-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. PostgreSQL 17 isolated after 236; exit 0. Base 7c8f520.
+
+Diagnostic results: SUCCESS. 160 candidate notices, 171 raw credit rows; 4 verified omissions. Authority inspection SUCCESS. Preview and apply SUCCESS (2 new authorities, 5 links); validation SUCCESS (0 orphaned dependencies/rows pending); audit SUCCESS (2,310 notices, unchanged missing-field counts, no invalid ISBN rows). Protected data fingerprints unchanged by guarded migration.
+
+## 2026-12-23T15:04:07Z — Inspect conflicting author names and exact L3 rosters
+
+- Script: `sql/diagnostics/inspect_author_conflicts_and_rosters.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch024-diagnostic sql/diagnostics/inspect_author_conflicts_and_rosters.sql`. PostgreSQL 17 isolated after 237; exit 0. Base e074e84; read-only.
+
+## 2026-12-23T15:04:39Z — Preview L3 contributor rosters and publisher corrections
+
+- Script: `sql/data/238_metadata_l3_rosters_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch024-preview sql/data/238_metadata_l3_rosters_preview.sql`. PostgreSQL 17 isolated after 237; exit 0. Base e074e84. Guarded rollback preview.
+
+## 2026-12-23T15:04:47Z — L3 roster batch 238: 238_metadata_l3_rosters.sql
+
+- Script: `sql/data/238_metadata_l3_rosters.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch024-238_metadata_l3_rosters sql/data/238_metadata_l3_rosters.sql`. PostgreSQL 17 isolated after 237; exit 0. Base e074e84.
+
+## 2026-12-23T15:04:47Z — L3 roster batch 238: 10_validate_database.sql
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch024-10_validate_database sql/10_validate_database.sql`. PostgreSQL 17 isolated after 237; exit 0. Base e074e84.
+
+## 2026-12-23T15:04:48Z — L3 roster batch 238: audit_reviewed_metadata.sql
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch024-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. PostgreSQL 17 isolated after 237; exit 0. Base e074e84.
+
+Diagnostic SUCCESS: seven raw name discrepancies checked against publishers/university catalogues; existing names confirmed. Preview/apply SUCCESS: 19 links and three imprint changes. Validation/audit SUCCESS: 2,310 notices, 964 missing publishers, 0 invalid ISBN and no pending staged rows. Guard protected source, stock and authority fingerprints.
+
+## 2026-12-23T15:15:35Z — Cassini lecture credits source/authority inspection
+
+- Script: `sql/diagnostics/inspect_cassini_lecons_credits.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch025-diagnostic sql/diagnostics/inspect_cassini_lecons_credits.sql`. PostgreSQL 17 isolated after 238; exit 0. Base 0e57082. Read-only.
+
+## 2026-12-23T15:16:14Z — Preview Cassini lecture credits
+
+- Script: `sql/data/239_metadata_cassini_lecture_credits_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch025-preview sql/data/239_metadata_cassini_lecture_credits_preview.sql`. PostgreSQL 17 isolated after 238; exit 0. Base 0e57082. Guarded rollback preview.
+
+## 2026-12-23T15:16:20Z — Cassini batch 239: 239_metadata_cassini_lecture_credits.sql
+
+- Script: `sql/data/239_metadata_cassini_lecture_credits.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch025-239_metadata_cassini_lecture_credits sql/data/239_metadata_cassini_lecture_credits.sql`. PostgreSQL 17 isolated after 238; exit 0. Base 0e57082.
+
+## 2026-12-23T15:16:21Z — Cassini batch 239: 10_validate_database.sql
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch025-10_validate_database sql/10_validate_database.sql`. PostgreSQL 17 isolated after 238; exit 0. Base 0e57082.
+
+## 2026-12-23T15:16:22Z — Cassini batch 239: audit_reviewed_metadata.sql
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch025-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. PostgreSQL 17 isolated after 238; exit 0. Base 0e57082.
+
+Diagnostic SUCCESS; preview/apply SUCCESS (8 authorities, 11 credit links inserted, 1 erroneous link removed, net 10); global validation and audit SUCCESS (2,310 notices, 8 partial lists, no invalid ISBN or unhandled staged rows). All protected fingerprints unchanged.
+
+## 2026-12-23T15:31:25Z — Inspect remaining partial rosters
+
+- Script: `sql/diagnostics/inspect_remaining_partial_rosters.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch026-diagnostic sql/diagnostics/inspect_remaining_partial_rosters.sql`. PostgreSQL 17 isolated after 239; exit 0. Base 4b89f589. Read-only.
+
+## 2026-12-23T15:32:07Z — Preview L2 roster and Ramis volume imprint
+
+- Script: `sql/data/240_metadata_l2_rosters_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch026-preview sql/data/240_metadata_l2_rosters_preview.sql`. PostgreSQL 17 isolated after 239; exit 0. Base 4b89f589. Guarded rollback preview.
+
+## 2026-12-23T15:32:14Z — L2 batch 240: 240_metadata_l2_rosters.sql
+
+- Script: `sql/data/240_metadata_l2_rosters.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch026-240_metadata_l2_rosters sql/data/240_metadata_l2_rosters.sql`. PostgreSQL 17 isolated after 239; exit 0. Base 4b89f589.
+
+## 2026-12-23T15:32:15Z — L2 batch 240: 10_validate_database.sql
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch026-10_validate_database sql/10_validate_database.sql`. PostgreSQL 17 isolated after 239; exit 0. Base 4b89f589.
+
+## 2026-12-23T15:32:16Z — L2 batch 240: audit_reviewed_metadata.sql
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch026-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. PostgreSQL 17 isolated after 239; exit 0. Base 4b89f589.
+
+Diagnostic SUCCESS; preview/apply SUCCESS (40 links, three publishers, one partial roster completed). Global validation and audit SUCCESS (2,310 notices, 7 partial lists, 961 missing publishers, no invalid ISBN or unhandled staged rows). All protected fingerprints unchanged.
+
+## 2026-12-23T15:53:21Z — Dated ISBN candidate audit
+
+- Script: `sql/diagnostics/audit_remaining_dated_isbn.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch027-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`. PostgreSQL 17 isolated after 240; exit 0. Base bc142d5. Read-only.
+
+## 2026-12-23T15:53:48Z — Dated ISBN source and collision inspection
+
+- Script: `sql/diagnostics/inspect_dated_isbn_batch027.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch027-targets sql/diagnostics/inspect_dated_isbn_batch027.sql`. PostgreSQL 17 isolated after 240; exit 0. Base bc142d5. Read-only.
+
+## 2026-12-23T15:54:58Z — Preview dated physical ISBN additions
+
+- Script: `sql/data/241_metadata_dated_physical_isbn_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch027-preview sql/data/241_metadata_dated_physical_isbn_preview.sql`. PostgreSQL 17 isolated after 240; exit 0. Base bc142d5. Guarded rollback preview.
+
+## 2026-12-23T15:55:04Z — Dated ISBN batch 241: 241_metadata_dated_physical_isbn.sql
+
+- Script: `sql/data/241_metadata_dated_physical_isbn.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch027-241_metadata_dated_physical_isbn sql/data/241_metadata_dated_physical_isbn.sql`. PostgreSQL 17 isolated after 240; exit 0. Base bc142d5.
+
+## 2026-12-23T15:55:04Z — Dated ISBN batch 241: 10_validate_database.sql
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch027-10_validate_database sql/10_validate_database.sql`. PostgreSQL 17 isolated after 240; exit 0. Base bc142d5.
+
+## 2026-12-23T15:55:05Z — Dated ISBN batch 241: audit_reviewed_metadata.sql
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch027-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. PostgreSQL 17 isolated after 240; exit 0. Base bc142d5.
+
+Diagnostic SUCCESS: 336 dated candidates, 82 likely physical, 59 dated with edition. Source inspection SUCCESS, 1472 collision held. Preview/apply SUCCESS: 9 ISBNs and 2 edition labels. Global validation/audit SUCCESS: 2,310 notices, 2,075 missing ISBN, zero invalid ISBN or unhandled staged rows. All protected fingerprints unchanged.
+
+## 2026-12-23T16:07:19Z — Dated ISBN source and collision inspection, batch 028
+
+- Script: `sql/diagnostics/inspect_dated_isbn_batch028.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch028-targets sql/diagnostics/inspect_dated_isbn_batch028.sql`. PostgreSQL 17 isolated after 241; exit 0. Base 8377728. Read-only.
+
+## 2026-12-23T16:07:56Z — Preview dated physical ISBN additions and publisher correction
+
+- Script: `sql/data/242_metadata_dated_physical_isbn_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch028-preview sql/data/242_metadata_dated_physical_isbn_preview.sql`. PostgreSQL 17 isolated after 241; exit 0. Base 8377728. Guarded rollback preview.
+
+## 2026-12-23T16:08:04Z — Dated ISBN batch 242: 242_metadata_dated_physical_isbn.sql
+
+- Script: `sql/data/242_metadata_dated_physical_isbn.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch028-242_metadata_dated_physical_isbn sql/data/242_metadata_dated_physical_isbn.sql`. PostgreSQL 17 isolated after 241; exit 0. Base 8377728.
+
+## 2026-12-23T16:08:04Z — Dated ISBN batch 242: 10_validate_database.sql
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch028-10_validate_database sql/10_validate_database.sql`. PostgreSQL 17 isolated after 241; exit 0. Base 8377728.
+
+## 2026-12-23T16:08:06Z — Dated ISBN batch 242: audit_reviewed_metadata.sql
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch028-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. PostgreSQL 17 isolated after 241; exit 0. Base 8377728.
+
+Diagnostic SUCCESS; preview/apply SUCCESS: 8 ISBNs, 1 edition label, 1 publisher correction. Global validation/audit SUCCESS: 2,310 notices, 2,067 missing ISBN, zero invalid ISBN or unhandled staged rows. All protected fingerprints unchanged.
+
+## 2026-12-23T16:29:08Z — Dated ISBN source and collision inspection, batch 029
+
+- Script: `sql/diagnostics/inspect_dated_isbn_batch029.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch029-targets sql/diagnostics/inspect_dated_isbn_batch029.sql`. Isolated PostgreSQL 17 after 242; exit 0. Base d7fb464. Read-only.
+
+## 2026-12-23T16:29:28Z — Preview dated ISBN batch 243
+
+- Script: `sql/data/243_metadata_dated_physical_isbn_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch029-preview sql/data/243_metadata_dated_physical_isbn_preview.sql`. Isolated PostgreSQL 17 after 242; exit 0. Base d7fb464. Rollback preview.
+
+## 2026-12-23T16:29:33Z — Dated ISBN batch 243: 243_metadata_dated_physical_isbn
+
+- Script: `sql/data/243_metadata_dated_physical_isbn.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch029-243_metadata_dated_physical_isbn sql/data/243_metadata_dated_physical_isbn.sql`. Isolated PostgreSQL 17 after 242; exit 0. Base d7fb464.
+
+## 2026-12-23T16:29:34Z — Dated ISBN batch 243: 10_validate_database
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch029-10_validate_database sql/10_validate_database.sql`. Isolated PostgreSQL 17 after 242; exit 0. Base d7fb464.
+
+## 2026-12-23T16:29:35Z — Dated ISBN batch 243: audit_reviewed_metadata
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch029-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 after 242; exit 0. Base d7fb464.
+
+Diagnostic, preview, apply, global validation and audit SUCCESS: 7 ISBNs added; 2,310 notices, 2,060 missing ISBN, zero invalid ISBN and no unhandled staged rows. Protected fingerprints unchanged.
+
+## 2026-12-23T16:50:05Z — Dated ISBN source and collision inspection, batch 030
+
+- Script: `sql/diagnostics/inspect_dated_isbn_batch030.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch030-targets sql/diagnostics/inspect_dated_isbn_batch030.sql`. Isolated PostgreSQL 17 after 243; exit 0. Base 92359fe. Read-only.
+
+## 2026-12-23T16:50:27Z — Preview dated ISBN batch 244
+
+- Script: `sql/data/244_metadata_dated_physical_isbn_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch030-preview sql/data/244_metadata_dated_physical_isbn_preview.sql`. Isolated PostgreSQL 17 after 243; exit 0. Base 92359fe. Rollback preview.
+
+## 2026-12-23T16:50:33Z — Dated ISBN batch 244: 244_metadata_dated_physical_isbn
+
+- Script: `sql/data/244_metadata_dated_physical_isbn.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch030-244_metadata_dated_physical_isbn sql/data/244_metadata_dated_physical_isbn.sql`. Isolated PostgreSQL 17 after 243; exit 0. Base 92359fe.
+
+## 2026-12-23T16:50:33Z — Dated ISBN batch 244: 10_validate_database
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch030-10_validate_database sql/10_validate_database.sql`. Isolated PostgreSQL 17 after 243; exit 0. Base 92359fe.
+
+## 2026-12-23T16:50:36Z — Dated ISBN batch 244: audit_reviewed_metadata
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch030-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 after 243; exit 0. Base 92359fe.
+
+Diagnostic, preview, apply, global validation and audit SUCCESS: 13 ISBNs and 2 edition labels added; 2,310 notices, 2,047 missing ISBN, zero invalid ISBN and no unhandled staged rows. Protected fingerprints unchanged.
+
+## 2026-12-23T17:04:18Z — Dated ISBN source and collision inspection, batch 031
+
+- Script: `sql/diagnostics/inspect_dated_isbn_batch031.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch031-targets sql/diagnostics/inspect_dated_isbn_batch031.sql`. Isolated PostgreSQL 17 after 244; exit 0. Base d0572f2. Read-only.
+
+## 2026-12-23T17:04:34Z — Preview dated ISBN batch 245
+
+- Script: `sql/data/245_metadata_dated_physical_isbn_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch031-preview sql/data/245_metadata_dated_physical_isbn_preview.sql`. Isolated PostgreSQL 17 after 244; exit 1. Base d0572f2. Rollback preview.
+
+FAILURE: guard rejected 9782712407202 printed in historical jury report (invalid ISBN-13); no changes committed. Exact attempted preview and draft retained in logs/rehearsals. BnF ISBN-10 2712407202 is valid, equivalent ISBN-13 9782712407209 confirmed.
+
+## 2026-12-23T17:04:55Z — Dated ISBN batch 245: 245_metadata_dated_physical_isbn_preview
+
+- Script: `sql/data/245_metadata_dated_physical_isbn_preview.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch031-245_metadata_dated_physical_isbn_preview sql/data/245_metadata_dated_physical_isbn_preview.sql`. Isolated PostgreSQL 17 after 244; exit 0. Base d0572f2.
+
+## 2026-12-23T17:04:55Z — Dated ISBN batch 245: 245_metadata_dated_physical_isbn
+
+- Script: `sql/data/245_metadata_dated_physical_isbn.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch031-245_metadata_dated_physical_isbn sql/data/245_metadata_dated_physical_isbn.sql`. Isolated PostgreSQL 17 after 244; exit 0. Base d0572f2.
+
+## 2026-12-23T17:04:56Z — Dated ISBN batch 245: 10_validate_database
+
+- Script: `sql/10_validate_database.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch031-10_validate_database sql/10_validate_database.sql`. Isolated PostgreSQL 17 after 244; exit 0. Base d0572f2.
+
+## 2026-12-23T17:04:58Z — Dated ISBN batch 245: audit_reviewed_metadata
+
+- Script: `sql/diagnostics/audit_reviewed_metadata.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch031-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`. Isolated PostgreSQL 17 after 244; exit 0. Base d0572f2.
+
+## 2026-12-23T17:05:10Z — Refresh dated ISBN candidate diagnostic after batch 245
+
+- Script: `sql/diagnostics/audit_remaining_dated_isbn.sql`. Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch031-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`. Isolated PostgreSQL 17 after 245; exit 0. Base d0572f2.
+
+Corrected preview, apply, global validation and metadata audit SUCCESS: 12 ISBNs and 1 edition label added; 2,310 notices, 2,035 missing ISBN, zero invalid ISBN and no unhandled staged rows. Protected fingerprints unchanged. Refreshed diagnostic SUCCESS: 287 dated candidates, 33 likely physical, 51 edition-specific. All 33 physical candidates documented holds.
+
+- 2026-12-23T17:23:11Z — Batch 246 preview: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch032-preview sql/data/246_metadata_edition_identifiers_preview.sql`; isolated PG17 restored archive, after 245, parent 3bee935. Exit 0; SUCCESS: guarded three ISBN targets, rollback; protected rows and checksum/equivalence checks passed.
+
+- 2026-12-23T17:23:15Z — Batch 246 apply: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch032-apply sql/data/246_metadata_edition_identifiers.sql`; isolated PG17 restored archive, parent 3bee935. Exit 0; SUCCESS: three verified ISBNs applied; protected rows unchanged.
+
+- 2026-12-23T17:23:20Z — Batch 246 validate: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch032-validate sql/10_validate_database.sql`; isolated PG17 restored archive, parent 3bee935. Exit 0; SUCCESS: read-only verification executed without error.
+
+- 2026-12-23T17:23:23Z — Batch 246 audit_reviewed_metadata: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch032-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`; isolated PG17 restored archive, parent 3bee935. Exit 0; SUCCESS: read-only verification executed without error.
+
+- 2026-12-23T17:23:24Z — Batch 246 diagnostic: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch032-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`; isolated PG17 restored archive, parent 3bee935. Exit 0; SUCCESS: read-only verification executed without error.
+
+- 2026-12-23T17:40:50Z — Metadata review 247-preview: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch033-247-preview sql/data/247_metadata_edition_identifiers_preview.sql`; isolated PG17 restored archive, parent 1c5c786. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T17:40:51Z — Metadata review 247-apply: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch033-247-apply sql/data/247_metadata_edition_identifiers.sql`; isolated PG17 restored archive, parent 1c5c786. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T17:40:51Z — Metadata review 247-validate: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch033-247-validate sql/10_validate_database.sql`; isolated PG17 restored archive, parent 1c5c786. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T17:40:51Z — Metadata review 248-preview: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch033-248-preview sql/data/248_metadata_edition_credits_preview.sql`; isolated PG17 restored archive, parent 1c5c786. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T17:40:52Z — Metadata review 248-apply: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch033-248-apply sql/data/248_metadata_edition_credits.sql`; isolated PG17 restored archive, parent 1c5c786. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T17:40:52Z — Metadata review 248-validate: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch033-248-validate sql/10_validate_database.sql`; isolated PG17 restored archive, parent 1c5c786. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T17:40:54Z — Metadata review audit_reviewed_metadata: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch033-audit_reviewed_metadata sql/diagnostics/audit_reviewed_metadata.sql`; isolated PG17 restored archive, parent 1c5c786. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T17:40:54Z — Metadata review diagnostic: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch033-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`; isolated PG17 restored archive, parent 1c5c786. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:02:41Z — Metadata review 249-preview: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch034-preview sql/data/249_metadata_historical_isbn_preview.sql`; isolated PG17 restored archive, parent b70d464. Exit 0; SUCCESS: guarded preview rolled back.
+
+- 2026-12-23T18:02:46Z — Metadata review 249-apply: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch034-apply sql/data/249_metadata_historical_isbn.sql`; isolated PG17 restored archive, parent b70d464. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:02:46Z — Metadata review 249-validate: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch034-validate sql/10_validate_database.sql`; isolated PG17 restored archive, parent b70d464. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:02:48Z — Metadata review 249-audit: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch034-audit sql/diagnostics/audit_reviewed_metadata.sql`; isolated PG17 restored archive, parent b70d464. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:02:49Z — Metadata review 249-diagnostic: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch034-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`; isolated PG17 restored archive, parent b70d464. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:18:44Z — Metadata review 250-preview: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch035-preview sql/data/250_metadata_historical_isbn_preview.sql`; isolated PG17 restored archive, parent c466c8a. Exit 0; SUCCESS: guarded preview rolled back.
+
+- 2026-12-23T18:18:49Z — Metadata review 250-apply: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch035-apply sql/data/250_metadata_historical_isbn.sql`; isolated PG17 restored archive, parent c466c8a. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:18:50Z — Metadata review 250-validate: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch035-validate sql/10_validate_database.sql`; isolated PG17 restored archive, parent c466c8a. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:18:52Z — Metadata review 250-audit: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch035-audit sql/diagnostics/audit_reviewed_metadata.sql`; isolated PG17 restored archive, parent c466c8a. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:18:53Z — Metadata review 250-diagnostic: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch035-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`; isolated PG17 restored archive, parent c466c8a. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:38:42Z — Metadata review 251-preview: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch036-preview sql/data/251_metadata_historical_isbn_preview.sql`; isolated PG17 restored archive, parent e6a1c58. Exit 0; SUCCESS: guarded preview rolled back.
+
+- 2026-12-23T18:38:47Z — Metadata review 251-apply: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch036-apply sql/data/251_metadata_historical_isbn.sql`; isolated PG17 restored archive, parent e6a1c58. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:38:47Z — Metadata review 251-validate: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch036-validate sql/10_validate_database.sql`; isolated PG17 restored archive, parent e6a1c58. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:38:49Z — Metadata review 251-audit: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch036-audit sql/diagnostics/audit_reviewed_metadata.sql`; isolated PG17 restored archive, parent e6a1c58. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:38:49Z — Metadata review 251-diagnostic: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch036-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`; isolated PG17 restored archive, parent e6a1c58. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:58:29Z — Metadata review 252-inspect: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch037-inspect sql/diagnostics/inspect_historical_credit_corrections.sql`; isolated PG17 restored archive, parent acbbaa8. Exit 0; SUCCESS: read-only credit and identifier inspection.
+
+- 2026-12-23T18:59:17Z — Metadata review 252-preview: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch037-preview sql/data/252_metadata_historical_credit_corrections_preview.sql`; isolated PG17 restored archive, parent acbbaa8. Exit 0; SUCCESS: guarded preview rolled back.
+
+- 2026-12-23T18:59:23Z — Metadata review 252-apply: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch037-apply sql/data/252_metadata_historical_credit_corrections.sql`; isolated PG17 restored archive, parent acbbaa8. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:59:24Z — Metadata review 252-validate: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch037-validate sql/10_validate_database.sql`; isolated PG17 restored archive, parent acbbaa8. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:59:26Z — Metadata review 252-audit: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch037-audit sql/diagnostics/audit_reviewed_metadata.sql`; isolated PG17 restored archive, parent acbbaa8. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T18:59:26Z — Metadata review 252-diagnostic: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch037-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`; isolated PG17 restored archive, parent acbbaa8. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T19:19:04Z — Metadata review 253-preview: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch038-preview sql/data/253_metadata_historical_isbn_preview.sql`; isolated PG17 restored archive, parent c903e5a. Exit 0; SUCCESS: guarded preview rolled back.
+
+- 2026-12-23T19:19:10Z — Metadata review 253-apply: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch038-apply sql/data/253_metadata_historical_isbn.sql`; isolated PG17 restored archive, parent c903e5a. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T19:19:10Z — Metadata review 253-validate: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch038-validate sql/10_validate_database.sql`; isolated PG17 restored archive, parent c903e5a. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T19:19:12Z — Metadata review 253-audit: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch038-audit sql/diagnostics/audit_reviewed_metadata.sql`; isolated PG17 restored archive, parent c903e5a. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T19:19:13Z — Metadata review 253-diagnostic: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch038-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`; isolated PG17 restored archive, parent c903e5a. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T19:40:48Z — Metadata review 254-preview: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch039-preview sql/data/254_metadata_historical_isbn_preview.sql`; isolated PG17 restored archive, parent 39f5c19. Exit 0; SUCCESS: guarded preview rolled back.
+
+- 2026-12-23T19:40:54Z — Metadata review 254-apply: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch039-apply sql/data/254_metadata_historical_isbn.sql`; isolated PG17 restored archive, parent 39f5c19. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T19:40:54Z — Metadata review 254-validate: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch039-validate sql/10_validate_database.sql`; isolated PG17 restored archive, parent 39f5c19. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T19:40:55Z — Metadata review 254-audit: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch039-audit sql/diagnostics/audit_reviewed_metadata.sql`; isolated PG17 restored archive, parent 39f5c19. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+- 2026-12-23T19:40:56Z — Metadata review 254-diagnostic: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch039-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`; isolated PG17 restored archive, parent 39f5c19. Exit 0; SUCCESS: guarded migration or diagnostic completed without error.
+
+## 2026-12-23T20:05:43Z — Metadata review batch 040: sql/data/255_metadata_modern_isbn_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch040-preview sql/data/255_metadata_modern_isbn_preview.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 254, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch040-preview.
+- Base Git commit: cfc3efc0275dd11bc576150b37d5661b9ceb9fc4.
+
+## 2026-12-23T20:05:43Z — Metadata review batch 040: sql/data/255_metadata_modern_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch040-apply sql/data/255_metadata_modern_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 254, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch040-apply.
+- Base Git commit: cfc3efc0275dd11bc576150b37d5661b9ceb9fc4.
+
+## 2026-12-23T20:05:43Z — Metadata review batch 040: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch040-validate sql/10_validate_database.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 254, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch040-validate.
+- Base Git commit: cfc3efc0275dd11bc576150b37d5661b9ceb9fc4.
+
+## 2026-12-23T20:05:45Z — Metadata review batch 040: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch040-audit sql/diagnostics/audit_reviewed_metadata.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 254, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch040-audit.
+- Base Git commit: cfc3efc0275dd11bc576150b37d5661b9ceb9fc4.
+
+## 2026-12-23T20:05:45Z — Metadata review batch 040: sql/diagnostics/audit_remaining_dated_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch040-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 254, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch040-diagnostic.
+- Base Git commit: cfc3efc0275dd11bc576150b37d5661b9ceb9fc4.
+
+## 2026-12-23T20:23:59Z — Metadata review batch 041: sql/data/256_metadata_modern_isbn_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch041-preview sql/data/256_metadata_modern_isbn_preview.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 255, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch041-preview.
+- Base Git commit: 4f9e07cd36abf4f49375d46540b5daf3cec06260.
+
+## 2026-12-23T20:23:59Z — Metadata review batch 041: sql/data/256_metadata_modern_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch041-apply sql/data/256_metadata_modern_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 255, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch041-apply.
+- Base Git commit: 4f9e07cd36abf4f49375d46540b5daf3cec06260.
+
+## 2026-12-23T20:23:59Z — Metadata review batch 041: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch041-validate sql/10_validate_database.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 255, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch041-validate.
+- Base Git commit: 4f9e07cd36abf4f49375d46540b5daf3cec06260.
+
+## 2026-12-23T20:24:01Z — Metadata review batch 041: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch041-audit sql/diagnostics/audit_reviewed_metadata.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 255, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch041-audit.
+- Base Git commit: 4f9e07cd36abf4f49375d46540b5daf3cec06260.
+
+## 2026-12-23T20:24:02Z — Metadata review batch 041: sql/diagnostics/audit_remaining_dated_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch041-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 255, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch041-diagnostic.
+- Base Git commit: 4f9e07cd36abf4f49375d46540b5daf3cec06260.
+
+## 2026-12-23T20:38:46Z — Metadata review batch 042: sql/data/257_metadata_modern_isbn_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch042-preview sql/data/257_metadata_modern_isbn_preview.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 256, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch042-preview.
+- Base Git commit: b618f2e6fcc4a427a984a9a254eec0fdf2ed8672.
+
+## 2026-12-23T20:38:47Z — Metadata review batch 042: sql/data/257_metadata_modern_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch042-apply sql/data/257_metadata_modern_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 256, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch042-apply.
+- Base Git commit: b618f2e6fcc4a427a984a9a254eec0fdf2ed8672.
+
+## 2026-12-23T20:38:47Z — Metadata review batch 042: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch042-validate sql/10_validate_database.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 256, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch042-validate.
+- Base Git commit: b618f2e6fcc4a427a984a9a254eec0fdf2ed8672.
+
+## 2026-12-23T20:38:48Z — Metadata review batch 042: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch042-audit sql/diagnostics/audit_reviewed_metadata.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 256, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch042-audit.
+- Base Git commit: b618f2e6fcc4a427a984a9a254eec0fdf2ed8672.
+
+## 2026-12-23T20:38:48Z — Metadata review batch 042: sql/diagnostics/audit_remaining_dated_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch042-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 reviewed checkpoint, migration 256, no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch042-diagnostic.
+- Base Git commit: b618f2e6fcc4a427a984a9a254eec0fdf2ed8672.
+
+## 2026-12-23T20:55:01Z — Metadata review batch 043: sql/data/258_metadata_modern_isbn_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch043-preview sql/data/258_metadata_modern_isbn_preview.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migration 257; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch043-preview.
+- Base Git commit: 2863b9f16122d4d65e63b1f6bed7a0c60e96ace0.
+
+## 2026-12-23T20:55:01Z — Metadata review batch 043: sql/data/258_metadata_modern_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch043-apply sql/data/258_metadata_modern_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migration 257; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch043-apply.
+- Base Git commit: 2863b9f16122d4d65e63b1f6bed7a0c60e96ace0.
+
+## 2026-12-23T20:55:02Z — Metadata review batch 043: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch043-validate sql/10_validate_database.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migration 257; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch043-validate.
+- Base Git commit: 2863b9f16122d4d65e63b1f6bed7a0c60e96ace0.
+
+## 2026-12-23T20:55:03Z — Metadata review batch 043: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch043-audit sql/diagnostics/audit_reviewed_metadata.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migration 257; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch043-audit.
+- Base Git commit: 2863b9f16122d4d65e63b1f6bed7a0c60e96ace0.
+
+## 2026-12-23T20:55:03Z — Metadata review batch 043: sql/diagnostics/audit_remaining_dated_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch043-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migration 257; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch043-diagnostic.
+- Base Git commit: 2863b9f16122d4d65e63b1f6bed7a0c60e96ace0.
+
+## 2026-12-23T21:15:09Z — Metadata review batch 044: sql/data/259_metadata_objectif_credits_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch044-credit-preview sql/data/259_metadata_objectif_credits_preview.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 258–260; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch044-credit-preview.
+- Base Git commit: d0e47536568e078e91db08f5f41ee3aed227aa4d.
+
+## 2026-12-23T21:15:10Z — Metadata review batch 044: sql/data/259_metadata_objectif_credits.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch044-credit-apply sql/data/259_metadata_objectif_credits.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 258–260; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch044-credit-apply.
+- Base Git commit: d0e47536568e078e91db08f5f41ee3aed227aa4d.
+
+## 2026-12-23T21:15:10Z — Metadata review batch 044: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch044-credit-validate sql/10_validate_database.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 258–260; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch044-credit-validate.
+- Base Git commit: d0e47536568e078e91db08f5f41ee3aed227aa4d.
+
+## 2026-12-23T21:15:11Z — Metadata review batch 044: sql/data/260_metadata_modern_isbn_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch044-preview sql/data/260_metadata_modern_isbn_preview.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 258–260; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch044-preview.
+- Base Git commit: d0e47536568e078e91db08f5f41ee3aed227aa4d.
+
+## 2026-12-23T21:15:12Z — Metadata review batch 044: sql/data/260_metadata_modern_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch044-apply sql/data/260_metadata_modern_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 258–260; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch044-apply.
+- Base Git commit: d0e47536568e078e91db08f5f41ee3aed227aa4d.
+
+## 2026-12-23T21:15:12Z — Metadata review batch 044: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch044-validate sql/10_validate_database.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 258–260; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch044-validate.
+- Base Git commit: d0e47536568e078e91db08f5f41ee3aed227aa4d.
+
+## 2026-12-23T21:15:15Z — Metadata review batch 044: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch044-audit sql/diagnostics/audit_reviewed_metadata.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 258–260; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch044-audit.
+- Base Git commit: d0e47536568e078e91db08f5f41ee3aed227aa4d.
+
+## 2026-12-23T21:15:16Z — Metadata review batch 044: sql/diagnostics/audit_remaining_dated_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch044-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 258–260; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch044-diagnostic.
+- Base Git commit: d0e47536568e078e91db08f5f41ee3aed227aa4d.
+
+## 2026-12-23T21:35:08Z — Metadata review batch 045: sql/data/261_metadata_pearson_credits_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch045-credit-preview sql/data/261_metadata_pearson_credits_preview.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 260–262; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch045-credit-preview.
+- Base Git commit: f54309c7d79519348a118f0412133131d3aa21ed.
+
+## 2026-12-23T21:35:08Z — Metadata review batch 045: sql/data/261_metadata_pearson_credits.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch045-credit-apply sql/data/261_metadata_pearson_credits.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 260–262; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch045-credit-apply.
+- Base Git commit: f54309c7d79519348a118f0412133131d3aa21ed.
+
+## 2026-12-23T21:35:08Z — Metadata review batch 045: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch045-credit-validate sql/10_validate_database.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 260–262; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch045-credit-validate.
+- Base Git commit: f54309c7d79519348a118f0412133131d3aa21ed.
+
+## 2026-12-23T21:35:09Z — Metadata review batch 045: sql/data/262_metadata_final_dated_isbn_preview.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch045-preview sql/data/262_metadata_final_dated_isbn_preview.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 260–262; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch045-preview.
+- Base Git commit: f54309c7d79519348a118f0412133131d3aa21ed.
+
+## 2026-12-23T21:35:09Z — Metadata review batch 045: sql/data/262_metadata_final_dated_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch045-apply sql/data/262_metadata_final_dated_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 260–262; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch045-apply.
+- Base Git commit: f54309c7d79519348a118f0412133131d3aa21ed.
+
+## 2026-12-23T21:35:10Z — Metadata review batch 045: sql/10_validate_database.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch045-validate sql/10_validate_database.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 260–262; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch045-validate.
+- Base Git commit: f54309c7d79519348a118f0412133131d3aa21ed.
+
+## 2026-12-23T21:35:12Z — Metadata review batch 045: sql/diagnostics/audit_reviewed_metadata.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch045-audit sql/diagnostics/audit_reviewed_metadata.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 260–262; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch045-audit.
+- Base Git commit: f54309c7d79519348a118f0412133131d3aa21ed.
+
+## 2026-12-23T21:35:12Z — Metadata review batch 045: sql/diagnostics/audit_remaining_dated_isbn.sql
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch045-diagnostic sql/diagnostics/audit_remaining_dated_isbn.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 260–262; no production or archive changes.
+- Result: SUCCESS (exit 0); runner output in test directory batch045-diagnostic.
+- Base Git commit: f54309c7d79519348a118f0412133131d3aa21ed.
+
+## 2026-12-23T21:35:34Z — Final metadata checkpoint counts and fingerprints
+
+- Command: `python3 scripts/review/run_standalone_author_review.py /tmp/bib-metadata-pg17/root/usr/lib/postgresql/17/bin /tmp/bib-metadata-pg17/cluster /tmp/bib-metadata-pg17/batch045-final sql/diagnostics/audit_metadata_final_checkpoint.sql`.
+- Dependencies: isolated PostgreSQL 17 checkpoint, migrations 214–262.
+- Result: SUCCESS (exit 0); runner output in batch045-final.
+- Base Git commit: f54309c7d79519348a118f0412133131d3aa21ed.
+
+- 2026-12-24T10:12:03Z — Reprise metadata: `bash scripts/bash/rebuild_metadata_checkpoint_262.sh ../bib-pg17-20261224`; isolated test, parent 608831a; exit 0. SUCCESS: verified dump, replayed migrations 214–262, validation and audit; output retained in test workspace.
+- 2026-12-24 — Rebuild verification: `sha256sum -c dump/agregation-reviewed-2310.dump.sha256` from repository root failed because checksum filename is relative to the dump directory; no data modified. Retried successfully in `scripts/bash/rebuild_metadata_checkpoint_262.sh`. Read-only audit output verified counts 2310/3082/3211/564/1178/3739 and previous protected fingerprints. Examined undated publisher candidates and original evidence using saved `sql/diagnostics/audit_reviewed_metadata.sql` output; no automatic edits from source titles.
+
+- 2026-12-24T10:13:45Z — Metadata 263: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch046 sql/data/263_metadata_undated_imprints_preview.sql sql/data/263_metadata_undated_imprints.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test, parent 608831a; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. Thirteen publishers filled, all other book fields and protected source/inventory/author/credit fingerprints unchanged.
+
+- 2026-12-24T10:15:47Z — Authority inspection: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/inspect047 sql/diagnostics/inspect_undated_review_authorities.sql`; isolated test metadata checkpoint 263, exit 0. SUCCESS: read-only sources, author links and identifier inspection.
+
+- 2026-12-24T10:16:29Z — Metadata 264: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch047 sql/data/264_metadata_verified_authority_and_isbn_preview.sql sql/data/264_metadata_verified_authority_and_isbn.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 263; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. One ISBN, one edition and one author link corrected; all original data and other credits protected.
+
+- 2026-12-24T10:25:59Z — Undated roster inspection: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/inspect048 sql/diagnostics/inspect_undated_imprint_rosters.sql`; isolated test checkpoint 264; exit 0. SUCCESS: read-only source and authority links inspected.
+
+- 2026-12-24T10:27:10Z — Metadata 265: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch048 sql/data/265_metadata_undated_imprints_and_rosters_preview.sql sql/data/265_metadata_undated_imprints_and_rosters.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 264, parent d9bf4f5; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 22 publishers filled, one explicit edition recorded, six verified existing author links added; all other record fields, original source, stock and author authorities protected.
+
+- 2026-12-24T10:46:10Z — Source-reference inspection: `pdftotext -layout data/original/pdf/github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.pdf ../bib-pg17-20261224/naereen-references-20261224.txt`; local source PDF, exit 0. Read-only evidence extraction, no database changes.
+
+- 2026-12-24T10:46:55Z — Dated metadata inspection: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/inspect049 sql/diagnostics/inspect_dated_missing_imprints.sql`; isolated test checkpoint 265; exit 0. SUCCESS: read-only authority and citation provenance.
+
+- 2026-12-24T10:48:12Z — CYU cover links: `python3 scripts/review/extract_cyu_cover_evidence.py data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.html > ../bib-pg17-20261224/cyu-049-print.jsonl`; exit 0. Read-only archived guide link extraction.
+
+- 2026-12-24T10:48:12Z — CYU digital cover links: `python3 scripts/review/extract_cyu_ebook_evidence.py data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.html > ../bib-pg17-20261224/cyu-049-digital.jsonl`; exit 0. Read-only archived guide link extraction.
+
+- 2026-12-24T10:49:52Z — Metadata 266: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch049 sql/data/266_metadata_dated_imprints_and_rosters_preview.sql sql/data/266_metadata_dated_imprints_and_rosters.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 265, parent f87e8b5; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 20 publishers, nine ISBNs, four edition labels, one date correction, three authorities and 17 author links; original citations and stock preserved.
+
+- 2026-12-24T11:09:28Z — Metadata 267: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch050 sql/data/267_metadata_irems_oral_imprints_preview.sql sql/data/267_metadata_irems_oral_imprints.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 266, parent 154f866; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 24 publishers, four ISBNs, two edition labels; citations, stock, authors and credits protected.
+
+- 2026-12-24T11:27:26Z — Metadata 268: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch051 sql/data/268_metadata_classic_imprints_and_identifiers_preview.sql sql/data/268_metadata_classic_imprints_and_identifiers.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 267, parent bd1d606; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 13 publishers, one valid ISBN and one edition label; all raw citations, stock, authors and credits protected.
+
+- 2026-12-24T11:39:51Z — Metadata 269: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch052 sql/data/269_metadata_french_imprints_and_rosters_preview.sql sql/data/269_metadata_french_imprints_and_rosters.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 268, parent 55792a9; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 25 publishers and 12 existing-author links; original citations, stock and authority identities protected.
+
+- 2026-12-24T11:56:57Z — CS metadata provenance: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/inspect053 sql/diagnostics/inspect_cs_metadata_authorities.sql`; isolated test at 269, parent 55ef19e; exit 0. SUCCESS: read-only contributor authorities and source filenames.
+
+- 2026-12-24T11:57:48Z — Metadata 270: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch053 sql/data/270_metadata_cs_imprints_and_rosters_preview.sql sql/data/270_metadata_cs_imprints_and_rosters.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 269, parent 55ef19e; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. Ten publishers, one edition and nine contributor links (three new authorities); original records, citations and stock preserved.
+
+- 2026-12-24T12:18:41Z — CS original document identity check: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/inspect054 sql/diagnostics/inspect_cs_metadata_original_documents.sql`; isolated test at 270, parent 00d1517; exit 0. SUCCESS: read-only identity and duplicate candidate inspection.
+
+- 2026-12-24T12:19:44Z — Metadata 271 attempt: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch054 sql/data/271_metadata_cs_original_documents_preview.sql sql/data/271_metadata_cs_original_documents.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test at 270, parent 00d1517, exit 1. FAILURE: rollback preview stopped at possible existing-author authority guard; no apply performed. Inspection confirms Henry D. Shapiro is distinct from Harold N. Shapiro (authority 882); refine the guard for this confirmed pair only.
+
+- 2026-12-24T12:19:53Z — Metadata 271: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch054retry sql/data/271_metadata_cs_original_documents_preview.sql sql/data/271_metadata_cs_original_documents.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 270, parent 00d1517, exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 19 publishers, four added contributor links (three authorities), one corrected author link and title, one identified volume/subtitle and unresolved contributor resolved. All original records, citation/stock fingerprints preserved.
+
+- 2026-12-24T12:40:05Z — Metadata 272: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch055 sql/data/272_metadata_math_imprints_preview.sql sql/data/272_metadata_math_imprints.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 271, parent 246963e; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 19 publishers filled; all other record fields, raw citations, stock, authors and credits protected.
+
+- 2026-12-24T12:55:11Z — Metadata 273: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch056 sql/data/273_metadata_math_imprints_article_credit_preview.sql sql/data/273_metadata_math_imprints_article_credit.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 272, parent 0de7a5f; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 26 publishers, one existing-author link, one article title and year corrected with DOI documented; original sources, stock and other fields preserved.
+
+- 2026-12-24T13:12:34Z — Metadata 274: \`python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch057 sql/data/274_metadata_math_imprints_preview.sql sql/data/274_metadata_math_imprints.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql\`; isolated test after step 273, parent 491a6ec; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 20 publishers filled; all other record fields, raw citations, stock, authors and credits protected.
+
+- 2026-12-24T13:34:51Z — Metadata 275: \`python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch058 sql/data/275_metadata_math_imprints_preview.sql sql/data/275_metadata_math_imprints.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql\`; isolated test after step 274, parent 11ae74c; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 21 publishers, one edition and one year filled; all other record fields, raw citations, stock, authors and credits protected.
+
+- 2026-12-24T13:54:49Z — Metadata 276: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch059 sql/data/276_metadata_math_imprints_preview.sql sql/data/276_metadata_math_imprints.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 275, parent 61209d1; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 21 publishers, seven dates and six edition labels filled; record, raw citation, stock and contributor counts and fingerprints preserved.
+
+- 2026-12-24T14:08:12Z — OCR and roster inspection: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/inspect060 sql/diagnostics/inspect_metadata_ocr_roster.sql`; isolated test at 276, parent 5c91d79; exit 0. SUCCESS: read-only inspected current titles, publishers, contributors and source rows.
+
+- 2026-12-24T14:09:20Z — Metadata 277: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch060 sql/data/277_metadata_ocr_and_rosters_preview.sql sql/data/277_metadata_ocr_and_rosters.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 276, parent 5c91d79; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 15 missing publishers, six publisher corrections, one title correction, one author authority correction, one new authority, 14 contributor links. Original raw citations and stock fingerprints preserved.
+
+- 2026-12-24T14:31:10Z — Metadata 278 first preview: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch061 sql/data/278_metadata_math_imprints_and_edition_preview.sql sql/data/278_metadata_math_imprints_and_edition.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test at 277, parent 16d0357, exit 1. FAILURE: SQL syntax error at BEGIN in preview; apply not run. Inspect and correct SQL.
+
+- 2026-12-24T14:32:10Z — Metadata 278 retry: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch061retry sql/data/278_metadata_math_imprints_and_edition_preview.sql sql/data/278_metadata_math_imprints_and_edition.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 277, parent 16d0357, exit 0. SUCCESS after fixing dollar-quote delimiter; failed preview retained in sql/diagnostics/attempts/278_metadata_math_imprints_and_edition_preview_failed.sql. Rollback preview, guarded apply, global validation and audit completed. 32 publishers, five years, one new edition and five existing edition labels normalized, one existing contributor link. Original raw citations and stock fingerprints preserved.
+
+- 2026-12-24T14:43:40Z — Ciarlet/Pearson contributor inspection: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/inspect062 sql/diagnostics/inspect_metadata_ciarlet_pearson_l1.sql`; isolated test at 278, parent 2b913ad; exit 0. SUCCESS: read-only inspected author authorities, credits and original source rows.
+
+- 2026-12-24T14:45:41Z — Metadata 279: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch062 sql/data/279_metadata_math_imprints_rosters_preview.sql sql/data/279_metadata_math_imprints_rosters.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 278, parent 2b913ad; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 34 publishers, five years, five existing edition labels clarified, seven contributor links and one new author authority. Original source and stock fingerprints preserved.
+
+- 2026-12-24T14:59:08Z — Metadata 280: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch063 sql/data/280_metadata_math_imprints_preview.sql sql/data/280_metadata_math_imprints.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 279, parent b3889aa; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. Eleven publishers filled, two publication years supplied and one existing edition label clarified. Original records, citations, stock and contributor fingerprints preserved.
+
+- 2026-12-24T15:18:04Z — Metadata 281: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch064 sql/data/281_metadata_math_imprints_preview.sql sql/data/281_metadata_math_imprints.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 280, parent eb6587c; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 23 publishers filled; all other record fields, raw citations, stock, authors and credits protected.
+
+- 2026-12-24T15:38:17Z — Metadata 282: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch065 sql/data/282_metadata_math_imprints_preview.sql sql/data/282_metadata_math_imprints.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 281, parent b2df325; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 17 publishers, six years and six edition labels supplied, no other metadata, source rows or stock changed.
+
+- 2026-12-24T15:56:12Z — Licence 2 and Chaos contributor inspection: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/inspect066 sql/diagnostics/inspect_metadata_licence2_chaos.sql`; isolated test at 282, parent 0f0cfa9; exit 0. SUCCESS: read-only inspected authority identities, contributor links, raw citations.
+
+- 2026-12-24T15:57:29Z — Metadata 283: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch066 sql/data/283_metadata_imprints_licence_chaos_preview.sql sql/data/283_metadata_imprints_licence_chaos.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 282, parent 0f0cfa9; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 18 publishers, one date and four contributor links (two new author authorities); one previously unattributed notice partially credited. Source rows, stock and prior credits preserved.
+
+- 2026-12-24T16:17:42Z — Computer science contributor inspection: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/inspect067 sql/diagnostics/inspect_metadata_cs_rosters_067.sql`; isolated test at 283, parent aefba67; exit 0. SUCCESS: read-only inspected authority identities and target metadata.
+
+- 2026-12-24T16:18:35Z — Metadata 284: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch067 sql/data/284_metadata_cs_rosters_preview.sql sql/data/284_metadata_cs_rosters.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 283, parent aefba67; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. Nine publishers, two dates, 21 contributor links and four new authorities. All original source, stock and prior credits preserved.
+
+- 2026-12-24T16:40:27Z — Computer science imprint and authority inspection: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/inspect068 sql/diagnostics/inspect_metadata_cs_068.sql`; isolated test at 284, parent 0e71f2b; exit 0. SUCCESS: read-only inspected target titles, contributors, edition labels and authority identities.
+
+- 2026-12-24T16:41:45Z — Metadata 285: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch068 sql/data/285_metadata_cs_imprints_editions_preview.sql sql/data/285_metadata_cs_imprints_editions.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 284, parent 0e71f2b; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 22 publishers, three years, two clarified edition labels, five contributor links, two new authorities and one title correction. Original source and stock fingerprints preserved.
+
+- 2026-12-24T16:58:15Z — Metadata 286 inspection attempt: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/inspect069 sql/diagnostics/inspect_metadata_imprints_069.sql`; isolated test at 285, parent a5b45e8. FAILURE: backend exit 0 but query referenced additional_authors in view book, where it is not exposed. No changes. Exact failed script retained under diagnostics/attempts.
+
+- 2026-12-24T16:58:21Z — Metadata 286 inspection retry: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/inspect069_retry sql/diagnostics/inspect_metadata_imprints_069.sql`; isolated test at 285, parent a5b45e8; exit 0. SUCCESS: confirmed target records, existing Jean Lefebvre authority, no Ligier or Temam authority, no equivalent Guénard ISBN. Read-only.
+
+- 2026-12-24T16:59:07Z — Metadata 286: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch069 sql/data/286_metadata_math_imprints_credits_preview.sql sql/data/286_metadata_math_imprints_credits.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 285, parent a5b45e8; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. Twelve publishers, one date, one ISBN, three contributor links and two new author authorities. Zanella roster is flagged partial because Lazard occurs only in later editions. All original source, stock and prior credits preserved.
+
+- 2026-12-24T17:15:13Z — Full source-roster inspection: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/inspect070 sql/diagnostics/inspect_metadata_source_rosters_070.sql`; isolated 286, parent 4b241fb; exit 0. SUCCESS: confirmed exact Besson references on 1838 and 1874, positions and authorities; no contradicting dated citation, no Lazard authority, Motwani already present. Read-only.
+
+- 2026-12-24T17:16:32Z — Linked-document target inspection: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/inspect_patrois070 sql/diagnostics/inspect_metadata_patrois_070.sql`; isolated 286, parent 4b241fb; exit 0. SUCCESS: confirmed undated Patrois records, existing Rombaldi authority and original source links. Read-only.
+
+- 2026-12-24T17:17:10Z — Exact Patrois linked-source inspection: `python3 scripts/review/inspect_patrois_linked_documents.py data/original/html/nicolas.patrois.free.fr__maths__agregation__index.xhtml ../bib-pg17-20261224/patrois-documents 0 35`; output retained in isolated scratch log. Dependencies curl, pdfinfo, pdftotext and saved bibliography HTML. Exit 0; PARTIAL: 34/35 PDF links retrieved and first pages inspected, Bernstein link HTTP 404. No catalog changes. Title-page visual inspection for Moret-Bailly and additional PDF page checks confirmed explicit dates and titles; no creation timestamps used as publication dates.
+
+- 2026-12-24T17:18:56Z — Metadata 287: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch070 sql/data/287_metadata_linked_documents_preview.sql sql/data/287_metadata_linked_documents.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 286, parent 4b241fb; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 30 linked records enriched, 29 exact titles, 18 dates, 10 version/academic-year labels, one publisher, three contributor links (one new authority); one existing position changed to preserve source order. Original source and stock fingerprints preserved.
+
+- 2026-12-24T17:31:20Z — Remaining Patrois original links: `python3 scripts/review/inspect_patrois_linked_documents.py data/original/html/nicolas.patrois.free.fr__maths__agregation__index.xhtml ../bib-pg17-20261224/patrois-documents 35 100`; isolated scratch output, parent 7d8c490. Exit 0; PARTIAL: 42 PDFs inspected, 3 failed (two HTTP 404 and one response not PDF). No database changes.
+
+- 2026-12-24T17:31:20Z — Supplemental Patrois sources: `python3 scripts/review/inspect_patrois_supplemental.py ../bib-pg17-20261224/patrois-documents`; isolated scratch output; parent 7d8c490. Exit 0, SUCCESS: corrected Bernstein link returned exact three-author manuscript, original PostScript retrieved and converted using Ghostscript -dSAFER, identified title and author Étienne Mann. No database changes.
+
+- 2026-12-24T17:32:14Z — Remaining linked records and author authority inspection: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/inspect_patrois071 sql/diagnostics/inspect_metadata_patrois_071.sql`; isolated 287, parent 7d8c490; exit 0. SUCCESS: confirmed undated Patrois records, original source IDs and absence of matching Mann, Ludwig and Larroche authorities. Read-only.
+
+- 2026-12-24T17:32:42Z — Hamzaoui mislabeled PostScript: `bash scripts/review/inspect_patrois_hamzaoui.sh`; isolated scratch output, parent 7d8c490. Exit 0, SUCCESS: PDF-named link was PostScript, converted in Ghostscript safe mode and title page explicitly confirms the 1993 Montréal master’s thesis. No database changes.
+
+- 2026-12-24T17:33:51Z — Metadata 288: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch071 sql/data/288_metadata_remaining_linked_documents_preview.sql sql/data/288_metadata_remaining_linked_documents.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 287, parent 7d8c490; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 40 linked notices enriched, 35 exact title changes, 24 dates, 11 edition/version labels and three new contributor authorities/links, one partial roster. Original source and stock fingerprints preserved.
+
+- 2026-12-24T17:54:17Z — Full Le Barbenchon source bibliography: `bash scripts/review/inspect_le_barbenchon_bibliography.sh ../bib-pg17-20261224/le-barbenchon-source`; isolated scratch, parent c111fe7. Exit 0, SUCCESS: source 528-page PDF retrieved, bibliography extracted, 19 exact references matched to original citation keys. No database changes.
+
+- 2026-12-24T17:55:06Z — Metadata 289: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch072 sql/data/289_metadata_original_reference_keys_preview.sql sql/data/289_metadata_original_reference_keys.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 288, parent c111fe7; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 25 notices, 16 publishers filled, 19 dates, 6 version/edition labels, 20 normalized titles, two existing-author links. All raw citations and inventory unchanged. No ISBN assignment to undetermined media.
+
+- 2026-12-24T18:16:38Z — Metadata 290: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch073 sql/data/290_metadata_laura_gay_bibliography_preview.sql sql/data/290_metadata_laura_gay_bibliography.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 289, parent 3c331c5; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 28 notices, 26 publishers supplied, six title corrections, one year, one expanded edition label, five existing-author links and one partial author roster. Original raw citations and inventory unchanged.
+
+- 2026-12-24T18:34:01Z — Metadata 291: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch074 sql/data/291_metadata_probability_and_monier_preview.sql sql/data/291_metadata_probability_and_monier.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 290, parent 7135740; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 28 notices, 24 publishers filled, two publisher corrections, two online labels, one date and one existing-author link. No original source or stock changes.
+
+- 2026-12-24T18:44:16Z — Metadata 292: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch075 sql/data/292_metadata_remaining_print_imprints_preview.sql sql/data/292_metadata_remaining_print_imprints.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 291, parent d912a35; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. Twelve publishers filled, revised edition of Lidl/Niederreiter clarified and its original publication year supplied. All raw citations, inventory and contributor data preserved.
+
+- 2026-12-24T19:02:45Z — Metadata 293: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch076 sql/data/293_metadata_scribd_print_imprints_preview.sql sql/data/293_metadata_scribd_print_imprints.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated test after step 292, parent b1eeeb5; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. 25 publishers filled and four original publication years for explicitly cited editions or fascicles. All raw citations, inventory and contributor data preserved.
+
+## 2026-12-24T19:17:24Z — Extract Lamboley source annotations
+- Script: `scripts/review/inspect_lamboley_links.py`. Command: `python3 scripts/review/inspect_lamboley_links.py data/original/pdf/webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.pdf`.
+- Environment: isolated review; PyMuPDF 1.26.6. Exit 0; 169 lines of exact source links. Base commit 244ea334.
+
+## 2026-12-24T19:18:32Z — Retrieve exact linked courses
+- Script: `scripts/review/download_lamboley_courses.py`. Command: `python3 scripts/review/download_lamboley_courses.py data/original/pdf/webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.pdf ../bib-pg17-20261224/lamboley-courses`. Dependency: inspect_patrois_linked_documents.py, curl, Poppler, PyMuPDF. Isolated review; exit 0, 2 PDFs inspected, 8 failures. Base 244ea334.
+
+- 2026-12-24T19:19:50Z — Metadata 294: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch077 sql/data/294_metadata_lamboley_courses_preview.sql sql/data/294_metadata_lamboley_courses.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated PG17 test after 293, parent 244ea334; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. Nine notices, five course dates and eight clarified online labels. All raw citations, inventory and contributor data preserved.
+
+- 2026-12-24T19:36:15Z — Metadata 295: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch078 sql/data/295_metadata_explicit_edition_years_preview.sql sql/data/295_metadata_explicit_edition_years.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`; isolated PG17 test after 294, parent c51a434; exit 0. SUCCESS: rollback preview, guarded apply, global validation and audit completed. Fifteen explicitly identified edition or volume original years; eight edition labels clarified. All raw citations, inventory and contributor data preserved.
+
+## 2026-12-24 19:50:51 UTC — Historical jury report retrieval
+
+- Script: `scripts/review/extract_jury_2019.py`.
+- Command: `python3 scripts/review/extract_jury_2019.py ../bib-pg17-20261224/jury-2019`.
+- Dependencies: official public 2019 jury PDF, curl, pdftotext. Target: isolated review files (no database writes).
+- SUCCESS (exit 0): SHA-256 890f08a9975f79656239304f2da31b0a988cbeea9b7fc33bd98ea261f57a8776, 372 ISBN-bearing candidate lines. Candidate lines are not validated identifiers.
+- Base commit: c01004034fb7230a6549b3430cb2cfc3104eddf9.
+
+## 2026-12-24 19:51:09 UTC — Match historical jury identifiers to current references
+
+- Script: `scripts/review/match_jury_2019.py`.
+- Command: `python3 scripts/review/match_jury_2019.py ../bib-pg17-20261224/jury-2019/jury-2019.txt ../bib-pg17-20261224/batch078/04-audit_reviewed_metadata.log > ../bib-pg17-20261224/jury-2019/matches.jsonl`.
+- Target: isolated read-only candidate review; dependencies: extracted public report and checkpoint after migration 295.
+- SUCCESS (exit 0): 309 parsed ISBN rows compared to 2,310 notices, candidate matches require manual corroboration; layout parsing can miss multiline rows.
+- Base commit: c01004034fb7230a6549b3430cb2cfc3104eddf9.
+
+## 2026-12-24 19:51:48 UTC — Historical jury identifier guarded migration 296
+
+- Command: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch079 sql/data/296_metadata_historical_jury_identifiers_preview.sql sql/data/296_metadata_historical_jury_identifiers.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`.
+- Target: isolated PostgreSQL 17 review cluster, base c01004034fb7230a6549b3430cb2cfc3104eddf9.
+- SUCCESS (exit 0): rollback preview, application, global validation and both audits reported SUCCESS; four ISBNs, one date; guarded records, original raw imports, citation, inventory and author fingerprints unchanged.
+
+## 2026-12-24 20:07:52 UTC — Historical jury print works, guarded migration 297
+
+- Command: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch080 sql/data/297_metadata_historical_jury_print_works_preview.sql sql/data/297_metadata_historical_jury_print_works.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`.
+- Target: isolated PostgreSQL 17 review cluster, base 66b63da074c8b85328508ca8f142341c20449da3.
+- SUCCESS (exit 0): rollback preview, application, global validation and both audits reported SUCCESS; six ISBNs and six original publication years. Guarded records, raw imports, citation, inventory and author fingerprints unchanged.
+
+## 2026-12-24 20:21:58 UTC — Verify Shapiro physical citation against original 2026 jury PDF
+
+- Script: `scripts/review/inspect_jury_2026_shapiro.py`. Command: `python3 scripts/review/inspect_jury_2026_shapiro.py`.
+- Dependencies: repository jury PDF and pdftotext. Target: read-only local source.
+- SUCCESS (exit 0): PDF page 183 identifies SHAPIRO H.N., Introduction to the theory of numbers, Dover, one declaration; p171 identifies distinct Hardy title. No stock changes.
+- Base commit: 2f4832dad84ea885f0402a867aa5c7adfd8830cd.
+
+## 2026-12-24 20:22:16 UTC — Historical jury remaining identifiers, guarded migration 298
+
+- Command: `python3 scripts/review/run_standalone_author_review.py ../bib-pg17-20261224/root/usr/lib/postgresql/17/bin ../bib-pg17-20261224/cluster ../bib-pg17-20261224/batch081 sql/data/298_metadata_historical_jury_remaining_identifiers_preview.sql sql/data/298_metadata_historical_jury_remaining_identifiers.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`.
+- Target: isolated PostgreSQL 17 review cluster, base 2f4832dad84ea885f0402a867aa5c7adfd8830cd.
+- SUCCESS (exit 0): rollback preview, application, global validation and both audits reported SUCCESS; two ISBNs and two publication years. Guarded records, raw imports, citation, inventory and author fingerprints unchanged.
+
+## 2026-12-26 08:39:46 UTC — Rebuild and restore metadata checkpoint 320
+
+- Isolated PostgreSQL test, base 05a795efb34c24bc49c2e43033f04596335317e3. Command: `bash scripts/bash/export_metadata_checkpoint_320.sh ../pg/root/usr/lib/postgresql/17/bin ../export320`. Private logs in /tmp/catalogue320.KV956K2Q.
+- Tools: pg_dump (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1). Input: dump/agregation-reviewed-2310.dump (213).
+- 2026-12-26 08:39:47 UTC — FAILURE (exit 1) during initialization. No release. Inspect private logs in /tmp/catalogue320.KV956K2Q.
+- Environment prefix for the command above: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu"` (unpacked Debian libpq5, postgresql-17 and postgresql-client-17 17.12-0+deb13u1). SHA-256 and initdb passed. pg_ctl failed: Unix socket creation not permitted. No database restored or SQL applied. Cluster retained.
+
+## 2026-12-26 08:40:00 UTC — Test-only loopback transport
+
+- Base 05a795efb34c24bc49c2e43033f04596335317e3. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/check_editorial_export_transport.sh ../pg/root/usr/lib/postgresql/17/bin /tmp/catalogue320.KV956K2Q/cluster /tmp/catalogue320.KV956K2Q/loopback.log`.
+- SUCCESS (exit 0), PostgreSQL 17.12 started and stopped, pg_isready detected the server. Host authentication rejected the probe as configured. No SQL or migrations. Use SCRAM on a new loopback-only cluster.
+
+## 2026-12-26 08:40:16 UTC — Rebuild and restore metadata checkpoint 320
+
+- Isolated PostgreSQL test, base 5cb81c48f12ef1a6a99d971426535957d10cffd4. Command: `bash scripts/bash/export_metadata_checkpoint_320.sh ../pg/root/usr/lib/postgresql/17/bin ../export320`. Private logs in /tmp/catalogue320.LwgIwcUh.
+- Tools: pg_dump (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1). Input: dump/agregation-reviewed-2310.dump (213).
+- 2026-12-26 08:40:17 UTC — FAILURE (exit 1) during initialization. No release. Inspect private logs in /tmp/catalogue320.LwgIwcUh.
+- Full command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/export_metadata_checkpoint_320.sh ../pg/root/usr/lib/postgresql/17/bin ../export320`. initdb treated "-" as a literal file name. No server started or SQL applied.
+
+## 2026-12-26 08:40:24 UTC — Rebuild and restore metadata checkpoint 320
+
+- Isolated PostgreSQL test, base 034d01b902df0710b7b26191b7415dd5ddb15ed1. Command: `bash scripts/bash/export_metadata_checkpoint_320.sh ../pg/root/usr/lib/postgresql/17/bin ../export320`. Private logs in /tmp/catalogue320.0sUfJw4r.
+- Tools: pg_dump (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1). Input: dump/agregation-reviewed-2310.dump (213).
+- 2026-12-26 08:40:25 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/createdb -T template0 enriched`
+- 2026-12-26 08:40:25 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/pg_restore -1 --no-owner --no-acl -d enriched dump/agregation-reviewed-2310.dump`
+- 2026-12-26 08:40:25 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/diagnostics/verify_213_lelong.sql`
+- 2026-12-26 08:40:26 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/diagnostics/reviewed_catalogue_fingerprints.sql`
+- 2026-12-26 08:40:26 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/214_metadata_isbn.sql`
+- 2026-12-26 08:40:27 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/215_metadata_isbn.sql`
+- 2026-12-26 08:40:27 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/216_metadata_credits.sql`
+- 2026-12-26 08:40:27 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/217_metadata_cyu_credits.sql`
+- 2026-12-26 08:40:27 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/218_metadata_new_authorities.sql`
+- 2026-12-26 08:40:28 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/219_metadata_source_credits.sql`
+- 2026-12-26 08:40:28 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/220_metadata_full_author_lists.sql`
+- 2026-12-26 08:40:28 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/221_metadata_hk_rosters.sql`
+- 2026-12-26 08:40:28 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/222_metadata_hk_rosters.sql`
+- 2026-12-26 08:40:29 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/223_metadata_cyu_print.sql`
+- 2026-12-26 08:40:29 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/224_metadata_cyu_print.sql`
+- 2026-12-26 08:40:29 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/225_metadata_dated_isbn.sql`
+- 2026-12-26 08:40:30 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/226_metadata_digital_isbn.sql`
+- 2026-12-26 08:40:30 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/227_metadata_dated_print.sql`
+- 2026-12-26 08:40:30 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/228_metadata_dated_print.sql`
+- 2026-12-26 08:40:30 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/229_metadata_dated_print.sql`
+- 2026-12-26 08:40:31 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/230_metadata_partial_rosters.sql`
+- 2026-12-26 08:40:31 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/231_metadata_partial_rosters.sql`
+- 2026-12-26 08:40:31 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/232_metadata_albert_roster.sql`
+- 2026-12-26 08:40:31 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/233_metadata_print_identifiers.sql`
+- 2026-12-26 08:40:32 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/234_metadata_imprints_and_coauthors.sql`
+- 2026-12-26 08:40:32 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/235_metadata_deschamps_roster.sql`
+- 2026-12-26 08:40:33 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/236_metadata_dated_titles.sql`
+- 2026-12-26 08:40:34 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/237_metadata_unflagged_coauthors.sql`
+- 2026-12-26 08:40:34 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/238_metadata_l3_rosters.sql`
+- 2026-12-26 08:40:34 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/239_metadata_cassini_lecture_credits.sql`
+- 2026-12-26 08:40:35 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/240_metadata_l2_rosters.sql`
+- 2026-12-26 08:40:35 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/241_metadata_dated_physical_isbn.sql`
+- 2026-12-26 08:40:35 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/242_metadata_dated_physical_isbn.sql`
+- 2026-12-26 08:40:35 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/243_metadata_dated_physical_isbn.sql`
+- 2026-12-26 08:40:36 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/244_metadata_dated_physical_isbn.sql`
+- 2026-12-26 08:40:36 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/245_metadata_dated_physical_isbn.sql`
+- 2026-12-26 08:40:36 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/246_metadata_edition_identifiers.sql`
+- 2026-12-26 08:40:37 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/247_metadata_edition_identifiers.sql`
+- 2026-12-26 08:40:37 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/248_metadata_edition_credits.sql`
+- 2026-12-26 08:40:37 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/249_metadata_historical_isbn.sql`
+- 2026-12-26 08:40:37 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/250_metadata_historical_isbn.sql`
+- 2026-12-26 08:40:38 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/251_metadata_historical_isbn.sql`
+- 2026-12-26 08:40:38 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/252_metadata_historical_credit_corrections.sql`
+- 2026-12-26 08:40:38 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/253_metadata_historical_isbn.sql`
+- 2026-12-26 08:40:38 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/254_metadata_historical_isbn.sql`
+- 2026-12-26 08:40:39 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/255_metadata_modern_isbn.sql`
+- 2026-12-26 08:40:39 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/256_metadata_modern_isbn.sql`
+- 2026-12-26 08:40:39 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/257_metadata_modern_isbn.sql`
+- 2026-12-26 08:40:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/258_metadata_modern_isbn.sql`
+- 2026-12-26 08:40:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/259_metadata_objectif_credits.sql`
+- 2026-12-26 08:40:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/260_metadata_modern_isbn.sql`
+- 2026-12-26 08:40:41 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/261_metadata_pearson_credits.sql`
+- 2026-12-26 08:40:41 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/262_metadata_final_dated_isbn.sql`
+- 2026-12-26 08:40:42 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/263_metadata_undated_imprints.sql`
+- 2026-12-26 08:40:42 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/264_metadata_verified_authority_and_isbn.sql`
+- 2026-12-26 08:40:43 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/265_metadata_undated_imprints_and_rosters.sql`
+- 2026-12-26 08:40:43 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/266_metadata_dated_imprints_and_rosters.sql`
+- 2026-12-26 08:40:43 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/267_metadata_irems_oral_imprints.sql`
+- 2026-12-26 08:40:43 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/268_metadata_classic_imprints_and_identifiers.sql`
+- 2026-12-26 08:40:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/269_metadata_french_imprints_and_rosters.sql`
+- 2026-12-26 08:40:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/270_metadata_cs_imprints_and_rosters.sql`
+- 2026-12-26 08:40:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/271_metadata_cs_original_documents.sql`
+- 2026-12-26 08:40:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/272_metadata_math_imprints.sql`
+- 2026-12-26 08:40:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/273_metadata_math_imprints_article_credit.sql`
+- 2026-12-26 08:40:45 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/274_metadata_math_imprints.sql`
+- 2026-12-26 08:40:45 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/275_metadata_math_imprints.sql`
+- 2026-12-26 08:40:45 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/276_metadata_math_imprints.sql`
+- 2026-12-26 08:40:46 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/277_metadata_ocr_and_rosters.sql`
+- 2026-12-26 08:40:46 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/278_metadata_math_imprints_and_edition.sql`
+- 2026-12-26 08:40:46 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/279_metadata_math_imprints_rosters.sql`
+- 2026-12-26 08:40:46 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/280_metadata_math_imprints.sql`
+- 2026-12-26 08:40:47 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/281_metadata_math_imprints.sql`
+- 2026-12-26 08:40:47 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/282_metadata_math_imprints.sql`
+- 2026-12-26 08:40:48 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/283_metadata_imprints_licence_chaos.sql`
+- 2026-12-26 08:40:48 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/284_metadata_cs_rosters.sql`
+- 2026-12-26 08:40:48 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/285_metadata_cs_imprints_editions.sql`
+- 2026-12-26 08:40:49 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/286_metadata_math_imprints_credits.sql`
+- 2026-12-26 08:40:49 UTC — FAILURE (exit 3) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/287_metadata_linked_documents.sql`
+- 2026-12-26 08:40:49 UTC — FAILURE (exit 3) during /workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/287_metadata_linked_documents.sql . No release. Inspect private logs in /tmp/catalogue320.0sUfJw4r.
+- Full command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/export_metadata_checkpoint_320.sh ../pg/root/usr/lib/postgresql/17/bin ../export320`. Restored 213, applied 214–286 successfully. Step 287 line 49: Roster precondition failed. Cluster stopped. No archive generated.
+
+## 2026-12-26 08:41:14 UTC — Rebuild and restore metadata checkpoint 320
+
+- Isolated PostgreSQL test, base efc4d3ee6074efcefa010cd2069f3ceef593b058. Command: `bash scripts/bash/export_metadata_checkpoint_320.sh ../pg/root/usr/lib/postgresql/17/bin ../export320`. Private logs in /tmp/catalogue320.VI8q1Tp0.
+- Tools: pg_dump (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1). Input: dump/agregation-reviewed-2310.dump (213).
+- 2026-12-26 08:41:16 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/createdb -T template0 enriched`
+- 2026-12-26 08:41:16 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/pg_restore -1 --no-owner --no-acl -d enriched dump/agregation-reviewed-2310.dump`
+- 2026-12-26 08:41:16 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/diagnostics/verify_213_lelong.sql`
+- 2026-12-26 08:41:16 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/diagnostics/reviewed_catalogue_fingerprints.sql`
+- 2026-12-26 08:41:16 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/214_metadata_isbn.sql`
+- 2026-12-26 08:41:17 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/215_metadata_isbn.sql`
+- 2026-12-26 08:41:17 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/216_metadata_credits.sql`
+- 2026-12-26 08:41:17 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/217_metadata_cyu_credits.sql`
+- 2026-12-26 08:41:18 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/218_metadata_new_authorities.sql`
+- 2026-12-26 08:41:18 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/219_metadata_source_credits.sql`
+- 2026-12-26 08:41:18 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/220_metadata_full_author_lists.sql`
+- 2026-12-26 08:41:18 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/221_metadata_hk_rosters.sql`
+- 2026-12-26 08:41:18 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/222_metadata_hk_rosters.sql`
+- 2026-12-26 08:41:19 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/223_metadata_cyu_print.sql`
+- 2026-12-26 08:41:19 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/224_metadata_cyu_print.sql`
+- 2026-12-26 08:41:19 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/225_metadata_dated_isbn.sql`
+- 2026-12-26 08:41:19 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/226_metadata_digital_isbn.sql`
+- 2026-12-26 08:41:20 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/227_metadata_dated_print.sql`
+- 2026-12-26 08:41:20 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/228_metadata_dated_print.sql`
+- 2026-12-26 08:41:20 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/229_metadata_dated_print.sql`
+- 2026-12-26 08:41:20 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/230_metadata_partial_rosters.sql`
+- 2026-12-26 08:41:21 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/231_metadata_partial_rosters.sql`
+- 2026-12-26 08:41:21 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/232_metadata_albert_roster.sql`
+- 2026-12-26 08:41:21 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/233_metadata_print_identifiers.sql`
+- 2026-12-26 08:41:22 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/234_metadata_imprints_and_coauthors.sql`
+- 2026-12-26 08:41:22 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/235_metadata_deschamps_roster.sql`
+- 2026-12-26 08:41:22 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/236_metadata_dated_titles.sql`
+- 2026-12-26 08:41:22 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/237_metadata_unflagged_coauthors.sql`
+- 2026-12-26 08:41:23 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/238_metadata_l3_rosters.sql`
+- 2026-12-26 08:41:23 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/239_metadata_cassini_lecture_credits.sql`
+- 2026-12-26 08:41:23 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/240_metadata_l2_rosters.sql`
+- 2026-12-26 08:41:23 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/241_metadata_dated_physical_isbn.sql`
+- 2026-12-26 08:41:24 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/242_metadata_dated_physical_isbn.sql`
+- 2026-12-26 08:41:24 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/243_metadata_dated_physical_isbn.sql`
+- 2026-12-26 08:41:24 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/244_metadata_dated_physical_isbn.sql`
+- 2026-12-26 08:41:24 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/245_metadata_dated_physical_isbn.sql`
+- 2026-12-26 08:41:25 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/246_metadata_edition_identifiers.sql`
+- 2026-12-26 08:41:25 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/247_metadata_edition_identifiers.sql`
+- 2026-12-26 08:41:25 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/248_metadata_edition_credits.sql`
+- 2026-12-26 08:41:26 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/249_metadata_historical_isbn.sql`
+- 2026-12-26 08:41:26 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/250_metadata_historical_isbn.sql`
+- 2026-12-26 08:41:26 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/251_metadata_historical_isbn.sql`
+- 2026-12-26 08:41:26 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/252_metadata_historical_credit_corrections.sql`
+- 2026-12-26 08:41:27 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/253_metadata_historical_isbn.sql`
+- 2026-12-26 08:41:27 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/254_metadata_historical_isbn.sql`
+- 2026-12-26 08:41:27 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/255_metadata_modern_isbn.sql`
+- 2026-12-26 08:41:28 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/256_metadata_modern_isbn.sql`
+- 2026-12-26 08:41:28 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/257_metadata_modern_isbn.sql`
+- 2026-12-26 08:41:29 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/258_metadata_modern_isbn.sql`
+- 2026-12-26 08:41:29 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/259_metadata_objectif_credits.sql`
+- 2026-12-26 08:41:29 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/260_metadata_modern_isbn.sql`
+- 2026-12-26 08:41:30 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/261_metadata_pearson_credits.sql`
+- 2026-12-26 08:41:30 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/262_metadata_final_dated_isbn.sql`
+- 2026-12-26 08:41:30 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/263_metadata_undated_imprints_preview.sql`
+- 2026-12-26 08:41:31 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/263_metadata_undated_imprints.sql`
+- 2026-12-26 08:41:31 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/264_metadata_verified_authority_and_isbn_preview.sql`
+- 2026-12-26 08:41:31 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/264_metadata_verified_authority_and_isbn.sql`
+- 2026-12-26 08:41:31 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/265_metadata_undated_imprints_and_rosters_preview.sql`
+- 2026-12-26 08:41:31 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/265_metadata_undated_imprints_and_rosters.sql`
+- 2026-12-26 08:41:32 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/266_metadata_dated_imprints_and_rosters_preview.sql`
+- 2026-12-26 08:41:32 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/266_metadata_dated_imprints_and_rosters.sql`
+- 2026-12-26 08:41:32 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/267_metadata_irems_oral_imprints_preview.sql`
+- 2026-12-26 08:41:32 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/267_metadata_irems_oral_imprints.sql`
+- 2026-12-26 08:41:33 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/268_metadata_classic_imprints_and_identifiers_preview.sql`
+- 2026-12-26 08:41:33 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/268_metadata_classic_imprints_and_identifiers.sql`
+- 2026-12-26 08:41:33 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/269_metadata_french_imprints_and_rosters_preview.sql`
+- 2026-12-26 08:41:34 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/269_metadata_french_imprints_and_rosters.sql`
+- 2026-12-26 08:41:34 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/270_metadata_cs_imprints_and_rosters_preview.sql`
+- 2026-12-26 08:41:34 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/270_metadata_cs_imprints_and_rosters.sql`
+- 2026-12-26 08:41:35 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/271_metadata_cs_original_documents_preview.sql`
+- 2026-12-26 08:41:35 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/271_metadata_cs_original_documents.sql`
+- 2026-12-26 08:41:35 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/272_metadata_math_imprints_preview.sql`
+- 2026-12-26 08:41:35 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/272_metadata_math_imprints.sql`
+- 2026-12-26 08:41:36 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/273_metadata_math_imprints_article_credit_preview.sql`
+- 2026-12-26 08:41:36 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/273_metadata_math_imprints_article_credit.sql`
+- 2026-12-26 08:41:36 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/274_metadata_math_imprints_preview.sql`
+- 2026-12-26 08:41:37 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/274_metadata_math_imprints.sql`
+- 2026-12-26 08:41:37 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/275_metadata_math_imprints_preview.sql`
+- 2026-12-26 08:41:38 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/275_metadata_math_imprints.sql`
+- 2026-12-26 08:41:38 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/276_metadata_math_imprints_preview.sql`
+- 2026-12-26 08:41:39 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/276_metadata_math_imprints.sql`
+- 2026-12-26 08:41:39 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/277_metadata_ocr_and_rosters_preview.sql`
+- 2026-12-26 08:41:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/277_metadata_ocr_and_rosters.sql`
+- 2026-12-26 08:41:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/278_metadata_math_imprints_and_edition_preview.sql`
+- 2026-12-26 08:41:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/278_metadata_math_imprints_and_edition.sql`
+- 2026-12-26 08:41:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/279_metadata_math_imprints_rosters_preview.sql`
+- 2026-12-26 08:41:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/279_metadata_math_imprints_rosters.sql`
+- 2026-12-26 08:41:41 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/280_metadata_math_imprints_preview.sql`
+- 2026-12-26 08:41:41 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/280_metadata_math_imprints.sql`
+- 2026-12-26 08:41:41 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/281_metadata_math_imprints_preview.sql`
+- 2026-12-26 08:41:41 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/281_metadata_math_imprints.sql`
+- 2026-12-26 08:41:42 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/282_metadata_math_imprints_preview.sql`
+- 2026-12-26 08:41:42 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/282_metadata_math_imprints.sql`
+- 2026-12-26 08:41:42 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/283_metadata_imprints_licence_chaos_preview.sql`
+- 2026-12-26 08:41:42 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/283_metadata_imprints_licence_chaos.sql`
+- 2026-12-26 08:41:43 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/284_metadata_cs_rosters_preview.sql`
+- 2026-12-26 08:41:43 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/284_metadata_cs_rosters.sql`
+- 2026-12-26 08:41:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/285_metadata_cs_imprints_editions_preview.sql`
+- 2026-12-26 08:41:45 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/285_metadata_cs_imprints_editions.sql`
+- 2026-12-26 08:41:45 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/286_metadata_math_imprints_credits_preview.sql`
+- 2026-12-26 08:41:46 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/286_metadata_math_imprints_credits.sql`
+- 2026-12-26 08:41:46 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/287_metadata_linked_documents_preview.sql`
+- 2026-12-26 08:41:46 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/287_metadata_linked_documents.sql`
+- 2026-12-26 08:41:47 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/288_metadata_remaining_linked_documents_preview.sql`
+- 2026-12-26 08:41:47 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/288_metadata_remaining_linked_documents.sql`
+- 2026-12-26 08:41:47 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/289_metadata_original_reference_keys_preview.sql`
+- 2026-12-26 08:41:47 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/289_metadata_original_reference_keys.sql`
+- 2026-12-26 08:41:48 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/290_metadata_laura_gay_bibliography_preview.sql`
+- 2026-12-26 08:41:48 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/290_metadata_laura_gay_bibliography.sql`
+- 2026-12-26 08:41:48 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/291_metadata_probability_and_monier_preview.sql`
+- 2026-12-26 08:41:48 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/291_metadata_probability_and_monier.sql`
+- 2026-12-26 08:41:49 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/292_metadata_remaining_print_imprints_preview.sql`
+- 2026-12-26 08:41:49 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/292_metadata_remaining_print_imprints.sql`
+- 2026-12-26 08:41:49 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/293_metadata_scribd_print_imprints_preview.sql`
+- 2026-12-26 08:41:49 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/293_metadata_scribd_print_imprints.sql`
+- 2026-12-26 08:41:50 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/294_metadata_lamboley_courses_preview.sql`
+- 2026-12-26 08:41:50 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/294_metadata_lamboley_courses.sql`
+- 2026-12-26 08:41:50 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/295_metadata_explicit_edition_years_preview.sql`
+- 2026-12-26 08:41:51 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/295_metadata_explicit_edition_years.sql`
+- 2026-12-26 08:41:52 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/296_metadata_historical_jury_identifiers_preview.sql`
+- 2026-12-26 08:41:52 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/296_metadata_historical_jury_identifiers.sql`
+- 2026-12-26 08:41:52 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/297_metadata_historical_jury_print_works_preview.sql`
+- 2026-12-26 08:41:53 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/297_metadata_historical_jury_print_works.sql`
+- 2026-12-26 08:41:53 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/298_metadata_historical_jury_remaining_identifiers_preview.sql`
+- 2026-12-26 08:41:54 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/298_metadata_historical_jury_remaining_identifiers.sql`
+- 2026-12-26 08:41:55 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/299_metadata_historical_jury_original_years_preview.sql`
+- 2026-12-26 08:41:55 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/299_metadata_historical_jury_original_years.sql`
+- 2026-12-26 08:41:55 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/300_metadata_historical_jury_named_volumes_preview.sql`
+- 2026-12-26 08:41:55 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/300_metadata_historical_jury_named_volumes.sql`
+- 2026-12-26 08:41:56 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/301_metadata_historical_jury_original_series_preview.sql`
+- 2026-12-26 08:41:56 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/301_metadata_historical_jury_original_series.sql`
+- 2026-12-26 08:41:56 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/302_metadata_historical_jury_french_works_preview.sql`
+- 2026-12-26 08:41:56 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/302_metadata_historical_jury_french_works.sql`
+- 2026-12-26 08:41:57 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/303_metadata_historical_jury_edition_dates_preview.sql`
+- 2026-12-26 08:41:57 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/303_metadata_historical_jury_edition_dates.sql`
+- 2026-12-26 08:41:57 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/304_metadata_historical_jury_imprints_preview.sql`
+- 2026-12-26 08:41:57 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/304_metadata_historical_jury_imprints.sql`
+- 2026-12-26 08:41:58 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/305_metadata_identified_books_articles_preview.sql`
+- 2026-12-26 08:41:58 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/305_metadata_identified_books_articles.sql`
+- 2026-12-26 08:41:58 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/306_metadata_periodicals_and_credits_preview.sql`
+- 2026-12-26 08:41:58 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/306_metadata_periodicals_and_credits.sql`
+- 2026-12-26 08:41:58 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/307_metadata_numbered_jury_volumes_preview.sql`
+- 2026-12-26 08:41:59 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/307_metadata_numbered_jury_volumes.sql`
+- 2026-12-26 08:41:59 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/308_metadata_jury_series_and_credits_preview.sql`
+- 2026-12-26 08:41:59 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/308_metadata_jury_series_and_credits.sql`
+- 2026-12-26 08:41:59 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/309_metadata_jury_analysis_probability_preview.sql`
+- 2026-12-26 08:42:00 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/309_metadata_jury_analysis_probability.sql`
+- 2026-12-26 08:42:00 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/310_metadata_jury_print_probability_geometry_preview.sql`
+- 2026-12-26 08:42:00 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/310_metadata_jury_print_probability_geometry.sql`
+- 2026-12-26 08:42:00 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/311_metadata_jury_classic_series_preview.sql`
+- 2026-12-26 08:42:00 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/311_metadata_jury_classic_series.sql`
+- 2026-12-26 08:42:01 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/312_metadata_jury_gostiaux_and_print_preview.sql`
+- 2026-12-26 08:42:01 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/312_metadata_jury_gostiaux_and_print.sql`
+- 2026-12-26 08:42:01 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/313_metadata_jury_henrici_lehning_preview.sql`
+- 2026-12-26 08:42:01 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/313_metadata_jury_henrici_lehning.sql`
+- 2026-12-26 08:42:02 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/314_metadata_jury_probability_algebra_preview.sql`
+- 2026-12-26 08:42:02 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/314_metadata_jury_probability_algebra.sql`
+- 2026-12-26 08:42:02 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/315_metadata_jury_monier_polya_preview.sql`
+- 2026-12-26 08:42:02 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/315_metadata_jury_monier_polya.sql`
+- 2026-12-26 08:42:03 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/316_metadata_jury_ramis_to_schwartz_preview.sql`
+- 2026-12-26 08:42:03 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/316_metadata_jury_ramis_to_schwartz.sql`
+- 2026-12-26 08:42:03 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/317_metadata_jury_serfati_zavidovique_preview.sql`
+- 2026-12-26 08:42:03 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/317_metadata_jury_serfati_zavidovique.sql`
+- 2026-12-26 08:42:03 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/318_metadata_remaining_jury_print_preview.sql`
+- 2026-12-26 08:42:04 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/318_metadata_remaining_jury_print.sql`
+- 2026-12-26 08:42:04 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/319_metadata_jury_roster_corrections_preview.sql`
+- 2026-12-26 08:42:04 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/319_metadata_jury_roster_corrections.sql`
+- 2026-12-26 08:42:05 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/320_metadata_final_print_candidates_preview.sql`
+- 2026-12-26 08:42:05 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/320_metadata_final_print_candidates.sql`
+- 2026-12-26 08:42:05 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/diagnostics/verify_320_catalogue.sql`
+- 2026-12-26 08:42:05 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/10_validate_database.sql`
+- 2026-12-26 08:42:05 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/diagnostics/audit_metadata_final_checkpoint.sql`
+- 2026-12-26 08:42:06 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/diagnostics/audit_reviewed_metadata.sql`
+- 2026-12-26 08:42:06 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/diagnostics/reviewed_catalogue_fingerprints.sql`
+- 2026-12-26 08:42:06 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/pg_dump -Fc --no-owner --no-acl -d enriched -f /tmp/catalogue320.VI8q1Tp0/agregation-enriched-2310-320.dump`
+- 2026-12-26 08:42:06 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/createdb -T template0 restored`
+- 2026-12-26 08:42:07 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/pg_restore -1 --no-owner --no-acl -d restored /tmp/catalogue320.VI8q1Tp0/agregation-enriched-2310-320.dump`
+- 2026-12-26 08:42:07 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d restored -f sql/diagnostics/verify_320_catalogue.sql`
+- 2026-12-26 08:42:07 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d restored -f sql/10_validate_database.sql`
+- 2026-12-26 08:42:07 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d restored -f sql/diagnostics/audit_metadata_final_checkpoint.sql`
+- 2026-12-26 08:42:08 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d restored -f sql/diagnostics/audit_reviewed_metadata.sql`
+- 2026-12-26 08:42:08 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d restored -f sql/diagnostics/reviewed_catalogue_fingerprints.sql`
+- 2026-12-26 08:42:08 UTC — SUCCESS (exit 0): 107 migrations, 58 previews, step 320 assertions, protected rows and full restore fingerprints matched. c4355d6c7a9a81c95c1f6c4975e356985b378583491fe7efbf5a49c52df46f47  agregation-enriched-2310-320.dump
+- Full command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/export_metadata_checkpoint_320.sh ../pg/root/usr/lib/postgresql/17/bin ../export320`. PostgreSQL 17.12. All 107 changes and 58 rollback previews passed in order, including 287. Verified all six step-320 records. Validation returned only the summary and access breakdown. Both databases have 2,310 books, 3,082 imports, 3,211 citations, 564 inventory rows, 1,236 copies, 1,203 authors and 3,865 credits. No server left running.
+- SUCCESS, 2026-12-26 08:42 UTC. In /tmp/catalogue320.VI8q1Tp0, `cmp enriched.metadata.txt restored.metadata.txt` and `cmp enriched.validation.txt restored.validation.txt` matched (2,311 metadata lines including summary). Reference manifest from restored.txt, 23 entries. Both checksum files passed `sha256sum -c *.sha256` in dump/.
+
+## 2026-12-26 08:42:36 UTC — Rebuild and restore metadata checkpoint 320
+
+- Isolated PostgreSQL test, base cf219ff4b5e15b30e0c8c9011452609158bc39e0. Command: `bash scripts/bash/export_metadata_checkpoint_320.sh ../pg/root/usr/lib/postgresql/17/bin ../export320-repeat`. Private logs in /tmp/catalogue320.Qaqil3CM.
+- Tools: pg_dump (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1). Input: dump/agregation-reviewed-2310.dump (213).
+- 2026-12-26 08:42:37 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/createdb -T template0 enriched`
+- 2026-12-26 08:42:37 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/pg_restore -1 --no-owner --no-acl -d enriched dump/agregation-reviewed-2310.dump`
+- 2026-12-26 08:42:37 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/diagnostics/verify_213_lelong.sql`
+- 2026-12-26 08:42:38 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/diagnostics/reviewed_catalogue_fingerprints.sql`
+- 2026-12-26 08:42:38 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/214_metadata_isbn.sql`
+- 2026-12-26 08:42:38 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/215_metadata_isbn.sql`
+- 2026-12-26 08:42:39 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/216_metadata_credits.sql`
+- 2026-12-26 08:42:39 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/217_metadata_cyu_credits.sql`
+- 2026-12-26 08:42:39 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/218_metadata_new_authorities.sql`
+- 2026-12-26 08:42:39 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/219_metadata_source_credits.sql`
+- 2026-12-26 08:42:39 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/220_metadata_full_author_lists.sql`
+- 2026-12-26 08:42:39 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/221_metadata_hk_rosters.sql`
+- 2026-12-26 08:42:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/222_metadata_hk_rosters.sql`
+- 2026-12-26 08:42:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/223_metadata_cyu_print.sql`
+- 2026-12-26 08:42:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/224_metadata_cyu_print.sql`
+- 2026-12-26 08:42:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/225_metadata_dated_isbn.sql`
+- 2026-12-26 08:42:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/226_metadata_digital_isbn.sql`
+- 2026-12-26 08:42:41 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/227_metadata_dated_print.sql`
+- 2026-12-26 08:42:41 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/228_metadata_dated_print.sql`
+- 2026-12-26 08:42:41 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/229_metadata_dated_print.sql`
+- 2026-12-26 08:42:41 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/230_metadata_partial_rosters.sql`
+- 2026-12-26 08:42:41 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/231_metadata_partial_rosters.sql`
+- 2026-12-26 08:42:42 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/232_metadata_albert_roster.sql`
+- 2026-12-26 08:42:42 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/233_metadata_print_identifiers.sql`
+- 2026-12-26 08:42:42 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/234_metadata_imprints_and_coauthors.sql`
+- 2026-12-26 08:42:42 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/235_metadata_deschamps_roster.sql`
+- 2026-12-26 08:42:42 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/236_metadata_dated_titles.sql`
+- 2026-12-26 08:42:43 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/237_metadata_unflagged_coauthors.sql`
+- 2026-12-26 08:42:43 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/238_metadata_l3_rosters.sql`
+- 2026-12-26 08:42:43 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/239_metadata_cassini_lecture_credits.sql`
+- 2026-12-26 08:42:43 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/240_metadata_l2_rosters.sql`
+- 2026-12-26 08:42:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/241_metadata_dated_physical_isbn.sql`
+- 2026-12-26 08:42:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/242_metadata_dated_physical_isbn.sql`
+- 2026-12-26 08:42:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/243_metadata_dated_physical_isbn.sql`
+- 2026-12-26 08:42:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/244_metadata_dated_physical_isbn.sql`
+- 2026-12-26 08:42:45 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/245_metadata_dated_physical_isbn.sql`
+- 2026-12-26 08:42:45 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/246_metadata_edition_identifiers.sql`
+- 2026-12-26 08:42:45 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/247_metadata_edition_identifiers.sql`
+- 2026-12-26 08:42:45 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/248_metadata_edition_credits.sql`
+- 2026-12-26 08:42:45 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/249_metadata_historical_isbn.sql`
+- 2026-12-26 08:42:46 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/250_metadata_historical_isbn.sql`
+- 2026-12-26 08:42:46 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/251_metadata_historical_isbn.sql`
+- 2026-12-26 08:42:46 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/252_metadata_historical_credit_corrections.sql`
+- 2026-12-26 08:42:46 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/253_metadata_historical_isbn.sql`
+- 2026-12-26 08:42:47 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/254_metadata_historical_isbn.sql`
+- 2026-12-26 08:42:47 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/255_metadata_modern_isbn.sql`
+- 2026-12-26 08:42:47 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/256_metadata_modern_isbn.sql`
+- 2026-12-26 08:42:47 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/257_metadata_modern_isbn.sql`
+- 2026-12-26 08:42:48 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/258_metadata_modern_isbn.sql`
+- 2026-12-26 08:42:48 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/259_metadata_objectif_credits.sql`
+- 2026-12-26 08:42:48 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/260_metadata_modern_isbn.sql`
+- 2026-12-26 08:42:48 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/261_metadata_pearson_credits.sql`
+- 2026-12-26 08:42:48 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/262_metadata_final_dated_isbn.sql`
+- 2026-12-26 08:42:49 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/263_metadata_undated_imprints_preview.sql`
+- 2026-12-26 08:42:49 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/263_metadata_undated_imprints.sql`
+- 2026-12-26 08:42:49 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/264_metadata_verified_authority_and_isbn_preview.sql`
+- 2026-12-26 08:42:49 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/264_metadata_verified_authority_and_isbn.sql`
+- 2026-12-26 08:42:49 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/265_metadata_undated_imprints_and_rosters_preview.sql`
+- 2026-12-26 08:42:50 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/265_metadata_undated_imprints_and_rosters.sql`
+- 2026-12-26 08:42:50 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/266_metadata_dated_imprints_and_rosters_preview.sql`
+- 2026-12-26 08:42:50 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/266_metadata_dated_imprints_and_rosters.sql`
+- 2026-12-26 08:42:50 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/267_metadata_irems_oral_imprints_preview.sql`
+- 2026-12-26 08:42:51 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/267_metadata_irems_oral_imprints.sql`
+- 2026-12-26 08:42:51 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/268_metadata_classic_imprints_and_identifiers_preview.sql`
+- 2026-12-26 08:42:51 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/268_metadata_classic_imprints_and_identifiers.sql`
+- 2026-12-26 08:42:51 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/269_metadata_french_imprints_and_rosters_preview.sql`
+- 2026-12-26 08:42:52 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/269_metadata_french_imprints_and_rosters.sql`
+- 2026-12-26 08:42:52 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/270_metadata_cs_imprints_and_rosters_preview.sql`
+- 2026-12-26 08:42:52 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/270_metadata_cs_imprints_and_rosters.sql`
+- 2026-12-26 08:42:52 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/271_metadata_cs_original_documents_preview.sql`
+- 2026-12-26 08:42:52 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/271_metadata_cs_original_documents.sql`
+- 2026-12-26 08:42:53 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/272_metadata_math_imprints_preview.sql`
+- 2026-12-26 08:42:53 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/272_metadata_math_imprints.sql`
+- 2026-12-26 08:42:53 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/273_metadata_math_imprints_article_credit_preview.sql`
+- 2026-12-26 08:42:53 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/273_metadata_math_imprints_article_credit.sql`
+- 2026-12-26 08:42:54 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/274_metadata_math_imprints_preview.sql`
+- 2026-12-26 08:42:54 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/274_metadata_math_imprints.sql`
+- 2026-12-26 08:42:54 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/275_metadata_math_imprints_preview.sql`
+- 2026-12-26 08:42:54 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/275_metadata_math_imprints.sql`
+- 2026-12-26 08:42:55 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/276_metadata_math_imprints_preview.sql`
+- 2026-12-26 08:42:55 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/276_metadata_math_imprints.sql`
+- 2026-12-26 08:42:55 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/277_metadata_ocr_and_rosters_preview.sql`
+- 2026-12-26 08:42:55 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/277_metadata_ocr_and_rosters.sql`
+- 2026-12-26 08:42:55 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/278_metadata_math_imprints_and_edition_preview.sql`
+- 2026-12-26 08:42:56 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/278_metadata_math_imprints_and_edition.sql`
+- 2026-12-26 08:42:56 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/279_metadata_math_imprints_rosters_preview.sql`
+- 2026-12-26 08:42:56 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/279_metadata_math_imprints_rosters.sql`
+- 2026-12-26 08:42:57 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/280_metadata_math_imprints_preview.sql`
+- 2026-12-26 08:42:57 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/280_metadata_math_imprints.sql`
+- 2026-12-26 08:42:57 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/281_metadata_math_imprints_preview.sql`
+- 2026-12-26 08:42:57 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/281_metadata_math_imprints.sql`
+- 2026-12-26 08:42:58 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/282_metadata_math_imprints_preview.sql`
+- 2026-12-26 08:42:58 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/282_metadata_math_imprints.sql`
+- 2026-12-26 08:42:58 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/283_metadata_imprints_licence_chaos_preview.sql`
+- 2026-12-26 08:42:58 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/283_metadata_imprints_licence_chaos.sql`
+- 2026-12-26 08:42:59 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/284_metadata_cs_rosters_preview.sql`
+- 2026-12-26 08:42:59 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/284_metadata_cs_rosters.sql`
+- 2026-12-26 08:42:59 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/285_metadata_cs_imprints_editions_preview.sql`
+- 2026-12-26 08:42:59 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/285_metadata_cs_imprints_editions.sql`
+- 2026-12-26 08:42:59 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/286_metadata_math_imprints_credits_preview.sql`
+- 2026-12-26 08:43:00 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/286_metadata_math_imprints_credits.sql`
+- 2026-12-26 08:43:00 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/287_metadata_linked_documents_preview.sql`
+- 2026-12-26 08:43:00 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/287_metadata_linked_documents.sql`
+- 2026-12-26 08:43:00 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/288_metadata_remaining_linked_documents_preview.sql`
+- 2026-12-26 08:43:01 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/288_metadata_remaining_linked_documents.sql`
+- 2026-12-26 08:43:01 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/289_metadata_original_reference_keys_preview.sql`
+- 2026-12-26 08:43:01 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/289_metadata_original_reference_keys.sql`
+- 2026-12-26 08:43:01 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/290_metadata_laura_gay_bibliography_preview.sql`
+- 2026-12-26 08:43:01 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/290_metadata_laura_gay_bibliography.sql`
+- 2026-12-26 08:43:02 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/291_metadata_probability_and_monier_preview.sql`
+- 2026-12-26 08:43:02 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/291_metadata_probability_and_monier.sql`
+- 2026-12-26 08:43:02 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/292_metadata_remaining_print_imprints_preview.sql`
+- 2026-12-26 08:43:02 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/292_metadata_remaining_print_imprints.sql`
+- 2026-12-26 08:43:02 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/293_metadata_scribd_print_imprints_preview.sql`
+- 2026-12-26 08:43:03 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/293_metadata_scribd_print_imprints.sql`
+- 2026-12-26 08:43:03 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/294_metadata_lamboley_courses_preview.sql`
+- 2026-12-26 08:43:03 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/294_metadata_lamboley_courses.sql`
+- 2026-12-26 08:43:03 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/295_metadata_explicit_edition_years_preview.sql`
+- 2026-12-26 08:43:04 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/295_metadata_explicit_edition_years.sql`
+- 2026-12-26 08:43:04 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/296_metadata_historical_jury_identifiers_preview.sql`
+- 2026-12-26 08:43:04 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/296_metadata_historical_jury_identifiers.sql`
+- 2026-12-26 08:43:04 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/297_metadata_historical_jury_print_works_preview.sql`
+- 2026-12-26 08:43:05 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/297_metadata_historical_jury_print_works.sql`
+- 2026-12-26 08:43:05 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/298_metadata_historical_jury_remaining_identifiers_preview.sql`
+- 2026-12-26 08:43:05 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/298_metadata_historical_jury_remaining_identifiers.sql`
+- 2026-12-26 08:43:05 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/299_metadata_historical_jury_original_years_preview.sql`
+- 2026-12-26 08:43:06 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/299_metadata_historical_jury_original_years.sql`
+- 2026-12-26 08:43:06 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/300_metadata_historical_jury_named_volumes_preview.sql`
+- 2026-12-26 08:43:06 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/300_metadata_historical_jury_named_volumes.sql`
+- 2026-12-26 08:43:06 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/301_metadata_historical_jury_original_series_preview.sql`
+- 2026-12-26 08:43:06 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/301_metadata_historical_jury_original_series.sql`
+- 2026-12-26 08:43:07 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/302_metadata_historical_jury_french_works_preview.sql`
+- 2026-12-26 08:43:07 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/302_metadata_historical_jury_french_works.sql`
+- 2026-12-26 08:43:07 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/303_metadata_historical_jury_edition_dates_preview.sql`
+- 2026-12-26 08:43:07 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/303_metadata_historical_jury_edition_dates.sql`
+- 2026-12-26 08:43:08 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/304_metadata_historical_jury_imprints_preview.sql`
+- 2026-12-26 08:43:08 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/304_metadata_historical_jury_imprints.sql`
+- 2026-12-26 08:43:08 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/305_metadata_identified_books_articles_preview.sql`
+- 2026-12-26 08:43:08 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/305_metadata_identified_books_articles.sql`
+- 2026-12-26 08:43:09 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/306_metadata_periodicals_and_credits_preview.sql`
+- 2026-12-26 08:43:09 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/306_metadata_periodicals_and_credits.sql`
+- 2026-12-26 08:43:09 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/307_metadata_numbered_jury_volumes_preview.sql`
+- 2026-12-26 08:43:09 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/307_metadata_numbered_jury_volumes.sql`
+- 2026-12-26 08:43:09 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/308_metadata_jury_series_and_credits_preview.sql`
+- 2026-12-26 08:43:10 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/308_metadata_jury_series_and_credits.sql`
+- 2026-12-26 08:43:10 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/309_metadata_jury_analysis_probability_preview.sql`
+- 2026-12-26 08:43:10 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/309_metadata_jury_analysis_probability.sql`
+- 2026-12-26 08:43:10 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/310_metadata_jury_print_probability_geometry_preview.sql`
+- 2026-12-26 08:43:11 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/310_metadata_jury_print_probability_geometry.sql`
+- 2026-12-26 08:43:11 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/311_metadata_jury_classic_series_preview.sql`
+- 2026-12-26 08:43:11 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/311_metadata_jury_classic_series.sql`
+- 2026-12-26 08:43:11 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/312_metadata_jury_gostiaux_and_print_preview.sql`
+- 2026-12-26 08:43:11 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/312_metadata_jury_gostiaux_and_print.sql`
+- 2026-12-26 08:43:12 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/313_metadata_jury_henrici_lehning_preview.sql`
+- 2026-12-26 08:43:12 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/313_metadata_jury_henrici_lehning.sql`
+- 2026-12-26 08:43:12 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/314_metadata_jury_probability_algebra_preview.sql`
+- 2026-12-26 08:43:12 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/314_metadata_jury_probability_algebra.sql`
+- 2026-12-26 08:43:13 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/315_metadata_jury_monier_polya_preview.sql`
+- 2026-12-26 08:43:13 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/315_metadata_jury_monier_polya.sql`
+- 2026-12-26 08:43:13 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/316_metadata_jury_ramis_to_schwartz_preview.sql`
+- 2026-12-26 08:43:13 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/316_metadata_jury_ramis_to_schwartz.sql`
+- 2026-12-26 08:43:14 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/317_metadata_jury_serfati_zavidovique_preview.sql`
+- 2026-12-26 08:43:14 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/317_metadata_jury_serfati_zavidovique.sql`
+- 2026-12-26 08:43:14 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/318_metadata_remaining_jury_print_preview.sql`
+- 2026-12-26 08:43:14 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/318_metadata_remaining_jury_print.sql`
+- 2026-12-26 08:43:14 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/319_metadata_jury_roster_corrections_preview.sql`
+- 2026-12-26 08:43:15 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/319_metadata_jury_roster_corrections.sql`
+- 2026-12-26 08:43:15 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/320_metadata_final_print_candidates_preview.sql`
+- 2026-12-26 08:43:15 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/320_metadata_final_print_candidates.sql`
+- 2026-12-26 08:43:15 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/diagnostics/verify_320_catalogue.sql`
+- 2026-12-26 08:43:15 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/10_validate_database.sql`
+- 2026-12-26 08:43:15 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/diagnostics/audit_metadata_final_checkpoint.sql`
+- 2026-12-26 08:43:16 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/diagnostics/audit_reviewed_metadata.sql`
+- 2026-12-26 08:43:16 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/diagnostics/reviewed_catalogue_fingerprints.sql`
+- 2026-12-26 08:43:17 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/pg_dump -Fc --no-owner --no-acl -d enriched -f /tmp/catalogue320.Qaqil3CM/agregation-enriched-2310-320.dump`
+- 2026-12-26 08:43:17 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/createdb -T template0 restored`
+- 2026-12-26 08:43:17 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/pg_restore -1 --no-owner --no-acl -d restored /tmp/catalogue320.Qaqil3CM/agregation-enriched-2310-320.dump`
+- 2026-12-26 08:43:17 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d restored -f sql/diagnostics/verify_320_catalogue.sql`
+- 2026-12-26 08:43:17 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d restored -f sql/10_validate_database.sql`
+- 2026-12-26 08:43:17 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d restored -f sql/diagnostics/audit_metadata_final_checkpoint.sql`
+- 2026-12-26 08:43:18 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d restored -f sql/diagnostics/audit_reviewed_metadata.sql`
+- 2026-12-26 08:43:18 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d restored -f sql/diagnostics/reviewed_catalogue_fingerprints.sql`
+- 2026-12-26 08:43:18 UTC — SUCCESS (exit 0): 107 migrations, 58 previews, step 320 assertions, protected rows and full restore fingerprints matched. 18cc0004f93a308c37706a54f7200860e6c23cc6f12b91f57c2ac5931538e195  agregation-enriched-2310-320.dump
+- Full command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/export_metadata_checkpoint_320.sh ../pg/root/usr/lib/postgresql/17/bin ../export320-repeat`. Independent rebuild from 213 on PostgreSQL 17.12. All 23 reference fingerprints matched, including sequences and contributor links. Both independent restores matched the respective sources. SHA-256 above is for the second test export only. The repository retains the first verified dump (c4355d6c7a9a81c95c1f6c4975e356985b378583491fe7efbf5a49c52df46f47) and its matching checksum. The historical dumps are unchanged.
+
+## 2026-12-27 08:53:22 UTC — Share metadata transaction bodies and compare expanded SQL
+
+- Local development/test, base 8ea26364fefeb60cbbc05c23b7e468d0b91b2225. Command: `python3 scripts/review/metadata_sql.py 8ea2636 --factor`.
+- SUCCESS (exit 0). Compared 107 migrations and 107 previews to step 320 as published. Relative includes under sql/data/metadata/ expand to the original SQL, ignoring trailing newlines. No database access.
+
+## 2026-12-27 08:54:14 UTC — Rebuild H&K roster batch 008
+
+- Local development/test, base 8ea26364fefeb60cbbc05c23b7e468d0b91b2225. Command: `python3 scripts/review/build_metadata_008.py`.
+- SUCCESS (exit 0). Regenerated the pair from data/review/metadata/008_hk_rosters.tsv via hk_rosters.py and metadata_sql.py. No database access.
+
+## 2026-12-27 08:54:15 UTC — Rebuild H&K roster batch 009
+
+- Local development/test, base 8ea26364fefeb60cbbc05c23b7e468d0b91b2225. Command: `python3 scripts/review/build_metadata_009.py`.
+- SUCCESS (exit 0). Regenerated the pair from data/review/metadata/009_hk_rosters.tsv via hk_rosters.py and metadata_sql.py. No database access.
+
+## 2026-12-27 08:54:15 UTC — Check all metadata after regenerating the H&K rosters
+
+- Local development/test, base 8ea26364fefeb60cbbc05c23b7e468d0b91b2225. Command: `python3 scripts/review/metadata_sql.py 8ea2636`.
+- SUCCESS (exit 0). All 214 SQL entry points expand to the original SQL (apart from final newlines).
+
+## 2026-12-27 08:54:29 UTC — Rebuild and restore metadata checkpoint 320
+
+- Isolated PostgreSQL test, base 9a23d6ad8a8746e8f740154c423591147a349aee. Command: `bash scripts/bash/export_metadata_checkpoint_320.sh ../pg/root/usr/lib/postgresql/17/bin ../refactor-320`. Private logs in /tmp/catalogue320.jOxqR7z7.
+- Tools: pg_dump (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1). Input: dump/agregation-reviewed-2310.dump (213).
+- 2026-12-27 08:54:30 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/createdb -T template0 enriched`
+- 2026-12-27 08:54:30 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/pg_restore -1 --no-owner --no-acl -d enriched dump/agregation-reviewed-2310.dump`
+- 2026-12-27 08:54:30 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/diagnostics/verify_213_lelong.sql`
+- 2026-12-27 08:54:30 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/diagnostics/reviewed_catalogue_fingerprints.sql`
+- 2026-12-27 08:54:30 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/214_metadata_isbn.sql`
+- 2026-12-27 08:54:31 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/215_metadata_isbn.sql`
+- 2026-12-27 08:54:31 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/216_metadata_credits.sql`
+- 2026-12-27 08:54:31 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/217_metadata_cyu_credits.sql`
+- 2026-12-27 08:54:31 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/218_metadata_new_authorities.sql`
+- 2026-12-27 08:54:31 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/219_metadata_source_credits.sql`
+- 2026-12-27 08:54:31 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/220_metadata_full_author_lists.sql`
+- 2026-12-27 08:54:31 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/221_metadata_hk_rosters.sql`
+- 2026-12-27 08:54:32 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/222_metadata_hk_rosters.sql`
+- 2026-12-27 08:54:32 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/223_metadata_cyu_print.sql`
+- 2026-12-27 08:54:32 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/224_metadata_cyu_print.sql`
+- 2026-12-27 08:54:32 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/225_metadata_dated_isbn.sql`
+- 2026-12-27 08:54:32 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/226_metadata_digital_isbn.sql`
+- 2026-12-27 08:54:32 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/227_metadata_dated_print.sql`
+- 2026-12-27 08:54:32 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/228_metadata_dated_print.sql`
+- 2026-12-27 08:54:33 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/229_metadata_dated_print.sql`
+- 2026-12-27 08:54:33 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/230_metadata_partial_rosters.sql`
+- 2026-12-27 08:54:33 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/231_metadata_partial_rosters.sql`
+- 2026-12-27 08:54:33 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/232_metadata_albert_roster.sql`
+- 2026-12-27 08:54:33 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/233_metadata_print_identifiers.sql`
+- 2026-12-27 08:54:33 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/234_metadata_imprints_and_coauthors.sql`
+- 2026-12-27 08:54:33 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/235_metadata_deschamps_roster.sql`
+- 2026-12-27 08:54:33 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/236_metadata_dated_titles.sql`
+- 2026-12-27 08:54:34 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/237_metadata_unflagged_coauthors.sql`
+- 2026-12-27 08:54:34 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/238_metadata_l3_rosters.sql`
+- 2026-12-27 08:54:34 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/239_metadata_cassini_lecture_credits.sql`
+- 2026-12-27 08:54:34 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/240_metadata_l2_rosters.sql`
+- 2026-12-27 08:54:34 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/241_metadata_dated_physical_isbn.sql`
+- 2026-12-27 08:54:34 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/242_metadata_dated_physical_isbn.sql`
+- 2026-12-27 08:54:34 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/243_metadata_dated_physical_isbn.sql`
+- 2026-12-27 08:54:35 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/244_metadata_dated_physical_isbn.sql`
+- 2026-12-27 08:54:35 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/245_metadata_dated_physical_isbn.sql`
+- 2026-12-27 08:54:35 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/246_metadata_edition_identifiers.sql`
+- 2026-12-27 08:54:35 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/247_metadata_edition_identifiers.sql`
+- 2026-12-27 08:54:35 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/248_metadata_edition_credits.sql`
+- 2026-12-27 08:54:35 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/249_metadata_historical_isbn.sql`
+- 2026-12-27 08:54:35 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/250_metadata_historical_isbn.sql`
+- 2026-12-27 08:54:36 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/251_metadata_historical_isbn.sql`
+- 2026-12-27 08:54:36 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/252_metadata_historical_credit_corrections.sql`
+- 2026-12-27 08:54:36 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/253_metadata_historical_isbn.sql`
+- 2026-12-27 08:54:36 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/254_metadata_historical_isbn.sql`
+- 2026-12-27 08:54:36 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/255_metadata_modern_isbn.sql`
+- 2026-12-27 08:54:36 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/256_metadata_modern_isbn.sql`
+- 2026-12-27 08:54:36 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/257_metadata_modern_isbn.sql`
+- 2026-12-27 08:54:37 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/258_metadata_modern_isbn.sql`
+- 2026-12-27 08:54:37 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/259_metadata_objectif_credits.sql`
+- 2026-12-27 08:54:37 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/260_metadata_modern_isbn.sql`
+- 2026-12-27 08:54:37 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/261_metadata_pearson_credits.sql`
+- 2026-12-27 08:54:37 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/262_metadata_final_dated_isbn.sql`
+- 2026-12-27 08:54:37 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/263_metadata_undated_imprints_preview.sql`
+- 2026-12-27 08:54:37 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/263_metadata_undated_imprints.sql`
+- 2026-12-27 08:54:37 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/264_metadata_verified_authority_and_isbn_preview.sql`
+- 2026-12-27 08:54:38 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/264_metadata_verified_authority_and_isbn.sql`
+- 2026-12-27 08:54:38 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/265_metadata_undated_imprints_and_rosters_preview.sql`
+- 2026-12-27 08:54:38 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/265_metadata_undated_imprints_and_rosters.sql`
+- 2026-12-27 08:54:38 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/266_metadata_dated_imprints_and_rosters_preview.sql`
+- 2026-12-27 08:54:38 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/266_metadata_dated_imprints_and_rosters.sql`
+- 2026-12-27 08:54:38 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/267_metadata_irems_oral_imprints_preview.sql`
+- 2026-12-27 08:54:38 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/267_metadata_irems_oral_imprints.sql`
+- 2026-12-27 08:54:39 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/268_metadata_classic_imprints_and_identifiers_preview.sql`
+- 2026-12-27 08:54:39 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/268_metadata_classic_imprints_and_identifiers.sql`
+- 2026-12-27 08:54:39 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/269_metadata_french_imprints_and_rosters_preview.sql`
+- 2026-12-27 08:54:39 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/269_metadata_french_imprints_and_rosters.sql`
+- 2026-12-27 08:54:39 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/270_metadata_cs_imprints_and_rosters_preview.sql`
+- 2026-12-27 08:54:39 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/270_metadata_cs_imprints_and_rosters.sql`
+- 2026-12-27 08:54:39 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/271_metadata_cs_original_documents_preview.sql`
+- 2026-12-27 08:54:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/271_metadata_cs_original_documents.sql`
+- 2026-12-27 08:54:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/272_metadata_math_imprints_preview.sql`
+- 2026-12-27 08:54:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/272_metadata_math_imprints.sql`
+- 2026-12-27 08:54:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/273_metadata_math_imprints_article_credit_preview.sql`
+- 2026-12-27 08:54:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/273_metadata_math_imprints_article_credit.sql`
+- 2026-12-27 08:54:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/274_metadata_math_imprints_preview.sql`
+- 2026-12-27 08:54:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/274_metadata_math_imprints.sql`
+- 2026-12-27 08:54:40 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/275_metadata_math_imprints_preview.sql`
+- 2026-12-27 08:54:41 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/275_metadata_math_imprints.sql`
+- 2026-12-27 08:54:41 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/276_metadata_math_imprints_preview.sql`
+- 2026-12-27 08:54:41 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/276_metadata_math_imprints.sql`
+- 2026-12-27 08:54:41 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/277_metadata_ocr_and_rosters_preview.sql`
+- 2026-12-27 08:54:41 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/277_metadata_ocr_and_rosters.sql`
+- 2026-12-27 08:54:41 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/278_metadata_math_imprints_and_edition_preview.sql`
+- 2026-12-27 08:54:41 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/278_metadata_math_imprints_and_edition.sql`
+- 2026-12-27 08:54:42 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/279_metadata_math_imprints_rosters_preview.sql`
+- 2026-12-27 08:54:42 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/279_metadata_math_imprints_rosters.sql`
+- 2026-12-27 08:54:42 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/280_metadata_math_imprints_preview.sql`
+- 2026-12-27 08:54:42 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/280_metadata_math_imprints.sql`
+- 2026-12-27 08:54:42 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/281_metadata_math_imprints_preview.sql`
+- 2026-12-27 08:54:42 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/281_metadata_math_imprints.sql`
+- 2026-12-27 08:54:42 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/282_metadata_math_imprints_preview.sql`
+- 2026-12-27 08:54:43 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/282_metadata_math_imprints.sql`
+- 2026-12-27 08:54:43 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/283_metadata_imprints_licence_chaos_preview.sql`
+- 2026-12-27 08:54:43 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/283_metadata_imprints_licence_chaos.sql`
+- 2026-12-27 08:54:43 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/284_metadata_cs_rosters_preview.sql`
+- 2026-12-27 08:54:43 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/284_metadata_cs_rosters.sql`
+- 2026-12-27 08:54:43 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/285_metadata_cs_imprints_editions_preview.sql`
+- 2026-12-27 08:54:43 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/285_metadata_cs_imprints_editions.sql`
+- 2026-12-27 08:54:43 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/286_metadata_math_imprints_credits_preview.sql`
+- 2026-12-27 08:54:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/286_metadata_math_imprints_credits.sql`
+- 2026-12-27 08:54:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/287_metadata_linked_documents_preview.sql`
+- 2026-12-27 08:54:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/287_metadata_linked_documents.sql`
+- 2026-12-27 08:54:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/288_metadata_remaining_linked_documents_preview.sql`
+- 2026-12-27 08:54:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/288_metadata_remaining_linked_documents.sql`
+- 2026-12-27 08:54:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/289_metadata_original_reference_keys_preview.sql`
+- 2026-12-27 08:54:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/289_metadata_original_reference_keys.sql`
+- 2026-12-27 08:54:44 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/290_metadata_laura_gay_bibliography_preview.sql`
+- 2026-12-27 08:54:45 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/290_metadata_laura_gay_bibliography.sql`
+- 2026-12-27 08:54:45 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/291_metadata_probability_and_monier_preview.sql`
+- 2026-12-27 08:54:45 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/291_metadata_probability_and_monier.sql`
+- 2026-12-27 08:54:45 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/292_metadata_remaining_print_imprints_preview.sql`
+- 2026-12-27 08:54:45 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/292_metadata_remaining_print_imprints.sql`
+- 2026-12-27 08:54:45 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/293_metadata_scribd_print_imprints_preview.sql`
+- 2026-12-27 08:54:45 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/293_metadata_scribd_print_imprints.sql`
+- 2026-12-27 08:54:45 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/294_metadata_lamboley_courses_preview.sql`
+- 2026-12-27 08:54:46 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/294_metadata_lamboley_courses.sql`
+- 2026-12-27 08:54:46 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/295_metadata_explicit_edition_years_preview.sql`
+- 2026-12-27 08:54:46 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/295_metadata_explicit_edition_years.sql`
+- 2026-12-27 08:54:46 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/296_metadata_historical_jury_identifiers_preview.sql`
+- 2026-12-27 08:54:46 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/296_metadata_historical_jury_identifiers.sql`
+- 2026-12-27 08:54:46 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/297_metadata_historical_jury_print_works_preview.sql`
+- 2026-12-27 08:54:46 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/297_metadata_historical_jury_print_works.sql`
+- 2026-12-27 08:54:47 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/298_metadata_historical_jury_remaining_identifiers_preview.sql`
+- 2026-12-27 08:54:47 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/298_metadata_historical_jury_remaining_identifiers.sql`
+- 2026-12-27 08:54:47 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/299_metadata_historical_jury_original_years_preview.sql`
+- 2026-12-27 08:54:47 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/299_metadata_historical_jury_original_years.sql`
+- 2026-12-27 08:54:47 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/300_metadata_historical_jury_named_volumes_preview.sql`
+- 2026-12-27 08:54:47 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/300_metadata_historical_jury_named_volumes.sql`
+- 2026-12-27 08:54:47 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/301_metadata_historical_jury_original_series_preview.sql`
+- 2026-12-27 08:54:47 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/301_metadata_historical_jury_original_series.sql`
+- 2026-12-27 08:54:48 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/302_metadata_historical_jury_french_works_preview.sql`
+- 2026-12-27 08:54:48 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/302_metadata_historical_jury_french_works.sql`
+- 2026-12-27 08:54:48 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/303_metadata_historical_jury_edition_dates_preview.sql`
+- 2026-12-27 08:54:48 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/303_metadata_historical_jury_edition_dates.sql`
+- 2026-12-27 08:54:48 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/304_metadata_historical_jury_imprints_preview.sql`
+- 2026-12-27 08:54:48 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/304_metadata_historical_jury_imprints.sql`
+- 2026-12-27 08:54:48 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/305_metadata_identified_books_articles_preview.sql`
+- 2026-12-27 08:54:49 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/305_metadata_identified_books_articles.sql`
+- 2026-12-27 08:54:49 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/306_metadata_periodicals_and_credits_preview.sql`
+- 2026-12-27 08:54:49 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/306_metadata_periodicals_and_credits.sql`
+- 2026-12-27 08:54:49 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/307_metadata_numbered_jury_volumes_preview.sql`
+- 2026-12-27 08:54:49 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/307_metadata_numbered_jury_volumes.sql`
+- 2026-12-27 08:54:49 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/308_metadata_jury_series_and_credits_preview.sql`
+- 2026-12-27 08:54:49 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/308_metadata_jury_series_and_credits.sql`
+- 2026-12-27 08:54:50 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/309_metadata_jury_analysis_probability_preview.sql`
+- 2026-12-27 08:54:50 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/309_metadata_jury_analysis_probability.sql`
+- 2026-12-27 08:54:50 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/310_metadata_jury_print_probability_geometry_preview.sql`
+- 2026-12-27 08:54:50 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/310_metadata_jury_print_probability_geometry.sql`
+- 2026-12-27 08:54:50 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/311_metadata_jury_classic_series_preview.sql`
+- 2026-12-27 08:54:50 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/311_metadata_jury_classic_series.sql`
+- 2026-12-27 08:54:50 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/312_metadata_jury_gostiaux_and_print_preview.sql`
+- 2026-12-27 08:54:51 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/312_metadata_jury_gostiaux_and_print.sql`
+- 2026-12-27 08:54:51 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/313_metadata_jury_henrici_lehning_preview.sql`
+- 2026-12-27 08:54:51 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/313_metadata_jury_henrici_lehning.sql`
+- 2026-12-27 08:54:51 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/314_metadata_jury_probability_algebra_preview.sql`
+- 2026-12-27 08:54:51 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/314_metadata_jury_probability_algebra.sql`
+- 2026-12-27 08:54:51 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/315_metadata_jury_monier_polya_preview.sql`
+- 2026-12-27 08:54:51 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/315_metadata_jury_monier_polya.sql`
+- 2026-12-27 08:54:52 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/316_metadata_jury_ramis_to_schwartz_preview.sql`
+- 2026-12-27 08:54:52 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/316_metadata_jury_ramis_to_schwartz.sql`
+- 2026-12-27 08:54:52 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/317_metadata_jury_serfati_zavidovique_preview.sql`
+- 2026-12-27 08:54:52 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/317_metadata_jury_serfati_zavidovique.sql`
+- 2026-12-27 08:54:52 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/318_metadata_remaining_jury_print_preview.sql`
+- 2026-12-27 08:54:52 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/318_metadata_remaining_jury_print.sql`
+- 2026-12-27 08:54:52 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/319_metadata_jury_roster_corrections_preview.sql`
+- 2026-12-27 08:54:53 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/319_metadata_jury_roster_corrections.sql`
+- 2026-12-27 08:54:53 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/320_metadata_final_print_candidates_preview.sql`
+- 2026-12-27 08:54:53 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/data/320_metadata_final_print_candidates.sql`
+- 2026-12-27 08:54:53 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/diagnostics/verify_320_catalogue.sql`
+- 2026-12-27 08:54:53 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/10_validate_database.sql`
+- 2026-12-27 08:54:53 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/diagnostics/audit_metadata_final_checkpoint.sql`
+- 2026-12-27 08:54:53 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/diagnostics/audit_reviewed_metadata.sql`
+- 2026-12-27 08:54:54 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d enriched -f sql/diagnostics/reviewed_catalogue_fingerprints.sql`
+- 2026-12-27 08:54:54 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/pg_dump -Fc --no-owner --no-acl -d enriched -f /tmp/catalogue320.jOxqR7z7/agregation-enriched-2310-320.dump`
+- 2026-12-27 08:54:54 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/createdb -T template0 restored`
+- 2026-12-27 08:54:54 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/pg_restore -1 --no-owner --no-acl -d restored /tmp/catalogue320.jOxqR7z7/agregation-enriched-2310-320.dump`
+- 2026-12-27 08:54:54 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d restored -f sql/diagnostics/verify_320_catalogue.sql`
+- 2026-12-27 08:54:54 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d restored -f sql/10_validate_database.sql`
+- 2026-12-27 08:54:54 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d restored -f sql/diagnostics/audit_metadata_final_checkpoint.sql`
+- 2026-12-27 08:54:54 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d restored -f sql/diagnostics/audit_reviewed_metadata.sql`
+- 2026-12-27 08:54:55 UTC — SUCCESS (exit 0) `/workspace/scratch/b75fedaaf3ee/pg/root/usr/lib/postgresql/17/bin/psql -XqAt -v ON_ERROR_STOP=1 -d restored -f sql/diagnostics/reviewed_catalogue_fingerprints.sql`
+- 2026-12-27 08:54:55 UTC — SUCCESS (exit 0): 107 migrations, 58 previews, step 320 assertions, protected rows and full restore fingerprints matched. ea3b832d4398cb50330d0149b1184e9a23b648f6bf904130bef7ae4c066f5310  agregation-enriched-2310-320.dump
+
+## 2026-12-27 08:55:02 UTC — Confirm the refactored metadata replay
+
+- Local development/test, base 9a23d6ad8a8746e8f740154c423591147a349aee. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/export_metadata_checkpoint_320.sh ../pg/root/usr/lib/postgresql/17/bin ../refactor-320`.
+- SUCCESS (exit 0). PostgreSQL 17.12. All 23 fingerprints matched the reference, including sequences and protected tables. 2,310 records, 1,203 authors, 3,865 credits, 3,082 imports, 3,211 links, 564 inventory rows and 1,236 copies after the independent restore. Test output only. No change to archived dumps.
+
+## 2026-12-27 08:55:59 UTC — Baseline for the original print merges
+
+- Local development/test, base 9a23d6ad8a8746e8f740154c423591147a349aee. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/rebuild_dubuc_test.sh ../pg/root/usr/lib/postgresql/17/bin ../dubuc-before > ../dubuc-before.txt`.
+- SUCCESS (exit 0). Existing test rebuilt the 2,509-row historical snapshot through step 70 (migration 006, review 08–18 with fragments and 19–70 applies). verify_dubuc_geometrie_plane_merge.sql and sql/10_validate_database.sql ran on the isolated PostgreSQL 17.12 cluster. Output retained in ../dubuc-before.txt.
+
+## 2026-12-27 08:56:32 UTC — Capture baseline of original steps 26–70
+
+- Local development/test, base 9a23d6ad8a8746e8f740154c423591147a349aee. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/review_print_cases.sh ../pg/root/usr/lib/postgresql/17/bin ../dubuc-before fingerprints > ../before.fingerprints`.
+- SUCCESS (exit 0). Used review_session.sh and sql/diagnostics/reviewed_catalogue_fingerprints.sql on the isolated step 70 test database. The preceding rebuild reported expected notices for the existing fragment archive.
+
+## 2026-12-27 08:57:28 UTC — Check shared print merges against the original step 70 test
+
+- Local development/test, base 9a23d6ad8a8746e8f740154c423591147a349aee. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/rebuild_dubuc_test.sh ../pg/root/usr/lib/postgresql/17/bin ../dubuc-after > ../dubuc-after.txt`.
+- SUCCESS (exit 0). Replayed migration 006 and data steps 08–70, including all 45 print groups in merge_print_group.inc, from the historical archive on isolated PostgreSQL 17.12. Step 70 verification and database validation completed. Existing jury_fragment_archive notices as before.
+
+## 2026-12-27 08:57:35 UTC — Compare original and shared step 70 results
+
+- Local development/test, base 9a23d6ad8a8746e8f740154c423591147a349aee. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/review_print_cases.sh ../pg/root/usr/lib/postgresql/17/bin ../dubuc-after fingerprints > ../after.fingerprints && cmp ../before.fingerprints ../after.fingerprints`.
+- SUCCESS (exit 0). All 23 table, view and sequence fingerprints identical in the two isolated databases including 54 archive entries, 2,442 records, ordered credits and stocks. SQL source: sql/diagnostics/reviewed_catalogue_fingerprints.sql.
+
+## 2026-12-27 08:57:36 UTC — Exercise the existing merge CLI
+
+- Local development/test, base 9a23d6ad8a8746e8f740154c423591147a349aee. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/review_dubuc_geometrie_plane_merge.sh ../pg/root/usr/lib/postgresql/17/bin ../dubuc-after check > ../dubuc-check.txt`.
+- SUCCESS (exit 0). review_session.sh, sql/diagnostics/verify_dubuc_geometrie_plane_merge.sql and sql/10_validate_database.sql passed against the isolated step 70 cluster.
+
+## 2026-12-27 08:58:51 UTC — Run unchanged Python review tests
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `PYTHONPATH=../test-python python3 -m unittest discover -s scripts/python -p "test_*.py" -v`.
+- SUCCESS (exit 0). scripts/python/test_review_remaining_duplicates.py, CPython 3.12 with psycopg 3.3.11 in the test directory. Duplicate review unit tests passed.
+
+## 2026-12-27 08:58:54 UTC — Run unchanged PGlite regression checks
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `NODE_PATH="$PWD/../test-node/node_modules" node scripts/tests/newmegamaths_year.cjs`.
+- SUCCESS (exit 0). Node 24.24, @electric-sql/pglite, scripts/tests/newmegamaths_year.sql, SQL 01, 05, 06 and data/06. Conflict, batch, rollback, apply, provenance and rerun checks passed.
+
+## 2026-12-27 09:00:42 UTC — Check local README links after SQL factoring
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `../ps/root/opt/microsoft/powershell/7/pwsh -NoLogo -NoProfile -File scripts/powershell/check_readme_links.ps1`.
+- SUCCESS (exit 0). All local references in README.md resolve. PowerShell 7.6.9.
+
+## 2026-12-27 09:00:58 UTC — Exercise unmodified PowerShell schema suite
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd .. && LD_LIBRARY_PATH="$PWD/pg/root/usr/lib/x86_64-linux-gnu" PATH="$PWD/pg/root/usr/lib/postgresql/17/bin:$PATH" TEMP="$PWD" PYTHONPATH="$PWD/test-python" PGPORT=55439 PGPASSWORD=unused ps/root/opt/microsoft/powershell/7/pwsh -NoLogo -NoProfile -File repo/scripts/powershell/test_schema.ps1 -PgHost 127.0.0.1 -User postgres -SourceDatabase zuily_merge_test`.
+- FAILURE (exit 1). == Fresh install on agreg_test_fresh_20261227100058 Exception: /workspace/scratch/b75fedaaf3ee/repo/scripts/powershell/test_schema.ps1:73 Line |   73 |          throw "psql failed on '$Database': $($output | Out-String)"      |          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~      | psql failed on 'postgres': psql: error: connection to server at      | "127.0.0.1", port 55439 failed: Connection refused  Is the server      | running on that host and accepting TCP/IP connections? Isolated step 70 database with local trust, placeholder only. Started with `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" ../pg/root/usr/lib/postgresql/17/bin/pg_ctl -D ../dubuc-after -l ../dubuc-after/ps-test-server.log -o "-h 127.0.0.1 -k '' -p 55439 -c jit=off" -w start`.
+
+## 2026-12-27 09:01:17 UTC — Exercise unmodified PowerShell schema suite in the same process environment
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" && source scripts/bash/review_session.sh && start_review_cluster ../pg/root/usr/lib/postgresql/17/bin ../dubuc-after ps-test && cd .. && LD_LIBRARY_PATH="$PWD/pg/root/usr/lib/x86_64-linux-gnu" PATH="$PWD/pg/root/usr/lib/postgresql/17/bin:$PATH" TEMP="$PWD" PYTHONPATH="$PWD/test-python" PGPORT=55439 PGPASSWORD=unused ps/root/opt/microsoft/powershell/7/pwsh -NoLogo -NoProfile -File repo/scripts/powershell/test_schema.ps1 -PgHost 127.0.0.1 -User postgres -SourceDatabase zuily_merge_test`.
+- SUCCESS (exit 0). PostgreSQL 17.12, PowerShell 7.6.9.   ok, rejected: importing the same file twice   ok: two duplicates removed WARNING: 'zuily_merge_test' is already up to date; migration test skipped. All checks passed. Isolated step 70 cluster, local trust authentication and a non-secret placeholder for the PowerShell precondition.
+
+## 2026-12-27 09:02:52 UTC — Replay the original print decisions after Dubuc
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/review_print_cases.sh ../pg/root/usr/lib/postgresql/17/bin ../steps213-before apply71-213 > ../steps213-before.txt`.
+- SUCCESS (exit 0). PostgreSQL 17.12. Copy of original step 70 cluster. scripts/bash/review_session.sh and sql/data/71..213_*_apply.sql. Last step attempted — Apply sql/data/213_lelong_apply.sql. verify_213_lelong.sql and sql/10_validate_database.sql passed.
+
+## 2026-12-27 09:02:57 UTC — Capture the original step 213 for comparison
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/review_print_cases.sh ../pg/root/usr/lib/postgresql/17/bin ../steps213-before fingerprints > ../before213.fingerprints`.
+- SUCCESS (exit 0). PostgreSQL 17.12. sql/diagnostics/reviewed_catalogue_fingerprints.sql completed. The preceding replay had a notice for digital book 3204 at step 175.
+
+## 2026-12-27 09:03:49 UTC — Replay the factored print decisions after Dubuc
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/review_print_cases.sh ../pg/root/usr/lib/postgresql/17/bin ../steps213-after apply71-213 > ../steps213-after.txt`.
+- FAILURE (exit 3). PostgreSQL 17.12. Copy of refactored step 70 cluster. scripts/bash/review_session.sh and sql/data/71..213_*_apply.sql. Last step attempted — Apply sql/data/130_caldero_series_apply.sql. psql:sql/data/129_caldero_tome2_group_guard.inc:2: ERROR:  relation "merge_plan" already exists
+
+## 2026-12-27 09:04:07 UTC — Replay the factored print decisions after Dubuc
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/review_print_cases.sh ../pg/root/usr/lib/postgresql/17/bin ../steps213-retry apply71-213 > ../steps213-retry.txt`.
+- SUCCESS (exit 0). PostgreSQL 17.12. Copy of refactored step 70 cluster. scripts/bash/review_session.sh and sql/data/71..213_*_apply.sql. Last step attempted — Apply sql/data/213_lelong_apply.sql. verify_213_lelong.sql and sql/10_validate_database.sql passed.
+
+## 2026-12-27 09:04:12 UTC — Compare both step 213 replays after fixing the second Caldero merge
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/review_print_cases.sh ../pg/root/usr/lib/postgresql/17/bin ../steps213-retry fingerprints > ../after213.fingerprints && cmp ../before213.fingerprints ../after213.fingerprints`.
+- SUCCESS (exit 0). All 23 results of sql/diagnostics/reviewed_catalogue_fingerprints.sql match, including 2,310 books and 187 archive entries. Same notice for digital book 3204 on both replays. The shared merge_plan view is released after each group, including both decisions in the single step 130 transaction.
+
+## 2026-12-27 09:04:29 UTC — Investigate pre-existing historical replay differences against the published step 213
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" && source scripts/bash/review_session.sh && start_review_cluster ../pg/root/usr/lib/postgresql/17/bin ../steps213-before compare && "$pg/pg_dump" --data-only -t book_record -t editorial_book_merge_archive -f ../replay-records.sql && "$pg/pg_restore" -a -t book_record -t editorial_book_merge_archive -f ../published-records.sql dump/agregation-reviewed-2310.dump`.
+- SUCCESS (exit 0). PostgreSQL 17.12. Read-only data extracts of book_record and editorial_book_merge_archive kept outside the repository. Comparing pre-refactor replay to the published step 213 dump showed different fingerprints in these two tables and the book view, with the other 20 unchanged.
+
+## 2026-12-27 09:05:24 UTC — Distinguish the two historical wordings of step 173
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `grep -F "|" ../after213.fingerprints | diff -u /tmp/catalogue320.jOxqR7z7/baseline.txt -`.
+- DIFFERENCE (diff exit 1), unchanged by refactoring. Both full replays agree on 23/23 fingerprints. Against the published 213 dump only book, book_record and editorial_book_merge_archive differ. Comparing the complete COPY rows by ID in the two data extracts located exactly two text values. The wording of book_record.notes for 669 and editorial_book_merge_archive.decision for 2699 comes from sql/data/173_fuhrmann.inc on replay and logs/rehearsals/173/data/173_fuhrmann.inc in the archive. All other fields matched. The export path still starts from the actual step 213 dump.
+
+## 2026-12-27 09:06:34 UTC — Reproduce metadata status for batch 5
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-5/data/review/metadata && git show 6a6f5bd:data/review/metadata/README.md > ../status-5/data/review/metadata/README.md && cd ../status-5 && python3 ../repo/scripts/review/update_metadata_status_005.py && git -C ../repo show e9e638b:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in e9e638b.
+
+## 2026-12-27 09:06:34 UTC — Reproduce metadata status for batch 6
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-6/data/review/metadata && git show e9e638b:data/review/metadata/README.md > ../status-6/data/review/metadata/README.md && cd ../status-6 && python3 ../repo/scripts/review/update_metadata_status_006.py && git -C ../repo show 0b4236e:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 0b4236e.
+
+## 2026-12-27 09:06:35 UTC — Reproduce metadata status for batch 7
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-7/data/review/metadata && git show 0b4236e:data/review/metadata/README.md > ../status-7/data/review/metadata/README.md && cd ../status-7 && python3 ../repo/scripts/review/update_metadata_status_007.py && git -C ../repo show 1b0bf8d:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 1b0bf8d.
+
+## 2026-12-27 09:06:35 UTC — Reproduce metadata status for batch 8
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-8/data/review/metadata && git show 1b0bf8d:data/review/metadata/README.md > ../status-8/data/review/metadata/README.md && cd ../status-8 && python3 ../repo/scripts/review/update_metadata_status_008.py && git -C ../repo show 6781dda:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 6781dda.
+
+## 2026-12-27 09:06:36 UTC — Reproduce metadata status for batch 9
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-9/data/review/metadata && git show 6781dda:data/review/metadata/README.md > ../status-9/data/review/metadata/README.md && cd ../status-9 && python3 ../repo/scripts/review/update_metadata_status_009.py && git -C ../repo show 2534b07:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 2534b07.
+
+## 2026-12-27 09:06:36 UTC — Reproduce metadata status for batch 10
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-10/data/review/metadata && git show 2534b07:data/review/metadata/README.md > ../status-10/data/review/metadata/README.md && cd ../status-10 && python3 ../repo/scripts/review/update_metadata_status_010.py && git -C ../repo show 1470814:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 1470814.
+
+## 2026-12-27 09:06:37 UTC — Reproduce metadata status for batch 11
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-11/data/review/metadata && git show 1470814:data/review/metadata/README.md > ../status-11/data/review/metadata/README.md && cd ../status-11 && python3 ../repo/scripts/review/update_metadata_status_011.py && git -C ../repo show ec9a929:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in ec9a929.
+
+## 2026-12-27 09:06:37 UTC — Reproduce metadata status for batch 12
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-12/data/review/metadata && git show ec9a929:data/review/metadata/README.md > ../status-12/data/review/metadata/README.md && cd ../status-12 && python3 ../repo/scripts/review/update_metadata_status_012.py && git -C ../repo show 5450b07:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 5450b07.
+
+## 2026-12-27 09:06:38 UTC — Reproduce metadata status for batch 13
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-13/data/review/metadata && git show 5450b07:data/review/metadata/README.md > ../status-13/data/review/metadata/README.md && cd ../status-13 && python3 ../repo/scripts/review/update_metadata_status_013.py && git -C ../repo show 0e286cf:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 0e286cf.
+
+## 2026-12-27 09:06:38 UTC — Reproduce metadata status for batch 14
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-14/data/review/metadata && git show 0e286cf:data/review/metadata/README.md > ../status-14/data/review/metadata/README.md && cd ../status-14 && python3 ../repo/scripts/review/update_metadata_status_014.py && git -C ../repo show f4e0f9e:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in f4e0f9e.
+
+## 2026-12-27 09:06:39 UTC — Reproduce metadata status for batch 15
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-15/data/review/metadata && git show f4e0f9e:data/review/metadata/README.md > ../status-15/data/review/metadata/README.md && cd ../status-15 && python3 ../repo/scripts/review/update_metadata_status_015.py && git -C ../repo show 397d0bd:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 397d0bd.
+
+## 2026-12-27 09:06:39 UTC — Reproduce metadata status for batch 16
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-16/data/review/metadata && git show 397d0bd:data/review/metadata/README.md > ../status-16/data/review/metadata/README.md && cd ../status-16 && python3 ../repo/scripts/review/update_metadata_status_016.py && git -C ../repo show 79b7fa8:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 79b7fa8.
+
+## 2026-12-27 09:06:40 UTC — Reproduce metadata status for batch 17
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-17/data/review/metadata && git show 79b7fa8:data/review/metadata/README.md > ../status-17/data/review/metadata/README.md && cd ../status-17 && python3 ../repo/scripts/review/update_metadata_status_017.py && git -C ../repo show 8622350:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 8622350.
+
+## 2026-12-27 09:06:41 UTC — Reproduce metadata status for batch 18
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-18/data/review/metadata && git show 8622350:data/review/metadata/README.md > ../status-18/data/review/metadata/README.md && cd ../status-18 && python3 ../repo/scripts/review/update_metadata_status_018.py && git -C ../repo show 9474f61:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 9474f61.
+
+## 2026-12-27 09:06:41 UTC — Reproduce metadata status for batch 19
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-19/data/review/metadata && git show 9474f61:data/review/metadata/README.md > ../status-19/data/review/metadata/README.md && cd ../status-19 && python3 ../repo/scripts/review/update_metadata_status_019.py && git -C ../repo show 4d577dc:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 4d577dc.
+
+## 2026-12-27 09:06:42 UTC — Reproduce metadata status for batch 20
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-20/data/review/metadata && git show 4d577dc:data/review/metadata/README.md > ../status-20/data/review/metadata/README.md && cd ../status-20 && python3 ../repo/scripts/review/update_metadata_status_020.py && git -C ../repo show fcc5983:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in fcc5983.
+
+## 2026-12-27 09:06:42 UTC — Reproduce metadata status for batch 21
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-21/data/review/metadata && git show fcc5983:data/review/metadata/README.md > ../status-21/data/review/metadata/README.md && cd ../status-21 && python3 ../repo/scripts/review/update_metadata_status_021.py && git -C ../repo show 74743e2:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 74743e2.
+
+## 2026-12-27 09:06:43 UTC — Reproduce metadata status for batch 22
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `mkdir -p ../status-22/data/review/metadata && git show 74743e2:data/review/metadata/README.md > ../status-22/data/review/metadata/README.md && cd ../status-22 && python3 ../repo/scripts/review/update_metadata_status_022.py && git -C ../repo show 7c8f520:data/review/metadata/README.md | cmp - data/review/metadata/README.md`.
+- SUCCESS (exit 0). scripts/review/metadata_status.py with CPython 3.12. Generated README identical to the historical file in 7c8f520.
+
+## 2026-12-27 09:07:20 UTC — Rebuild a 2,496-book input to test both checkpoint commands
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/replay_editorial_review_offline.sh ../pg/root/usr/lib/postgresql/17/bin ../refactor-18 > ../refactor-18.txt`.
+- SUCCESS (exit 0). Original author archive restored by scripts/review/run_standalone_author_review.py in a new PostgreSQL 17.12 single-user cluster. Applied author and editorial decisions through step 18 and checked protected content.
+
+## 2026-12-27 09:07:26 UTC — Validate the intermediate test archive independently
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/export_verified_editorial_archive.sh ../pg/root/usr/lib/postgresql/17/bin ../refactor-18/cluster ../refactor-18/step18.dump > ../refactor-18-export.txt`.
+- SUCCESS (exit 0). PostgreSQL 17.12. Ran step 18 checks, sql/10_validate_database.sql and sql/diagnostics/editorial_archive_fingerprints.sql. Eight matching fingerprints between the test cluster and separate restore.
+
+## 2026-12-27 09:07:37 UTC — Check the existing step 113 rebuild entry point
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/rebuild_dedup_checkpoint.sh ../pg/root/usr/lib/postgresql/17/bin ../refactor-18/step18.dump ../refactor-113 > ../refactor-113.txt`.
+- SUCCESS (exit 0). PostgreSQL 17.12. scripts/bash/review_session.sh restored the verified 2,496-book test archive, replayed steps 19–113, and passed sql/diagnostics/verify_113_tauvel.sql and sql/10_validate_database.sql.
+
+## 2026-12-27 09:07:47 UTC — Check the existing step 172 rebuild entry point
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" bash scripts/bash/rebuild_fuhrmann_checkpoint.sh ../pg/root/usr/lib/postgresql/17/bin ../refactor-18/step18.dump ../refactor-172 > ../refactor-172.txt`.
+- SUCCESS (exit 0). PostgreSQL 17.12. scripts/bash/review_session.sh restored the verified 2,496-book test archive, replayed steps 19–172, and passed sql/diagnostics/verify_172_fresnel.sql and sql/10_validate_database.sql. Also ran sql/diagnostics/inspect_173_fuhrmann.sql.
+
+## 2026-12-27 09:07:59 UTC — Check SQL generation from existing inputs for batch002
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_batch002.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical.
+
+## 2026-12-27 09:08:00 UTC — Check SQL generation from existing inputs for 008
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_008.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical. 3 records 47 total links
+
+## 2026-12-27 09:08:01 UTC — Check SQL generation from existing inputs for 009
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_009.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical. 2 records 29 total links
+
+## 2026-12-27 09:08:01 UTC — Check SQL generation from existing inputs for 011
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_011.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical.
+
+## 2026-12-27 09:08:02 UTC — Check SQL generation from existing inputs for 012
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_012.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical.
+
+## 2026-12-27 09:08:02 UTC — Check SQL generation from existing inputs for 013
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_013.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical.
+
+## 2026-12-27 09:08:03 UTC — Check SQL generation from existing inputs for 014
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_014.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical.
+
+## 2026-12-27 09:08:03 UTC — Check SQL generation from existing inputs for 015
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_015.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical.
+
+## 2026-12-27 09:08:04 UTC — Check SQL generation from existing inputs for 016
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_016.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical.
+
+## 2026-12-27 09:08:05 UTC — Check SQL generation from existing inputs for 018
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_018.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical.
+
+## 2026-12-27 09:08:05 UTC — Check SQL generation from existing inputs for 019
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_019.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical.
+
+## 2026-12-27 09:08:06 UTC — Check SQL generation from existing inputs for 235
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_235.py && git diff --exit-code --stat -- sql/data`.
+- SUCCESS (exit 0). CPython 3.12. Isolated checkout of 9a23d6a with scripts/review/metadata_sql.py. Regeneration leaves all tracked SQL files identical.
+
+## 2026-12-27 09:08:30 UTC — Reconstruct the inputs to metadata batch 004
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" ../pg/root/usr/lib/postgresql/17/bin/initdb -D ../batch-audit/cluster -A trust --encoding=UTF8 --locale=C.utf8 > ../batch-audit-init.log && LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" python3 scripts/review/run_standalone_author_review.py ../pg/root/usr/lib/postgresql/17/bin ../batch-audit/cluster ../batch-audit/batch003 dump/agregation-reviewed-2310.dump sql/data/214_metadata_isbn.sql sql/data/215_metadata_isbn.sql sql/data/216_metadata_credits.sql sql/diagnostics/audit_reviewed_metadata.sql`.
+- SUCCESS (exit 0). Isolated PostgreSQL 17.12 single-user cluster. Ran step 213 restore and steps 214–216 with relative includes, then the metadata audit.
+
+## 2026-12-27 09:08:38 UTC — Reconstruct the inputs to metadata batch 006
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" python3 scripts/review/run_standalone_author_review.py ../pg/root/usr/lib/postgresql/17/bin ../batch-audit/cluster ../batch-audit/batch005 sql/data/217_metadata_cyu_credits.sql sql/data/218_metadata_new_authorities.sql sql/10_validate_database.sql sql/diagnostics/audit_reviewed_metadata.sql`.
+- SUCCESS (exit 0). Steps 217, 218, validation and metadata audit passed in PostgreSQL 17.12 single-user mode.
+
+## 2026-12-27 09:08:40 UTC — Reconstruct the inputs to metadata batch 007
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" python3 scripts/review/run_standalone_author_review.py ../pg/root/usr/lib/postgresql/17/bin ../batch-audit/cluster ../batch-audit/batch006 sql/data/219_metadata_source_credits.sql sql/10_validate_database.sql sql/diagnostics/audit_metadata_final_checkpoint.sql sql/diagnostics/audit_reviewed_metadata.sql`.
+- SUCCESS (exit 0). Step 219, validation, final checkpoint audit and metadata audit passed in PostgreSQL 17.12 single-user mode.
+
+## 2026-12-27 09:08:45 UTC — Capture original CYU cover index
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/extract_cyu_cover_evidence.py data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.html > ../batch-audit/cyu-cover-evidence.jsonl`.
+- SUCCESS (exit 0). CPython 3.12. Used the archived HTML and locally stored cover files in the original script with OCR disabled. No network calls.
+
+## 2026-12-27 09:08:46 UTC — Capture original CYU ebook index
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/extract_cyu_ebook_evidence.py data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.html > ../batch-audit/cyu-ebook-evidence.jsonl`.
+- SUCCESS (exit 0). CPython 3.12. Used the archived HTML and locally stored cover files in the original script with OCR disabled. No network calls.
+
+## 2026-12-27 09:09:07 UTC — Compare CYU cover extraction after sharing the parser
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `python3 scripts/review/extract_cyu_cover_evidence.py data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.html > ../batch-audit/cyu-cover-after.jsonl && cmp ../batch-audit/cyu-cover-evidence.jsonl ../batch-audit/cyu-cover-after.jsonl`.
+- SUCCESS (exit 0). CPython 3.12 and scripts/review/cyu_evidence.py, no OCR. All 47 records identical to the earlier index.
+
+## 2026-12-27 09:09:08 UTC — Compare CYU ebook extraction after sharing the parser
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `python3 scripts/review/extract_cyu_ebook_evidence.py data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.html > ../batch-audit/cyu-ebook-after.jsonl && cmp ../batch-audit/cyu-ebook-evidence.jsonl ../batch-audit/cyu-ebook-after.jsonl`.
+- SUCCESS (exit 0). CPython 3.12 and scripts/review/cyu_evidence.py, no OCR. All 27 records identical to the earlier index.
+
+## 2026-12-27 09:09:08 UTC — Regenerate metadata batch 004 using the reconstructed inputs
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_004.py ../batch-audit && git diff --exit-code --stat -- sql/data data/review/metadata`.
+- SUCCESS (exit 0). CPython 3.12. Used the corresponding audit from the PostgreSQL 17.12 replay and CYU evidence indexes (renumbered the audit log from 04 to 03 for this historical CLI). SQL and evidence unchanged in the isolated checkout.
+
+## 2026-12-27 09:09:09 UTC — Regenerate metadata batch 006 using the reconstructed inputs
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_006.py ../batch-audit && git diff --exit-code --stat -- sql/data data/review/metadata`.
+- SUCCESS (exit 0). CPython 3.12. Used the corresponding audit from the PostgreSQL 17.12 replay. SQL and evidence unchanged in the isolated checkout.
+
+## 2026-12-27 09:09:09 UTC — Regenerate metadata batch 007 using the reconstructed inputs
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd ../builders && python3 scripts/review/build_metadata_007.py ../batch-audit && git diff --exit-code --stat -- sql/data data/review/metadata`.
+- SUCCESS (exit 0). CPython 3.12. Used the corresponding audit from the PostgreSQL 17.12 replay. SQL and evidence unchanged in the isolated checkout.
+
+## 2026-12-27 09:09:33 UTC — Set up the historical author workflow on an isolated local socket
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && initdb -U postgres --locale=C.utf8 --encoding=UTF8 -A trust -D ../author-run/cluster > ../author-init.log && source scripts/bash/author_session.sh && start_author_cluster ../author-run inspected && createdb inspected && pg_restore --exit-on-error --no-owner --no-acl -d inspected dump/agregation-authors-1797767456.dump`.
+- FAILURE (exit 1). waiting for server to start....pg_ctl: could not start server Examine the log output.  stopped waiting createdb: error:  pg_ctl: PID file "/workspace/scratch/b75fedaaf3ee/author-run/cluster/postmaster.pid" does not exist Is server running?
+
+## 2026-12-27 09:09:53 UTC — Prepare the initial linked author database over loopback
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && source scripts/bash/author_session.sh && start_author_cluster ../author-run restored_links && createdb restored_links && pg_restore --exit-on-error --no-owner --no-acl -d restored_links dump/agregation-authors-1797767456.dump && psql -X -v ON_ERROR_STOP=1 -f sql/migrations/006_authors.sql > ../author-run/006.log`.
+- SUCCESS (exit 0). The sandbox refused Unix socket creation. Restored the original 2,509-book snapshot and applied the author migration under PostgreSQL 17.12 with loopback only.
+
+## 2026-12-27 09:10:04 UTC — Exercise author review command people apply people
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/people.sh ../author-run apply people > ../author-run/people-0.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/08_people.sql. Applied to the test database and validated the separate restore.
+
+## 2026-12-27 09:10:06 UTC — Exercise author review command remaining apply reviewed83
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/remaining.sh ../author-run apply reviewed83 > ../author-run/remaining-1.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/09_remaining.sql. Applied to the test database and validated the separate restore.
+
+## 2026-12-27 09:10:07 UTC — Exercise author review command ocr apply reviewed57
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/ocr.sh ../author-run apply reviewed57 > ../author-run/ocr-2.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/10_ocr.sql. Applied to the test database and validated the separate restore.
+
+## 2026-12-27 09:10:08 UTC — Exercise author review command fragments 530
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 530 > ../author-run/fragments-3.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/530.sql. Completed without SQL errors.
+
+## 2026-12-27 09:10:09 UTC — Exercise author review command fragments 603
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 603 > ../author-run/fragments-4.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/603.sql. Completed without SQL errors. psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+
+## 2026-12-27 09:10:10 UTC — Exercise author review command fragments 630
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 630 > ../author-run/fragments-5.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/630.sql. Completed without SQL errors. psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+
+## 2026-12-27 09:10:10 UTC — Exercise author review command fragments 678
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 678 > ../author-run/fragments-6.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/678.sql. Completed without SQL errors. psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+
+## 2026-12-27 09:10:11 UTC — Exercise author review command fragments 712
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 712 > ../author-run/fragments-7.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/712.sql. Completed without SQL errors. psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+
+## 2026-12-27 09:10:12 UTC — Exercise author review command fragments 744
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 744 > ../author-run/fragments-8.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/744.sql. Completed without SQL errors. psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+
+## 2026-12-27 09:10:13 UTC — Exercise author review command fragments 841
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 841 > ../author-run/fragments-9.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/841.sql. Completed without SQL errors. psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+
+## 2026-12-27 09:10:13 UTC — Exercise author review command fragments 855
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 855 > ../author-run/fragments-10.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/855.sql. Completed without SQL errors. psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+
+## 2026-12-27 09:10:14 UTC — Exercise author review command fragments 872
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 872 > ../author-run/fragments-11.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/872.sql. Completed without SQL errors. psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+
+## 2026-12-27 09:10:15 UTC — Exercise author review command fragments 900
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 900 > ../author-run/fragments-12.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/900.sql. Completed without SQL errors. psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+
+## 2026-12-27 09:10:15 UTC — Exercise author review command fragments 901
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 901 > ../author-run/fragments-13.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/901.sql. Completed without SQL errors. psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+
+## 2026-12-27 09:10:16 UTC — Exercise author review command fragments 948
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/fragments.sh ../author-run 948 > ../author-run/fragments-14.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/fragments/948.sql. Applied to the test database and validated the separate restore. psql:sql/data/fragments/repair.inc:3: NOTICE:  relation "jury_fragment_archive" already exists, skipping
+
+## 2026-12-27 09:10:17 UTC — Exercise author review command inspect_fragments
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/inspect_fragments.sh ../author-run  > ../author-run/inspect_fragments-15.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/diagnostics/fragments.sql. Completed without SQL errors.
+
+## 2026-12-27 09:10:18 UTC — Exercise author review command credits35 apply credits35
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/credits35.sh ../author-run apply credits35 > ../author-run/credits35-16.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/11_credits35.sql. Applied to the test database and validated the separate restore.
+
+## 2026-12-27 09:10:20 UTC — Exercise author review command credits17 apply credits17
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/credits17.sh ../author-run apply credits17 > ../author-run/credits17-17.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/12_credits17.sql. Applied to the test database and validated the separate restore.
+
+## 2026-12-27 09:10:21 UTC — Exercise author review command credits11 apply credits11
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/credits11.sh ../author-run apply credits11 > ../author-run/credits11-18.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/13_credits11.sql. Applied to the test database and validated the separate restore.
+
+## 2026-12-27 09:10:22 UTC — Exercise author review command credits08 apply credits08
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/credits08.sh ../author-run apply credits08 > ../author-run/credits08-19.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/14_credits08.sql. Applied to the test database and validated the separate restore.
+
+## 2026-12-27 09:10:23 UTC — Exercise author review command authority_checks apply authority_checks
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `export LD_LIBRARY_PATH="$PWD/../pg/root/usr/lib/x86_64-linux-gnu" AUTHOR_REVIEW_TCP=1 PATH="$PWD/../pg/root/usr/lib/postgresql/17/bin:$PATH" && bash scripts/bash/authority_checks.sh ../author-run apply authority_checks > ../author-run/authority_checks-20.log`.
+- SUCCESS (exit 0). PostgreSQL 17.12 loopback test via scripts/bash/author_session.sh. sql/data/15_authority_checks.sql. Applied to the test database and validated the separate restore.
+
+## 2026-12-27 09:10:48 UTC — Recheck README links including the step 173 history
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `../ps/root/opt/microsoft/powershell/7/pwsh -NoLogo -NoProfile -File scripts/powershell/check_readme_links.ps1`.
+- SUCCESS (exit 0). PowerShell 7.6.9. All local paths in the updated README.md exist.
+
+## 2026-12-27 09:10:48 UTC — Final comparison of the 214 SQL entry points with the last published catalogue
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `python3 scripts/review/metadata_sql.py 8ea2636`.
+- SUCCESS (exit 0). Verified 107 expanded transaction pairs including their transaction ends against the original revision, ignoring trailing line breaks.
+
+## 2026-12-27 09:10:57 UTC — Confirm both published archives and record revision correspondence
+
+- Local development/test, base 0913e6df244602f2ea7717c876daa10451c0fcd5. Command: `cd dump && sha256sum -c agregation-enriched-2310-320.dump.sha256 && sha256sum -c agregation-reviewed-2310.dump.sha256`.
+- SUCCESS (exit 0). Both release checksums verified. The GitHub commits corresponding to local test bases 9a23d6ad8a8746e8f740154c423591147a349aee and 0913e6df244602f2ea7717c876daa10451c0fcd5 are 2fa46240a2519c3058e66f01f80944e404b5f105 and d71a0bf39aaa777f719cefe7e17104f62e06e19c respectively, with identical Git trees. Across scripts/ and sql/ including diagnostics, tests and new shared files, the tracked line count went from 32,582 to 22,848. No changes to tests, sql/diagnostics, historical logs preceding this work, or dumps.
+
+## 2026-12-27 20:19:41 UTC — Review algebra and number theory editions
+
+- Local PostgreSQL 17.12 test, base c5b1744d76c26caa7fd2cda0f32f1393b473342f. Command: `bash scripts/bash/restore_322_test.sh ../pg/usr/lib/postgresql/17/bin ../review322 --review-only`.
+- SUCCESS (exit 0). scripts/bash/restore_322_test.sh verified the 320 dump checksum, restored it, ran sql/diagnostics/verify_320_catalogue.sql and matched all reviewed_catalogue_fingerprints.sql results. sql/diagnostics/review_322_editions.sql returned 399 candidates. Clean shutdown, no warnings.
+
+## 2026-12-27 20:22:20 UTC — Test algebra migration and combined graph
+
+- Local PostgreSQL 17.12 test, base c5b1744d76c26caa7fd2cda0f32f1393b473342f. Command: `bash scripts/bash/restore_322_test.sh ../pg/usr/lib/postgresql/17/bin ../test322`.
+- SUCCESS (exit 0). scripts/bash/restore_322_test.sh verified and restored dump/agregation-enriched-2310-320.dump. Ran sql/diagnostics/{verify_320_catalogue,reviewed_catalogue_fingerprints,review_322_editions}.sql, sql/data/321_analysis_topology{,_undo}.sql, sql/data/322_algebra{_preview,,_undo}.sql (shared 321 and 322 manifests and apply bodies), scripts/tests/{321_dependency_cycles,321_undo_fixture,322_reject,322_dependency_cycles,322_undo_fixture}.sql and sql/10_validate_database.sql. The runner records the order, psql flags and fixture parameters.
+- Preview matched application. 2,310 records, 11 edges (4 essential), 2,298 isolated books, 3,082 imports, zero pending. No validation anomalies. 23 closure pairs, maximum chain to 3097 of length 4. All 22 non-graph fingerprints matched step 320. All 23 matched after preview and both undo stages. Unrelated row retained.
+- Seven intentional psql failures (exit 3 each, diagnostics and unchanged fingerprints checked): missing 321, changed edition, missing ISBN, conflicting pair, cycle through 321, second application, undo after note edit. No unexpected errors or warnings. Private cluster stopped.
+
+## 2026-12-27 20:22:50 UTC — Verify the roadmap for 322
+
+- Local review, base c5b1744d76c26caa7fd2cda0f32f1393b473342f. Command: `python3 scripts/review/roadmap_algebra.py`.
+- SUCCESS (exit 0). Read data/drawio/mathematics-roadmap.drawio. H115, H132, X34 and X76 connect H70 → H110 → H127 → X24 → X73. Listed 23 child titles across five topics, no errors or warnings.
+
+## 2026-12-28 07:32:23 UTC — Review editions for step 323
+
+- Local test, base 0579c3d45d7024607f0a00a15a95a74c4e896fca. Command: `LD_LIBRARY_PATH=$PWD/../pg/usr/lib/x86_64-linux-gnu bash scripts/bash/restore_323_test.sh ../pg/usr/lib/postgresql/17/bin ../review323 --review-only`.
+- SUCCESS (exit 0). PostgreSQL 17.12. scripts/bash/restore_323_test.sh checked and restored dump/agregation-enriched-2310-320.dump, ran sql/diagnostics/{verify_320_catalogue,reviewed_catalogue_fingerprints,review_323_editions}.sql. All 23 fingerprints matched, 262 candidate rows exported. Server stopped, no warnings.
+
+## 2026-12-28 07:33:56 UTC — Verify the probability and statistics topic arrows
+
+- Local test, base 0579c3d45d7024607f0a00a15a95a74c4e896fca. Command: `python3 scripts/review/roadmap_probability.py`.
+- SUCCESS (exit 0). scripts/review/roadmap_probability.py verified X83, X93, X102, X108 and their five topics in data/drawio/mathematics-roadmap.drawio. Listed 26 titles including X99 and X105. No warnings.
+
+## 2026-12-28 07:35:56 UTC — Test probability and statistics after 321 and 322
+
+- Local test, base 0579c3d45d7024607f0a00a15a95a74c4e896fca. Command: `LD_LIBRARY_PATH=$PWD/../pg/usr/lib/x86_64-linux-gnu bash scripts/bash/restore_323_test.sh ../pg/usr/lib/postgresql/17/bin ../test323`.
+- SUCCESS (exit 0). PostgreSQL 17.12. scripts/bash/restore_323_test.sh verified and restored dump/agregation-enriched-2310-320.dump. Ran sql/diagnostics/{verify_320_catalogue,reviewed_catalogue_fingerprints,review_323_editions}.sql, sql/data/{321_analysis_topology,322_algebra,323_probability}{,_undo}.sql, sql/data/323_probability_preview.sql and their shared includes, scripts/tests/{321_dependency_cycles,322_dependency_cycles,323_dependency_cycles,323_reject,321_undo_fixture,323_undo_fixture}.sql and sql/10_validate_database.sql. Exact order, psql flags and fixture parameters are in the runner.
+- Preview matched all six applied rows. 2,310 books, 17 edges (7 essential), 2,293 isolated books, 3,082 imports, zero pending. No validation anomalies. 34 reachable pairs, maximum depth 4. No path between 2231 and 2220. All 22 non-dependency fingerprints matched 320, all 23 matched after preview and each undo. Unrelated row retained.
+- Ten expected psql refusals (exit 3 each, diagnostic and fingerprints checked) for missing 322, edited 321, changed edition, missing ISBN, conflicting pair, disabled cycle trigger, cycle through all three steps, reapplication, undo after note edit and undo after deletion. No unexpected errors or warnings. Private cluster stopped.

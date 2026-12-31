@@ -1,0 +1,2 @@
+SELECT author_id,first_name,last_name,suffix FROM authors WHERE lower(last_name) ~ 'casamayou|cohen|connan|dumont|fousse|maltey|meulien|mezzarobba|pernet|thi.ry|zimmermann' ORDER BY last_name,first_name;
+SELECT b.book_id,b.title,b.authors,b.publisher,b.publication_year,b.edition_label,b.isbn,a.author_id,a.position FROM book b LEFT JOIN book_author a USING(book_id) WHERE b.book_id IN (559,972) ORDER BY b.book_id,a.position;

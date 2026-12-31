@@ -1,0 +1,4 @@
+BEGIN;
+SELECT book_id,authors,title,publisher,isbn,publication_year,edition_label,import_row_id,copies FROM book JOIN book_source USING(book_id) LEFT JOIN book_availability USING(book_id) WHERE book_id IN (1086,2923);
+\ir 211_wilf.inc
+ROLLBACK;
