@@ -22,11 +22,11 @@ If a temporary script is absolutely necessary, save it in a designated temporary
 
 ## Execution Logging and Auditability
 
-Every time an agent executes a script, SQL statement, database migration, or other executable code for this project, it MUST record the execution in `logs/execution_log.md`.
+Every time an agent executes a script, SQL statement, database migration, or other executable code for this project, it MUST record the execution in a separate per-task log. New metadata lots and export runs belong in `logs/metadata/`; preserve the historical aggregate `logs/execution_log.md` unchanged.
 
 ### Logging requirements
 
-1. Create `logs/execution_log.md` if it does not exist.
+1. Create the relevant per-task log if it does not exist. Do not write to the historical aggregate.
 2. Append a new entry after every execution. Never overwrite or remove previous entries.
 3. Record the following information:
    - Execution date and time (including timezone).
@@ -53,7 +53,7 @@ The execution workflow MUST be:
 2. Review the script.
 3. Execute the script.
 4. Capture its exit status and relevant output.
-5. Append the execution details to `logs/execution_log.md`.
+5. Append the execution details to the relevant per-task log.
 6. Report the script path and execution outcome to the user.
 
 **No execution is considered fully documented until its log entry has been written.**

@@ -19,5 +19,5 @@ INSERT INTO review_target VALUES
 (845,'SZEGŐ G. Problems and Theorems in Analysis','George PÓLYA','Volume I','Springer Verlag',NULL,NULL,'9783540636403'),
 (846,'SZEGŐ G. Problems and Theorems in Analysis','George PÓLYA','Volume II','Springer Verlag',NULL,NULL,'9783540636861'),
 (849,'Problèmes et théorèmes d’algèbre linéaires','Victor V. PRASOLOV',NULL,'Cassini',2007,2007,'9782842250676');
-SELECT v.id AS candidate,b.book_id AS existing,b.title,b.isbn,b.publication_year FROM review_target v JOIN book b ON b.book_id<>v.id WHERE (length(regexp_replace(b.isbn,'[[:space:]-]','','g'))=10 AND left(regexp_replace(b.isbn,'[[:space:]-]','','g'),9)=substring(v.isbn FROM 4 FOR 9)) OR (length(regexp_replace(b.isbn,'[[:space:]-]','','g'))=13 AND left(regexp_replace(b.isbn,'[[:space:]-]','','g'),12)=left(v.isbn,12)) ORDER BY v.id;
+\ir inspect_existing_isbn.inc
 ROLLBACK;

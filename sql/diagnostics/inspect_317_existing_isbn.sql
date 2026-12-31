@@ -21,5 +21,5 @@ INSERT INTO review_target VALUES
 (952,'Geometry and Symmetry','Paul B. YALE',NULL,'Dover',NULL,NULL,'9780486657790','Dover',NULL),
 (954,'Mathématiques appliquées L3','Rémi ABGRALL; Sophie ABGRALL; Didier AUSSEL; Jean-Pierre DEDIEU; Robert DEVILLE; Charles DOSSAL; Jean-Charles FAUGÈRE; Patrick FISHER; Philippe GABORIT; Khodor KHADRA; Alain-Yves LE ROUX; Pierre MARÉCHAL; Pierre PESNEAU; Mohab SAFEY EL DIN; Philippe THIEULLEN; Jacques-Arthur WEIL; Alain YGER',NULL,'Pearson',NULL,2009,NULL,'Pearson',NULL),
 (957,'Un max de math','Maxime ZAVIDOVIQUE',NULL,'Calvage & Mounet',NULL,2013,'9782916352299','Calvage & Mounet',NULL);
-SELECT v.id AS candidate,b.book_id AS existing,b.title,b.isbn,b.publication_year FROM review_target v JOIN book b ON b.book_id<>v.id WHERE (length(regexp_replace(b.isbn,'[[:space:]-]','','g'))=10 AND left(regexp_replace(b.isbn,'[[:space:]-]','','g'),9)=substring(v.isbn FROM 4 FOR 9)) OR (length(regexp_replace(b.isbn,'[[:space:]-]','','g'))=13 AND left(regexp_replace(b.isbn,'[[:space:]-]','','g'),12)=left(v.isbn,12)) ORDER BY v.id;
+\ir inspect_existing_isbn.inc
 ROLLBACK;

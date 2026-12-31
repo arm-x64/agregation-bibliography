@@ -1,7 +1,5 @@
-from metadata_sql import read_sql, write_pair
+from metadata_sql import read_sql, replace_target_values, write_pair
 sql=read_sql("sql/data/228_metadata_dated_print.sql")
-start=sql.index("INSERT INTO review_target VALUES")
-end=sql.index("CREATE TEMP TABLE old_books")
 values="""INSERT INTO review_target VALUES
 (3017,'Calcul des probabilités','Dominique FOATA; Aimé FUCHS; Jacques FRANCHI','Dunod','Dunod',2012,2012,'Collection Sciences sup','3e édition (collection Sciences sup)','9782100574247'),
 (3039,'Analyse pour la licence','Jean-Pierre MARCO','Dunod','Dunod',2002,2002,'2e édition','2e édition','9782100064045'),
@@ -11,5 +9,5 @@ values="""INSERT INTO review_target VALUES
 (3102,'An Introduction to the Theory of Groups','Joseph J. ROTMAN','Springer','Springer',1995,1995,'4th ed.','4th ed.','9780387942858'),
 (3108,'Geometry','Michèle AUDIN','Springer','Springer',2002,2002,'Universitext','Universitext','9783540434986');
 """
-sql=sql[:start]+values+sql[end:]
+sql = replace_target_values(sql, values)
 write_pair("sql/data/229_metadata_dated_print.sql", sql)

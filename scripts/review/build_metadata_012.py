@@ -1,7 +1,5 @@
-from metadata_sql import read_sql, write_pair
+from metadata_sql import read_sql, replace_target_values, write_pair
 sql=read_sql("sql/data/224_metadata_cyu_print.sql")
-start=sql.index("INSERT INTO review_target VALUES")
-end=sql.index("CREATE TEMP TABLE old_books")
 values="""INSERT INTO review_target VALUES
 (595,'Introduction to Geometry','Harold Scott MacDonald COXETER','John Wiley','John Wiley',1989,1989,'2e édition','2e édition','9780471504580'),
 (669,'A polynomial approach to linear algebra','Paul A. FUHRMANN','Springer','Springer',1996,1996,'1re édition','1re édition','9780387946436'),
@@ -16,5 +14,5 @@ values="""INSERT INTO review_target VALUES
 (1509,'Algèbre linéaire','Joseph GRIFONE','Cépaduès','Cépaduès',2015,2015,'5e édition','5e édition','9782364931831'),
 (1516,'Probabilités : Tome 1','Jean-Yves OUVRARD','Cassini','Cassini',2008,2008,'2e édition','2e édition','9782842251307');
 """
-sql=sql[:start]+values+sql[end:]
+sql = replace_target_values(sql, values)
 write_pair("sql/data/225_metadata_dated_isbn.sql", sql)

@@ -21,6 +21,7 @@ sql/data/07_reviewed_authors.sql.
 """
 import csv, glob, os, re, sys, unicodedata
 from collections import defaultdict, Counter
+from functools import cache
 
 BASE = 'data/review/authors'
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(BASE, 'crosscheck')
@@ -28,13 +29,14 @@ os.makedirs(OUT, exist_ok=True)
 
 rows = list(csv.DictReader(open(f'{BASE}/baseline.tsv', encoding='utf-8'),
                            delimiter='\t', quotechar='\x01'))
+overrides = {}
 for path in sorted(glob.glob(f'{BASE}/[0-9][0-9].tsv')):
     for line in open(path, encoding='utf-8'):
         p = line.rstrip('\n').split('\t')
         if len(p) >= 2 and p[1] != '?':
-            for r in rows:
-                if r['book_id'] == p[0]:
-                    r['authors'] = p[1]
+            overrides[p[0]] = p[1]
+for r in rows:
+    r["authors"] = overrides.get(r["book_id"], r["authors"])
 
 ZW = re.compile('[\u200b\u200c\u200d\ufeff]')
 
@@ -54,6 +56,7 @@ def parts(credit):
     return res
 
 
+@cache
 def surname_and_given(part):
     toks = part.replace('.', '. ').split()
     if not toks:
@@ -70,11 +73,6 @@ def surname_and_given(part):
     return fold(sur).strip(), given.strip()
 
 
-def initials(given):
-    g = fold(given)
-    return ''.join(w[0] for w in re.split(r'[\s\-]+', g) if w)
-
-
 clusters = defaultdict(lambda: defaultdict(set))
 for r in rows:
     for p in parts(r['authors']):
@@ -85,11 +83,6 @@ for r in rows:
 with open(f'{OUT}/surname_clusters.tsv', 'w', encoding='utf-8') as f:
     f.write('surname\tflag\tn_books\tspellings (book count)\n')
     for sur, sp in sorted(clusters.items()):
-        ini = defaultdict(set)
-        for p in sp:
-            _, g = surname_and_given(p)
-            if g:
-                ini[initials(g)[:1]].add(fold(g).strip())
         firsts = {fold(surname_and_given(p)[1]).strip() for p in sp} - {''}
         initial_set = {x[:1] for x in firsts}
         if len(initial_set) > 1:
