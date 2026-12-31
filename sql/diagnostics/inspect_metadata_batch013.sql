@@ -1,0 +1,4 @@
+SELECT book_id,title,authors,publisher,publication_year,edition_label,isbn FROM book WHERE book_id IN (486,963,651,981,656,982,1006,938,997,676,3204,994,1021) ORDER BY book_id;
+SELECT book_id,count(*) AS holdings FROM book_availability WHERE book_id IN (486,963,651,981,656,982,1006,938,997,676,3204,994,1021) GROUP BY book_id ORDER BY book_id;
+SELECT s.book_id,s.import_row_id,i.raw_data FROM book_source s JOIN import_row i USING(import_row_id) WHERE s.book_id IN (963,981,982,997,3204) ORDER BY s.book_id,s.import_row_id;
+SELECT book_id,title,isbn FROM book_record WHERE length(regexp_replace(isbn,'[[:space:]-]','','g')) IN (10,13) AND CASE WHEN length(regexp_replace(isbn,'[[:space:]-]','','g'))=10 THEN '978'||left(regexp_replace(isbn,'[[:space:]-]','','g'),9) ELSE left(regexp_replace(isbn,'[[:space:]-]','','g'),12) END IN ('978234004672','978210060054','978234008001','978210078711','978234005700');

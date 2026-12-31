@@ -10,27 +10,49 @@ Find books for the French agrégation de mathématiques, trace each reference ba
 | --- | ---: | --- |
 | [Historical snapshot](dump/agregation-authors-1797767456.dump) | 2,509 | Reviewed author credits stored as text in the `book` table |
 | [Editorial checkpoint](scripts/bash/replay_editorial_review_offline.sh) | 2,496 | Linked authors and source corrections through step 18 |
-| [Reviewed catalogue](dump/agregation-reviewed-2310.dump) | 2,310 | Decisions through step 213, including edition and format reviews |
+| [Reviewed catalogue](dump/agregation-reviewed-2310.dump) · [SHA-256](dump/agregation-reviewed-2310.dump.sha256) | 2,310 | Step 213, with 1,089 author records and 3,327 credits. Keep this archive for replay. |
+| [Enriched catalogue](dump/agregation-enriched-2310-320.dump) · [SHA-256](dump/agregation-enriched-2310-320.dump.sha256) | 2,310 | [Step 320](logs/metadata/320_execution.md), with 1,203 author records and 3,865 credits |
 
-**[Download the reviewed PostgreSQL 17 dump](dump/agregation-reviewed-2310.dump)** and its [SHA-256 checksum](dump/agregation-reviewed-2310.dump.sha256). The reviewed dump includes 1,089 authors and 3,327 author credits. You can use it directly without replaying migrations.
+**[Download the enriched PostgreSQL 17 dump](dump/agregation-enriched-2310-320.dump)** and its [SHA-256 checksum](dump/agregation-enriched-2310-320.dump.sha256). It includes migrations 214–320. Restore it directly and skip those migrations.
 
 The PostgreSQL 17 test catalogue retains 3,082 original import rows, 3,211 citation links and 564 inventory rows covering 1,236 recorded copies. One source row can cite several books. Multiple citations of one book do not imply extra copies.
 
 The final audit flagged nine pairs. Reviewers kept seven print and digital pairs separate and retained two other pairs after individual review. No flagged pair awaits a decision. Different titles or author credits can still hide duplicates. Some edition, printing and ISBN details also remain unverified; these metadata questions do not reopen the nine merge decisions. See the [final status report](data/review/deduplication-status-2026-12-20.md), the [detailed decision register](data/review/holds-after-dantzer.md) and the [edition and evidence notes](data/review/duplicate_edition_holds.md).
 
-## Restore the reviewed catalogue
+## Restore the enriched catalogue
 
-Use a local PostgreSQL 17 test server with `sha256sum`, `createdb`, `pg_restore` and `psql` on your path. Run the commands from the repository root with a role that can create databases. Check your connection settings first. Choose an unused database name and use it consistently.
+Use a local PostgreSQL 17 test server with Bash, `cmp`, `sha256sum`, `createdb`, `pg_restore` and `psql` on your path. Run the commands from the repository root with a role that can create databases. Check your connection settings first. Choose an unused database name and use it consistently.
 
 ```bash
-(cd dump && sha256sum -c agregation-reviewed-2310.dump.sha256) &&
-createdb -T template0 agregation_reviewed &&
+set -o pipefail
+(cd dump && sha256sum -c agregation-enriched-2310-320.dump.sha256) &&
+createdb -T template0 agregation_enriched_320 &&
 pg_restore --single-transaction --no-owner --no-acl \
-  -d agregation_reviewed dump/agregation-reviewed-2310.dump &&
-psql -X -v ON_ERROR_STOP=1 -d agregation_reviewed -c 'SELECT count(*) FROM book;'
+  -d agregation_enriched_320 dump/agregation-enriched-2310-320.dump &&
+psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_320 \
+  -f sql/diagnostics/verify_320_catalogue.sql \
+  -f sql/10_validate_database.sql \
+  -f sql/diagnostics/audit_metadata_final_checkpoint.sql &&
+psql -XqAt -v ON_ERROR_STOP=1 -d agregation_enriched_320 \
+  -f sql/diagnostics/reviewed_catalogue_fingerprints.sql |
+  cmp dump/agregation-enriched-2310-320.fingerprints.txt -
 ```
 
-Expect **2310**. To browse visually, connect DBeaver or pgAdmin to the same server and open `agregation_reviewed → public → Views → book`.
+Expect **2,310** records, 3,082 imported rows, 3,211 citations, 564 inventory rows, 1,236 copies, 1,203 authors and 3,865 credits. The [step 320 check](sql/diagnostics/verify_320_catalogue.sql) also checks the six updated records. Browse `agregation_enriched_320 → public → Views → book` in DBeaver or pgAdmin.
+
+### Rebuild the enriched archive from step 213
+
+Run the [export script](scripts/bash/export_metadata_checkpoint_320.sh) from the repository root as a non-root user on Linux with Bash, GNU coreutils, Git, the `C.utf8` locale, PostgreSQL 17 server and client tools, and port 55439 free on loopback. Supply the PostgreSQL binary directory and a **new** output directory. The script starts and stops its own cluster, retains private working files under the printed path in `/tmp` and appends to the [execution log](logs/execution_log.md).
+
+```bash
+bash scripts/bash/export_metadata_checkpoint_320.sh /usr/lib/postgresql/17/bin ../export320
+```
+
+1. Verify the step 213 checksum, restore into an empty database and check the [starting state](sql/diagnostics/verify_213_lelong.sql). Apply steps 214–262 as in the [262 rebuild](scripts/bash/rebuild_metadata_checkpoint_262.sh).
+2. For each step from 263 through 320, run its rollback preview and then its migration. PostgreSQL sequences advance even on rollback. Skipping previews changes author IDs and breaks the [step 287 roster check](sql/data/287_metadata_linked_documents.sql).
+3. Check step 320 and run the [global validation](sql/10_validate_database.sql), [source and stock audit](sql/diagnostics/audit_metadata_final_checkpoint.sql) and [metadata audit](sql/diagnostics/audit_reviewed_metadata.sql). Compare import, citation and inventory fingerprints with 213. Author records and credits legitimately change during enrichment.
+4. Compare the rebuilt catalogue against the [23 reference fingerprints](dump/agregation-enriched-2310-320.fingerprints.txt). Export with `pg_dump -Fc`, restore into a second empty database and repeat the checks. Compare [all public tables, sequences and the book view](sql/diagnostics/reviewed_catalogue_fingerprints.sql), including author records and credits, across the round trip. Review the diagnostic reports in the working directory before publication.
+5. On success the output directory contains the dump and its verified, basename-relative SHA-256 file. A fresh export can have a different archive timestamp and checksum. Keep each dump with its own checksum and preserve both earlier snapshots.
 
 ### Reproduce the review from the historical snapshot (optional)
 
@@ -41,7 +63,7 @@ Use a separate, disposable PostgreSQL 17 cluster for replay. The scripts check s
 3. For the remaining steps, follow the [execution log](logs/execution_log.md) in numerical order from the chosen checkpoint. The [review runner](scripts/bash/review_print_cases.sh) uses the isolated database `zuily_merge_test` on port 55439. Its `verify` mode **applies and commits changes** after a rollback preview. Use it only on a trusted local test machine.
 4. Run the [database validation checks](sql/10_validate_database.sql) and the [duplicate audit](scripts/bash/audit_tauvel_checkpoint.sh) against the test cluster. Compare the counts with the [final report](data/review/deduplication-status-2026-12-20.md).
 
-The execution log is an historical audit trail, not a single copy-paste replay script. Some early entries are explicitly retroactive, and not every historical command has a complete timestamp or execution environment recorded. Do not infer missing details. For the recommended reproducible starting point, restore the reviewed dump above. Read the [execution-log guide](logs/README.md) for the provenance and limitations of the historical log.
+The execution log is a historical audit trail. Some early entries are retroactive or lack complete timestamps or environment details. For a reproducible metadata replay, start with the reviewed step 213 dump and use the export script above. Read the [execution-log guide](logs/README.md) for the provenance and limitations of the historical log.
 
 ## Browse and edit linked authors
 

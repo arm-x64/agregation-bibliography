@@ -1,0 +1,3 @@
+SELECT author_id,first_name,last_name,suffix FROM authors WHERE lower(last_name) ~ 'mercier|rombaldi|connan|grognet|barbenchon|lesesvre|montagnon|pierron|bostan|chyzak|giusti|lebreton|lecerf|salvy|schost|hardin|jaume|pessaux|vigui|donzeau|cormen|leiserson|rivest|stein|yger' ORDER BY last_name,first_name;
+SELECT b.book_id,b.title,b.authors,b.publisher,b.publication_year,b.edition_label,b.isbn,a.author_id,a.position FROM book b LEFT JOIN book_author a USING(book_id) WHERE b.book_id IN (955,968,985,1550,1929,2171,2387) ORDER BY b.book_id,a.position;
+SELECT book_id,title,isbn FROM book_record WHERE regexp_replace(coalesce(isbn,''),'[^0-9Xx]','','g') ~ '^(978)?(234002421|210054526|210079556)[0-9Xx]$';

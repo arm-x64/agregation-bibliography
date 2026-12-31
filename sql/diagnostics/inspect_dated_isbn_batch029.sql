@@ -1,0 +1,7 @@
+BEGIN READ ONLY;
+SELECT b.book_id,b.title,b.authors,b.publisher,b.publication_year,b.edition_label,b.isbn,i.raw_data,ib.source_filename
+FROM book b JOIN book_source s USING(book_id) JOIN import_row i USING(import_row_id) JOIN import_batch ib USING(batch_id)
+WHERE b.book_id IN (494,575,720,1019,1071,1446,1449,1465,1493,1603,1631,1651,2410,2888,3007,3018,3049,3054,3058,3092)
+ORDER BY b.book_id,i.import_row_id;
+SELECT book_id,title,isbn FROM book WHERE regexp_replace(isbn,'[[:space:]-]','','g') IN ('9782130373483','2130373488','9782100043149','2100043145','9782701127736','2701127734','9782842912024','2842912020','9782130418351','213041835X','9782729858278','272985827X','9782840741138','284074113X','9782842251321','2842251326','9782916352596','2916352597','9782729818555','2729818553','9782100045310','2100045318') ORDER BY book_id;
+ROLLBACK;
