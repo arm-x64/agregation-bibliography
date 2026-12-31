@@ -29,8 +29,49 @@ apply=sql/data/330_study_paths.sql
 undo=sql/data/330_study_paths_undo.sql
 sql -f sql/diagnostics/verify_329_catalogue.sql
 sql -f "$fingerprints" | cmp "$baseline" -
-sql -f scripts/tests/327_dependency_cycles.sql | grep -Fx '80|6'
 sql -f sql/diagnostics/audit_metadata_final_checkpoint.sql > "$out/audit.txt"
+grep -Fx '2320|3092|3221|564|1236|1222|3884' "$out/audit.txt"
+
+# Export from a fresh restore before running any test writes. Undo only on copies.
+if [[ ${3:-} == --export ]]; then
+    name=agregation-enriched-2320-330
+    sql -f "$apply" > "$out/applied.txt"
+    [[ $(wc -l < "$out/applied.txt") == 6 ]]
+    sql -f "$fingerprints" > "$out/$name.fingerprints.txt"
+    grep -v '^dependency|' "$baseline" > "$out/protected.txt"
+    [[ $(wc -l < "$out/protected.txt") == 22 ]]
+    grep -v '^dependency|' "$out/$name.fingerprints.txt" | cmp "$out/protected.txt" -
+    grep -Fx 'dependency|38|a60adeeb2127f16450779b7d65152e78' "$out/$name.fingerprints.txt"
+    "$pg/pg_dump" -Fc --no-owner --no-acl -d "$db" -f "$out/$name.dump"
+    (cd "$out" && sha256sum "$name.dump" > "$name.dump.sha256")
+
+    verify_archive() {
+        local dir=$1 db=$2
+        (cd "$dir" && sha256sum "$name.dump" | cmp "$name.dump.sha256" -)
+        "$pg/createdb" -T template0 "$db"
+        "$pg/pg_restore" -1 --no-owner --no-acl -d "$db" "$dir/$name.dump"
+        sql -f "$fingerprints" > "$out/$db.txt"
+        cmp "$dir/$name.fingerprints.txt" "$out/$db.txt"
+        cmp "$out/$name.fingerprints.txt" "$out/$db.txt"
+        sql -f sql/diagnostics/audit_metadata_final_checkpoint.sql | cmp "$out/audit.txt" -
+        sql -f sql/10_validate_database.sql > "$out/$db.validation"
+        grep -Fx '2320|38|19|2288|3092|0' "$out/$db.validation"
+        [[ $(wc -l < "$out/$db.validation") == 4 ]]
+        sql -f scripts/tests/329_sources.sql | python3 -B scripts/tests/329_sources.py
+        sql -f scripts/tests/330_dependency_cycles.sql | grep -Fx '90|6'
+        sql -f "$undo"
+        sql -f sql/diagnostics/verify_329_catalogue.sql
+        sql -f "$fingerprints" | cmp "$baseline" -
+        echo "$db: validation, graph, sources, fingerprints and undo OK"
+    }
+    verify_archive "$out" restored330
+    if [[ -e dump/$name.dump || -e dump/$name.dump.sha256 || -e dump/$name.fingerprints.txt ]]; then
+        verify_archive dump published330
+    fi
+    exit 0
+fi
+
+sql -f scripts/tests/327_dependency_cycles.sql | grep -Fx '80|6'
 expect_refusal() {
     local label=$1 expected=$2 reference=$3 status=0
     shift 3
