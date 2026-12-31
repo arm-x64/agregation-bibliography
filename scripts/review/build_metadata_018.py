@@ -1,5 +1,5 @@
-from pathlib import Path
-sql=Path("sql/data/230_metadata_partial_rosters.sql").read_text()
+from metadata_sql import read_sql, write_pair
+sql=read_sql("sql/data/230_metadata_partial_rosters.sql")
 start=sql.index("INSERT INTO roster_target VALUES")
 end=sql.index("CREATE TEMP TABLE old_books")
 values="""INSERT INTO roster_target VALUES
@@ -18,5 +18,4 @@ INSERT INTO roster_credit VALUES
 """
 sql=sql[:start]+values+sql[end:]
 sql=sql.replace("authors)<>1144","authors)<>1147").replace("book_author)<>3531","book_author)<>3585")
-Path("sql/data/231_metadata_partial_rosters.sql").write_text(sql)
-Path("sql/data/231_metadata_partial_rosters_preview.sql").write_text(sql.replace("\nCOMMIT;\n","\nROLLBACK;\n"))
+write_pair("sql/data/231_metadata_partial_rosters.sql", sql)

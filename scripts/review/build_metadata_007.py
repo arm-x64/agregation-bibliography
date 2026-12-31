@@ -1,5 +1,6 @@
 """Generate batch 220 from explicitly verified full author lists."""
 from pathlib import Path
+from metadata_sql import read_sql, write_pair
 import re,json,sys
 root=Path(sys.argv[1])
 sage='Alexandre|CASAMAYOU-BOUCAU;Nathann|COHEN;Guillaume|CONNAN;Thierry|DUMONT;Laurent|FOUSSE;François|MALTEY;Matthias|MEULIEN;Marc|MEZZAROBBA;Clément|PERNET;Nicolas M.|THIÉRY;Paul|ZIMMERMANN'
@@ -29,7 +30,7 @@ for id,names,pub,year,edition,isbn,first_id in rows:
    partial.append(tup(id,first_id,b['title']));continue
   first,last=name.split('|');credits.append(tup(id,pos,first,last,b['title']))
  fields.append(tup(id,b['title'],b['publisher'],pub,b['year'],year,b['edition'],edition,isbn))
-template=Path('sql/data/218_metadata_new_authorities.sql').read_text()
+template=read_sql('sql/data/218_metadata_new_authorities.sql')
 for table,vals,next_table in [('new_author',[tup(*n) for n in new_names],'credit_review'),('credit_review',credits,'field_review'),('field_review',fields,'old_books')]:
  template=re.sub(r'(INSERT INTO '+table+r' VALUES)\s+.*?(\nCREATE TEMP TABLE '+next_table+r')',lambda m:m[1]+'\n'+',\n'.join(vals)+';'+m[2],template,count=1,flags=re.S)
 template=template.replace('CREATE TEMP TABLE old_books', 'CREATE TEMP TABLE partial_review(id bigint PRIMARY KEY,first_author_id bigint,expected_title text) ON COMMIT DROP;\nINSERT INTO partial_review VALUES\n'+',\n'.join(partial)+';\nCREATE TEMP TABLE old_books',1)
@@ -48,6 +49,5 @@ END $$;
 UPDATE authors SET first_name='Romain' WHERE author_id=565;
 UPDATE old_authors SET first_name='Romain' WHERE author_id=565;
 CREATE TEMP TABLE inserted_authors""",1)
-Path('sql/data/220_metadata_full_author_lists.sql').write_text(template)
-Path('sql/data/220_metadata_full_author_lists_preview.sql').write_text(template.replace('COMMIT;','ROLLBACK;'))
+write_pair('sql/data/220_metadata_full_author_lists.sql', template)
 print('notices',len(rows),'partial',len(partial),'new credits',len(credits),'new identities',len(new_names))

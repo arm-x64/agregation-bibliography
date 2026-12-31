@@ -1,5 +1,5 @@
-from pathlib import Path
-sql=Path("sql/data/227_metadata_dated_print.sql").read_text()
+from metadata_sql import read_sql, write_pair
+sql=read_sql("sql/data/227_metadata_dated_print.sql")
 start=sql.index("INSERT INTO review_target VALUES")
 end=sql.index("CREATE TEMP TABLE old_books")
 values="""INSERT INTO review_target VALUES
@@ -12,5 +12,4 @@ values="""INSERT INTO review_target VALUES
 (3115,'Topology from the Differentiable Viewpoint','John W. MILNOR','Princeton','Princeton',1997,1997,'Revised reprint','Revised reprint','9780691048338');
 """
 sql=sql[:start]+values+sql[end:]
-Path("sql/data/228_metadata_dated_print.sql").write_text(sql)
-Path("sql/data/228_metadata_dated_print_preview.sql").write_text(sql.replace("\nCOMMIT;\n","\nROLLBACK;\n"))
+write_pair("sql/data/228_metadata_dated_print.sql", sql)

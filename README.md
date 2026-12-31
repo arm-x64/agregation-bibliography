@@ -48,6 +48,8 @@ Run the [export script](scripts/bash/export_metadata_checkpoint_320.sh) from the
 bash scripts/bash/export_metadata_checkpoint_320.sh /usr/lib/postgresql/17/bin ../export320
 ```
 
+The original `.sql` paths remain the entry points. Run them with `psql -X -v ON_ERROR_STOP=1 -f` or the [standalone runner](scripts/review/run_standalone_author_review.py) so that relative `\ir` includes resolve. Each preview and commit shares a [batch body](sql/data/metadata) and ends with an explicit `ROLLBACK` or `COMMIT`. Keep the [shared guards and updates](sql/data/metadata/shared) with the batch files. To check the expanded SQL against the published step 320 revision, run `python3 scripts/review/metadata_sql.py 8ea2636` in a checkout with that commit available.
+
 1. Verify the step 213 checksum, restore into an empty database and check the [starting state](sql/diagnostics/verify_213_lelong.sql). Apply steps 214–262 as in the [262 rebuild](scripts/bash/rebuild_metadata_checkpoint_262.sh).
 2. For each step from 263 through 320, run its rollback preview and then its migration. PostgreSQL sequences advance even on rollback. Skipping previews changes author IDs and breaks the [step 287 roster check](sql/data/287_metadata_linked_documents.sql).
 3. Check step 320 and run the [global validation](sql/10_validate_database.sql), [source and stock audit](sql/diagnostics/audit_metadata_final_checkpoint.sql) and [metadata audit](sql/diagnostics/audit_reviewed_metadata.sql). Compare import, citation and inventory fingerprints with 213. Author records and credits legitimately change during enrichment.
@@ -63,7 +65,9 @@ Use a separate, disposable PostgreSQL 17 cluster for replay. The scripts check s
 3. For the remaining steps, follow the [execution log](logs/execution_log.md) in numerical order from the chosen checkpoint. The [review runner](scripts/bash/review_print_cases.sh) uses the isolated database `zuily_merge_test` on port 55439. Its `verify` mode **applies and commits changes** after a rollback preview. Use it only on a trusted local test machine.
 4. Run the [database validation checks](sql/10_validate_database.sql) and the [duplicate audit](scripts/bash/audit_tauvel_checkpoint.sh) against the test cluster. Compare the counts with the [final report](data/review/deduplication-status-2026-12-20.md).
 
-The execution log is a historical audit trail. Some early entries are retroactive or lack complete timestamps or environment details. For a reproducible metadata replay, start with the reviewed step 213 dump and use the export script above. Read the [execution-log guide](logs/README.md) for the provenance and limitations of the historical log.
+To replay steps 71–213 after [the Dubuc rebuild](scripts/bash/rebuild_dubuc_test.sh), run `bash scripts/bash/review_print_cases.sh /usr/lib/postgresql/17/bin /path/to/stopped-step-70-cluster apply71-213`. This **commits each step** on the disposable cluster. The [step 173 decision](sql/data/173_fuhrmann.inc) uses different wording from the [archived run](logs/rehearsals/173/data/173_fuhrmann.inc) in the note on record 669 and the archive entry for 2699. For the published fingerprints and step 320 export, start from the step 213 dump.
+
+The [execution-log guide](logs/README.md) explains the provenance of the historical log and the limits of early entries.
 
 ## Browse and edit linked authors
 

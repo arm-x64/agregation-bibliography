@@ -1,6 +1,6 @@
 """Generate this exact ISBN batch from the previously tested guard."""
-from pathlib import Path
-sql = Path("sql/data/214_metadata_isbn.sql").read_text()
+from metadata_sql import read_sql, write_pair
+sql = read_sql("sql/data/214_metadata_isbn.sql")
 start = sql.index("INSERT INTO isbn_review VALUES")
 end = sql.index("CREATE TEMP TABLE snapshot_books")
 values = """INSERT INTO isbn_review VALUES
@@ -15,5 +15,4 @@ values = """INSERT INTO isbn_review VALUES
 sql = sql[:start] + values + sql[end:]
 # The preceding applied batch is an explicit precondition.
 sql = sql.replace("IF (SELECT count(*) FROM book_record) <> 2310 OR", "IF NOT EXISTS (SELECT FROM book_record WHERE book_id=791 AND isbn='9782225686405') OR\n    NOT EXISTS (SELECT FROM book_record WHERE book_id=1013 AND isbn='9782364936737') OR\n    (SELECT count(*) FROM book_record) <> 2310 OR")
-Path("sql/data/215_metadata_isbn.sql").write_text(sql)
-Path("sql/data/215_metadata_isbn_preview.sql").write_text(sql.replace("\nCOMMIT;\n","\nROLLBACK;\n"))
+write_pair("sql/data/215_metadata_isbn.sql", sql)
