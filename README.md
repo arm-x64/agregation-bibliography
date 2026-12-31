@@ -49,6 +49,8 @@ A → B means study A before B (`book_id = B`, `prerequisite_id = A`). The dump 
 
 Combined: **24 direct dependencies** (8 essential, 16 recommended), 68 reachable pairs, maximum depth 6, no cycles. Each guide includes sources, preview, apply, tests and undo. Undo in reverse order (326 → 321). Step 325 adds Lang → Demailly → Allaire as two recommendations.
 
+**After restoring and verifying the 326 dump**, apply [step 327](docs/327_study_paths.md) separately to connect the six new editions. It adds six essential links and two recommendations, bringing the graph to 32 direct dependencies and 80 reachable pairs. Undo 327 before undoing 326.
+
 ## Sources and development
 
 - [Original bibliographies](data/original) · [CSV](data/csv) · [Repaired CSV](data/csv_repaired)
