@@ -27,10 +27,51 @@ fingerprints=sql/diagnostics/reviewed_catalogue_fingerprints.sql
 apply=sql/data/327_study_paths.sql
 undo=sql/data/327_study_paths_undo.sql
 sql -f sql/diagnostics/verify_326_catalogue.sql
-sql -f scripts/tests/325_dependency_cycles.sql | grep -Fx '68|6'
+if [[ ${3:-} != --export ]]; then
+    sql -f scripts/tests/325_dependency_cycles.sql | grep -Fx '68|6'
+fi
 sql -f "$fingerprints" | cmp "$baseline" -
 sql -f sql/diagnostics/audit_metadata_final_checkpoint.sql > "$out/audit.txt"
 grep -Fx '2316|3088|3217|564|1236|1214|3876' "$out/audit.txt"
+
+# Never run rejection fixtures against the export source.
+if [[ ${3:-} == --export ]]; then
+    name=agregation-enriched-2316-327
+    sql -f "$apply" > "$out/applied.txt"
+    [[ $(wc -l < "$out/applied.txt") == 8 ]]
+    sql -f "$fingerprints" > "$out/$name.fingerprints.txt"
+    grep -v '^dependency|' "$baseline" > "$out/protected.txt"
+    [[ $(wc -l < "$out/protected.txt") == 22 ]]
+    grep -v '^dependency|' "$out/$name.fingerprints.txt" | cmp "$out/protected.txt" -
+    grep -Fx 'dependency|32|10ce3d2171857c37d9af3f6af188c7e8' "$out/$name.fingerprints.txt"
+    "$pg/pg_dump" -Fc --no-owner --no-acl -d test327 -f "$out/$name.dump"
+    (cd "$out" && sha256sum "$name.dump" > "$name.dump.sha256")
+
+    verify_archive() {
+        local db=$1 dir=$2
+        local -a restored=("$pg/psql" -XqAt -v ON_ERROR_STOP=1 -d "$db")
+        (cd "$dir" && sha256sum "$name.dump" | cmp "$name.dump.sha256" -)
+        "$pg/createdb" -T template0 "$db"
+        "$pg/pg_restore" -1 --no-owner --no-acl -d "$db" "$dir/$name.dump"
+        "${restored[@]}" -f "$fingerprints" > "$out/$db.txt"
+        cmp "$dir/$name.fingerprints.txt" "$out/$db.txt"
+        cmp "$out/$name.fingerprints.txt" "$out/$db.txt"
+        "${restored[@]}" -f sql/diagnostics/audit_metadata_final_checkpoint.sql | cmp "$out/audit.txt" -
+        "${restored[@]}" -f sql/10_validate_database.sql > "$out/$db.validation"
+        grep -Fx '2316|32|14|2288|3088|0' "$out/$db.validation"
+        [[ $(wc -l < "$out/$db.validation") == 4 ]]
+        "${restored[@]}" -f scripts/tests/327_dependency_cycles.sql | grep -Fx '80|6'
+        "${restored[@]}" -f "$undo"
+        "${restored[@]}" -f sql/diagnostics/verify_326_catalogue.sql
+        "${restored[@]}" -f "$fingerprints" | cmp "$baseline" -
+        echo "$db: validation, graph, fingerprints and undo OK"
+    }
+    verify_archive restored327 "$out"
+    if [[ -e dump/$name.dump || -e dump/$name.dump.sha256 || -e dump/$name.fingerprints.txt ]]; then
+        verify_archive published327 dump
+    fi
+    exit 0
+fi
 
 expect_refusal() {
     local label=$1 expected=$2 reference=$3 status=0
