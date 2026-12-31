@@ -1,4 +1,4 @@
-"""Build the public manifest from the newest complete release on a full Git checkout."""
+"""Build the latest manifest or print a historical one on a full Git checkout."""
 import datetime
 import hashlib
 import json
@@ -8,7 +8,7 @@ import subprocess
 import sys
 
 
-def latest():
+def latest(checkpoint=None):
     releases = {}
     for archive in Path("dump").glob("agregation-enriched-*-*.dump"):
         match = re.fullmatch(r"agregation-enriched-([1-9]\d*)-([1-9]\d*)\.dump", archive.name)
@@ -23,7 +23,9 @@ def latest():
             raise ValueError(f"Ambiguous checkpoint {step}")
         releases[step] = books, archive, checksum, fingerprints
 
-    step = max(releases)
+    step = max(releases) if checkpoint is None else checkpoint
+    if step not in releases:
+        raise ValueError(f"No complete release for checkpoint {step}")
     books, archive, checksum, fingerprints = releases[step]
     sha = hashlib.sha256(archive.read_bytes()).hexdigest()
     if checksum.read_text().split() != [sha, archive.name]:
@@ -44,6 +46,10 @@ def latest():
 
 
 if __name__ == "__main__":
+    # Historical exports are stdout-only. Keep the downgrade guard for latest.
+    if len(sys.argv) == 3 and sys.argv[1] == "--checkpoint":
+        print(json.dumps(latest(int(sys.argv[2])), indent=2))
+        sys.exit(0)
     data = latest()
     path = Path("catalogue-latest.json")
     if path.exists() and json.loads(path.read_text())["checkpoint"] > data["checkpoint"]:
@@ -54,4 +60,4 @@ if __name__ == "__main__":
     elif len(sys.argv) == 1:
         path.write_text(output)
     else:
-        raise SystemExit("usage: catalogue_manifest.py [--stdout]")
+        raise SystemExit("usage: catalogue_manifest.py [--stdout | --checkpoint N]")

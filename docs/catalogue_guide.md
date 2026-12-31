@@ -13,6 +13,7 @@
 | [Catalogue with prerequisites](../dump/agregation-enriched-2310-324.dump) · [SHA-256](../dump/agregation-enriched-2310-324.dump.sha256) | 2,310 | Step 324 adds 22 direct dependencies to the step 320 metadata |
 | [Before the six new print editions](../dump/agregation-enriched-2310-325.dump) · [SHA-256](../dump/agregation-enriched-2310-325.dump.sha256) | 2,310 | Step 325 extends the graph to 24 direct dependencies and 68 reachable pairs |
 | [Before steps 327–329](../dump/agregation-enriched-2316-326.dump) · [SHA-256](../dump/agregation-enriched-2316-326.dump.sha256) | 2,316 | [Step 326](326_candidates.md) adds six editions, eleven authors and six source links |
+| [Study graph before subject enrichment](../dump/agregation-enriched-2316-327.dump) · [SHA-256](../dump/agregation-enriched-2316-327.dump.sha256) | 2,316 | [Step 327](327_study_paths.md) adds six essential and two recommended prerequisites. The other 22 fingerprints match step 326. |
 | [Current catalogue](../dump/agregation-enriched-2320-329.dump) · [SHA-256](../dump/agregation-enriched-2320-329.dump.sha256) | 2,320 | [Step 327](327_study_paths.md) adds eight dependencies, [328](328_subjects.md) fills 13 subjects and [329](329_candidates.md) adds four print editions |
 
 Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 329. Expect 2,320 records, 3,092 import rows, 3,221 citations, 564 inventory rows, 1,236 copies, 1,222 authors and 3,884 credits. The [329 check](../sql/diagnostics/verify_329_catalogue.sql) also checks graph totals and cycle protection.
@@ -22,6 +23,33 @@ The final duplicate audit flagged nine pairs: seven print/digital pairs and two 
 ## Rebuild step 329 from step 326
 
 Follow the [329 instructions](329_candidates.md#reproduire-et-annuler) with PostgreSQL 17 on port 55449. The exporter applies 327, 328 and 329 to a verified 326 restore, then checks the new archive and the published copy independently.
+
+## Restore and verify step 327
+
+Use a new local database on PostgreSQL 17. The archive already includes migration 327. The graph test checks 32 edges, 80 reachable pairs, a maximum depth of 6 and cycle protection. It rolls back its test writes.
+
+```bash
+set -o pipefail
+(cd dump && sha256sum -c agregation-enriched-2316-327.dump.sha256) &&
+createdb -T template0 agregation_enriched_327 &&
+pg_restore -1 --no-owner --no-acl -d agregation_enriched_327 dump/agregation-enriched-2316-327.dump &&
+psql -XqAt -v ON_ERROR_STOP=1 -d agregation_enriched_327 \
+  -f sql/10_validate_database.sql -f sql/diagnostics/audit_metadata_final_checkpoint.sql \
+  -f scripts/tests/327_dependency_cycles.sql &&
+psql -XqAt -v ON_ERROR_STOP=1 -d agregation_enriched_327 \
+  -f sql/diagnostics/reviewed_catalogue_fingerprints.sql |
+  cmp dump/agregation-enriched-2316-327.fingerprints.txt -
+```
+
+To rebuild from 326, use an unprivileged account, free port 55447 and a new output directory. The exporter applies 327 once in a fresh cluster. It checks the graph and undo on separate restores of both the new and published dumps. Independent dumps can have different SHA-256 values. All 23 fingerprints must match.
+
+```bash
+bash scripts/bash/export_metadata_checkpoint_327.sh /usr/lib/postgresql/17/bin ../export327
+```
+
+The [historical manifest](../dump/catalogue-327.json) pins the commit containing the archive. From a full checkout, run `python3 -B scripts/review/catalogue_manifest.py --checkpoint 327` to print it. Automatic synchronization reads [the latest manifest](../catalogue-latest.json), which continues to select the highest complete checkpoint.
+
+[Export log](../logs/metadata/327_export_VjjpwDuj.md) · [Independent replay](../logs/metadata/327_export_YUUaIioe.md) · [Explorer checks](../logs/metadata/327_archive.md)
 
 ## Rebuild step 326 from step 325
 
