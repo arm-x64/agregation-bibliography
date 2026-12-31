@@ -4,3 +4,5 @@
 *.tsv text eol=lf
 *.py  text eol=lf
 *.csv text eol=lf
+# Keep the SHA-256 of the historical CSV used by 326 and 329.
+data/review/ouvrages-candidats-325.csv -text

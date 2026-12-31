@@ -71,7 +71,7 @@ Géométrie (69), topologie (20) et informatique (66) sont stables. Sur le parco
 
 ## Exécution
 
-Depuis la racine sur une restauration [326 vérifiée](../README.md#restore-the-enriched-catalogue), appliquer [327](327_study_paths.md) une seule fois. Utiliser psql 17. Le chemin du CSV est relatif au répertoire courant.
+Depuis la racine sur une restauration du [dump 326](../dump/agregation-enriched-2316-326.dump) vérifiée, appliquer [327](327_study_paths.md) une seule fois. Utiliser psql 17. Le chemin du CSV est relatif au répertoire courant. Le [dump 329](../README.md#restore-the-enriched-catalogue) inclut déjà ces changements.
 
 ```bash
 psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_326 -f sql/data/328_subjects_preview.sql
