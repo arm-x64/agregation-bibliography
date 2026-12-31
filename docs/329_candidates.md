@@ -37,7 +37,7 @@ bash scripts/bash/restore_329_test.sh /usr/lib/postgresql/17/bin ../test329
 bash scripts/bash/export_metadata_checkpoint_329.sh /usr/lib/postgresql/17/bin ../export329
 ```
 
-Le [dump 329](../README.md) inclut déjà 327, 328 et 329. Pour rejouer manuellement depuis le [dump 326](../dump/agregation-enriched-2316-326.dump), vérifier celui-ci, puis appliquer [327](327_study_paths.md) et [328](328_subjects.md) une fois, dans cet ordre. **Sur la base au stade 328 uniquement**, exécuter les commandes suivantes.
+Le [dump 329](catalogue_guide.md#restore-step-329) inclut déjà 327, 328 et 329. Pour rejouer manuellement depuis le [dump 326](../dump/agregation-enriched-2316-326.dump), vérifier celui-ci, puis appliquer [327](327_study_paths.md) et [328](328_subjects.md) une fois, dans cet ordre. **Sur la base au stade 328 uniquement**, exécuter les commandes suivantes.
 
 ```bash
 psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_326 -f sql/data/329_candidates_preview.sql

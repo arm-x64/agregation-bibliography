@@ -1,6 +1,6 @@
 # 330 · De Zill aux caractéristiques et à la corde vibrante
 
-Le [dump 329](../README.md#restore-the-enriched-catalogue) contient 2 320 notices et 32 liens. Appliquer le 330 une seule fois après restauration. Les six liens ajoutés intègrent les [quatre imprimés du 329](329_candidates.md). Les [parcours du 327](327_study_paths.md) restent utilisables indépendamment.
+Le [dump 330](../README.md#restore-the-enriched-catalogue) contient déjà les 38 liens. Ne pas réappliquer cette migration. Pour la rejouer, partir du [dump 329](catalogue_guide.md#restore-step-329) qui contient 2 320 notices et 32 liens. Les six liens ajoutés intègrent les [quatre imprimés du 329](329_candidates.md). Les [parcours du 327](327_study_paths.md) restent utilisables indépendamment.
 
 ## Choisir un parcours
 
@@ -28,7 +28,7 @@ Une flèche va de la préparation vers le livre étudié. Dans le [manifeste SQL
 
 ## Exécuter ou annuler
 
-Depuis la racine, sur une [restauration vérifiée du 329](../README.md#restore-the-enriched-catalogue), utiliser PostgreSQL 17, psql, sha256sum et un rôle autorisé à créer des tables temporaires, à verrouiller les tables du manifeste 329 et à écrire dans `dependency`.
+Depuis la racine, sur une [restauration vérifiée du 329](catalogue_guide.md#restore-step-329), utiliser PostgreSQL 17, psql, sha256sum et un rôle autorisé à créer des tables temporaires, à verrouiller les tables du manifeste 329 et à écrire dans `dependency`.
 
 ```bash
 psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_329 -f sql/data/330_study_paths_preview.sql
