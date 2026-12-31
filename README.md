@@ -50,7 +50,9 @@ A → B means study A before B (`book_id = B`, `prerequisite_id = A`). The dump 
 | [325](docs/325_differential_equations.md) | Linear algebra, ODEs and PDEs |
 | [327](docs/327_study_paths.md) | Study paths for the six editions added in step 326 |
 
-The graph has **32 direct dependencies** (14 essential, 18 recommended), 80 reachable pairs, maximum depth 6 and no cycles. Step 329 changes only the catalogue and its sources. Undo in reverse order, starting with [329](docs/329_candidates.md#reproduire-et-annuler), then 328, 327 and 326.
+The step 329 dump has **32 direct dependencies** (14 essential, 18 recommended), 80 reachable pairs, maximum depth 6 and no cycles.
+
+After restoring 329, [apply step 330](docs/330_study_paths.md) to connect books 3211–3214. This separate migration brings the graph to **38 direct dependencies** (19 essential, 19 recommended) and 90 reachable pairs. Undo 330 first if applied, then [329](docs/329_candidates.md#reproduire-et-annuler), 328, 327 and 326.
 
 ### Subject coverage after step 327
 
