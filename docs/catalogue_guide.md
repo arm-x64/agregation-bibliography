@@ -11,10 +11,46 @@
 | [Reviewed catalogue](../dump/agregation-reviewed-2310.dump) · [SHA-256](../dump/agregation-reviewed-2310.dump.sha256) | 2,310 | Step 213, 1,089 author records and 3,327 credits; keep for replay |
 | [Enriched catalogue](../dump/agregation-enriched-2310-320.dump) · [SHA-256](../dump/agregation-enriched-2310-320.dump.sha256) | 2,310 | [Step 320](../logs/metadata/320_execution.md), 1,203 author records and 3,865 credits |
 | [Catalogue with prerequisites](../dump/agregation-enriched-2310-324.dump) · [SHA-256](../dump/agregation-enriched-2310-324.dump.sha256) | 2,310 | Step 324 adds 22 direct dependencies to the step 320 metadata |
+| [Current catalogue](../dump/agregation-enriched-2310-325.dump) · [SHA-256](../dump/agregation-enriched-2310-325.dump.sha256) | 2,310 | Step 325 extends the graph to 24 direct dependencies and 68 reachable pairs |
 
-Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 324. Expect 2,310 records, 3,082 original import rows, 3,211 citation links, 564 inventory rows, 1,236 copies, 1,203 authors and 3,865 credits. One source row may cite several books. Multiple citations do not imply extra copies. The [324 check](../sql/diagnostics/verify_324_catalogue.sql) also checks graph totals and cycle protection.
+Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 325. Expect 2,310 records, 3,082 original import rows, 3,211 citation links, 564 inventory rows, 1,236 copies, 1,203 authors and 3,865 credits. One source row may cite several books. Multiple citations do not imply extra copies. The [325 check](../sql/diagnostics/verify_325_catalogue.sql) also checks graph totals and cycle protection.
 
 The final duplicate audit flagged nine pairs: seven print/digital pairs and two others were kept separate after review. No flagged pair awaits a decision. Different titles or credits can still hide duplicates, and some edition, printing and ISBN details remain unverified. These metadata questions do not reopen the nine merge decisions. See the [final status report](../data/review/deduplication-status-2026-12-20.md), [decision register](../data/review/holds-after-dantzer.md), and [edition and evidence notes](../data/review/duplicate_edition_holds.md).
+
+## Rebuild step 325 from step 324
+
+Use Linux, Bash, GNU coreutils, Git, Python 3.10+, the `C.utf8` locale and PostgreSQL 17 server and client tools. From the repository root, as a non-root user with loopback port 55445 free, choose a **new** output directory.
+
+```bash
+bash scripts/bash/export_metadata_checkpoint_325.sh /usr/lib/postgresql/17/bin ../export325
+```
+
+The [exporter](../scripts/bash/export_metadata_checkpoint_325.sh) runs the [325 tests](../scripts/bash/restore_325_test.sh) in a private cluster. It verifies the 324 checksum and all 23 fingerprints, previews and applies 325, and compares all 22 non-dependency fingerprints with 324. The dependency fingerprint must match the [reviewed step 325](../logs/metadata/325_execution.md).
+
+It exports the clean graph with `pg_dump -Fc` before undo and persistent fixture edits. It restores the new archive into `restored325` and, when present, the checked-in archive into `published325`. Both restores must match the clean replay on all 23 fingerprints, global validation, stock and source audit, metadata audit and [combined graph tests](../scripts/tests/325_dependency_cycles.sql): 24 exact edges (8 essential, 16 recommended), 68 reachable pairs, maximum depth 6, no cycles. Each archive must match its own SHA-256. A partial published release set fails.
+
+The exporter delivers the dump, basename-relative checksum and [fingerprints](../dump/agregation-enriched-2310-325.fingerprints.txt) only after all nine expected SQL refusals and undo checks pass. The final replay database intentionally contains fixture changes; never export it. Keep the three delivered files together. Rebuilds can differ in archive timestamps and SHA-256; logical reproducibility is checked by matching fingerprints. The per-run log is in [logs/metadata](../logs/metadata/) and private reports and stopped cluster remain under the printed path in `/tmp`.
+
+## Restore step 324 for replay
+
+Use only the historical 324 archive to apply step 325 manually. Follow the connection precautions in the README and use an unused database name.
+
+```bash
+set -o pipefail
+(cd dump && sha256sum -c agregation-enriched-2310-324.dump.sha256) &&
+createdb -T template0 agregation_enriched_324 &&
+pg_restore --single-transaction --no-owner --no-acl \
+  -d agregation_enriched_324 dump/agregation-enriched-2310-324.dump &&
+psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_324 \
+  -f sql/diagnostics/verify_324_catalogue.sql \
+  -f sql/10_validate_database.sql \
+  -f sql/diagnostics/audit_metadata_final_checkpoint.sql &&
+psql -XqAt -v ON_ERROR_STOP=1 -d agregation_enriched_324 \
+  -f sql/diagnostics/reviewed_catalogue_fingerprints.sql |
+  cmp dump/agregation-enriched-2310-324.fingerprints.txt -
+```
+
+Then follow [step 325](325_differential_equations.md). Do not apply 325 to the current archive.
 
 ## Rebuild step 324 from step 320
 
@@ -51,7 +87,7 @@ psql -XqAt -v ON_ERROR_STOP=1 -d agregation_enriched_320 \
   cmp dump/agregation-enriched-2310-320.fingerprints.txt -
 ```
 
-Then follow [321](321_analysis_topology.md), [322](322_algebra.md), [323](323_probability.md) and [324](324_numerical_optimization.md) in order. Skip these migrations entirely on a step 324 restore.
+Then follow [321](321_analysis_topology.md), [322](322_algebra.md), [323](323_probability.md), [324](324_numerical_optimization.md) and [325](325_differential_equations.md) in order. Skip steps already included in the restored archive.
 
 ## Rebuild the enriched archive from step 213
 
