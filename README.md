@@ -12,6 +12,8 @@ It contains 2,320 books, 1,222 authors, 3,884 contributor links, 3,221 citations
 
 [Step 329](docs/329_candidates.md) adds four print editions after the [six in step 326](docs/326_candidates.md). The diagram specifies no editions. The original Pinsky title remains uncertain. [Latest manifest](catalogue-latest.json) · [23 fingerprints](dump/agregation-enriched-2320-329.fingerprints.txt)
 
+For the study graph **before subject enrichment**, use [checkpoint 327](dump/agregation-enriched-2316-327.dump) (2,316 books, 3,217 citations and 32 dependencies). [SHA-256](dump/agregation-enriched-2316-327.dump.sha256) · [23 fingerprints](dump/agregation-enriched-2316-327.fingerprints.txt) · [Historical manifest](dump/catalogue-327.json) · [Restore and verify 327](docs/catalogue_guide.md#restore-and-verify-step-327)
+
 ## Restore the enriched catalogue
 
 Run from the repository root against a local PostgreSQL 17 server. Use an unused database name and a role allowed to create databases. Check connection settings first.
