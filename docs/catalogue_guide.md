@@ -11,11 +11,22 @@
 | [Reviewed catalogue](../dump/agregation-reviewed-2310.dump) · [SHA-256](../dump/agregation-reviewed-2310.dump.sha256) | 2,310 | Step 213, 1,089 author records and 3,327 credits; keep for replay |
 | [Enriched catalogue](../dump/agregation-enriched-2310-320.dump) · [SHA-256](../dump/agregation-enriched-2310-320.dump.sha256) | 2,310 | [Step 320](../logs/metadata/320_execution.md), 1,203 author records and 3,865 credits |
 | [Catalogue with prerequisites](../dump/agregation-enriched-2310-324.dump) · [SHA-256](../dump/agregation-enriched-2310-324.dump.sha256) | 2,310 | Step 324 adds 22 direct dependencies to the step 320 metadata |
-| [Current catalogue](../dump/agregation-enriched-2310-325.dump) · [SHA-256](../dump/agregation-enriched-2310-325.dump.sha256) | 2,310 | Step 325 extends the graph to 24 direct dependencies and 68 reachable pairs |
+| [Before the six new print editions](../dump/agregation-enriched-2310-325.dump) · [SHA-256](../dump/agregation-enriched-2310-325.dump.sha256) | 2,310 | Step 325 extends the graph to 24 direct dependencies and 68 reachable pairs |
+| [Current catalogue](../dump/agregation-enriched-2316-326.dump) · [SHA-256](../dump/agregation-enriched-2316-326.dump.sha256) | 2,316 | [Step 326](326_candidates.md) adds six editions, eleven authors and six source links |
 
-Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 325. Expect 2,310 records, 3,082 original import rows, 3,211 citation links, 564 inventory rows, 1,236 copies, 1,203 authors and 3,865 credits. One source row may cite several books. Multiple citations do not imply extra copies. The [325 check](../sql/diagnostics/verify_325_catalogue.sql) also checks graph totals and cycle protection.
+Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 326. Expect 2,316 records, 3,088 import rows, 3,217 citations, 564 inventory rows, 1,236 copies, 1,214 authors and 3,876 credits. The [326 check](../sql/diagnostics/verify_326_catalogue.sql) also checks graph totals and cycle protection.
 
 The final duplicate audit flagged nine pairs: seven print/digital pairs and two others were kept separate after review. No flagged pair awaits a decision. Different titles or credits can still hide duplicates, and some edition, printing and ISBN details remain unverified. These metadata questions do not reopen the nine merge decisions. See the [final status report](../data/review/deduplication-status-2026-12-20.md), [decision register](../data/review/holds-after-dantzer.md), and [edition and evidence notes](../data/review/duplicate_edition_holds.md).
+
+## Rebuild step 326 from step 325
+
+Use the same prerequisites as below, port 55446 and a new output directory.
+
+```bash
+bash scripts/bash/export_metadata_checkpoint_326.sh /usr/lib/postgresql/17/bin ../export326
+```
+
+The runner restores 325, applies 326 once, exports before the undo tests and restores the result separately. It also checks the distributed 326 archive when present. Each archive must match its own SHA-256 and all 23 fingerprints. Independent builds have new timestamps. The runner compares the 21 stable fingerprints and all import rows except for the seven new timestamps. See the [verification log](../logs/metadata/326_export_QUmXq7Y2.md).
 
 ## Rebuild step 325 from step 324
 
