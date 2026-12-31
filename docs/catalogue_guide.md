@@ -14,11 +14,45 @@
 | [Before the six new print editions](../dump/agregation-enriched-2310-325.dump) · [SHA-256](../dump/agregation-enriched-2310-325.dump.sha256) | 2,310 | Step 325 extends the graph to 24 direct dependencies and 68 reachable pairs |
 | [Before steps 327–329](../dump/agregation-enriched-2316-326.dump) · [SHA-256](../dump/agregation-enriched-2316-326.dump.sha256) | 2,316 | [Step 326](326_candidates.md) adds six editions, eleven authors and six source links |
 | [Study graph before subject enrichment](../dump/agregation-enriched-2316-327.dump) · [SHA-256](../dump/agregation-enriched-2316-327.dump.sha256) | 2,316 | [Step 327](327_study_paths.md) adds six essential and two recommended prerequisites. The other 22 fingerprints match step 326. |
-| [Current catalogue](../dump/agregation-enriched-2320-329.dump) · [SHA-256](../dump/agregation-enriched-2320-329.dump.sha256) | 2,320 | [Step 327](327_study_paths.md) adds eight dependencies, [328](328_subjects.md) fills 13 subjects and [329](329_candidates.md) adds four print editions |
+| [Before the new study paths](../dump/agregation-enriched-2320-329.dump) · [SHA-256](../dump/agregation-enriched-2320-329.dump.sha256) | 2,320 | [Step 328](328_subjects.md) fills 13 subjects and [329](329_candidates.md) adds four print editions. The graph still has 32 dependencies. |
+| [Current catalogue](../dump/agregation-enriched-2320-330.dump) · [SHA-256](../dump/agregation-enriched-2320-330.dump.sha256) | 2,320 | [Step 330](330_study_paths.md) adds six links. The 22 fingerprints outside the graph match step 329. |
 
-Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 329. Expect 2,320 records, 3,092 import rows, 3,221 citations, 564 inventory rows, 1,236 copies, 1,222 authors and 3,884 credits. The [329 check](../sql/diagnostics/verify_329_catalogue.sql) also checks graph totals and cycle protection.
+Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 330. Expect 2,320 records, 3,092 import rows, 3,221 citations, 564 inventory rows, 1,236 copies, 1,222 authors and 3,884 credits. The [graph test](../scripts/tests/330_dependency_cycles.sql) checks all 38 dependencies, the study order and cycle protection.
 
 The final duplicate audit flagged nine pairs: seven print/digital pairs and two others were kept separate after review. No flagged pair awaits a decision. Different titles or credits can still hide duplicates, and some edition, printing and ISBN details remain unverified. These metadata questions do not reopen the nine merge decisions. See the [final status report](../data/review/deduplication-status-2026-12-20.md), [decision register](../data/review/holds-after-dantzer.md), and [edition and evidence notes](../data/review/duplicate_edition_holds.md).
+
+## Rebuild step 330 from step 329
+
+Run from the root as an unprivileged user with PostgreSQL 17, Bash, GNU tools, Python 3, locale C.utf8, port 55450 free and a new output directory.
+
+```bash
+bash scripts/bash/export_metadata_checkpoint_330.sh /usr/lib/postgresql/17/bin ../export330
+```
+
+The [driver](../scripts/bash/restore_330_test.sh) restores the verified 329 dump and applies 330 once before any test writes. It checks the SHA-256 of each archive independently. It restores the new dump and the published copy to separate databases, checks the 23 fingerprints, verifies the sources and graph, then undoes 330 on those copies and compares all 23 fingerprints with 329. Independent exports can have different SHA-256 digests. [Export log](../logs/metadata/330_export_WR8rgEhO.md) · [Independent replay](../logs/metadata/330_export_UJNKS6fT.md).
+
+### Verify the public catalogue
+
+After running the explorer's `scripts/project-release.sh` against this release and passing its tests, supply the explorer checkout as the argument below. The check reads both production domains over HTTPS, verifies their deployed commit and manifest, and compares the SHA-256 digests of the served catalogue and graph with the tested projections.
+
+```bash
+python3 -B scripts/review/verify_330_live.py ../explorer
+```
+
+## Restore step 329
+
+To replay the migration manually, start with the previous archive and use a new database name.
+
+```bash
+set -o pipefail
+(cd dump && sha256sum -c agregation-enriched-2320-329.dump.sha256) &&
+createdb -T template0 agregation_enriched_329 &&
+pg_restore -1 --no-owner --no-acl -d agregation_enriched_329 dump/agregation-enriched-2320-329.dump &&
+psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_329 -f sql/diagnostics/verify_329_catalogue.sql &&
+psql -XqAt -v ON_ERROR_STOP=1 -d agregation_enriched_329 \
+  -f sql/diagnostics/reviewed_catalogue_fingerprints.sql |
+  cmp dump/agregation-enriched-2320-329.fingerprints.txt -
+```
 
 ## Rebuild step 329 from step 326
 

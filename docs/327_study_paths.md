@@ -1,6 +1,6 @@
 # 327 · De l’algèbre linéaire aux EDO et aux EDP
 
-Après restauration et vérification du [dump 326](../dump/agregation-enriched-2316-326.dump), appliquer cette migration une seule fois. Elle relie les [six éditions du lot 326](326_candidates.md) au graphe existant. Le dump 326 contient encore les 24 liens des étapes 321 à 325. Le [dump 329](../README.md) inclut déjà cette migration.
+Après restauration et vérification du [dump 326](../dump/agregation-enriched-2316-326.dump), appliquer cette migration une seule fois. Elle relie les [six éditions du lot 326](326_candidates.md) au graphe existant. Le dump 326 contient encore les 24 liens des étapes 321 à 325. Le [dump 329](catalogue_guide.md#restore-step-329) inclut déjà cette migration.
 
 ## Comment lire les huit liens
 
