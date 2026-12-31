@@ -40,3 +40,9 @@ Voir les journaux automatiques [export](329_draft_export_86AUEwPm.md) et [recons
 [Export](329_export_pzXLNj1N.md) puis [reconstruction indépendante](329_export_MKMGuZOP.md), commandes et horaires UTC dans les deux journaux. Base 3858513, PostgreSQL 17.12 local, codes 0. Le pilote `scripts/bash/restore_329_test.sh` applique 327 puis les 13 changements contrôlés de `scripts/tests/328_subjects.sql` avant le lot 329. Empreinte de book avant ajout 6087c8f152a26fdc800af7073c390e06.
 
 Contrôles `scripts/tests/329_apply.sql`, `329_sources.sql`, `329_sources.py`, `329_reject.sql`, `329_later.sql`, scripts 329 de sql/data et `sql/diagnostics/verify_329_catalogue.sql` réussis. Anciennes lignes préservées, ISBN et 4 sources conformes, 678 domaines renseignés, 32 liens et 80 couples. Validation 2320|32|14|2292|3092|0, audit 2320|3092|3221|564|1236|1222|3884. Neuf refus attendus par exécution, comme pour le brouillon. Aucune erreur inattendue. Chaque restauration a retrouvé les 23 empreintes de son archive et après annulation les 23 du catalogue 328. Comparaison des 21 empreintes stables réussie. SHA-256 du dump retenu `33b40560a49f36cca99dc9dd3a582d292ae47a7bcf34bbaaf91d591a8d31d068`.
+
+## 07:11:33 · SUCCESS · manifeste
+
+`python3 -B scripts/review/catalogue_manifest.py` sur work synchronisé à a406fba72ef3da1d9e4dd16e5979bdef10d726ad, environnement local. Code 0 sans avertissement. Manifeste du checkpoint 329 généré à partir du dump, de son SHA-256 et des empreintes versionnées, 2 320 notices. L’arbre Git publié est identique à l’arbre testé.
+
+Le workflow GitHub a publié le même manifeste dans 66b508490c3eac1ca5645de4020205784cbf931c. Comparaison Git sans différence. Seul le journal reste à publier.
