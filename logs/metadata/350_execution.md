@@ -1,0 +1,5 @@
+# Checkpoint 350 publication
+- Historical citation precision: the public 2020 report PDF page 57 (printed page 56) contains both Knuth volume 2 (349, ID 740) and Koblitz (350, ID 742); the earlier #page=58 link is the same PDF but one page late. Cox is PDF p50, Graham–Knuth–Patashnik p55, HAC p59, Rao p62. Decisions and exact metadata unchanged.
+- 2027-01-01 19:11:44 UTC — `bash scripts/bash/restore_350_publish_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/test350-publish` started, base d1a65e5a9e4239a642e5f1103304f80b62658463.
+- Success: 21 protected fingerprints including dependency; exact preview/apply, rollback and replay, unaffected fields unchanged, independent restore and undo to 349, all 23 baseline fingerprints matched. SHA-256: 76635f2446472631dcbbe96ea6cfab61615d309a4fbba01cd568f46a36b8503c  agregation-enriched-2320-350.dump.
+- 2027-01-01 19:12:05 UTC — publication validation exit 0. Reports retained in isolated scratch.
