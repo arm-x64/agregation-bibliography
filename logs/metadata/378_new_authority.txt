@@ -1,0 +1,19 @@
+ISBN 9782225810305 current []
+9782225810305 PPN ['001296590']
+010 a=2-225-81030-3 | b=br. | d=250 FRF
+073 a=9782225810305
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Cours de mathématiques spéciales | h=4 | i=Séries et équations différentielles | e=classes préparatoires et enseignement supérieur, 1er cycle | f=par E. Ramis,... C. Deschamps,... J. Odoux,...
+205 a=2e édition
+214 a=Paris | a=New York | a=Barcelone | c=Masson | d=1987
+215 a=1 vol. (VIII-314 p.) | c=ill. | d=24 cm
+305 a=Autre tirage : 1990
+ISBN 9781492940685 current []
+9781492940685 PPN ['182859657']
+010 a=978-14929-4068-5 | b=br. | d=6,75 EUR
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Dualité en algèbre linéaire | f=Dany-Jack Mercier
+214 a=[Charleston] | c=CreateSpace Independent Publishing Platform
+214 d=C cop. 2013
+215 a=1 vol. (71 p.) | c=couv. ill. en coul. | d=25 cm.
+305 a=CSIPP : Plateforme d'édition à compte d'auteur

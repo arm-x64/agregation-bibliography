@@ -1,0 +1,9 @@
+9781492940685 PPN ['182859657']
+010 a=978-14929-4068-5 | b=br. | d=6,75 EUR
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Dualité en algèbre linéaire | f=Dany-Jack Mercier
+214 a=[Charleston] | c=CreateSpace Independent Publishing Platform
+214 d=C cop. 2013
+215 a=1 vol. (71 p.) | c=couv. ill. en coul. | d=25 cm.
+305 a=CSIPP : Plateforme d'édition à compte d'auteur
+Mercier 0

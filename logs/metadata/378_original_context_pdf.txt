@@ -1,0 +1,70 @@
+
+=== 1320 agregmaths.free.fr__doc__divers__malle-lyon.pdf
+p17, line 14: T | TAUVEL          Mathématiques Générales pour l’Agrégation        (2ème édition)                                   510.6 TAU | ………..           Algèbre (2ème édition)                                                                             512 TAU
+
+=== 1320 agreg.org__data__uploads__rapports__rapport_2026.pdf
+p185, line 6:  | TAUVEL P.                             Mathématiques générales pour l’agrégation – 2 Masson | ex. –
+
+=== 1320 antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_lecons.pdf
+p14, line 22: la transformée de FOURIER discrète, qui permet des multiplications rapides.                                  [Ser98]   J.-P. SERRE : Représentations linéaires des groupes finis. Hermann, 1998. | [Tau06] P. TAUVEL : Analyse complexe pour la Licence 3. Dunod, 2006. | QUESTIONS
+p62, line 50: n | R   On vérifie que Pn0 = Pn−1 = Pn − Xn! . Une racine de Pn et de Pn−1 ne peut donc être que       [Tau07] P. TAUVEL : Mathématiques générales pour l’agrégation. Masson, 2007. | 0, ce qui n’est pas le cas.
+p106, line 57: Isométries préservant le tétraèdre régulier | [Tau06] P. TAUVEL : Analyse complexe pour la Licence 3. Dunod, 2006. | +
+p118, line 44: [Gou09] X. GOURDON : Les maths en tête - Algèbre. Ellipses, 2ème édition, 2009. | [Tau00] P. TAUVEL : Cours de géométrie. Dunod, 2000. |
+p120, line 39: 2017. | [Tau00] P. TAUVEL : Cours de géométrie. Dunod, 2000. |
+p125, line 15: t-il si p = 2 ? À quoi sert la loi de réciprocité quadratique ? À quoi ça sert de savoir si un | élément est un carré dans Fq ?                                                                  [Tau07] P. TAUVEL : Mathématiques générales pour l’agrégation. Masson, 2007. | Q Quelle est la probabilité que deux entiers soient premiers entre eux ?
+p128, line 42: THÉORÈME 16. | (i) Si f ∈ L1 et g ∈ Lp , alors f ? g existe µ-p.p. et kf ? gkp ≤ kf k1 kgkp .                        [Tau06] P. TAUVEL : Analyse complexe pour la Licence 3. Dunod, 2006. | (ii) Si p < +∞, soient f ∈ Lp et (αn )n∈N une approximation de l’unité. Alors f ∗
+p135, line 32: [Rud98] W. RUDIN : Analyse réelle et complexe. Dunod, 2ème édition, 1998. | [Tau06] P. TAUVEL : Analyse complexe pour la Licence 3. Dunod, 2006. |
+p141, line 32:  | Graphe de sinc, d’une fonction plateau, des solutions de y 0 = y 2 , d’une solution maximale ...   [Tau06] P. TAUVEL : Analyse complexe pour la Licence 3. Dunod, 2006. |
+p197, line 16: Ensuite on donne des résultats issus de la théorie de l’intégration, qui permettent par exemple                   éditions de l’École Polytechnique, 2011. | dans le cas d’intégrales à paramètres ou d’intégrales d’une série de fonctions d’obtenir des ré-        [Tau06] P. TAUVEL : Analyse complexe pour la Licence 3. Dunod, 2006. | sultats sur les intégrales aux limites.
+p212, line 43: [BMP05] V. BECK, J. MALICK et G. PEYRÉ : Objectif Agrégation. H&K, 2ème édition, 2005. | [Tau06] P. TAUVEL : Analyse complexe pour la Licence 3. Dunod, 2006. |
+p243, line 23: [Szp09]   A. SZPRIGLAS : Algèbre L3. Pearson Education, 2ème édition, 2009. | [Tau00]   P. TAUVEL : Cours de géométrie. Dunod, 2000. | [Tau06]   P. TAUVEL : Analyse complexe pour la Licence 3. Dunod, 2006.
+p243, line 24: [Tau00]   P. TAUVEL : Cours de géométrie. Dunod, 2000. | [Tau06]   P. TAUVEL : Analyse complexe pour la Licence 3. Dunod, 2006. | [Tau07]   P. TAUVEL : Mathématiques générales pour l’agrégation. Masson, 2007.
+p243, line 25: [Tau06]   P. TAUVEL : Analyse complexe pour la Licence 3. Dunod, 2006. | [Tau07]   P. TAUVEL : Mathématiques générales pour l’agrégation. Masson, 2007. |
+
+=== 1522 antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_lecons.pdf
+p180, line 29:  | [RDO98] E. RAMIS, C. DESCHAMPS et J. ODOUX : Cours de mathématiques 3, Topologie et éléments | d’analyse. Dunod, 1998.
+p209, line 25: [QZ13]   H. QUEFFÉLEC et C. ZUILY : Analyse pour l’agrégation. Dunod, 4ème édition, 2013. | [RDO98] E. RAMIS, C. DESCHAMPS et J. ODOUX : Cours de mathématiques 4, Séries et équations | différentielles. Dunod, 1998.
+p241, line 29:  | [RDO98] E. RAMIS, C. DESCHAMPS et J. ODOUX : Cours de mathématiques 3, Topologie et éléments | d’analyse. Dunod, 1998.
+p243, line 6: [QZ13]    H. QUEFFÉLEC et C. ZUILY : Analyse pour l’agrégation. Dunod, 4ème édition, 2013. | [RDO98a] E. RAMIS, C. DESCHAMPS et J. ODOUX : Cours de mathématiques 3, Topologie et élé- | ments d’analyse. Dunod, 1998.
+p243, line 8: ments d’analyse. Dunod, 1998. | [RDO98b] E. RAMIS, C. DESCHAMPS et J. ODOUX : Cours de mathématiques 4, Séries et équations | différentielles. Dunod, 1998.
+
+=== 965/2999 webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.pdf
+p293, line 29: Autres références qui peuvent être utiles, pour compléter les précédentes. | [BCD21] Q. Berger, F. Caravenna, P. Dai Pra, Introduction aux probabilités : modèles et applications, | Dunod (2021).
+p535, line 24: [BB18]    J. Bernis and L. Bernis. Analyse pour l’agrégation, 40 développements. Ellipses, 2018. | [BCD21]   Q. Berger, F. Caravenna, and P. Dai Pra. Introduction aux probabilités : Modèles et appli- | :L
+p535, line 27: cations. Dunod, Collection Sciences sup, 2021. | [BG10]    S. Benzoni-Gavage. Calcul différentiel et Équations différentielles. Dunod, 2010. | [Bil12]   P. Billingsley. Probability and measure, anniversary ed. Wiley, New York, 2012.
+
+=== 2788/2726 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.pdf
+p1, line 16:  | Analyse 1, tomes 1 et 3 | Algèbre 1
+p1, line 18: Algèbre 1 | HABSIEGER L., MARTEL V.                                                                             [Ellipses] | Algèbre Géométrie 2 tomes 1 et 2
+p1, line 20: Algèbre Géométrie 2 tomes 1 et 2 | Analyse 2 tome 4 | Problèmes corrigés
+p1, line 27: HAMMAD P.                                       Cours de probabilités                               [Cujas] | HAMMAD P. & TARANCO A.                          Exercices de probabilités                           [Cujas] | HAMMER R., HOCK M.,                             C ++ Toolbox Basic Numerical
+p1, line 40: A.                                              applications | Applied and computational analysis |
+p1, line 48:  | HERVE M.                                        Les fonctions analytiques                           [PUF] | HIRSCH F. & LACOMBE G.                          Eléments d'analyse fonctionnelle                    [Masson]
+p1, line 49: HERVE M.                                        Les fonctions analytiques                           [PUF] | HIRSCH F. & LACOMBE G.                          Eléments d'analyse fonctionnelle                    [Masson] | HOPCROFT J.E., MOTWANI R.,                      Introduction to automata theory,
+p1, line 50: HIRSCH F. & LACOMBE G.                          Eléments d'analyse fonctionnelle                    [Masson] | HOPCROFT J.E., MOTWANI R.,                      Introduction to automata theory, | Addison-Wesley
+p1, line 53: ULLMAN J. D.                                    Languages and Computation | HOUZEL C.                                       Analyse mathématique                                [Belin] | A Classical Introduction to Modern
+p2, line 12:  | KAHANE J-P. et GILLES P.                        Séries de Fourier et ondelettes                     [Cassini] | KATZNELSON Y.                                   An introduction to harmonic analysis                [Dover]
+p2, line 13: KAHANE J-P. et GILLES P.                        Séries de Fourier et ondelettes                     [Cassini] | KATZNELSON Y.                                   An introduction to harmonic analysis                [Dover] | KERBRAT Y. & BRAEMER J-M. Géométrie des courbes et des surfaces                                     [Hermann]
+p2, line 27: [Ellipses] | S.                                              de l'analyse fonctionnelle | de KONNINCK J.M., MERCIER
+p2, line 32:  | KÖRNER T.W.                                     Fourier Analysis                                    [Cambridge] | KÖRNER T.W.                                     Exercises for Fourier Analysis                      [Cambridge]
+p2, line 33: KÖRNER T.W.                                     Fourier Analysis                                    [Cambridge] | KÖRNER T.W.                                     Exercises for Fourier Analysis                      [Cambridge] |
+p3, line 6: LEBORGNE D.                                     Calcul différentiel et géométrie                    [PUF] | LEBOSSE S. & HEMERY C.                          Géométrie. Classe de Mathématiques                  [Jacques Gabay] |
+p3, line 11: LEHNING H.                                      3 : Intégration et sommation                        [Masson] | 4 : Analyse en dimension finie | 5 : Analyse fonctionnelle
+p3, line 12: 4 : Analyse en dimension finie | 5 : Analyse fonctionnelle |
+p3, line 22: 2. Algèbre et Géométrie | 3. Analyse 1 | 4. Analyse 2
+p3, line 23: 3. Analyse 1 | 4. Analyse 2 |
+p3, line 31: Tome 1 pour M-M': Algèbre | Tome 1 pour A-A": Algèbre | LELONG-FERRAND J. &                                     Tome 2 : Analyse
+p3, line 32: Tome 1 pour A-A": Algèbre | LELONG-FERRAND J. &                                     Tome 2 : Analyse | [Dunod]
+p4, line 20:  | Analyse : fondements, technique, | MAWHIN J.                                                                                           [De Boeck Université]
+p4, line 57: MOISAN J. et VERNOTTE A.                        Spéciales                                           [Ellipses] | Analyse: Topologie et séries | Exercices corrigés de Mathématiques
+p4, line 62: TOSEL N. | Analyse: Suites et séries de fonctions |
+p4, line 66:  | Analyse : tomes 1 à 4 | Algèbre : tomes 1 et 2
+p4, line 68: Algèbre : tomes 1 et 2 | Exercices d'analyse, MPSI | Exercices d'analyse, MP
+p4, line 69: Exercices d'analyse, MPSI | Exercices d'analyse, MP | https://web.archive.org/web/20100824174721/http://agreg-maths.univ-rennes1.fr/bibli3.htm#H                                       4/5
+
+=== 2596 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.pdf
+p3, line 42: X | Fonctions d'une variable réelle, | BOURBAKI N.                                                   chapitres I à VII.                [Hermann]
+p3, line 44: BOURBAKI N.                                                   chapitres I à VII.                [Hermann] | Fonctions d'une variable réelle, | chapitres I à III.
+
+=== 2199/2202/2203 perso.ens-rennes.fr__pierre.le-barbenchon__ref.pdf
+p1, line 20: — Grifone (Algèbre Linéaire) [GRI11] | — les Oraux X-ENS [FGN03] [FGN13b] [FGN14] [FGN12] [FGN18] [FGN09] [FGN13a] | — Rouvière (Petit Guide du Calcul Diﬀ) [ROU09]
