@@ -1,0 +1,10 @@
+# Checkpoint 345 ISBN loop
+- 2027-01-01 UTC — isolated non-local clone at 08992083b761151d887f0bfd70072e76556e9572; parent clone nested alternates warning, checkout succeeded. Projection 344 verified SHA 560ccea39d76ff8f785a9c750c80d317415b13623190796e39cc2af9d0726f40.
+- 2027-01-01 UTC — reviewed first 40 IDs 445–711 from priority2 JURY_2026 A_REVOIR. Compared original jury PDF via `pdftotext -layout data/original/pdf/agreg.org__data__uploads__rapports__rapport_2026.pdf -`, 2020 official internal bibliography local extraction as supplied by parent, prior evidence and published catalogue via jq; official p43 confirms common internal/external library (theoretical CS exception). New ISBN candidates only if independently exact, no physical-copy claim. Durable exact reasons and links in scripts/review/isbn_decisions_345.py.
+- 2027-01-01 18:29:52 UTC — `bash scripts/bash/restore_345_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg345-metadata-review-final` started, base 08992083b761151d887f0bfd70072e76556e9572.
+- 2027-01-01 18:29:59 UTC — validation exit 1. Reports retained in isolated scratch.
+
+- First standalone test rejected the reviewed CSV before identity check because template substitution used a literal backspace instead of regex word boundary; fixed generator and regenerated all eight files. No data change.
+- 2027-01-01 18:30:10 UTC — `bash scripts/bash/restore_345_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg345-metadata-review-final2` started, base 08992083b761151d887f0bfd70072e76556e9572.
+- Success: 12 ISBN additions only; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 5 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-01 18:30:30 UTC — validation exit 0. Reports retained in isolated scratch.

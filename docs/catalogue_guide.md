@@ -29,16 +29,17 @@
 | [Step 341 catalogue](../dump/agregation-enriched-2320-341.dump) · [SHA-256](../dump/agregation-enriched-2320-341.dump.sha256) | 2,320 | [Step 341 metadata](341_metadata.md): six ISBNs, three years and six edition labels; graph unchanged. [Non-destructive duplicate review](341_duplicate_audit.md). |
 | [Step 342](../dump/agregation-enriched-2320-342.dump) · [SHA-256](../dump/agregation-enriched-2320-342.dump.sha256) | 2,320 | [Step 342 ISBNs](342_metadata.md): 24 verified ISBNs only; graph unchanged. [CY guide audit](342_cyu_isbn_audit.md). |
 | [Step 343](../dump/agregation-enriched-2320-343.dump) · [SHA-256](../dump/agregation-enriched-2320-343.dump.sha256) | 2,320 | [Step 343 ISBNs](343_metadata.md): 8 verified ISBNs only; graph unchanged. |
-| [Current catalogue](../dump/agregation-enriched-2320-344.dump) · [SHA-256](../dump/agregation-enriched-2320-344.dump.sha256) | 2,320 | [Step 344 ISBNs](344_metadata.md): 16 verified ISBNs only; graph unchanged. |
+| [Step 344](../dump/agregation-enriched-2320-344.dump) · [SHA-256](../dump/agregation-enriched-2320-344.dump.sha256) | 2,320 | [Step 344 ISBNs](344_metadata.md): 16 verified ISBNs only; graph unchanged. |
+| [Current catalogue](../dump/agregation-enriched-2320-345.dump) · [SHA-256](../dump/agregation-enriched-2320-345.dump.sha256) | 2,320 | [Step 345 ISBNs](345_metadata.md): 12 verified ISBNs only; graph unchanged. |
 
-Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 344. Expect 2,320 records, 3,092 import rows, 3,221 citations, 564 inventory rows, 1,236 copies, 1,222 authors and 3,884 credits. The [graph test](../scripts/tests/338_dependency_cycles.sql) checks all 107 dependencies, the study order and cycle protection.
+Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 345. Expect 2,320 records, 3,092 import rows, 3,221 citations, 564 inventory rows, 1,236 copies, 1,222 authors and 3,884 credits. The [graph test](../scripts/tests/338_dependency_cycles.sql) checks all 107 dependencies, the study order and cycle protection.
 
-## Rebuild step 344 from step 343
+## Rebuild step 345 from step 344
 
-Run the [publication test and export driver](../scripts/bash/restore_344_publish_test.sh) from the root with PostgreSQL 17, Bash, GNU tools, locale C.utf8, port 55465 free and a new directory. It restores 343, checks all 23 baseline fingerprints, previews and applies the ISBN lot, checks 21 protected fingerprints including every dependency and all unaffected catalogue fields, reverses and replays the lot, and restores the new archive independently. See the [publication log](../logs/metadata/344_execution.md) and [metadata log](../logs/metadata/344_metadata_execution.md).
+Run the [publication test and export driver](../scripts/bash/restore_345_publish_test.sh) from the root with PostgreSQL 17, Bash, GNU tools, locale C.utf8, port 55466 free and a new directory. It restores 344, checks all 23 baseline fingerprints, previews and applies the ISBN lot, checks 21 protected fingerprints including every dependency and all unaffected catalogue fields, reverses and replays the lot, and restores the new archive independently. See the [publication log](../logs/metadata/345_execution.md) and [metadata log](../logs/metadata/345_metadata_execution.md).
 
 ```sh
-bash scripts/bash/restore_344_publish_test.sh /usr/lib/postgresql/17/bin ../test344
+bash scripts/bash/restore_345_publish_test.sh /usr/lib/postgresql/17/bin ../test345
 ```
 
 ## Rebuild step 341 from step 340
