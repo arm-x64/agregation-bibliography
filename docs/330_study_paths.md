@@ -1,6 +1,6 @@
 # 330 · De Zill aux caractéristiques et à la corde vibrante
 
-Le [dump 330](../README.md#restore-the-enriched-catalogue) contient déjà les 38 liens. Ne pas réappliquer cette migration. Pour la rejouer, partir du [dump 329](catalogue_guide.md#restore-step-329) qui contient 2 320 notices et 32 liens. Les six liens ajoutés intègrent les [quatre imprimés du 329](329_candidates.md). Les [parcours du 327](327_study_paths.md) restent utilisables indépendamment.
+Le [dump 330](../dump/agregation-enriched-2320-330.dump) contient déjà les 38 liens. Ne pas réappliquer cette migration. Pour la rejouer, partir du [dump 329](catalogue_guide.md#restore-step-329) qui contient 2 320 notices et 32 liens. Les six liens ajoutés intègrent les [quatre imprimés du 329](329_candidates.md). Les [parcours du 327](327_study_paths.md) restent utilisables indépendamment.
 
 ## Choisir un parcours
 

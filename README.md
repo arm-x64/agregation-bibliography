@@ -9,11 +9,11 @@ A catalogue of books for the French agrégation de mathématiques, with source c
 The explorer follows [the manifest on main](https://github.com/arm-x64/agregation-bibliography/blob/main/catalogue-latest.json).
 Keep `work` for historical revisions. See [how to publish and verify the next checkpoint](docs/catalogue_guide.md#publish-from-main).
 
-**[Download the enriched PostgreSQL 17 dump (step 330)](dump/agregation-enriched-2320-330.dump)** · [SHA-256](dump/agregation-enriched-2320-330.dump.sha256)
+**[Download the enriched PostgreSQL 17 dump (step 331)](dump/agregation-enriched-2320-331.dump)** · [SHA-256](dump/agregation-enriched-2320-331.dump.sha256)
 
-It contains 2,320 books, 1,222 authors, 3,884 contributor links, 3,221 citations and 564 inventory rows (1,236 recorded copies). [Step 330](docs/330_study_paths.md) connects books 3211–3214 to the study graph. [Earlier snapshots](docs/catalogue_guide.md#historical-checkpoints-and-review) remain available for replay.
+It contains 2,320 books, 1,222 authors, 3,884 contributor links, 3,221 citations and 564 inventory rows (1,236 recorded copies). [Step 331](docs/331_subjects.md) classifies 70 additional books (748 classified in total); the 38 study prerequisites from [step 330](docs/330_study_paths.md) are unchanged. [Earlier snapshots](docs/catalogue_guide.md#historical-checkpoints-and-review) remain available for replay.
 
-[Step 329](docs/329_candidates.md) adds four print editions after the [six in step 326](docs/326_candidates.md). The diagram specifies no editions. The original Pinsky title remains uncertain. [Latest manifest](catalogue-latest.json) · [23 fingerprints](dump/agregation-enriched-2320-330.fingerprints.txt)
+[Step 329](docs/329_candidates.md) adds four print editions after the [six in step 326](docs/326_candidates.md). The diagram specifies no editions. The original Pinsky title remains uncertain. [Latest manifest](catalogue-latest.json) · [23 fingerprints](dump/agregation-enriched-2320-331.fingerprints.txt)
 
 For the study graph **before subject enrichment**, use [checkpoint 327](dump/agregation-enriched-2316-327.dump) (2,316 books, 3,217 citations and 32 dependencies). [SHA-256](dump/agregation-enriched-2316-327.dump.sha256) · [23 fingerprints](dump/agregation-enriched-2316-327.fingerprints.txt) · [Historical manifest](dump/catalogue-327.json) · [Restore and verify 327](docs/catalogue_guide.md#restore-and-verify-step-327)
 
@@ -23,20 +23,21 @@ Run from the repository root against a local PostgreSQL 17 server. Use an unused
 
 ```bash
 set -o pipefail
-(cd dump && sha256sum -c agregation-enriched-2320-330.dump.sha256) &&
-createdb -T template0 agregation_enriched_330 &&
+(cd dump && sha256sum -c agregation-enriched-2320-331.dump.sha256) &&
+createdb -T template0 agregation_enriched_331 &&
 pg_restore --single-transaction --no-owner --no-acl \
-  -d agregation_enriched_330 dump/agregation-enriched-2320-330.dump &&
-psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_330 \
+  -d agregation_enriched_331 dump/agregation-enriched-2320-331.dump &&
+psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_331 \
+  -f scripts/tests/331_subjects.sql \
   -f scripts/tests/330_dependency_cycles.sql \
   -f sql/10_validate_database.sql \
   -f sql/diagnostics/audit_metadata_final_checkpoint.sql &&
-psql -XqAt -v ON_ERROR_STOP=1 -d agregation_enriched_330 \
+psql -XqAt -v ON_ERROR_STOP=1 -d agregation_enriched_331 \
   -f sql/diagnostics/reviewed_catalogue_fingerprints.sql |
-  cmp dump/agregation-enriched-2320-330.fingerprints.txt -
+  cmp dump/agregation-enriched-2320-331.fingerprints.txt -
 ```
 
-The graph test rolls back its trial writes. It expects 90 reachable pairs and depth 6. The final comparison is silent on success. Browse `public.book` in DBeaver or pgAdmin. To check the published dump against a fresh replay, [rebuild step 330 from step 329](docs/catalogue_guide.md#rebuild-step-330-from-step-329).
+The graph test rolls back its trial writes. It expects 90 reachable pairs and depth 6. The final comparison is silent on success. Browse `public.book` in DBeaver or pgAdmin. To check the published dump against a fresh replay, [rebuild step 331 from step 330](docs/catalogue_guide.md#rebuild-step-331-from-step-330).
 
 ## Study roadmap
 

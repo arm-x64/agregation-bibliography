@@ -1,0 +1,1 @@
+\copy (SELECT book_id,title,subtitle,authors,publisher,publication_year,edition_label,volume,isbn,subject FROM public.book WHERE subject IS NULL ORDER BY title,book_id) TO STDOUT WITH (FORMAT csv, HEADER true)
