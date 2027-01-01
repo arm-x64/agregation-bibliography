@@ -1,0 +1,47 @@
+9782340097995 PPN ['282703055']
+010 a=978-2-3400-9799-5 | b=broché
+073 a=9782340097995
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Cours d'analyse fonctionnelle | e=avec 200 exercices corrigés | f=Daniel Li
+205 a=2e édition
+214 a=Paris | c=Ellipses | d=DL 2024
+215 a=1 volume (X-443 pages) | c=illustrations, couverture illustrée en couleurs | d=24 cm
+305 a=Á la fin de la préface, on peut lire "Cette deuxième édition ne diffère de la première que par la correction de quelques petites erreurs. Je remercie les lecteurs qui me les ont signalées."
+452 0=282427066 | t=Cours d'analyse fonctionnelle | o=avec 200 exercices corrigés | f=Daniel Li | d=2024 | c=Paris | n=Ellipses | y=978-23-4010-035-0
+452 0=293918317 | t=Cours d'analyse fonctionnelle | o=avec 200 exercices corrigés | f=Daniel Li | e=2e édition | d=2025 | c=Paris | n=Ellipses | s=Réferences sciences | y=978-2-340-10035-0
+9782853947251 PPN ['003441059']
+010 a=2-85394-725-4 | b=br. | d=125 F
+073 a=9782853947251
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Précis de mathématiques | h=Tome 2 | i=Algèbre 2 | e=classes préparatoires, premier cycle universitaire | f=par Daniel Guinin,... François Aubonnet,... Bernard Joppin,...
+205 a=3e édition
+214 a=Rosny | c=Bréal | d=DL 1994
+215 a=1 vol. (222 p.) | d=24 cm
+9782340003668 PPN ['18540569X']
+010 a=978-2-340-00366-8 | b=br. | z=9782340-003668
+073 a=9782340003668
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Compilation | e=analyse lexicale et syntaxique | e=du texte à sa structure en informatique | f=Romain Legendre, François Schwarzentruber
+214 a=Paris | c=Ellipses | d=DL 2015
+215 a=1 volume (310 pages) | c=ill., tableaux, schémas, couverture illustrée en couleur | d=24 cm
+9782100067961 PPN ['076615596']
+010 a=978-2-10-006796-1 | b=br.
+010 a=2-10-006796-6 | b=br. | d=34 EUR
+010 a=978-2-10-080632-4 | b=br.
+073 a=9782100067961
+073 a=9782100806324
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Introduction à la logique | e=théorie de la démonstration | e=[cours, 170 exercices corrigés] | f=René David,... Karim Nour,... Christophe Raffalli,... | g=préfacé par Pierre-Louis Curien,...
+205 a=2e édition
+214 a=Paris | c=Dunod | d=DL 2004
+215 a=1 volume (XIII-352 pages) | c=illustrations, couverture illustrée en couleurs | d=24 cm
+305 a=Autres tirages : 2005, 2010, 2013, 2014, 2016, 2019, 2023
+9782916352053 PPN ['129634719']
+010 a=978-2-91-635205-3 | b=rel. | d=42 EUR
+010 a=2-91-635205-8 | b=rel.
+073 a=9782916352053
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Souvenirs sur Sofia Kovalevskaya | f=Michèle Audin
+214 a=Paris | c=Calvage & Mounet | d=DL 2008
+215 a=1 vol. (IX-286 p.) | c=ill. en noir et en coul., couv. ill. | d=26 cm
+exit=0

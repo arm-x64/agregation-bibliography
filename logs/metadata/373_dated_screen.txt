@@ -1,0 +1,408 @@
+Dated HOLD total 402
+No local equivalent 1090 9782340097995
+No local equivalent 1619 9782356710291
+No local equivalent 1816 9782916352657
+No local equivalent 2210 9782340014817
+23	Modélisation stochastique et simulation	2007	Bercu/Chafaï 2007 ISBN déjà 502, source générique ; aucun transfert.
+28	Percolation	2006	Percolation 2006 papier 9780521872324 vs 2012 eISBN 9781139167383 ; date déduite dans ancien lot, pas date source.
+87	Topologie et analyse fonctionnelle	1996	Gonnord/Tosel Topologie et analyse fonctionnelle papier 9782729896942, autres 689/1230/1975/2712, années 1996/98 et même ISBN, sans discriminant original.
+97	Arithmetics	2011	Hindry Arithmetics anglais 2011 Springer imprimé et numérique distincts, pas de support dans source.
+99	Coniques projectives, affines et métriques	2011	Ingrao 2011 ISBN déjà 727, aucun transfert.
+121	Markov chains	1997	Norris 1997 original et 1998 paperback, autres 831/2838 et support non précisé.
+131	Polynomials	2004	Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+159	Matrices (2ème édition anglaise)	2010	Serre deuxième édition anglaise 2010 Springer, plusieurs supports/ISBN, aucun format source.
+171	Analyse mathématique	2012	Testard titre court, ISBN déjà 923 ; 2941 autre citation exacte, aucune allocation.
+184	Calculabilité et décidabilité	1992	Autebert Masson 1992 ISBN 9782225826320 déjà 2564 physique Rennes, citation recommandation distincte.
+202	Computers and intractability	1979	Garey/Johnson année originale déduite 1979, différentes reliures 1979 et autres tirages, 2216 apparenté.
+224	Logique, réduction, résolution	1990	Lalement Masson 1990 ISBN 9782225821042 déjà 2766 physique ; Demazure préfacier/attribution distincte, pas de copie.
+232	New NP-hard and NP-complete polynomial and integer divisibility problems	1984	Article journal, DOI exact, non livre : ne pas inventer ISBN.
+233	Backtrack: An O(1) expected time algorithm for the graph coloring problem	1984	Article journal, DOI exact, non livre : ne pas inventer ISBN.
+247	Les isomorphismes exceptionnels entre les groupes classiques finis	1954	Article Jean Dieudonné 1954, non livre, pas ISBN.
+348	Analyse mathématique	2009	Choimet/Queffélec 2009, 1399 même titre/date et 577 Cassini erroné, aucun discriminant.
+359	Algorithms for Computer Algebra	1992	Geddes/Czapor/Labahn Kluwer 1992 vs Springer médias ultérieurs, éditeur original et format insuffisants.
+367	RMS 128-3 (2017-2018)	2018	RMS numéro 128-3 2018 exact, ISBN catalogue papier 9782916609553, référence à numéro sans support physique. Maintien réserve.
+403	Tout-en-un MP/MP* MPI/MPI*	2022	Décision historique de support/édition incertaine; pas de choix arbitraire.
+404	Algèbre linéaire : Échappée décisive dans un territoire splendide	2023	Tauvel Algèbre linéaire 2023 même ISBN déjà 916.
+429	Mathématiques pour l'agrégation externe Probabilités	2024	Appel 2024 papier et numérique ; 1088 source retailer liée explicitement au papier par redirect désormais, ne pas dupliquer.
+437	Mathématiques pour l'agrégation externe. Analyse.	2024	Rombaldi Analyse 2024 papier et numérique ; 1087 retailer lié explicitement au papier désormais, ne pas dupliquer.
+440	Rapport du jury de l’agrégation externe de mathématiques, session 2018	2018	Rapport institutionnel jury 2018, non livre commercial. Aucun ISBN établi.
+478	Chapitres supplémentaires de la théorie des équations différentielles ordinaires	1980	Édition ancienne sans ISBN démontré, ou tirage non établi; pas de substitution par une réédition.
+483	Algebra	2011	Plusieurs reliures/éditions; ISBN exact du support original non déterminé.
+485	Géométrie de la licence à l’agrégation	1998	Même édition Belin 1998 que 3107, ISBN candidat 9782701121307; décision 030/039 maintenue, deux notices non fusionnées.
+487	Méthodes numériques	1976	Édition ancienne sans ISBN démontré, ou tirage non établi; pas de substitution par une réédition.
+494	Decrypted secrets. Methods and maxims of cryptology	2007	Édition Springer identifiée, relié, broché et numérique concurrents; seule source jury undatée dans l'original, aucun témoin de reliure.
+497	Advanced mathematical methods for scientists and engineers	1978	Éditions McGraw-Hill 1978 standard et international student; réédition Springer 1999 distincte; pas de choix sans support précis.
+512	Géométrie différentielle	1972	Édition ancienne sans ISBN démontré, ou tirage non établi; pas de substitution par une réédition.
+541	Mécanique MP- PC.- Spéciales A. A’. B. B’.	1968	Édition imprimée de 1968, 2e revue, catalogue ENSMA sans ISBN; aucun identifiant de cette édition vérifié.
+544	Cours de Mécanique générale	1965	Référence normalisée 1965, 2e édition imprimée catalogue CiNii 1966, sans ISBN; pas de transfert d'un tirage ultérieur.
+551	Cours d’analyse II	1976	Armand Colin 1976 tome II, rosters divergents; ni page titre ni ISBN exact.
+556	Calcul différentiel	1971	Édition ancienne sans ISBN démontré, ou tirage non établi; pas de substitution par une réédition.
+561	Realty Rules : Picturing the world in mathematics I	1992	Reliures/volumes/variantes concurrentes au sein du même millésime.
+562	Realty Rules : Picturing the world in mathematics II	1992	Reliures/volumes/variantes concurrentes au sein du même millésime.
+575	A concrete introduction to Higher Algebra	2009	Édition Springer identifiée, relié, broché et numérique concurrents; seule source jury undatée dans l'original, aucun témoin de reliure.
+579	L’enseignement de la géométrie	1964	BnF édition 1964 sans ISBN exact; ISBN 9782705652388 associé chez Hermann à publication 1997, exposition Lisbonne catalogue 1964 mentionne ISBN sans montrer code sur l'exemplaire, pas de transfert.
+583	Algebra Volume 1	1982	Reliures/volumes/variantes concurrentes au sein du même millésime.
+591	Exercices de probabilités	2016	Exercices de probabilités 2005/2016 et notices physiques concurrentes; ancienne décision explicite.
+592	Methods of Mathematical Physics	1953	Courant/Hilbert volume 1 première édition anglaise 1953; réimpression Wiley 1989 avec ISBN ne prouve pas l'ISBN de l'original.
+593	Methods of Mathematical Physics	1962	Courant/Hilbert volume 2 première édition anglaise 1962; réimpression 1989 distincte, ISBN original non vérifié.
+596	Recueil de problèmes de calcul des probabilités	1970	Édition ancienne sans ISBN démontré, ou tirage non établi; pas de substitution par une réédition.
+615	Algèbre linéaire et géométrie élémentaire	1968	ISBN historique correspond à quatrième édition 1978, pas à troisième 1968.
+617	Sur les groupes classiques	1967	ISBN Hermann de réimpression 1997 ne prouve pas celui de l'édition 1967.
+670	Algebraic Topology A first course	1995	Plusieurs reliures/éditions; ISBN exact du support original non déterminé.
+672	Mesure, Intégration, Probabilités	2013	Décision utilisateur 174 : conserver 672/3022 distinctes, 2013 seulement attribuée à 672, aucun ISBN/stock transféré.
+673	Théorie des matrices	1966	Deux volumes Dunod 1966 pré-ISBN non établis; fac-similés Gabay ultérieurs distincts.
+674	Théorie des matrices	1966	Deux volumes Dunod 1966 pré-ISBN non établis; fac-similés Gabay ultérieurs distincts.
+677	Inequalities : a journey into linear analysis	2007	Reliures/volumes/variantes concurrentes au sein du même millésime.
+687	Cours d’Algèbre	1966	Titre 1966 pré-ISBN, édition 2e/3e contradictoire; BnF ISBN 2705652418 concerne réimpression 3e 1969, pas preuve 1966.
+688	Matrix computations	1996	Plusieurs reliures/éditions; ISBN exact du support original non déterminé.
+690	Thèmes d’Analyse pour l’agrégation	1998	ISBN du même Calcul différentiel Ellipses 1998 déjà sur 3031.
+691	Cours de mathématiques spéciales	1993	Même volume 1 Gostiaux PUF 1993, ISBN déjà sur 2435.
+692	Cours de mathématiques spéciales	1993	Même volume 2 PUF 1993, ISBN 9782130458364 déjà attribué à 2436.
+693	Cours de mathématiques spéciales	1993	Même volume 3 PUF 1993, ISBN 9782130458494 déjà attribué à 2437.
+714	An introduction to the theory of numbers	2008	Plusieurs reliures/éditions; ISBN exact du support original non déterminé.
+716	Théorie des probabilités et quelques applications	1965	Masson 1965, texte imprimé BnF sans ISBN; aucun ISBN de cette édition établi.
+717	Applied and Computational Complex Analysis	1974	Reliures/volumes/variantes concurrentes au sein du même millésime.
+718	Applied and Computational Complex Analysis	1977	Reliures/volumes/variantes concurrentes au sein du même millésime.
+719	Applied and Computational Complex Analysis	1986	Reliures/volumes/variantes concurrentes au sein du même millésime.
+747	Introduction aux Mathématiques et à leurs applications fondamentales M.P.2	1969	Dunod 1969 confirmé, catalogue USTO et Mostaganem sans ISBN exact; ne pas en inventer.
+749	Théorie axiomatique des ensembles	1972	Édition/date ou identifiant historique concurrent, erroné ou non établi.
+750	Combinatorics : the Rota way	2009	Reliures/volumes/variantes concurrentes au sein du même millésime.
+753	Algèbre linéaire	1976	Lang volume 1 InterEditions 1976 confirmé sans ISBN exact, seul volume 2 confirmé.
+756	Linear Algebra	1971	Plusieurs reliures/éditions; ISBN exact du support original non déterminé.
+767	Mathématiques supérieures et spéciales	1985	Même Lehning Masson tome 1, ISBN déjà sur 2452.
+769	Mathématiques supérieures et spéciales	1985	Même Masson tome 3 1985, ISBN 9782225806797 déjà sur 2454.
+771	Mathématiques supérieures et spéciales	1988	Même Lehning Masson tome 5, ISBN déjà sur 2456.
+796	Analyse L3	2009	Même Analyse L3 Pearson 2009, ISBN déjà sur 1096.
+797	Fonctions d’une variable réelle	1986	Édition/date ou identifiant historique concurrent, erroné ou non établi.
+798	Fonctions d’une variable réelle	1987	Édition/date ou identifiant historique concurrent, erroné ou non établi.
+829	Martingales à temps discret	1972	Édition/date ou identifiant historique concurrent, erroné ou non établi.
+830	Irrational numbers	1956	Niven édition MAA originale 1956 antérieure à ISBN, catalogue 1987 concerne tirage ultérieur.
+831	Markov chains	1997	Plusieurs reliures/éditions; ISBN exact du support original non déterminé.
+832	Computational geometry in C (second edition)	1998	Reliures/volumes/variantes concurrentes au sein du même millésime.
+834	Exercice d’Algèbre	2004	Même Ortiz Ellipses 2004, ISBN déjà sur 1284.
+880	Thèmes pour l’agrégation de mathématiques algèbre et géométrie	1999	Même Rombaldi EDP 1999, ISBN déjà sur 2490.
+881	Interpolation et approximation Analyse pour l’agrégation- Cours et exercices résolus	2005	Même Rombaldi Vuibert 2005, ISBN déjà sur 2492.
+899	Fonctions analytiques	1970	Édition ancienne sans ISBN démontré, ou tirage non établi; pas de substitution par une réédition.
+914	Les matrices, théorie et pratique	2001	Même Serre Dunod 2001, ISBN déjà sur 1528.
+924	Les maths pour l’agreg	2007	Même Teytaud et al. Dunod 2007, ISBN déjà sur 2401.
+928	Calcul des probabilités et introduction aux processus aléatoires	1971	Édition/date ou identifiant historique concurrent, erroné ou non établi.
+933	Théorie des groupes	2021	Même Ulmer 2e Ellipses 2021, ISBN équivalent ISBN10 déjà sur 1026.
+934	anneaux, corps, résultant	2018	Même Ulmer Ellipses 2018, ISBN équivalent ISBN10 déjà sur 1025.
+943	Structures algébriques finies	1971	Édition ancienne sans ISBN démontré, ou tirage non établi; pas de substitution par une réédition.
+954	Mathématiques appliquées L3	2009	Même Mathématiques appliquées L3 Pearson 2009, ISBN déjà sur 1098.
+965	Calcul différentiel et équations différentielles	2010	Édition/date ou identifiant historique concurrent, erroné ou non établi.
+968	Algorithmes efficaces en calcul formel	2017	Jury numérique : HAL-Inria original 2017 PDF, imprimé 1032 distinct; ISBN print non transférable.
+972	Calcul mathématique avec Sage	2013	Sage, ancienne réserve de support ; imprimé 559 distinct, aucun eISBN établi pour le lien numérique.
+980	Probabilités et statistiques	2020	Même eISBN 3e déjà sur 1696 ; ISBN papier désormais sur 1680, ne pas dupliquer.
+992	Probabilités. Tome 2	2004	Ouvrard 2004 2e ISBN print 9782842250867, 2009 3e ISBN print 9782842251444, traduction anglaise Zenodo distincte du texte français. Aucun eISBN français exact établi.
+994	Analyse matricielle — Cours et exercices résolus	2019	Rombaldi 2e 2019, PDF 9782759824199 vs EPUB 9782759828128, pas de format discriminant source.
+1022	Mathématiques pour l'agrégation Algèbre et géométrie	2021	Rombaldi 2e 2021 papier déjà 1686, numérique 1715, autre 1091 désormais redirect papier déjà affecté.
+1031	Discrete mathematics	2002	Plusieurs reliures/éditions; ISBN exact du support original non déterminé.
+1052	Exercises in Fourier analysis	1993	Plusieurs reliures/éditions; ISBN exact du support original non déterminé.
+1070	Geometry, ancient and modern	2001	Plusieurs reliures/éditions; ISBN exact du support original non déterminé.
+1076	Complex Analysis	2003	Même Princeton 2003, ISBN 9780691113852 déjà sur 1529.
+1081	Mathématiques : Algèbre L3	2009	Même Algèbre L3 Pearson 2009, ISBN déjà sur 1097.
+1085	A course of modern analysis	1996	Plusieurs reliures/éditions; ISBN exact du support original non déterminé.
+1090	Cours d’analyse fonctionnelle – Avec 200 exercices corrigés	2024	Décision historique de support/édition incertaine; pas de choix arbitraire.
+1091	Mathématiques pour l’agrégation – Algèbre et géométrie	2021	Lien original 5livres amzn.to/3JOTPi9 résolu /dp/280733220X, équivalent print 9782807332201 déjà 1686 ; ne pas recopier malgré preuve directe.
+1094	Agrégation de mathématiques – 10 ans d’annales avec corrigés détaillés de questions fondamentales	2025	Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+1095	Maths Agrégation interne – Annales corrigées et commentées	2025	Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+1107	Algorithmique algébrique	1992	Naudin/Quitté Masson ISBN 9782225827037 déjà 827, autre 388.
+1109	Cours d'algèbre	2008	Sources mixtes Lyon papier et jury numérique; ISBN papier déjà sur 607, aucun eISBN exact attribuable à notice fusionnée.
+1145	Groupes, algèbres et géométrie. Tome 1	1993	Même Arnaudiès–Bertin tome 1 Ellipses 1993, ISBN déjà sur 465.
+1166	Éléments de théorie des groupes	1998	Identifiant équivalent présent sur autre notice ou décision de conserver manifestations distinctes.
+1176	Probability Theory – Independence, Interchangeability, Martingales	1988	Reliures ou variantes géographiques originales concurrentes; aucun choix de manifestation.
+1205	Théorie des nombres. Cours et exercices corrigés	2007	Identifiant équivalent présent sur autre notice ou décision de conserver manifestations distinctes.
+1230	Thèmes d'analyse : Topologie et analyse fonctionnelle	1996	Même Gonnord–Tosel Topologie et analyse fonctionnelle Ellipses 1996, ISBN déjà sur 689.
+1238	Probability and Random Processes	2001	Reliures ou variantes géographiques originales concurrentes; aucun choix de manifestation.
+1267	Mathématiques L1 : cours complet avec 1000 tests et exercices corrigés	2007	Identifiant équivalent présent sur autre notice ou décision de conserver manifestations distinctes.
+1268	Mathématiques L2 : cours complet avec 700 tests et exercices corrigés	2007	Identifiant équivalent présent sur autre notice ou décision de conserver manifestations distinctes.
+1271	Nombres et algèbre	2006	Identifiant équivalent présent sur autre notice ou décision de conserver manifestations distinctes.
+1277	Réduction des endomorphismes	2006	Même Calvage & Mounet 2006, imprimé 9782916352015 déjà sur 812.
+1280	Algèbre MPSI. Cours, méthodes et exercices corrigés	2006	Même Dunod 4e 2006, ISBN 9782100498352 déjà sur 1662.
+1281	Analyse MPSI. Cours, méthodes et exercices corrigés	2006	Même Monier Analyse MPSI 5e 2006, ISBN déjà sur 1689.
+1292	Problèmes et théorèmes d'algèbre linéaire	2007	Identifiant équivalent présent sur autre notice ou décision de conserver manifestations distinctes.
+1294	Analyse pour l'agrégation. Cours et exercices corrigés	2007	Malle 2010 explicitement 3e print 9782100508662 attesté universités, mais citation CY fusionnée photo ISBN 9782100811809 (édition ultérieure) et recherche générique; conserver réserve 062 et audit CY 342.
+1320	Mathématiques générales pour l'agrégation	2007	Édition ancienne sans ISBN démontré, ou tirage non établi; pas de substitution par une réédition.
+1332	Algèbre	2009	Gourdon 2009, couverture CY archivée et édition ancienne contradictoires.
+1396	Problèmes d'analyse réelle	2010	Makarov/Goluzina/Lodkin/Podkorytov 2010 Cassini ISBN 9782842251246 déjà 789 ; source Animathor 2025 recommandation, pas de transfert.
+1399	Analyse mathématique : grands théorèmes du vingtième siècle	2009	Choimet/Queffélec 2009 Calvage & Mounet ISBN papier 9782916352107 confirmé, mais 348 autre notice même titre/date et 577 Cassini contradictoire ; Animathor 2025 recommandation, pas de medium discriminant ni fusion.
+1421	Géométrie analytique classique	2009	Eiden 2009 ISBN 9782916352084 déjà 632 ; sources agrégées incluent recommandations et citation ENS, pas transfert.
+1438	Souvenirs sur Sofia Kovalevskaya	2008	Référence non physique; ISBN papier vérifié mais support de la citation non établi.
+1444	Probabilité	2007	Sources fusionnées malle papier et jury numérique; même année 2007, ISBN papier 9782868839312, PDF 9782759801817. Aucun ISBN unique à choisir.
+1447	Exercices de probabilités	2016	Exercices de probabilités 2005/2016 et notices physiques concurrentes; ancienne décision explicite.
+1448	Analyse numérique et équations différentielles	1996	Demailly Grenoble Sciences 1996 deux ISBN 9782706107153 PUG et 9782868834560 EDP, même date, autres références.
+1450	Oraux X-ENS : Analyse 1	2007	FGN Analyse1 2007 ISBN 9782842251352 déjà 3019, source leçons/développements distincte.
+1454	Thèmes d’analyse pour l’agrégation	1998	Gonnord/Tosel titre série générique non discriminant les volumes, 689/690/3031 apparentés.
+1458	Petit guide de calcul différentiel	1999	Rouvière année 1999 contradictoire avec quatrième édition numérique, maintenir réserve.
+1465	Oraux X-ENS : Algèbre 1	2007	Cassini 2007 second ISBN 9782842251321, mais 3018 même titre et année avec trois sources ; pas d’allocation entre eux.
+1472	L’algèbre discrète de la transformée de Fourier	2004	Identifiant équivalent présent sur autre notice ou décision de conserver manifestations distinctes.
+1473	Mathématiques pour l’agrégation : Algèbre et géométrie	2017	Rombaldi 2017 titre exact et année identiques à 2493 ; 2021 ni papier/numérique ne discriminent, aucune attribution.
+1475	Algèbre L3	2009	Pearson Algèbre L3 2009 ISBN 9782744073519 déjà 1097, BnF directeur Szpirglas et plusieurs auteurs, date/édition générique dans sources distinctes.
+1480	Analyse numérique et optimisation	2005	Allaire 2005/2012 partage ISBN avec 2993 et plusieurs formats, 450/962 génériques.
+1486	Théorie des distributions et analyse de Fourier	2001	Bony 2001 et 3003 2006 même ISBN 9782730207751 ; ne pas répartir sans discriminant.
+1496	Cours d’algèbre	2009	Demazure Cassini 2009 source leçon ; édition 2008 ISBN 9782842251277 déjà 607, autre 1109 et 1997 1970, date de tirage non discriminée.
+1502	Oraux X-ENS : Algèbre 2	2007	Algèbre2 2007 original vs 2009 seconde et catalogues contradictoires Algèbre1, pas d’ISBN exact.
+1504	Oraux X-ENS : Analyse 2	2007	FGN Analyse2 2007 citation leçon ; première 2005 663, deuxième 2009 3020, troisième 2013 ISBN 9782842251673, archive n'identifie ordinal ni medium.
+1522	Cours de mathématiques 4 : Séries et équations différentielles	1998	Ramis vol4 Dunod 1998, catalogue 2001 troisième édition, aucune preuve 1998 exacte.
+1526	Analyse réelle et complexe	1998	Rudin 1998 troisième édition bibliothèque et ISBN déjà 1310, source deuxième édition, incohérence maintenue.
+1542	Objectif Agrégation. 2ème	2005	Objectif Agrégation seconde 2005 H&K, papier déjà 1445 ; 1152 générique, pas de transfert.
+1555	Analytic Combinatorics	2009	Analytic Combinatorics 2009 Cambridge, source Dadoun recommandation sans support et autre 1775, formats Cambridge distincts et version auteur en ligne.
+1562	Algèbre. 2ème	2009	Gourdon Algèbre 2e 2009 ISBN déjà 1100, source Dadoun distincte.
+1563	Analyse. 2ème	2008	Gourdon Analyse 2e 2008 ISBN déjà 1101.
+1564	Algèbre linéaire. 4ème	2011	Grifone quatrième 2011 ISBN déjà 1615.
+1574	Analyse pour l’agrégation. 4ème	2013	Zuily/Queffélec quatrième 2013 ISBN papier 9782100700936, ScholarVox version numérique distincte et 1457 autre même édition datée ; source Dadoun 4e sans support.
+1577	Analyse réelle et complexe. 3ème	1998	Année 1998 déduite ; 3e Dadoun, ISBN 1998 déjà 1310, 2009/2020 distincts.
+1593	Théorie de l’intégration	2012	Briane/Pagès 2012 5e ISBN 9782311007381, même titre/date 3006, aucun discriminant.
+1594	Analyse fonctionnelle	1987	Brézis Masson 1987 même ISBN que 1983 déjà 538.
+1595	HPrépa Maths 2e année MP-MP*	2005	HPrépa Beck titre abrégé, plusieurs ISBN 9782011456496/9782011456557/9782011817631.
+1600	Introduction à l’analyse numérique et à l’optimisation	1988	Ciarlet Masson 1988 troisième tirage ISBN 9782225688935 déjà 581 1982, pas de réutilisation, Coindesmaths bibliographie.
+1603	Mathématiques pour le CAPES et l’agrégation interne	2004	Même de Biasi 2004 3e, ISBN déjà sur 1651; citation jury originale non datée.
+1604	Analyse numérique et équations différentielles	2006	Demailly 2006 papier 9782868838919 vs numérique 9782759801121, format non spécifié.
+1605	Équations aux dérivées partielles	2012	David/Gosselet 2012 papier 9782100574278 vs digital 9782100574995.
+1606	Analyse de Fourier dans les espaces fonctionnels	2008	El Amrani exact 2008 ISBN 9782729839031 déjà 2995.
+1608	Oraux X-ENS : Algèbre 1	2013	FGN 2013 titres Algèbre1/2 et Analyse1/4, dates de bibliographie Coindesmaths ne déterminent pas tirage/édition ; autres notices mêmes volumes, Analyse4 ISBN déjà 1451.
+1609	Oraux X-ENS : Algèbre 2	2013	FGN 2013 titres Algèbre1/2 et Analyse1/4, dates de bibliographie Coindesmaths ne déterminent pas tirage/édition ; autres notices mêmes volumes, Analyse4 ISBN déjà 1451.
+1611	Oraux X-ENS : Analyse 1	2013	FGN 2013 titres Algèbre1/2 et Analyse1/4, dates de bibliographie Coindesmaths ne déterminent pas tirage/édition ; autres notices mêmes volumes, Analyse4 ISBN déjà 1451.
+1612	Oraux X-ENS : Analyse 4	2013	FGN 2013 titres Algèbre1/2 et Analyse1/4, dates de bibliographie Coindesmaths ne déterminent pas tirage/édition ; autres notices mêmes volumes, Analyse4 ISBN déjà 1451.
+1613	Les Maths en tête : Algèbre	1994	Gourdon 1994 vs 2e 2008, plusieurs éditions.
+1619	Fonction d’une variable complexe	2013	Décision historique de support/édition incertaine; pas de choix arbitraire.
+1623	L’algèbre discrète de la transformée de Fourier	2008	Peyré 2008 source, ISBN 2004 2729818677 déjà 1018 ; 1472 HOLD.
+1624	Cours d’analyse	1997	Pommellet 9782729894160 déjà 1344 (1994), source 1997.
+1627	Algèbre et géométrie	2020	Rombaldi source 2020 vs éditions 2017/2021, 1473/2493 held.
+1628	Petit guide de calcul différentiel	2015	Rouvière 2015 4e ISBN 9782842251864 déjà 1104.
+1630	Représentations linéaires des groupes finis	1970	Serre français 1970, éditions 1978/1998 autres, non déterminé.
+1632	Cours de géométrie	2005	Tauvel Dunod Cours géométrie 2005 citation ; Cours de géométrie 2000 1082, 2001 ISBN différent 9782100058709 et Géométrie 2005 titre distinct 9782100494132 ; édition/date non discriminées.
+1636	Un max de maths	2013	Zavidovique 2013 9782916352299 déjà 957 et 3065 held.
+1640	Algèbre L3	2009	Pearson L3 2009 roster exact ISBN 9782744073519 déjà 1097 1e, 1475 source 2e.
+1641	Analyse	2008	Gourdon citation 2008 mais couverture plus récente ; ISBN ancien déjà 1101, pas de transfert.
+1728	131 développements	2020	Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+1773	Leçons d’analyse, probabilités, algèbre et géométrie	2001	Nourdin 2001 Dunod ISBN 9782100056682 déjà 1957, source Naereen recommandation.
+1775	Analytic Combinatorics	2009	Analytic Combinatorics distinct 1555 2009, Cambridge papier/numérique et site auteur libre, aucune manifestation.
+1816	Les clefs pour l’info	2017	Décision historique de support/édition incertaine; pas de choix arbitraire.
+1825	Géométrie algorithmique	1995	Boissonnat/Yvinec Ediscience 1995 ISBN 9782840741121 déjà 524.
+1834	Graphes et combinatoire : cours avec 210 exercices corrigés	2015	Bories-Longuet/Ramirez 2015 ISBN 9782340005402 déjà 529.
+1836	Éléments de théorie des graphes	2012	Décision historique de support/édition incertaine; pas de choix arbitraire.
+1839	Eléments de théorie des automates	2003	Sakarovitch Vuibert 2003 ISBN 9782711748075 déjà 898.
+1840	Théorie des langages et des automates	1994	Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+1848	Introduction to the theory of computation	2013	Sipser 3e 2013 plusieurs formats régionaux et support non prouvé.
+1850	Logique, réduction, résolution	1990	Lalement Masson 1990 ISBN 9782225821042 déjà 2766 physique.
+1862	Bases de données	2003	Décision historique de support/édition incertaine; pas de choix arbitraire.
+1901	Compléments d'algèbre linéaire	1978	Lesieur/Temam/Lefebvre 1978 Armand Colin confirmé mais BnF et USTO sans ISBN ; l’ISBN 9782200210397 concerne autre titre première année.
+1928	Annales de l’agrégation interne de mathématiques 2005 à 2013 : 18 problèmes corrigés avec rappels de cours	2013	ISBN équivalent déjà attribué à une autre notice ou volume; aucun transfert ni fusion.
+1930	Annales de l’agrégation interne de mathématiques 2008 à 2010 : 6 problèmes corrigés	2010	ISBN équivalent déjà attribué à une autre notice ou volume; aucun transfert ni fusion.
+1932	Modélisation mathématique : un autre regard	2002	ISBN équivalent déjà attribué à une autre notice ou volume; aucun transfert ni fusion.
+1943	51 leçons pour la première épreuve orale d’exposé : agrégation interne-CAERPA, mathématiques	2020	ISBN équivalent déjà attribué à une autre notice ou volume; aucun transfert ni fusion.
+1945	Leçons pour l’agrégation de mathématiques : préparation à l’oral	2019	ISBN équivalent déjà attribué à une autre notice ou volume; aucun transfert ni fusion.
+1951	Agrégation interne de mathématiques : leçons de la seconde épreuve orale	2018	Deux notices physiques IREMS 2018, cotes quasi identiques du tome II; ne pas choisir arbitrairement.
+1953	Agrégation interne : leçons de la seconde épreuve orale, tome 2	2018	Deux notices physiques IREMS 2018, cotes quasi identiques du tome II; ne pas choisir arbitrairement.
+1955	Épreuve orale d’exemples et d’exercices : CAERPA, agrégation interne, mathématiques	2016	IREMS 2016 mais cote 19, édition papier 2016/2019 en concurrence; ISBN 2016 sur 737.
+1958	Leçons d’algèbre : préparation à l’oral de l’agrégation	1998	ISBN équivalent déjà attribué à une autre notice ou volume; aucun transfert ni fusion.
+1959	Agrégation interne de mathématiques : exercices d’oral corrigés et commentés 2	1998	ISBN équivalent déjà attribué à une autre notice ou volume; aucun transfert ni fusion.
+1960	Développements d’analyse : préparation à l’oral de l’agrégation	1997	ISBN équivalent déjà attribué à une autre notice ou volume; aucun transfert ni fusion.
+1963	La leçon de géométrie à l’oral de l’agrégation	1992	Édition Avez 1992 attestée, cote 03.56 AVE 93; ISBN de 1997 sur 2404 distinct, pas d’ISBN original vérifié.
+1975	Topologie et analyse fonctionnelle : thèmes d’analyse pour l’agrégation	1996	Gonnord/Tosel 1996 titre exact, plusieurs références 87/689/1230/2712, même ISBN papier candidat sans discriminant.
+1989	Agrégation de mathématiques : 10 ans d’annales avec corrigés détaillés de questions fondamentales	2025	Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+1990	Réviser les bases pour l’agrégation de mathématiques : Concours externe, interne et spécial docteur	2022	Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+1992	51 leçons pour la première épreuve orale d'exposé : Agrégation interne de mathématiques	2020	Original PDF pp3–4 broché et annotation /dp/2100804553, 9782100804559 déjà 1685. Aucun transfert.
+1994	Objectif agrégation : pour les mathématiques	2005	Original PDF p4 2005 broché /dp/2914010923, déjà 1445 ; aucun transfert.
+1996	33 leçons d’algèbre pour l’agrégation interne de mathématiques. Oral 1 : Propositions de plans, démonstrations complètes, développements détaillés	2025	Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+1997	Cours d'analyse : Agrégation de mathématiques	1994	Pommellet 1994 ISBN 9782729894160 déjà 1344, aussi daté 1997/98 ; aucune attribution.
+1999	33 leçons d’analyse pour l’agrégation interne de mathématiques. Oral 1 : Propositions de plans, démonstrations complètes, développements détaillés	2025	Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+2001	Les épreuves écrites de maths : Concours 2020-2025 Agrégation interne	2025	Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+2066	Analyse de l'implicite	2012	Testard titre court 2012, ISBN exact déjà 923 ; 171/2941 apparentés.
+2092	Algèbre corporelle	2004	Chambert-Loir cours libre version mars 2004 distinct du livre papier 2005 566 ; ne pas assimiler.
+2095	Analyse complexe	2007	Audin De l’analyse complexe PDF académique 2007; pas d’ISBN commercial.
+2097	Analyse de Fourier et applications	2007	PDF Conze cours Rennes I 14 mai 2007, pas livre imprimé ISBN.
+2099	Introduction au traitement du signal	2005	Bokanowski Introduction au traitement du signal PDF académique 2005, citation abrégée, pas de manifestation commerciale.
+2103	Bernstein’s basis and real root isolation	2004	Mourrain/Rouillier/Roy Bernstein’s basis and real root isolation version20 oct2004, manuscrit académique; ancien lien HTTP404.
+2105	Nous avons testé pour vous 18 démonstrations du théorème de Hamilton-Cayley	2002	Coste 18 démos Hamilton-Cayley juin2002 document de préparation.
+2107	Chemins dans un tableau arithmétique	2007	Cloitre Chemins arithmétique 25 juin2007 PDF académique.
+2108	Chinoiseries	2006	Didry/Gaillard Chinoiseries 5 janvier2006 PDF.
+2109	Cinq siècles de mathématiques en France	2005	PDF Berger ADPF 2005 montre ISBN imprimé 2914935382, ne pas transférer au PDF sans eISBN.
+2110	Construction des foyers d’une ellipse à la règle et au compas	2007	Coste Construction foyers ellipse 27 juin2007 PDF académique.
+2111	The Eudoxus Real Numbers	2004	Arthan arXiv v1 2004, non livre.
+2112	Factorization in the Group Algebra of the Real Line	1957	Rudin PNAS 1957 43 pp339–340 DOI10.1073/pnas.43.4.339 article.
+2113	Introduction à la théorie des corps finis	2004	Randriam Brique CQFD 10 décembre2004 document.
+2114	Introduction à la cryptographie	2003	Poss cours PDF version1.0 juin2003.
+2115	Une méthode effective pour la décomposition de Dunford	2003	Ferrand Dunford Univ Rennes1 révisé février2003, deux citations.
+2116	Counting the Positive Rationals: A Brief Survey	2005	Bradley arXiv v1 2005, non livre.
+2119	Conseils aux auteurs de textes mathématiques	1997	Audin PDF auteur daté octobre 1997, aucun ISBN commercial.
+2121	Sur l’équation fonctionnelle f(x+y)=f(x)+f(y)	1920	Sierpinski Fundamenta Mathematicae 1920 pp116–122 DOI10.4064/fm-1-1-116-122 article.
+2124	Errata des Gourdon	2008	Errata Gourdon anonyme 13 juin2008.
+2129	Puissances, exponentielles, logarithmes de l’école primaire jusqu’à la terminale	2007	Demailly cours exponentielle version14 février2007.
+2130	Cas particulier du théorème de Feit-Thompson	2006	Bekhtaoui M1 TER UPMC 7 juillet2006.
+2131	Sur les fonctions convexes mesurables	1920	Sierpinski Fundamenta Math1920 pp125–128 DOI10.4064/fm-1-1-125-128 article.
+2132	Une illustration du rapport sur la géométrie de la commission Kahane : l’exemple de la géométrie affine du collège	2000	Perrin APMEP article n431 pp758–784 online vs print pagination.
+2134	Introduction intuitive à la géométrie projective	2003	Etyngier tutorial projet juin2003 version1.0.
+2135	Groupe des isométries affines	2007	Coste isométries affines 23 septembre2007 PDF académique.
+2136	Groupes et Symétries : Groupes finis, Groupes et Algèbres de Lie, Représentations	2003	Kosmann-Schwarzbach PDF cours MAT553 édition 2003, ISBN commercial non établi, pas de transfert.
+2138	Le centenaire de l’intégrale de Lebesgue	2001	Bony Choquet Lebeau Comptes rendus Acad sciences Paris 332 série I pp85–90 2001 article.
+2140	Inversions, complexes et applications	2005	Sage Inversions 7 octobre2005 document.
+2142	Short Math Guide for LaTeX	2002	Downes AMS Short Math Guide LaTeX v1.09 22 mars2002; pas ISBN, autre révision Beeton exclue.
+2144	Liste des leçons d’analyse	2002	Peyré Liste leçons analyse 5 octobre2002.
+2147	Matrice de passage et changement de base	2005	Paugam cours Rennes 1 daté 12 mai 2005, pas manifestation commerciale.
+2151	An Introduction to p-adic Numbers and p-adic Analysis	2007	Baker notes p-adiques datées 12 août 2007, pas ISBN commercial de ce document.
+2157	Référence et existence : une défense de Frege	2003	Ludwig article Quaestio 3 (2003), PDF 22p, non livre.
+2158	Newton's Rule of Signs for Imaginary Roots	2003	Acosta article American Mathematical Monthly 110/8 octobre2003 pp694–706.
+2159	An Introduction to Semialgebraic Geometry	2002	Coste cours semialgebraic geometry daté octobre2002.
+2160	Some Remarkable Properties of Sinc and Related Integrals	2001	Borwein article Ramanujan Journal 5/1 2001 DOI10.1023/A:1011497229317, manuscrit lié.
+2162	Les Nombres Surréels, ou comment deux anciens étudiants découvrirent les mathématiques pures et vécurent heureux	1997	Knuth traduction française en ligne mars 1997, ne pas copier ISBN édition originale anglaise 1974.
+2163	Représentations graphiques relatives aux systèmes de fonctions itérées du plan	1993	Hamzaoui mémoire M.Sc. Montréal août1993, source PostScript.
+2167	Trisection de l’angle à la règle et au compas	2007	Jacquelin document sur trisection daté 25 novembre2007.
+2168	Le théorème de Wedderburn	2001	Chênevert exposé final MAT7600 novembre2001.
+2169	Evaluating ζ(2)	2003	Chapman note du 30 avril1999, version corrigée 7 juillet2003.
+2170	Démonstration de ζ(2) = π²/6	2006	Housni document daté du 13 août2006.
+2171	Guide du calcul avec les logiciels libres	2008	Décision historique de support/édition incertaine; pas de choix arbitraire.
+2185	Number Theory, vol 1	2007	Cohen Springer titres Number Theory vol I/II, original nthiery HTML liste ouvrages sans date/édition/medium ; métadonnées 2007 ajoutées par autres témoins, plusieurs reliures et ISBN numériques, aucune manifestation discriminée.
+2186	Number Theory, vol 2	2007	Cohen Springer titres Number Theory vol I/II, original nthiery HTML liste ouvrages sans date/édition/medium ; métadonnées 2007 ajoutées par autres témoins, plusieurs reliures et ISBN numériques, aucune manifestation discriminée.
+2196	Les contre-exemples en mathématiques	2007	Hauchecorne 2007 2e ISBN 9782729834180 déjà 1014.
+2198	Oraux X-ENS : Analyse 1	2003	FGN03 Analyse1 2003 ISBN déjà 662 ; autres éditions distinctes.
+2199	Oraux X-ENS : Analyse 2	2013	FGN Analyse2 2013 bibliographie [FGN13b], troisième ISBN candidat 9782842251673 éditeur mais titre/code ne distingue pas format/édition, autres citations 1504/1748.
+2200	Oraux X-ENS : Analyse 3	2014	FGN Analyse3 2014 ISBN déjà 1452.
+2201	Oraux X-ENS : Analyse 4	2012	FGN Analyse4 2012 ISBN déjà 1451.
+2202	Oraux X-ENS : Algèbre 1	2018	FGN Algèbre1 2018 [FGN18] possible nouvelle série vol1 ISBN 9782842252410, ancien titre et nouveau numérotage diffèrent, source référence abrégée, support non établi.
+2203	Oraux X-ENS : Algèbre 2	2009	FGN Algèbre2 2009 source [FGN09] sans édition/medium exact, multiples autres citations et manifestations.
+2204	Oraux X-ENS : Algèbre 3	2013	FGN13a Algèbre3 2013 2e ISBN déjà 1610 ; aucune attribution.
+2205	Petit guide de calcul différentiel	2009	ROU09 source 2009 3e, ISBN9782842251093 exact imprimé, MAIS 1576 même ouvrage 2009 3e explicitement cité ; aucun discriminant de source entre 1576 et 2205, aucun transfert. 1458 contradictoire et 1628 autre édition.
+2207	Calcul différentiel et équations différentielles	2010	Benzoni-Gavage 2010 source [BG10] équations différentielles, print 2010 première 9782100530502 candidat, 2014 seconde 501 distincte et 965 date/ordinal contradictoires, medium source non fixé.
+2209	Analyse de Fourier dans les espaces fonctionnels - Niveau M1	2008	El Amrani 2008 ISBN 9782729839031 déjà 2995.
+2210	Fonctions d’une variable complexe - Théorie de Cauchy élémentaire et applications	2016	Décision historique de support/édition incertaine; pas de choix arbitraire.
+2211	Méthodes numériques : algorithmes, analyse et applications	2007	Quarteroni QSS07 première édition Springer, papier vs numérique source non distingués.
+2212	Algebraic Number Theory	2015	Stewart/Tall ST15 source recommandation 2015, édition/medium inconnus.
+2213	Semantics with Applications: An Appetizer	2007	Nielson/Nielson NN07 première édition Springer, formats distincts.
+2214	Introduction à la logique : théorie de la démonstration	2004	DNR04 source date 2004, 2e Dunod 9782100067961 mais seconde rééditée sous 9782100806324, autres formats/éditions et 2643 physique générique. Pas de preuve support unique.
+2215	Compilation : analyse lexicale et syntaxique : du texte à sa structure en informatique	2015	Décision historique de support/édition incertaine; pas de choix arbitraire.
+2216	Computers and Intractability: A Guide to the Theory of NP-Completeness	1979	Garey/Johnson GJ79 original 1979, plusieurs reliures papier.
+2224	Martingales et chaînes de Markov	2008	Baldi/Mazliak/Priouret 2008 troisième tirage non forcément troisième édition, ISBN 9782705663827/9782705664251 apparaissent 2008.
+2225	Probability with Martingales	1991	Williams 1991 relié 9780521404556 et broché 9780521406055, aucun choix.
+2226	Finite Markov Chains and Algorithmic Applications	2002	Häggström Cambridge 2002 multiples manifestations, aucun support.
+2227	Modélisation stochastique et simulation : cours et applications	2007	Bercu/Chafaï ISBN déjà 502 ; 23 reste HOLD.
+2228	Markov Chains: Gibbs Fields, Monte Carlo Simulation, and Queues	2008	Brémaud Markov Chains première 1999 vs seconde 2020, source 2017 donne seconde 2008 incohérente.
+2229	Recueil de modèles aléatoires	2016	Chafaï/Malrieu 2016, ressource auteur/HAL 975 et Springer formats distincts.
+2334	Exercices de mathématiques pour l’agrégation : Analyse 1	1997	Chambert-Loir/Fermigier/Maillot 1997 2e Masson ISBN 9782225855160 déjà 569 ; 2418 apparentée.
+2380	Annales de l'agrégation interne 2005 à 2013	2013	NewMegaMaths shortlink / ISBN déjà 1655 ; aucune allocation.
+2385	CAPES/AGREG Maths : Préparation intensive à l'entretien	2016	Mercier 2016 fascicule en ligne Archive.org, aucun ISBN commercial.
+2386	Le Frido : Les quelques premières années de mathématiques	2016	Frido 2016 cours libre GFDL en ligne distinct édition commerciale ultérieure.
+2387	131 développements pour l'oral	2020	Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+2390	Cours de mathématiques spéciales : Volume 2 : Algèbre et application à la géométrie	1989	Année/édition concurrente ou ISBN d’une autre manifestation; pas de nouvel identifiant.
+2391	Cours de mathématiques spéciales : Volume 3 : Topologie et éléments d'analyse	1989	Année/édition concurrente ou ISBN d’une autre manifestation; pas de nouvel identifiant.
+2392	Cours de mathématiques spéciales : Volume 4 : Séries et équations différentielles	1989	Année/édition concurrente ou ISBN d’une autre manifestation; pas de nouvel identifiant.
+2393	Cours de mathématiques spéciales : Volume 5 : Applications de l'analyse à la géométrie	1989	Année/édition concurrente ou ISBN d’une autre manifestation; pas de nouvel identifiant.
+2394	Exercices avec solutions : CPGE : tome 1 : Analyse	1988	Année/édition concurrente ou ISBN d’une autre manifestation; pas de nouvel identifiant.
+2395	Exercices avec solutions : CPGE : tome 2 : Analyse	1988	Année/édition concurrente ou ISBN d’une autre manifestation; pas de nouvel identifiant.
+2400	Analyse : Introduction à l'analyse : Cours complet, de nombreux exercices, tous les corrigés	2011	Aebischer titre identique sans lien original ISBN ; ne pas recopier 2397, aucune fusion.
+2418	Exercices de mathématiques pour l'agrégation : Analyse 1	1997	Chambert-Loir/Fermigier/Maillot 1997 Masson ISBN déjà 569 ; 2334 autre citation.
+2423	Mathématiques pour l'agrégation interne : Analyse et probabilités	2007	Dantzer 2007 ISBN déjà 597, 3012 apparenté.
+2431	Géométrie pour l'élève-professeur	1973	Année/édition concurrente ou ISBN d’une autre manifestation; pas de nouvel identifiant.
+2441	Précis de mathématiques : tome 1 : Mathématiques supérieures et spéciales	1993	Guinin/Aubonnet/Joppin citation NewMegaMaths agrégat général tome1 à 5 1993, autres éditions/tirages selon volume, pas d’identifiant prouvé de la manifestation exacte.
+2442	Précis de mathématiques : tome 2 : Mathématiques supérieures et spéciales	1993	NewMegaMaths agrégat tomes 1 à 5 1993, tome2 ISBN 9782853947251 vente 1993/1994 et témoin universitaire 1993 sans ISBN exact ; manifestation non suffisamment discrimée.
+2443	Précis de mathématiques : tome 3 : Mathématiques supérieures et spéciales	1993	Guinin/Aubonnet/Joppin citation NewMegaMaths agrégat général tome1 à 5 1993, autres éditions/tirages selon volume, pas d’identifiant prouvé de la manifestation exacte.
+2445	Précis de mathématiques : tome 5 : Mathématiques supérieures et spéciales	1993	Guinin/Aubonnet/Joppin citation NewMegaMaths agrégat général tome1 à 5 1993, autres éditions/tirages selon volume, pas d’identifiant prouvé de la manifestation exacte.
+2447	Agrégation de mathématiques : Leçons d'analyse, probabilités, algèbre et géométrie	2006	Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+2457	Leçons d'algèbre : Préparation à l'oral de l'agrégation de mathématiques	1998	Madère 1998 ISBN 9782729868277 déjà 1663.
+2458	Applications de l'algèbre et de l'analyse à la géométrie	1971	Pierre Martin 1971, seul témoin ENSMA 1967 sans ISBN.
+2466	Methodix : Algèbre	1994	Année/édition concurrente ou ISBN d’une autre manifestation; pas de nouvel identifiant.
+2467	Methodix : tome 3	1994	Merlin tome3 imprécis, Analyse 1994 ISBN 9782729843366 déjà 2465 ; trois entrées source distinctes.
+2469	Cours de mathématiques avec exercices corrigés : CPGE 1re et 2e année	2004	Source plusieurs tomes, un ISBN ne peut identifier l'agrégat.
+2472	Cours d'algèbre : Agrégation	1996	Perrin 1996 ISBN 9782729855529 déjà 839.
+2473	Cours d'analyse : Agrégation de mathématiques	1998	1998 ISBN 9782729894160 déjà 1344 (1994 distinct).
+2476	Algèbre	1971	Année/édition concurrente ou ISBN d’une autre manifestation; pas de nouvel identifiant.
+2485	Analyse MP-MP* : 2e année	2014	Rodot 2014 ISBN 9782804188108 déjà 1676.
+2489	Analyse matricielle : Cours et exercices résolus	2000	Rombaldi source 2000 vs 1999 ISBN 9782868834256 déjà 882.
+2491	Éléments d'analyse réelle : CAPES et agrégation de mathématiques	2004	Rombaldi 2004 9782868836816 déjà 1693.
+2493	Mathématiques pour l'agrégation : Algèbre et géométrie	2017	Rombaldi 2017 overlap 1473, 2021 papier/digital 1686/1715, aucun discriminant.
+2495	Cours élémentaire d'algèbre linéaire sous forme d'exercices	1997	Rolland 1997 2e IREM papier sans ISBN, 1996 1e distinct.
+2505	Mathématiques générales pour l'agrégation	1995	Tauvel Masson 1995 citation exacte, ISBN 1997 deuxième édition non attribuable; BnF date premier titre 1992, aucun ISBN exact 1995.
+2512	Analyse fonctionnelle : Théorie et applications	2005	Brézis nouvelle présentation 2005 ISBN 9782100493364 déjà 3007 ; pas de transfert.
+2513	L'essentiel du programme de l'agrégation de mathématiques : Algèbre et analyse	2019	Décision historique de support/édition incertaine; pas de choix arbitraire.
+2514	Géométrie	1996	Année/édition concurrente ou ISBN d’une autre manifestation; pas de nouvel identifiant.
+2523	Agrégation externe 1963 : compositions 1 et 2, et composition féminine	1963	Agrégation externe 1963, trois sujets d’épreuve regroupés, pas une publication commerciale individualisée.
+2525	Problème des concours communs 2009 MP : équation différentielle et intégration	2009	Concours communs 2009 MP, sujet de concours individuel, aucun ISBN attesté.
+2526	Problème ENS Lyon 1990 : trigonalisation et algèbre de Lie d'endomorphismes	1990	ENS Lyon 1990 problème de concours, pas une monographie.
+2544	Number Theory	1994	Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+2549	Groupes, algèbre et géométrie, tome 1	1993	Même Arnaudiès–Bertin tome 1 Ellipses 1993, ISBN déjà sur 465.
+2550	Groupes, algèbre et géométrie, tome 2	1995	Même Arnaudiès–Bertin tome 2 Ellipses 1995, ISBN déjà sur 466.
+2556	Cours de Mathématiques : Algèbre bilinéaire et géométrie	1990	Identifiant équivalent présent sur autre notice ou décision de conserver manifestations distinctes.
+2560	Algebra	1991	Artin 1991 1re édition, différentes manifestations US/Inde, source Rennes n'identifie pas la variante.
+2562	Analyse fonctionnelle appliquée, tome 2	1987	Même Aubin tome II PUF 1987, ISBN déjà sur 484.
+2573	Stabilité des filtres et des systèmes linéaires	1999	ISBN 9782100044320 déjà sur 498, auteurs inversés mais même titre/année, pas de copie.
+2577	Decrypted secrets. Methods and maxims of cryptology	2002	Bauer 2002 Springer, date déduite d'une source Rennes non datée, plusieurs éditions et reliures.
+2578	Advanced mathematical methods for scientists and engineers	1978	Éditions McGraw-Hill 1978 standard et international student; réédition Springer 1999 distincte; pas de choix sans support précis.
+2603	Microcomputers and Mathematics	1990	Reliures ou variantes géographiques originales concurrentes; aucun choix de manifestation.
+2604	Algèbre linéaire : Espaces vectoriels, Polynômes	1987	Identifiant équivalent présent sur autre notice ou décision de conserver manifestations distinctes.
+2605	Algèbre linéaire : Matrices et réduction	1990	Identifiant équivalent présent sur autre notice ou décision de conserver manifestations distinctes.
+2610	Formes différentielles	1967	Décision 152 : original 1967, pas ISBN exact; édition 2007 ISBN déjà sur 557.
+2619	Valeurs propres de matrices	1988	Édition/date ou identifiant historique concurrent, erroné ou non établi.
+2620	A concrete introduction to Higher Algebra	1995	Childs Springer 1995 2e, plusieurs ISBN print 9780387989990 et 9780387944845; source ne distingue pas les tirages/reliures.
+2633	Exercices de probabilités	2005	Exercices de probabilités 2005/2016 et notices physiques concurrentes; ancienne décision explicite.
+2634	Methods of Mathematical Physics, Volume 1	1953	Courant/Hilbert volume 1 première édition anglaise 1953; réimpression Wiley 1989 avec ISBN ne prouve pas l'ISBN de l'original.
+2635	Methods of Mathematical Physics, Volume 2	1962	Courant/Hilbert volume 2 première édition anglaise 1962; réimpression 1989 distincte, ISBN original non vérifié.
+2656	Mathématiques, cours et exercices corrigés : 2ème année MP, PC, PSI	2001	Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+2669	Les nombres	1998	Identifiant équivalent présent sur autre notice ou décision de conserver manifestations distinctes.
+2712	Thèmes d'Analyse pour l'agrégation : Topologie et Analyse fonctionnelle	1996	Même Gonnord–Tosel Topologie et analyse fonctionnelle Ellipses 1996, ISBN déjà sur 689.
+2736	An introduction to the theory of numbers	1979	Hardy–Wright 1979 5e, deux ISBN10 0198531702 et 0198531710, reliure non précisée.
+2744	Eléments d'analyse fonctionnelle	1997	Identifiant équivalent présent sur autre notice ou décision de conserver manifestations distinctes.
+2761	Exercises for Fourier Analysis	1993	Cambridge 1993 simultanément relié ISBN10 0521432766 et broché ISBN10 0521438497, Rennes ne distingue pas la reliure.
+2838	Markov chains	1997	Plusieurs reliures/éditions; ISBN exact du support original non déterminé.
+2843	Geometry - A comprehensive course	1988	Identifiant équivalent présent sur autre notice ou décision de conserver manifestations distinctes.
+2885	Algorithmes en Java	2004	Édition/date ou identifiant historique concurrent, erroné ou non établi.
+2888	Cours d'arithmétique	1995	Serre PUF 1995, ISBN 9782130418351 déjà sur 1631 et source 1995 sans édition précise.
+2917	Mathématiques : Analyse	2002	Warusfel et al. Vuibert 2002 Analyse/Probabilités, ISBN déjà sur 944/947 respectivement, pas de copie.
+2918	Mathématiques : Arithmétique	2002	ISBN 9782711789535 déjà sur 945, même titre/volume Arithmétique, Vuibert 2002.
+2919	Mathématiques : Géométrie	2002	ISBN 9782711789542 déjà sur 946, même volume Géométrie, Vuibert 2002.
+2920	Mathématiques : Probabilités	2002	Warusfel et al. Vuibert 2002 Analyse/Probabilités, ISBN déjà sur 944/947 respectivement, pas de copie.
+2941	Analyse mathématique : la maîtrise de l'implicite	2012	Testard 2012 ISBN 9782916352114 déjà 923 ; autres 2066/171 ; aucune copie.
+2953	Arithmétique	2008	Identifiant équivalent présent sur autre notice ou décision de conserver manifestations distinctes.
+2963	Introduction to finite fields and their applications	1994	Référence non physique; ISBN papier vérifié mais support de la citation non établi.
+2993	Analyse numérique et optimisation	2012	Allaire original 2005 et 2e 2012 même identifiant catalogué, impossible d'attribuer arbitrairement à notice 2993.
+2998	Analyse pour l’agrégation, 40 développements	2018	Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+2999	Introduction aux probabilités : Modèles et applications	2021	Décision historique de support/édition incertaine; pas de choix arbitraire.
+3001	Probability and measure	2012	Billingsley 2012 anniversary plusieurs supports papier/numérique.
+3003	Cours d’analyse : Théorie des distributions et analyse de Fourier	2006	Bony 2006 ISBN 9782730207751 déjà 527 (2001) ; 1486 hold.
+3004	Agrégation externe de mathématiques : Analyse numérique	2014	Boyer cours analyse numérique version 14 octobre2014, affilié Aix-Marseille, PDF.
+3005	Équations différentielles ordinaires	2017	Boyer cours EDO version 19 octobre2017, PDF.
+3006	Analyse : Théorie de l’intégration	2012	Briane/Pagès 2012 overlap 1593 exact même date, aucune allocation.
+3008	Théorie élémentaire des fonctions analytiques	1961	Cartan 1961 original pré-ISBN, 1997 9782705652159 déjà 558, eISBN 9782705685010 distinct.
+3009	Calcul différentiel	1967	Calcul différentiel 1967 distinct de 2612 1977 ; identifiant historique latter, ne pas transférer.
+3010	Exercices de mathématiques pour l’agrégation : Analyse, tome 1	1997	Chambert-Loir/Fermigier/Maillot 1997 Masson 2e ISBN 9782225855160 déjà 569.
+3011	Équations différentielles L3 mathématiques	2011	Danchin cours L3 2010–2011, PDF auteur.
+3012	Mathématiques pour l’agrégation interne : Analyse & probabilités	2007	Dantzer 2007 9782711740260 déjà 597, 2423 hold.
+3018	Exercices de mathématiques oraux X-ENS, algèbre 1	2007	Même FGN Algèbre 1 Cassini 2007 ISBN candidat 9782842251321, deux notices 3018/1465 et date/édition non discriminantes; réserve 029 maintenue.
+3021	Méthodes numériques, optimisation	2017	Frouvelle cours L3 2016–2017, PDF daté 5 mai2017.
+3022	Mesure, intégration, probabilités	2013	Gallouët/Herbin décision explicite utilisateur préserver 174 distincte de 672 sans ISBN/stock.
+3029	Les Maths en tête : Algèbre	2008	Gourdon 2e 9782729850142 déjà 1100.
+3033	Équations différentielles et systèmes dynamiques	2015	Titre agrégé de deux volumes Hubbard-West, sources physiques et numériques; fiche éditeur tome 1 ISBN 9782842251109 ne désambiguïse pas le volume ni le format.
+3034	An introduction to harmonic analysis	2004	Katznelson 3e 2004 plusieurs reliures, pas de manifestation exacte.
+3036	Analyse fonctionnelle	2021	Lazzarini polycopié agrégation explicitement 2021 dans référence Laz.
+3040	Mathématiques Analyse L3 : Cours complet avec 600 tests et exercices corrigés	2009	Marco Pearson L3 Analyse 2009, ISBN de la même édition déjà 1096 ; aucun transfert.
+3044	Agrégation de mathématiques, épreuve orale	2006	Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+3045	Probabilités 1 : Licence CAPES	2007	Ouvrard I 2007 seconde éd ISBN déjà 1516 (2008 impression), aucun transfert.
+3046	Probabilités 2 : Master Agrégation	2009	Ouvrard II 2009 troisième éd ISBN déjà 1456.
+3049	Analyse complexe et applications	2017	Même Queffélec 2017 ISBN10 2916352597 déjà sur 1019.
+3051	Cours de mathématiques spéciales, tome 3 : Topologie et éléments d’analyse	1991	Ramis vol3 1991 Masson 3e, 1625 même titre/date/édition, aucun discriminant.
+3052	Mesure et intégration	1997	Revuz 1997 nouvelle édition révisée papier 9782705663506 vs eISBN 9782705672485 même publication, source Lamboley pas support.
+3058	Topologie et analyse, 3e année	2004	Skandalis 2004 cité vs 2001 ISBN 9782100045310, 1071 apparentée et autres 239 ; sans discrimination exacte.
+3062	Dérivation, intégration	2012	Wagschal 2012 édition révisée papier 9782705683504 vs PDF 9791037028556, pas support.
+3065	Un max de maths : Problèmes pour agrégatifs et mathématiciens en herbe ou confirmés	2013	Zavidovique 2013 9782916352299 déjà 957 et autre 1636 hold.
+3090	Galois Theory	2004	Cox Galois Theory 2004 papier 9780471434191 et en ligne 9781118033081, aucun support source.
+3092	Algèbre et géométrie : agrégation...	2003	Combes 2003 cité, ISBN 1998 déjà 1493, aucun identifiant distinct 2003.
+3093	Basic Algebra	1989	Jacobson Basic Algebra vol1 2e cited 1989, autres impressions/ISBN et 731/732/3094 ; édition insuffisante pour choisir manifestation.
+3095	Undergraduate Commutative Algebra	1995	Reid 1995 Cambridge deux reliures papier distinctes, source sans reliure.
+3096	Introduction to Commutative Algebra	1969	Atiyah/Macdonald 1969 plusieurs formats ISBN10 0201003619/0201407515.
+3100	Analyse combinatoire	1970	Comtet français PUF 1970 tome explicite, ISBN original non vérifié, traduction anglaise et reprint distincts.
+3101	Analyse combinatoire	1970	Comtet français PUF 1970 tome explicite, ISBN original non vérifié, traduction anglaise et reprint distincts.
+3104	Groups and Representations	1995	Alperin/Bell 1995 1e Springer deux reliures le même jour 9780387945255/9780387945262, support non précisé.
+3107	Géométrie	1998	Audin Belin 1998, 485 et 1481 autres références, ISBN historique insuffisant pour attribution unique.
+3110	Agrégation de mathématiques : Thèmes de géométrie, Groupes en situation géométrique	1999	Alessandri Dunod 1999 ISBN déjà 1479, 1139 autre référence.
+3125	Petit guide de calcul différentiel, à l’usage de la licence et de l’agrégation	2003	Rouvière 2003 ISBN équivalent déjà 3053.
+3137	Measure and Category: A Survey of the Analogies Between Topological and Measure Spaces	1980	Oxtoby 1980 2e hardcover US/German ISBN10 0387905081/3540905081, plus numérique et reprint ; aucun choix.
+3147	Proofs from THE BOOK	2001	Proofs from THE BOOK 2001 2e Springer plusieurs formats, source sans support.
+3150	Modern Computer Algebra	2003	Von zur Gathen/Gerhard 2003 2e ISBN 9780521826464 déjà 1049.
+3154	The Art of Computer Programming : Fundamental Algorithms	1997	Knuth vol1 3e 1997 ISBN 9780201896831 déjà 739, aucun transfert.
+3155	The Art of Computer Programming : Seminumerical Algorithms	1997	Knuth troisième 1997 ISBN déjà 740 (349), no duplicate.
+3158	Introduction to Algorithms	2001	Cormen et al 2001 2e MIT Press hardcover et paperback, source sans reliure.
+3159	Introduction à l’algorithmique	1994	Cormen traduction française 1994, 9782100031283 et 9782100019335, manifestations non discriminées.
+3160	Computational Complexity	1993	Papadimitriou 1993 cité, Library of Congress 1994, copyright 1994, manifestation et date ambiguës.
+3161	Structure and Interpretation of Computer Programs	1996	Abelson/Sussman 1996 seconde MIT Press hardcover 9780262011532, paperback 9780262510875, texte en ligne ; support non précisé.
+exit=0

@@ -1,0 +1,5 @@
+https://amzn.to/47yFShC
+HTTP/1.1 200 OK
+HTTP/2 301
+location: https://www.amazon.fr/dp/2340097991
+exit=0
