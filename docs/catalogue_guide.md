@@ -20,9 +20,18 @@
 | [Before the fourth subject review](../dump/agregation-enriched-2320-332.dump) · [SHA-256](../dump/agregation-enriched-2320-332.dump.sha256) | 2,320 | [Step 332 subjects](332_subjects.md) and [geometry paths](332_study_paths.md): 347 classifications and eight edges. |
 | [Before the fifth subject review](../dump/agregation-enriched-2320-333.dump) · [SHA-256](../dump/agregation-enriched-2320-333.dump.sha256) | 2,320 | [Step 333 subjects](333_subjects.md) and [discrete mathematics paths](333_study_paths.md): 713 classifications and eleven edges. |
 | [Before the sixth subject review](../dump/agregation-enriched-2320-334.dump) · [SHA-256](../dump/agregation-enriched-2320-334.dump.sha256) | 2,320 | [Step 334 subjects](334_subjects.md) and [arithmetic paths](334_study_paths.md): 162 classifications and nine edges. |
-| [Current catalogue](../dump/agregation-enriched-2320-335.dump) · [SHA-256](../dump/agregation-enriched-2320-335.dump.sha256) | 2,320 | [Step 335 subjects](335_subjects.md) and [Fourier paths](335_study_paths.md): 96 classifications and ten edges. |
+| [Before the seventh subject review](../dump/agregation-enriched-2320-335.dump) · [SHA-256](../dump/agregation-enriched-2320-335.dump.sha256) | 2,320 | [Step 335 subjects](335_subjects.md) and [Fourier paths](335_study_paths.md): 96 classifications and ten edges. |
+| [Current catalogue](../dump/agregation-enriched-2320-336.dump) · [SHA-256](../dump/agregation-enriched-2320-336.dump.sha256) | 2,320 | [Step 336 subjects](336_subjects.md) and [probability paths](336_study_paths.md): 151 classifications and eleven edges. |
 
-Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 335. Expect 2,320 records, 3,092 import rows, 3,221 citations, 564 inventory rows, 1,236 copies, 1,222 authors and 3,884 credits. The [graph test](../scripts/tests/335_dependency_cycles.sql) checks all 76 dependencies, the study order and cycle protection.
+Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 336. Expect 2,320 records, 3,092 import rows, 3,221 citations, 564 inventory rows, 1,236 copies, 1,222 authors and 3,884 credits. The [graph test](../scripts/tests/336_dependency_cycles.sql) checks all 87 dependencies, the study order and cycle protection.
+
+## Rebuild step 336 from step 335
+
+Run the [combined test and export driver](../scripts/bash/restore_336_test.sh) from the root with PostgreSQL 17, Bash, GNU tools, locale C.utf8, port 55457 free and a new directory. It restores 335, checks all 23 baseline fingerprints, previews and applies the subject lot before the graph lot, checks the 20 protected fingerprints and every unaffected catalogue field, reverses and replays both lots, and restores the new archive independently. See the [combined log](../logs/metadata/336_execution.md), [subject log](../logs/metadata/336_subjects_execution.md) and [graph log](../logs/metadata/336_graph_execution.md).
+
+```bash
+bash scripts/bash/restore_336_test.sh /usr/lib/postgresql/17/bin ../test336
+```
 
 ## Rebuild step 335 from step 334
 

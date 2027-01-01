@@ -1,0 +1,9 @@
+# Checkpoint 336 — journal du lot domaines
+
+- Base Git : cedf81667b50c9102b1b1d25b17232578739190c (main 335). Projection publique 335 sauvegardée à part et contrôlée SHA-256 `4e89dbd789830102aa5479e6d61bf778c670473d0061fbca46e0386ba5b2f348`.
+- Revue individuelle des 254 sujets NULL : distinction entre matière effectivement transversale et notice insuffisamment identifiée. Décisions et sources dans le générateur et CSV.
+- Génération depuis la racine : `python scripts/review/subjects_336.py tmp/336-subjects/catalogue-335.json data/review/domaines-336.csv`. Premier résultat 138 lignes (124 généralistes), SHA canonique 19df192bb3c29d441af38adec454ba6a08a4f31a043a8465321edffe591fc635 ; ajout de preuves et décisions complémentaires après revue croisée, 152 lignes (130 généralistes), SHA 94ab7acf4e2ab8f29bb2acc65562114a62db1cc5ec56c20f1cc7b9b6289159c0. 300 Biasi reste NULL en raison du titre générique et du risque de confusion avec un autre ouvrage ; 1603/1651 corroborés.
+- 2027-01-01 15:48:44 UTC — Régénération finale, 151 lignes (129 généralistes), SHA canonique 83840db91724a2bfd1b29019e2bcab8b63a2ea157225a25c4f1b5b70365fdf4c ; fichiers SQL et pilote sauvegardés avant test.
+- 2027-01-01 15:48:44 UTC — `bash scripts/bash/restore_336_subjects_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/bib-336-subjects/tmp/336-subjects/pg-test` started, base cedf81667b50c9102b1b1d25b17232578739190c.
+- Success: 151 subjects; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph 173 pairs/depth 6, 4 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-01 15:49:01 UTC — validation exit 0. Reports retained in isolated scratch.
