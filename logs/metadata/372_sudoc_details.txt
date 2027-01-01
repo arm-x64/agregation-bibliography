@@ -1,0 +1,81 @@
+PPN 193845849
+010 a=978-2-10-074476-3
+101 a=fre | 2=639-2
+102 a=FR
+135 a=drc|||||a|a||
+181 6=z01 | c=txt | 2=rdacontent
+181 6=z01 | a=i# | b=xxxe##
+182 6=z01 | c=c | 2=rdamedia
+182 6=z01 | a=b
+183 6=z01 | a=ceb | 2=RDAfrCarrier
+200 a=Programmation en Python pour les mathématiques | e=cours et exercices | f=Alexandre Casamayou-Boucau, Pascal Chauvin, Guillaume Connan | e=[préface de Jean-Pierre Demailly]
+205 a=2e édition
+214 a=Paris | c=Dunod | d=2016
+230 a=Données textuelles
+304 a=Titre provenant de la page de titre du document numérique
+305 a=Numérisation de l'édition de Paris : Dunod, 2016
+307 a=La pagination de l'édition imprimée correspondante est de 320 p. : ill.
+337 a=Navigateur internet
+452 0=190862610 | t=Programmation en Python pour les mathématiques | o=cours et exercices | f=Alexandre Casamayou-Boucau, Pascal Chauvin, Guillaume Connan | o=[préface de Jean-Pierre Demailly] | e=2e édition | d=2016 | c=Paris | n=Dunod | p=1 volume (x-310 pages) | s=Sciences sup | y=978-2-10-073831-1
+700 3=127837310 | a=Casamayou-Boucau | b=Alexandre | f=19..-.... | 4=070
+701 3=069248664 | a=Connan | b=Guillaume | f=19..-.... | 4=070
+701 3=158867904 | a=Chauvin | b=Pascal | f=1966-.... | 4=070
+856 5=315559912:755660412 | u=https://eu02.alma.exlibrisgroup.com/view/uresolver/33TOULOUSE_INST/openurl?u.ignore_date_coverage=true&portfolio_pid=53651906120004116&Force_direct=true | 2=Accès réservé à l'INSA
+856 5=315559911:755850068 | u=https://eu02.alma.exlibrisgroup.com/view/uresolver/33TOULOUSE_INST/openurl?u.ignore_date_coverage=true&portfolio_pid=53650915640004116&Force_direct=true | 2=Accès réservé à Toulouse INP
+856 5=315559914:756492661 | u=https://eu02.alma.exlibrisgroup.com/view/uresolver/33TOULOUSE_INST/openurl?u.ignore_date_coverage=true&portfolio_pid=53651393720004116&Force_direct=true | 2=Accès réservé à l'ENAC
+856 5=315559908:756734924 | u=https://eu02.alma.exlibrisgroup.com/view/uresolver/33TOULOUSE_INST/openurl?u.ignore_date_coverage=true&portfolio_pid=53652240640004116&Force_direct=true | 2=Accès réservé à l'UT1
+856 5=810049904:756747880 | u=https://eu02.alma.exlibrisgroup.com/view/uresolver/33TOULOUSE_INST/openurl?u.ignore_date_coverage=true&portfolio_pid=53651227460004116&Force_direct=true | 2=Accès réservé à Mines Albi
+856 5=315559909:757729436 | u=https://eu02.alma.exlibrisgroup.com/view/uresolver/33TOULOUSE_INST/openurl?u.ignore_date_coverage=true&portfolio_pid=53651815580004116&Force_direct=true | 2=Accès réservé à l'UT2J
+856 5=315559910:758182511 | u=https://eu02.alma.exlibrisgroup.com/view/uresolver/33TOULOUSE_INST/openurl?u.ignore_date_coverage=true&portfolio_pid=53650514050004116&Force_direct=true | 2=Accès réservé à l'UT3
+856 5=914719902:768184002 | u=https://eu03.alma.exlibrisgroup.com/view/uresolver/33PUP_INST/openurl-PS?u.ignore_date_coverage=true&portfolio_pid=53213480900006051&Force_direct=true | z=Accès restreint aux membres de la communauté universitaire de l'établissement | 2=VLeBooks
+856 5=940289901:868427489 | u=https://eu.alma.exlibrisgroup.com/view/uresolver/33BUCRET_INST/openurl?u.ignore_date_coverage=true&portfolio_pid=53202716400004611&Force_direct=true | 2=Accès restreint aux membres de la communauté universitaire de l'UPEC
+856 5=490079902:72427040X | u=http://srvext.uco.fr/login?url=https://univ.scholarvox.com/book/88832568 | z=Accès à l’E-book
+856 5=751195202:650683676 | z=ACCES ABONNES | u=http://ent.universcience.fr/EXPLOITATION/logon.aspx?service=http://univ.scholarvox.com/catalog/book/docid/88832568
+856 5=212312303:704534266 | u=https://univ-scholarvox-com.ezmediadoc.agrosupdijon.fr/book/88832568
+PPN 284599417
+010 a=978-2-10074-476-3
+101 a=fre | 2=639-2
+102 a=FR
+135 a=dr|||||||||||
+181 6=z01 | c=txt | 2=rdacontent
+181 6=z01 | a=i# | b=xxxe##
+182 6=z01 | c=c | 2=rdamedia
+182 6=z01 | a=b
+183 6=z01 | a=ceb | 2=RDAfrCarrier
+200 a=Grand manuel de l'Entretien motivationnel | e=Pratique et savoir-faire | f=David B. Rosengren
+214 a=Paris | c=InterEditions
+214 a=Paris | c=Cairn | d=2024
+452 0=254824633 | t=Le grand manuel de l'entretien motivationnel | o=pratiques et savoir-faire | f=David B. Rosengren | d=2021 | c=Malakoff | n=InterÉditions | p=1 volume (566 pages) | s=Soins et psy | y=978-2-7296-2095-0
+700 3=139612173 | a=Rosengren | b=David B. | f=19..-.... | 4=070
+856 5=800219902:884545172 | u=https://merlin.u-picardie.fr/login?url=https://shs.cairn.info/grand-manuel-de-l-entretien-motivationnel--9782729620950?lang=fr | 2=Accès BUP
+856 5=490079901:886301009 | u=https://buadistant.univ-angers.fr/login?url=https://shs.cairn.info/grand-manuel-de-l-entretien-motivationnel--9782729620950?lang=fr | x=CAIRNebooks
+856 5=141189901:852076789 | u=http://ezproxy.normandie-univ.fr/login?url=https://www.cairn.info/grand-manuel-de-l-entretien-motivationnel--9782729620950.htm | x=Cairn_OuvragesSHS_Abonnement | z=Accès sur authentification
+856 5=763512101:850650852 | u=https://www.cairn.info/grand-manuel-de-l-entretien-motivationnel--9782729620950--.htm | z=Accessible via Cairn
+856 5=301899901:85040617X | b=linkurl=https://shs.cairn.info/grand-manuel-de-l-entretien-motivationnel--9782729620950?lang=fr | l=UN | DIP | u=https://shs.cairn.info/grand-manuel-de-l-entretien-motivationnel--9782729620950?lang=fr | z=[CAIRN - Ouvrages de Recherche - Psychologie et Sciences Economiques - Accès UNîmes]
+856 5=341729901:850410312 | b=linkurl=https://shs.cairn.info/grand-manuel-de-l-entretien-motivationnel--9782729620950?lang=fr | l=UM UPV | DIP | u=https://shs.cairn.info/grand-manuel-de-l-entretien-motivationnel--9782729620950?lang=fr | z=[CAIRN - Ouvrages SHS]
+856 5=682249901:859712729 | u=https://scd-proxy.uha.fr/login?url=https://www.cairn.info/grand-manuel-de-l-entretien-motivationnel--9782729620950--.htm | z=Accès aux membres de l'Université de Haute Alsace (sur authentification)
+856 5=441099903:896314685 | u=https://bunantes.idm.oclc.org/login?url=https://shs.cairn.info/grand-manuel-de-l-entretien-motivationnel--9782729620950?lang=fr | x=NUM11
+856 5=452349901:865130558 | u=https://ezproxy.univ-orleans.fr/login?url=https://www.cairn.info/grand-manuel-de-l-entretien-motivationnel--9782729620950.htm | z=Accès Université Orléans et IFPM
+856 5=352382106:872700046 | u=https://shs-cairn-info.passerelle.univ-rennes.fr/grand-manuel-de-l-entretien-motivationnel--9782729620950?lang=fr | 9=2026-194
+856 5=352382210:876241895 | u=https://shs-cairn-info.rproxy.insa-rennes.fr/grand-manuel-de-l-entretien-motivationnel--9782729620950?lang=fr | 9=2026-194
+856 5=674829902:869942514 | u=http://scd-rproxy.u-strasbg.fr/login?url=https://shs.cairn.info/grand-manuel-de-l-entretien-motivationnel--9782729620950?lang=fr | z=Accessible sur authentification aux étudiants, enseignants-chercheurs et personnels de l'Université de Strasbourg, ainsi que sur tous les postes publics des bibliothèques du SCD
+856 5=372610011:869873725 | q=HTML | q=PDF | u=https://proxy.scd.univ-tours.fr/login?url=https://shs.cairn.info/grand-manuel-de-l-entretien-motivationnel--9782729620950?lang=fr | x=CAIRN_ABT_Ebooks | z=Consulter l'ouvrage en ligne sur Cairn
+856 5=920509901:862027217 | u=http://faraway.parisnanterre.fr/login?url=https://www.cairn.info/grand-manuel-de-l-entretien-motivationnel--9782729620950--.htm | x=Accès sur la plateforme Cairn
+856 5=940289901:875492665 | u=https://eu.alma.exlibrisgroup.com/view/uresolver/33BUCRET_INST/openurl?u.ignore_date_coverage=true&portfolio_pid=53202716400004611&Force_direct=true | 2=Accès restreint aux membres de la communauté universitaire de l'UPEC
+856 5=940289901:87641868X | u=https://eu.alma.exlibrisgroup.com/view/uresolver/33BUCRET_INST/openurl?u.ignore_date_coverage=true&portfolio_pid=53212943480004611&Force_direct=true | 2=Accès restreint aux membres de la communauté universitaire de l'UPEC
+PPN 248809377
+010 a=978-2-8073-3077-1 | b=br. | d=29 EUR
+073 a=9782807330771
+101 a=fre | 2=639-2
+102 a=BE | a=FR
+181 6=z01 | c=txt | 2=rdacontent
+181 6=z01 | a=i# | b=xxxe##
+182 6=z01 | c=n | 2=rdamedia
+182 6=z01 | a=n
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Analyse pour la Licence | f=Marie-Cécile Darracq, Jean-Étienne Rombaldi
+214 a=Louvain-la-Neuve | a=Paris | c=De Boeck supérieur | d=DL 2020
+215 a=1 vol. (VII-357 p.) | c=couv. ill. en coul. | d=24 cm
+700 3=24854327X | a=Darracq | b=Marie-Cécile | f=19..-.... | 4=070
+701 3=031770290 | a=Rombaldi | b=Jean-Étienne | f=19..-.... | c=mathématicien | 4=070
+exit=0

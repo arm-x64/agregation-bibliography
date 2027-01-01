@@ -1,0 +1,145 @@
+Selected 35
+
+ 962 Analyse numérique et optimisation Grégoire ALLAIRE Éditions de l’X   Allaire 2005 vs 2012 et supports distincts, ISBN non sélectionnable.
+agreg.org__data__uploads__rapports__rapport_2026-online.csv:1 ['Grégoire Allaire', 'Analyse numérique et optimisation', 'Éditions de l’X', '', '', '']
+
+ 965 Calcul différentiel et équations différentielles Sylvie BENZONI-GAVAGE Dunod 2010 2e édition Édition/date ou identifiant historique concurrent, erroné ou non établi.
+agreg-maths.fr__livres.csv:407 ['Calcul différentiel et équations différentielles', 'Sylvie Benzoni-Gavage', '', '', '', '']
+agreg.org__data__uploads__rapports__rapport_2026-online.csv:4 ['Sylvie Benzoni-Gavage', 'Calcul différentiel et équations différentielles', 'Dunod', '2e édition', '', '']
+webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.csv:10 ['S. Benzoni-Gavage', 'Calcul différentiel et équations différentielles', 'Dunod', '2010', '']
+
+ 967 Initiation à la statistique avec R Frédéric BERTRAND; Myriam MAUMY-BERTRAND Dunod   Jury numérique, source non datée; Dunod 3e 2018 9782100782826 et 4e 2023 9782100847945, édition/format non établi.
+agreg.org__data__uploads__rapports__rapport_2026-online.csv:6 ['Frédéric Bertrand et Myriam Maumy-Bertrand', 'Initiation à la statistique avec R', 'Dunod', '', '', '']
+
+ 968 Algorithmes efficaces en calcul formel Alin BOSTAN; Frédéric CHYZAK; Marc GIUSTI; Romain LEBRETON; Grégoire LECERF; Bruno SALVY; Éric SCHOST HAL Inria 2017  Jury numérique : HAL-Inria original 2017 PDF, imprimé 1032 distinct; ISBN print non transférable.
+agreg.org__data__uploads__rapports__rapport_2026-online.csv:7 ['Alin Bostan et al.', 'Algorithmes efficaces en calcul formel', 'HAL Inria', '', '', '']
+
+ 969 Modern Computer Arithmetic Richard BRENT; Paul ZIMMERMANN Cambridge University Press   Brent Cambridge ISBN numérique 9780511986802 vs prépublication gratuite auteur; source pas assez précise pour les distinguer.
+agreg.org__data__uploads__rapports__rapport_2026-online.csv:8 ['Richard Brent et Paul Zimmermann', 'Modern Computer Arithmetic', 'Cambridge University Press', '', '', '']
+
+ 970 Probabilité. Exercices corrigés Hervé CARRIEU EDP Sciences   Carrieu EDP deux formats numériques PDF et EPUB distincts, jury numérique sans format.
+agreg.org__data__uploads__rapports__rapport_2026-online.csv:9 ['Hervé Carrieu', 'Probabilité. Exercices corrigés', 'EDP Sciences', '', '', '']
+
+ 971 Programmation en Python pour les mathématiques Alexandre CASAMAYOU-BOUCAU; Pascal CHAUVIN; Guillaume CONNAN Dunod 2016 2e édition Décision historique maintient le numérique distinct de 560; aucun eISBN vérifié.
+agreg.org__data__uploads__rapports__rapport_2026-online.csv:10 ['Alexandre Casamayou-Boucau, Pascal Chauvin et Guillaume Connan', 'Programmation en Python pour les mathématiques', 'Dunod', '2e édition', '', '']
+
+ 972 Calcul mathématique avec Sage Alexandre CASAMAYOU-BOUCAU; Nathann COHEN; Guillaume CONNAN; Thierry DUMONT; Laurent FOUSSE; François MALTEY; Matthias MEULIEN; Marc MEZZAROBBA; Clément PERNET; Nicolas M. THIÉRY; Paul ZIMMERMANN CreateSpace 2013  Sage, ancienne réserve de support ; imprimé 559 distinct, aucun eISBN établi pour le lien numérique.
+agreg-maths.fr__livres.csv:40 ['Calcul mathématique avec Sage', 'Casamayou', '', '', '', '']
+agreg.org__data__uploads__rapports__rapport_2026-online.csv:11 ['Alexandre Casamayou et al.', 'Calcul mathématique avec Sage', 'CreateSpace', '', '', '']
+
+ 973 Probabilités et statistiques Marie-Line CHABANOL; Jean-Jacques RUCH Ellipses   Jury numérique, ISBN papier 9782340013063 déjà sur 564.
+agreg.org__data__uploads__rapports__rapport_2026-online.csv:12 ['Marie-Line Chabanol et Jean-Jacques Ruch', 'Probabilités et statistiques', 'Ellipses', '', '', '']
+
+ 974 Probabilités. Préparation à l’agrégation interne Djalil CHAFAÏ; Pierre-André ZITT Amazon Kindle Direct Publishing   Chafaï/Zitt, ressources HAL et imprimé KDP distincts; aucun ISBN pour texte HAL exact établi.
+agreg.org__data__uploads__rapports__rapport_2026-online.csv:13 ['Djalil Chafaï et Pierre-André Zitt', 'Probabilités. Préparation à l’agrégation interne', 'Amazon Kindle Direct Publishing', '', '', 'Disponible sur HAL']
+
+ 975 Recueil de modèles aléatoires Djalil CHAFAÏ; Florent MALRIEU HAL   Chafaï/Malrieu, source numérique HAL hal-01897577 ; pas d'ISBN exact du document attesté.
+agreg.org__data__uploads__rapports__rapport_2026-online.csv:14 ['Djalil Chafaï et Florent Malrieu', 'Recueil de modèles aléatoires', 'HAL', '', '', 'hal-01897577, version 3']
+
+ 979 Les démonstrations et les algorithmes Gilles DOWEK Éditions de l’X   Dowek, ISBN 9782730215695 imprimé seulement ; extrait institutionnel distinct, aucun eISBN attesté.
+agreg-maths.fr__livres.csv:198 ['Les démonstrations et les algorithmes', 'Gilles Dowek', '', '', '', '']
+agreg.org__data__uploads__rapports__rapport_2026-online.csv:18 ['Gilles Dowek', 'Les démonstrations et les algorithmes', 'Éditions de l’X', '', '', '']
+
+ 980 Probabilités et statistiques Jérôme ESCOFFIER Ellipses 2020 3e édition Même eISBN 3e déjà sur 1696 ; ISBN papier désormais sur 1680, ne pas dupliquer.
+agreg.org__data__uploads__rapports__rapport_2026-online.csv:19 ['Jérôme Escoffier', 'Probabilités et statistiques', 'Ellipses', '3e édition', '', '']
+
+ 986 Optimisation et analyse convexe Jean-Baptiste HIRIART-URRUTY EDP Sciences   Hiriart-Urruty, imprimé 2037, formats numériques PDF 9782759829798 et EPUB 9782759807000, aucun support numérique précis dans source.
+agreg-maths.fr__livres.csv:261 ['Optimisation et analyse convexe', 'Hiriart-Urruty', '', '', '', '']
+agreg.org__data__uploads__rapports__rapport_2026-online.csv:25 ['Jean-Baptiste Hiriart-Urruty', 'Optimisation et analyse convexe', 'EDP Sciences', '', '', '']
+benjamin.dadoun.free.fr__couplages.csv:32 ['HIRIART-URRUTY, Jean-Baptiste', 'Optimisation et analyse convexe', '']
+sites.google.com__site__lauragaymath__agregation__bibliographie.csv:61 ['Hiriart-Urruty', 'Optimisation et analyse convexe', '', '', '', '', 'Mixte']
+
+ 988 Probabilités 1 Laurent LE FLOCH; Frédéric TESTARD Calvage & Mounet   Jury numérique, pas d'identifiant ni format numérique exact établi.
+agreg.org__data__uploads__rapports__rapport_2026-online.csv:27 ['Laurent Le Floch et Frédéric Testard', 'Probabilités 1', 'Calvage & Mounet', '', '', '']
+
+ 989 Probabilités, cours et exercices corrigés. Tome 1 Thierry MEYRE Calvage & Mounet   Jury numérique; imprimé 9782916352374, pas d'eISBN attesté.
+agreg.org__data__uploads__rapports__rapport_2026-online.csv:28 ['Thierry Meyre', 'Probabilités, cours et exercices corrigés. Tome 1', 'Calvage & Mounet', '', '', '']
+
+ 990 Probabilités, cours et exercices corrigés. Tome 2 Thierry MEYRE Calvage & Mounet   Jury numérique; imprimé 9782916352770, pas d'eISBN attesté.
+agreg.org__data__uploads__rapports__rapport_2026-online.csv:29 ['Thierry Meyre', 'Probabilités, cours et exercices corrigés. Tome 2', 'Calvage & Mounet', '', '', '']
+
+ 992 Probabilités. Tome 2 Jean-Yves OUVRARD Cassini 2004 2e édition Ouvrard 2004 2e ISBN print 9782842250867, 2009 3e ISBN print 9782842251444, traduction anglaise Zenodo distincte du texte français. Aucun eISBN français exact établi.
+agreg.org__data__uploads__rapports__rapport_2026-online.csv:31 ['Jean-Yves Ouvrard', 'Probabilités. Tome 2', 'Cassini', '2e édition', '', '']
+
+ 993 Complexité algorithmique Sylvain PERIFEL Ellipses   Perifel, PDF libre auteur distinct ISBN print 9782729886929, pas d'eISBN exact attesté.
+agreg-maths.fr__livres.csv:127 ['Complexité algorithmique', 'Perifel', '', '', '', '']
+agreg.org__data__uploads__rapports__rapport_2026-online.csv:32 ['Sylvain Perifel', 'Complexité algorithmique', 'Ellipses', '', '', '']
+github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv:117 ['Complexité algorithmique', 'Perifel', '', '', '', 'Informatique > Décidabilité et calculabilité', '', 'Perifel', '', 'https://github.com/Naereen/Bibliographie-agregation-maths-option-info/blob/main/references.pdf']
+
+ 994 Analyse matricielle — Cours et exercices résolus Jean-Étienne ROMBALDI EDP Sciences 2019 2e édition Rombaldi 2e 2019, PDF 9782759824199 vs EPUB 9782759828128, pas de format discriminant source.
+agreg-maths.fr__livres.csv:144 ['Analyse matricielle', 'Rombaldi', '', '', '', '']
+agreg.org__data__uploads__rapports__rapport_2026-online.csv:33 ['Jean-Étienne Rombaldi', 'Analyse matricielle', 'EDP Sciences', '2e édition', '', '']
+imo.universite-paris-saclay.fr__damien.thomine__fr__archives__Enseignement2223__AgregationInterne__InformationsRentree.csv:17 ['Jean-Etienne Rombaldi', 'Analyse matricielle', 'EDP Sciences', '', '']
+
+ 1332 Algèbre Xavier GOURDON Ellipses 2009  Gourdon 2009, couverture CY archivée et édition ancienne contradictoires.
+agreg-maths.fr__livres.csv:88 ['Algèbre', 'Gourdon', '', '', '', '']
+agregmaths.free.fr__page=livres.csv:3 ['Algèbre', 'Xavier Gourdon', 'Ellipses', '', '', '', 'Algèbre']
+cytech.cyu.fr__acteurs__departement-mathematiques__preparation-a-lagregation-externe-en-mathematiques.csv:1 ['X. Gourdon', 'Algèbre', 'Ellipses', '2009', '']
+cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv:14 ['Xavier Gourdon', 'Algèbre', '', '', '']
+maths.ac-noumea.nc__IMG__pdf__bibliographie-agreg-int-maths.csv:6 ['Xavier Gourdon', 'Algèbre', 'Ellipses', '', '']
+perso.ens-rennes.fr__pierre.le-barbenchon__ref.csv:1 ['Gourdon, Xavier', 'Algèbre', '']
+sites.google.com__site__lauragaymath__agregation__bibliographie.csv:58 ['Gourdon', 'Algèbre', '', '', '', '', 'Mixte']
+
+ 1458 Petit guide de calcul différentiel François ROUVIÈRE Cassini 1999 4e édition Rouvière année 1999 contradictoire avec quatrième édition numérique, maintenir réserve.
+agreg-maths.fr__livres.csv:147 ['Petit guide de calcul différentiel', 'Rouvière', '', '', '', '']
+agreg.org__data__uploads__rapports__rapport_2026-online.csv:34 ['François Rouvière', 'Petit guide de calcul différentiel', 'Cassini', '4e édition', '', '']
+agregmaster.fr__blog__bibliographie-ideale-agregation.csv:9 ['Rouvière', 'Petit guide de calcul différentiel', '', '', '', '', 'Analyse']
+animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv:28 ['François Rouvière', 'Petit guide de calcul différentiel', '', '', '', '', 'Calcul différentiel', ' équations différentielles']
+antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_devs.csv:17 ['F. Rouvière', 'Petit guide de calcul différentiel', 'Cassini', '1999', '', 'Analyse et probabilités']
+antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_devs.csv:33 ['F. Rouvière', 'Petit guide de calcul différentiel', 'Cassini', '1999', '', 'Mathématiques générales']
+antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_lecons.csv:49 ['F. Rouvière', 'Petit guide de calcul différentiel', 'Cassini', '1999', '']
+jill-jenn.net___static__dog.csv:19 ['Rouvière, Jacques', 'Petit guide de calcul différentiel', 'Cassini']
+riche.perso.math.cnrs.fr__livres.csv:16 ['F. Rouvière', 'Petit guide de calcul différentiel', 'Cassini', '', '', '', 'Analyse et Probabilités']
+sites.google.com__site__lauragaymath__agregation__bibliographie.csv:65 ['Rouvière', 'Petit guide de calcul différentiel', '', '', '', '', 'Mixte']
+web.archive.org__web__20221024215927__https__minerve.bretagne.ens-cachan.fr__images__Biblioagreg.csv:41 ['Rouvière', 'Petit guide de calcul différentiel', '', '', '']
+
+ 1641 Analyse Xavier GOURDON Ellipses 2008  Gourdon citation 2008 mais couverture plus récente ; ISBN ancien déjà 1101, pas de transfert.
+agreg-maths.fr__livres.csv:89 ['Analyse', 'Gourdon', '', '', '', '']
+cytech.cyu.fr__acteurs__departement-mathematiques__preparation-a-lagregation-externe-en-mathematiques.csv:4 ['X. Gourdon', 'Analyse', 'Ellipses', '2008', '']
+cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv:26 ['Xavier Gourdon', 'Analyse', '', '', '']
+maths.ac-noumea.nc__IMG__pdf__bibliographie-agreg-int-maths.csv:7 ['Xavier Gourdon', 'Analyse', 'Ellipses', '', '']
+perso.ens-rennes.fr__pierre.le-barbenchon__ref.csv:2 ['Gourdon, Xavier', 'Analyse', '']
+sites.google.com__site__lauragaymath__agregation__bibliographie.csv:59 ['Gourdon', 'Analyse', '', '', '', '', 'Mixte']
+
+ 1648 Géométrie pour le CAPES de mathématiques Yves LADEGAILLERIE Ellipses   CY imprimé 2002 ISBN déjà 2450, autre édition 2018 ; source ne donne pas manifestation unique.
+cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv:2 ['', 'Géométrie pour le CAPES de mathématiques', '', '', '']
+
+ 1650 Objectif agrégation Vincent BECK; Jérôme MALICK; Gabriel PEYRÉ H&K   Objectif agrégation, source générale sans édition, original 2005 déjà 1445 ; édition originale/récentes concurrentes.
+cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv:4 ['', 'Objectif agrégation', '', '', '']
+
+ 1671 Algèbre probabilités Xavier GOURDON Ellipses   Sources mixtes CY papier/numérique : exact support de cette notice non déterminé.
+cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv:25 ['Xavier Gourdon', 'Algèbre probabilités', '', '', '']
+cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv:58 ['Xavier Gourdon', 'Algèbre probabilités', '', '', '']
+
+ 1673 Methodix analyse : 300 méthodes 250 exercices corrigés Xavier MERLIN Ellipses   CY recherche générique et OCR sans ordinal: 1994 ISBN déjà 2465, 1999 deuxième édition 9782729899011, aucun indice discriminant.
+cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv:27 ['Xavier Merlin', 'Methodix analyse : 300 méthodes 250 exercices corrigés', '', '', '']
+
+ 1679 Éléments de distributions et d'équations aux dérivées partielles : cours et problèmes résolus Claude ZUILY Dunod   Couverture CY exacte 9782100057351, ISBN déjà sur 959.
+cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv:33 ['Claude Zuily', "Éléments de distributions et d'équations aux dérivées partielles : cours et problèmes résolus", '', '', '']
+
+ 1684 Exercices de mathématiques des oraux de l'École polytechnique et des Écoles normales supérieures Serge FRANCINOU    Citation CY agrégée, plusieurs volumes; pas d'ISBN de volume arbitraire.
+cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv:38 ['Serge Francinou', "Exercices de mathématiques des oraux de l'École polytechnique et des Écoles normales supérieures", '', '', '']
+
+ 1692 Mathématiques pour l'agrégation interne : analyse et probabilités : cours et exercices corrigés Jean-François DANTZER Vuibert   Couverture CY exacte 9782711740260, ISBN déjà sur 597.
+cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv:46 ['', "Mathématiques pour l'agrégation interne : analyse et probabilités : cours et exercices corrigés", '', '', '']
+
+ 1708 L'oral en poche : agrégation interne de mathématiques Jean-Claude JACQUENS; Jean FRANCHINI Ellipses   Couverture sans ordinal; docid 88968318, eISBN exact non vérifié.
+cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv:62 ['', "L'oral en poche : agrégation interne de mathématiques", '', '', '']
+
+ 1718 Analyse pour la licence Marie-Cécile DARRACQ; Jean-Étienne ROMBALDI De Boeck Supérieur   Couverture papier visible dans source CY ebook; eISBN non vérifié.
+cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv:72 ['', 'Analyse pour la licence', '', '', '']
+
+ 1719 Mathématiques pour l'agrégation : analyse et probabilités : éléments de cours avec plus de 200 exercices corrigés Jean-François DANTZER Vuibert   CY ebook De Boeck 2021 2e, ISBN 9782807332904; notice normalisée Vuibert incompatible, correction d’éditeur hors migration ISBN seule.
+cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv:73 ['Jean-François Dantzer', "Mathématiques pour l'agrégation : analyse et probabilités : éléments de cours avec plus de 200 exercices corrigés", '', '', '']
+
+ 1981 Algèbre pour la licence 3 : groupes, anneaux, corps Jean-Jacques RISLER; Pascal BOYER Dunod   Sources mixtes CY papier/numérique : exact support de cette notice non déterminé.
+cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv:20 ['Jean-Jacques Risler ; Pascal Boyer', 'Algèbre pour la licence 3 : groupes anneaux corps', '', '', '']
+cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv:56 ['Jean-Jacques Risler ; Pascal Boyer', 'Algèbre pour la licence 3 : groupes anneaux corps', '', '', '']
+jill-jenn.net___static__dog.csv:17 ['Risler, Jean-Jacques et Pascal Boyer', 'Algèbre pour la licence 3 : groupes, anneaux, corps', 'Dunod']
+
+ 2010 Mathématiques tout-en-un pour la licence 2 Jean-Pierre RAMIS; André WARUSFEL Dunod   Ramis-Warusfel références CY papier et Nouméa antérieures, éditions mixtes; aucun ISBN unique.
+cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv:11 ['Jean-Pierre Ramis ; André Warusfel (dir.)', 'Mathématiques : tout-en-un pour la licence 2', '', '', '']
+maths.ac-noumea.nc__IMG__pdf__bibliographie-agreg-int-maths.csv:9 ['Jean-Pierre Ramis; André Warusfel', 'Mathématiques tout-en-un pour la licence 2', 'Dunod', '', '']
+
+Known new ISBN collision check: []
+exit=0

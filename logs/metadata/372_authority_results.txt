@@ -1,0 +1,18 @@
+bnf_isbn 0
+bnf_title 3
+identifier=http://catalogue.bnf.fr/ark:/12148/cb469523335 ; title=Programmation en Python pour les mathématiques (3e éd.) Alexandre Casamayou-Boucau, Pascal Chauvin, Guillaume Connan ; creator=Casamayou-Boucau, Alexandre. Auteur du texte ; creator=Chauvin, Pascal (1966-....). Auteur du texte ; creator=Connan, Guillaume. Auteur du texte ; publisher=Dunod (Malakoff) ; date=2022 ; identifier=ISBN 9782100823574 ; format=1 vol. (XII-324 p.) : ill. ; 24 cm ; type=texte imprimé ; type=printed text ; type=text
+identifier=http://catalogue.bnf.fr/ark:/12148/cb42620705v ; title=Programmation en Python pour les mathématiques / Alexandre Casamayou-Boucau, Pascal Chauvin, Guillaume Connan ; creator=Casamayou-Boucau, Alexandre. Auteur du texte ; creator=Chauvin, Pascal (1966-....). Auteur du texte ; creator=Connan, Guillaume. Auteur du texte ; publisher=Dunod (Paris) ; date=2011 ; identifier=ISBN 9782100574223 ; format=1 vol. (X-292 p.) : ill., couv. ill. en coul. ; 24 cm ; type=texte imprimé ; type=printed text ; type=text
+identifier=http://catalogue.bnf.fr/ark:/12148/cb44505579r ; title=Programmation en Python pour les mathématiques : cours et exercices (2e éd.) Alexandre Casamayou-Boucau, Pascal Chauvin, Guillaume Connan ; creator=Casamayou-Boucau, Alexandre. Auteur du texte ; creator=Chauvin, Pascal (1966-....). Auteur du texte ; creator=Connan, Guillaume. Auteur du texte ; publisher=Dunod (Paris) ; date=2016 ; identifier=ISBN 9782100738311 ; format=1 vol. (X-310 p.) : ill. ; 24 cm ; type=texte imprimé ; type=printed text ; type=text
+bnf_darracq 1
+identifier=http://catalogue.bnf.fr/ark:/12148/cb46557982j ; title=Analyse pour la licence / Marie-Cécile Darracq, Jean-Étienne Rombaldi ; creator=Darracq, Marie-Cécile. Auteur du texte ; creator=Rombaldi, Jean-Étienne. Auteur du texte ; publisher=De Boeck supérieur (Louvain-la-Neuve (Belgique)) ; date=2020 ; identifier=ISBN 9782807330771 ; format=1 vol. (VII-357 p.) ; 24 cm ; type=texte imprimé ; type=printed text ; type=text
+SUDOC 9782100744763 <?xml version="1.0" encoding="UTF-8"?>
+<sudoc service="isbn2ppn">
+<query><isbn>9782100744763</isbn><result><ppn>193845849</ppn><ppn>284599417</ppn></result></query>
+</sudoc>
+SUDOC 9782100744299 HTTPError HTTP Error 404: Not Found
+SUDOC 9782340102743 HTTPError HTTP Error 503: Service Unavailable
+SUDOC 9782807330771 <?xml version="1.0" encoding="UTF-8"?>
+<sudoc service="isbn2ppn">
+<query><isbn>9782807330771</isbn><result><ppn>248809377</ppn></result></query>
+</sudoc>
+exit=0
