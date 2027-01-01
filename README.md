@@ -9,11 +9,11 @@ A catalogue of books for the French agrégation de mathématiques, with source c
 The explorer follows [the manifest on main](https://github.com/arm-x64/agregation-bibliography/blob/main/catalogue-latest.json).
 Keep `work` for historical revisions. See [how to publish and verify the next checkpoint](docs/catalogue_guide.md#publish-from-main).
 
-**[Download the enriched PostgreSQL 17 dump (step 359)](dump/agregation-enriched-2320-359.dump)** · [SHA-256](dump/agregation-enriched-2320-359.dump.sha256)
+**[Download the enriched PostgreSQL 17 dump (step 360)](dump/agregation-enriched-2320-360.dump)** · [SHA-256](dump/agregation-enriched-2320-360.dump.sha256)
 
-It contains 2,320 books, 1,222 authors, 3,884 contributor links, 3,221 citations and 564 inventory rows (1,236 recorded copies). Step 359 [adds 2 verified ISBNs](docs/359_metadata.md) without changing the graph, subjects or inventory. [Earlier snapshots](docs/catalogue_guide.md#historical-checkpoints-and-review) remain available for replay.
+It contains 2,320 books, 1,222 authors, 3,884 contributor links, 3,221 citations and 564 inventory rows (1,236 recorded copies). Step 360 [adds 1 verified ISBN](docs/360_metadata.md) without changing the graph, subjects or inventory. [Earlier snapshots](docs/catalogue_guide.md#historical-checkpoints-and-review) remain available for replay.
 
-[Step 329](docs/329_candidates.md) adds four print editions after the [six in step 326](docs/326_candidates.md). The diagram specifies no editions. The original Pinsky title remains uncertain. [Latest manifest](catalogue-latest.json) · [23 fingerprints](dump/agregation-enriched-2320-359.fingerprints.txt)
+[Step 329](docs/329_candidates.md) adds four print editions after the [six in step 326](docs/326_candidates.md). The diagram specifies no editions. The original Pinsky title remains uncertain. [Latest manifest](catalogue-latest.json) · [23 fingerprints](dump/agregation-enriched-2320-360.fingerprints.txt)
 
 For the study graph **before subject enrichment**, use [checkpoint 327](dump/agregation-enriched-2316-327.dump) (2,316 books, 3,217 citations and 32 dependencies). [SHA-256](dump/agregation-enriched-2316-327.dump.sha256) · [23 fingerprints](dump/agregation-enriched-2316-327.fingerprints.txt) · [Historical manifest](dump/catalogue-327.json) · [Restore and verify 327](docs/catalogue_guide.md#restore-and-verify-step-327)
 
@@ -23,22 +23,22 @@ Run from the repository root against a local PostgreSQL 17 server. Use an unused
 
 ```bash
 set -o pipefail
-(cd dump && sha256sum -c agregation-enriched-2320-359.dump.sha256) &&
-createdb -T template0 agregation_enriched_359 &&
+(cd dump && sha256sum -c agregation-enriched-2320-360.dump.sha256) &&
+createdb -T template0 agregation_enriched_360 &&
 pg_restore --single-transaction --no-owner --no-acl \
-  -d agregation_enriched_359 dump/agregation-enriched-2320-359.dump &&
-psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_359 \
-  -f scripts/tests/359_metadata.sql \
+  -d agregation_enriched_360 dump/agregation-enriched-2320-360.dump &&
+psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_360 \
+  -f scripts/tests/360_metadata.sql \
   -f scripts/tests/337_subjects.sql \
   -f scripts/tests/338_dependency_cycles.sql \
   -f sql/10_validate_database.sql \
   -f sql/diagnostics/audit_metadata_final_checkpoint.sql &&
-psql -XqAt -v ON_ERROR_STOP=1 -d agregation_enriched_359 \
+psql -XqAt -v ON_ERROR_STOP=1 -d agregation_enriched_360 \
   -f sql/diagnostics/reviewed_catalogue_fingerprints.sql |
-  cmp dump/agregation-enriched-2320-359.fingerprints.txt -
+  cmp dump/agregation-enriched-2320-360.fingerprints.txt -
 ```
 
-The graph test rolls back its trial writes. It expects 267 reachable pairs and depth 6. The final comparison is silent on success. Browse `public.book` in DBeaver or pgAdmin. To check the published dump against a fresh replay, [rebuild step 359 from step 358](docs/catalogue_guide.md#rebuild-step-359-from-step-358).
+The graph test rolls back its trial writes. It expects 267 reachable pairs and depth 6. The final comparison is silent on success. Browse `public.book` in DBeaver or pgAdmin. To check the published dump against a fresh replay, [rebuild step 360 from step 359](docs/catalogue_guide.md#rebuild-step-360-from-step-359).
 
 ## Study roadmap
 
@@ -63,11 +63,11 @@ A → B means study A before B (`book_id = B`, `prerequisite_id = A`). The dump 
 | [337](docs/337_study_paths.md) | Measure, functional analysis, operators and distributions |
 | [338](docs/338_study_paths.md) | Differential forms, algebraic topology and Riemann surfaces |
 
-The graph has **107 direct dependencies** (50 essential, 57 recommended), 267 reachable pairs, maximum depth 6 and no cycles. To return to 358, run the [metadata undo](sql/data/359_metadata_undo.sql) on a copy and compare the [358 fingerprints](dump/agregation-enriched-2320-358.fingerprints.txt). No graph change was made in steps 339–359.
+The graph has **107 direct dependencies** (50 essential, 57 recommended), 267 reachable pairs, maximum depth 6 and no cycles. To return to 359, run the [metadata undo](sql/data/360_metadata_undo.sql) on a copy and compare the [359 fingerprints](dump/agregation-enriched-2320-359.fingerprints.txt). No graph change was made in steps 339–360.
 
 ### Subject coverage
 
-[Step 328](docs/328_subjects.md) fills the 13 missing subjects among the 28 linked books. [331](docs/331_subjects.md) raises coverage to 748 classified books. [332](docs/332_subjects.md) raises it to 1,095, [333](docs/333_subjects.md) to 1,808, [334](docs/334_subjects.md) to 1,970, [335](docs/335_subjects.md) to 2,066, [336](docs/336_subjects.md) to 2,217, and [337](docs/337_subjects.md) to **2,256 classified and 64 without a subject**. Step 336’s 129 generalist classifications use the explicit subject “Mathématiques générales”; unresolved references remain without a subject. The [64 unresolved references](data/review/domaines-337-hold.csv) are documented individually. [338](docs/338_metadata.md) filled 14 ISBNs and one year; [339](docs/339_metadata.md) filled 13 ISBNs; [340](docs/340_metadata.md) adds four ISBNs and nine editions; [341](docs/341_metadata.md) adds six ISBNs, three years and six editions; [342](docs/342_metadata.md) adds 24 ISBNs; [343](docs/343_metadata.md) adds 8 ISBNs; [344](docs/344_metadata.md) adds 16 ISBNs; [345](docs/345_metadata.md) adds 12 ISBNs; [346](docs/346_metadata.md) adds 6 ISBNs; [347](docs/347_metadata.md) adds 5 ISBNs; [348](docs/348_metadata.md) adds 5 ISBNs; [349](docs/349_metadata.md) adds 7 ISBNs; [350](docs/350_metadata.md) adds 6 ISBNs; [351](docs/351_metadata.md) adds 4 ISBNs; [352](docs/352_metadata.md) adds 2 ISBNs; [353](docs/353_metadata.md) adds 5 ISBNs; [354](docs/354_metadata.md) adds 8 ISBNs; [355](docs/355_metadata.md) adds 3 ISBNs; [356](docs/356_metadata.md) adds 3 ISBNs; [357](docs/357_metadata.md) adds 3 ISBNs; [358](docs/358_metadata.md) adds 4 ISBNs; [359](docs/359_metadata.md) adds 2 ISBNs, for **726 recorded ISBNs, 992 publication years and 360 edition labels**. [Reviewed 359 CSV](data/review/editions-359.csv) · [Publication test log](logs/metadata/359_execution.md) · [Duplicate review](docs/341_duplicate_audit.md) · [ISBN review queue](data/review/isbn-queue-359.csv)
+[Step 328](docs/328_subjects.md) fills the 13 missing subjects among the 28 linked books. [331](docs/331_subjects.md) raises coverage to 748 classified books. [332](docs/332_subjects.md) raises it to 1,095, [333](docs/333_subjects.md) to 1,808, [334](docs/334_subjects.md) to 1,970, [335](docs/335_subjects.md) to 2,066, [336](docs/336_subjects.md) to 2,217, and [337](docs/337_subjects.md) to **2,256 classified and 64 without a subject**. Step 336’s 129 generalist classifications use the explicit subject “Mathématiques générales”; unresolved references remain without a subject. The [64 unresolved references](data/review/domaines-337-hold.csv) are documented individually. [338](docs/338_metadata.md) filled 14 ISBNs and one year; [339](docs/339_metadata.md) filled 13 ISBNs; [340](docs/340_metadata.md) adds four ISBNs and nine editions; [341](docs/341_metadata.md) adds six ISBNs, three years and six editions; [342](docs/342_metadata.md) adds 24 ISBNs; [343](docs/343_metadata.md) adds 8 ISBNs; [344](docs/344_metadata.md) adds 16 ISBNs; [345](docs/345_metadata.md) adds 12 ISBNs; [346](docs/346_metadata.md) adds 6 ISBNs; [347](docs/347_metadata.md) adds 5 ISBNs; [348](docs/348_metadata.md) adds 5 ISBNs; [349](docs/349_metadata.md) adds 7 ISBNs; [350](docs/350_metadata.md) adds 6 ISBNs; [351](docs/351_metadata.md) adds 4 ISBNs; [352](docs/352_metadata.md) adds 2 ISBNs; [353](docs/353_metadata.md) adds 5 ISBNs; [354](docs/354_metadata.md) adds 8 ISBNs; [355](docs/355_metadata.md) adds 3 ISBNs; [356](docs/356_metadata.md) adds 3 ISBNs; [357](docs/357_metadata.md) adds 3 ISBNs; [358](docs/358_metadata.md) adds 4 ISBNs; [359](docs/359_metadata.md) adds 2 ISBNs; [360](docs/360_metadata.md) adds 1 ISBN, for **727 recorded ISBNs, 992 publication years and 360 edition labels**. [Reviewed 360 CSV](data/review/editions-360.csv) · [Publication test log](logs/metadata/360_execution.md) · [Duplicate review](docs/341_duplicate_audit.md) · [ISBN review queue](data/review/isbn-queue-360.csv)
 
 ## Sources and development
 
