@@ -1,0 +1,28 @@
+9782746516663 PPN ['23544538X']
+010 a=978-2-7465-1666-3 | b=br. | d=17 EUR
+073 a=9782746516663
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Au cœur des réseaux | e=des sciences aux citoyens | f=Fabien Tarissan
+214 a=Paris | c=Le Pommier | d=DL 2019
+215 a=1 vol. (159 p.) | c=ill., couv. ill. en coul. | d=20 cm
+9782200210144 PPN ['002506696', '006025714', '009151915', '055392563', '015333213']
+010 a=2-200-21014-0 | b=tirage 1983
+010 a=2-200-21065-5 | b=br. | d=112 FRF
+073 a=9782200210656
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Exercices d'algèbre | e=1er cycle scientifique, préparation aux grandes écoles | h=1re année | f=Bernard Calvo,... Françoise Boschet,... Adina Calvo,... Jacques Doyen,...
+214 a=Paris | c=Armand Colin | d=DL 1970
+215 a=1 volume (239 pages) | d=23 cm
+305 a=Autres tirages (nommés "éditions") : DL1974 (3e), DL1976 (5e), DL 1978 (6e), DL1980 (7e), DL1983 (8e), DL1985 (9e), 1989 (10e), 1991 (11e)
+010 a=2-200-21014-0 | b=br. | z=2-220-21014-0
+200 a=Exercices d'algèbre | e=1er cycle, 1re année et mathématiques supérieures | f=Bernard Calvo, Jacques Doyen,... Adina Calvo, Françoise Boschet, ...
+205 a=[9e édition]
+215 a=1 vol. (239 p.) | c=ill. | d=23 cm
+010 a=2-200-21014-0 | b=br.
+200 a=Exercices d'algèbre | e=1er cycle, 1ère année et mathématiques supérieures | f=Bernard Calvo, Jacques Doyen, Adina Calvo, Françoise Boschet
+215 a=1 vol. (239 p.) | d=23 cm
+Tarissan 1
+identifier=http://catalogue.bnf.fr/ark:/12148/cb45720403x ; title=Au cœur des réseaux : des sciences aux citoyens / Fabien Tarissan ; creator=Tarissan, Fabien. Auteur du texte ; publisher=le Pommier (Paris) ; date=2019 ; identifier=ISBN 9782746516663 ; format=1 vol. (159 p.) : ill. ; 20 cm ; type=texte imprimé ; type=printed text ; type=text
+Calvo 1
+identifier=http://catalogue.bnf.fr/ark:/12148/cb345868619 ; title=Cours d'analyse.... 2, Dérivées, fonctions élémentaires, intégrales / Bernard Calvo,... Jacques Doyen,... Adina Calvo,... Françoise Boschet,... ; publisher=A. Colin (Paris) ; date=1976 ; format=207 p. : graph. ; 23 cm ; type=texte imprimé ; type=printed text ; type=text
+Habsieger HTTPError HTTP Error 429: Too Many Requests

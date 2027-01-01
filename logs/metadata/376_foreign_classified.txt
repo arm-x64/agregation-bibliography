@@ -1,0 +1,153 @@
+category counts Counter({'multiple or undiscriminated manifestations': 110, 'identity / title / bibliographic insufficiency': 19, 'article / course / non-commercial document': 12, 'linked or equivalent notice / collision concern': 10, 'pre-ISBN / historical manifestation': 1})
+17	identity / title / bibliographic insufficiency	Baker titre Theory of numbers n’identifie ni A Concise Introduction ni A Comprehensive Course ; source trop abrégée, aucune attribution.
+81	multiple or undiscriminated manifestations	Gantmacher Theory of matrices anglais sans volume/date, Chelsea/AMS variantes, français 673/674/1226/2701/2702/2181 distincts.
+101	multiple or undiscriminated manifestations	Kirwan Complex Algebraic Curves Cambridge, papier/numérique et reliure non précisés.
+119	multiple or undiscriminated manifestations	Nathanson sources agreg-maths et Rennes sans année; Springer plusieurs reliures/éditions numériques de ce titre.
+120	multiple or undiscriminated manifestations	Newman Integral matrices, Academic Press original imprimé vs édition numérique, source sans support.
+148	multiple or undiscriminated manifestations	Royden Real Analysis nombreuses éditions et révisions avec Fitzpatrick; source abrégée, sans édition.
+160	identity / title / bibliographic insufficiency	Sissai graphie source non résolue (Sinaï hypothétique, ne pas corriger ni assigner ISBN sans preuve).
+186	multiple or undiscriminated manifestations	Baader/Nipkow Cambridge plusieurs formats, 1877 apparentée.
+194	multiple or undiscriminated manifestations	Crochemore Algorithms on Strings Cambridge plusieurs formats.
+202	multiple or undiscriminated manifestations	Garey/Johnson année originale déduite 1979, différentes reliures 1979 et autres tirages, 2216 apparenté.
+206	identity / title / bibliographic insufficiency	Knuth agrégat sans volume, 739–741 trois volumes assignés chacun ISBN distinct.
+208	multiple or undiscriminated manifestations	Levitin titre abrégé et éditions différentes, aucun discriminant.
+213	multiple or undiscriminated manifestations	Rosen Springer plusieurs formats, source sans support.
+220	multiple or undiscriminated manifestations	Dugundji Allyn/Bacon original vs réimpression, aucune discrimination.
+221	multiple or undiscriminated manifestations	Wilf éditions/imprints multiples et 949 distincte.
+225	multiple or undiscriminated manifestations	Sedgewick/Flajolet Introduction to Analysis of Algorithms première et seconde éditions, plusieurs formats ; original sans ordonnance.
+226	multiple or undiscriminated manifestations	Navarro/Raffinot titre CUP, papier et numérique, source sans support.
+232	article / course / non-commercial document	Article journal, DOI exact, non livre : ne pas inventer ISBN.
+233	article / course / non-commercial document	Article journal, DOI exact, non livre : ne pas inventer ISBN.
+238	multiple or undiscriminated manifestations	Needham 1997 et 2023 nouvelle édition, plusieurs supports.
+240	multiple or undiscriminated manifestations	Ahlfors plusieurs éditions McGraw-Hill et éditions internationales, pas d’ordinal.
+242	multiple or undiscriminated manifestations	Lax/Zalcman AMS papier et édition électronique possibles, aucune indication de support.
+275	identity / title / bibliographic insufficiency	Barendregt titre peut désigner chapitre Handbook ou ouvrage collectif avec coauteurs, source ambiguë.
+283	multiple or undiscriminated manifestations	Mitchell MIT Press imprimé et numérique, source ne distingue pas support.
+284	linked or equivalent notice / collision concern	Nielson/Nielson Springer plusieurs formats et 2213 date 2007 déjà autre notice; pas transfert.
+309	multiple or undiscriminated manifestations	Andrews original vs Dover, 462/2544 apparentées.
+339	multiple or undiscriminated manifestations	Rauch plusieurs formats et éditions Springer, source indéterminée.
+356	multiple or undiscriminated manifestations	Coron Control and Nonlinearity AMS plusieurs supports, source sans détail.
+359	multiple or undiscriminated manifestations	Geddes/Czapor/Labahn Kluwer 1992 vs Springer médias ultérieurs, éditeur original et format insuffisants.
+360	multiple or undiscriminated manifestations	Humphreys Springer plusieurs impressions et version numérique, citation sans date ni support.
+387	multiple or undiscriminated manifestations	Grimaldi Discrete and Combinatorial Mathematics nombreuses éditions et formats, source sans ordinal.
+416	linked or equivalent notice / collision concern	Titchmarsh multiples éditions et réimpressions Oxford ; autres 927 et 2905 indifférenciées.
+435	multiple or undiscriminated manifestations	Cheney approximation theory original et réimpressions, source sans date/éditeur.
+483	multiple or undiscriminated manifestations	Plusieurs reliures/éditions; ISBN exact du support original non déterminé.
+497	multiple or undiscriminated manifestations	Éditions McGraw-Hill 1978 standard et international student; réédition Springer 1999 distincte; pas de choix sans support précis.
+518	multiple or undiscriminated manifestations	Plusieurs éditions ; réserve 087.
+561	multiple or undiscriminated manifestations	Reliures/volumes/variantes concurrentes au sein du même millésime.
+562	multiple or undiscriminated manifestations	Reliures/volumes/variantes concurrentes au sein du même millésime.
+583	multiple or undiscriminated manifestations	Reliures/volumes/variantes concurrentes au sein du même millésime.
+592	multiple or undiscriminated manifestations	Courant/Hilbert volume 1 première édition anglaise 1953; réimpression Wiley 1989 avec ISBN ne prouve pas l'ISBN de l'original.
+593	multiple or undiscriminated manifestations	Courant/Hilbert volume 2 première édition anglaise 1962; réimpression 1989 distincte, ISBN original non vérifié.
+629	multiple or undiscriminated manifestations	Dummit Abstract Algebra Wiley, auteur seul dans citation jury, plusieurs éditions Dummit/Foote, première diffère d'éditeur; aucune édition exacte.
+648	multiple or undiscriminated manifestations	Feller Wiley volumes I/II, éditions et variantes d'impression multiples, source 2026 deux exemplaires par volume, historique 2020 sans ISBN. Ne pas attribuer arbitrairement une reliure/édition.
+649	multiple or undiscriminated manifestations	Feller Wiley volumes I/II, éditions et variantes d'impression multiples, source 2026 deux exemplaires par volume, historique 2020 sans ISBN. Ne pas attribuer arbitrairement une reliure/édition.
+670	multiple or undiscriminated manifestations	Plusieurs reliures/éditions; ISBN exact du support original non déterminé.
+677	multiple or undiscriminated manifestations	Reliures/volumes/variantes concurrentes au sein du même millésime.
+714	multiple or undiscriminated manifestations	Plusieurs reliures/éditions; ISBN exact du support original non déterminé.
+717	multiple or undiscriminated manifestations	Reliures/volumes/variantes concurrentes au sein du même millésime.
+718	multiple or undiscriminated manifestations	Reliures/volumes/variantes concurrentes au sein du même millésime.
+719	multiple or undiscriminated manifestations	Reliures/volumes/variantes concurrentes au sein du même millésime.
+731	identity / title / bibliographic insufficiency	Jacobson volume 1 sans ordinal, 1974/1985 2e possibles ; 3093 distinct 1989.
+750	multiple or undiscriminated manifestations	Reliures/volumes/variantes concurrentes au sein du même millésime.
+756	multiple or undiscriminated manifestations	Plusieurs reliures/éditions; ISBN exact du support original non déterminé.
+830	pre-ISBN / historical manifestation	Niven édition MAA originale 1956 antérieure à ISBN, catalogue 1987 concerne tirage ultérieur.
+832	multiple or undiscriminated manifestations	Reliures/volumes/variantes concurrentes au sein du même millésime.
+857	identity / title / bibliographic insufficiency	Ralston/Rabinowitz International Student Edition et éditeur ambigu, 2020 sans ISBN.
+879	multiple or undiscriminated manifestations	Roman Field Theory plusieurs éditions et 2962 autre citation, réserve 099.
+886	linked or equivalent notice / collision concern	Rotman théorie groupes éditions plusieurs dont quatrième 1995 ISBN déjà 3102, aucun ordinal dans fonds 2026.
+893	multiple or undiscriminated manifestations	Rudin Functional Analysis 1973/1991 et reliures distinctes.
+894	multiple or undiscriminated manifestations	Rudin Real and complex analysis 1974/1987, éditions distinctes.
+927	multiple or undiscriminated manifestations	Titchmarsh Oxford éditions anciennes et réimpressions, pas d'ordinal/reliure discriminant.
+956	identity / title / bibliographic insufficiency	Young/Gregory deux volumes Dover, aucun volume dans citation actuelle.
+1031	multiple or undiscriminated manifestations	Plusieurs reliures/éditions; ISBN exact du support original non déterminé.
+1052	multiple or undiscriminated manifestations	Plusieurs reliures/éditions; ISBN exact du support original non déterminé.
+1053	multiple or undiscriminated manifestations	Plusieurs reliures/éditions; ISBN exact du support original non déterminé.
+1070	multiple or undiscriminated manifestations	Plusieurs reliures/éditions; ISBN exact du support original non déterminé.
+1085	multiple or undiscriminated manifestations	Plusieurs reliures/éditions; ISBN exact du support original non déterminé.
+1168	identity / title / bibliographic insufficiency	Prentice Hall ancien et éditions Dover, 37 citation générique; date/édition non indiquées.
+1176	multiple or undiscriminated manifestations	Reliures ou variantes géographiques originales concurrentes; aucun choix de manifestation.
+1209	multiple or undiscriminated manifestations	Evans PDE AMS première et deuxième éditions, source Lyon sans ordinal.
+1238	multiple or undiscriminated manifestations	Reliures ou variantes géographiques originales concurrentes; aucun choix de manifestation.
+1387	multiple or undiscriminated manifestations	Rotman A First Course in Abstract Algebra plusieurs éditions, titre générique et aucune date/support.
+1390	multiple or undiscriminated manifestations	Meier Cambridge relié, broché, numérique distincts, source sans support.
+1395	multiple or undiscriminated manifestations	Gelbaum/Olmsted Counterexamples in Analysis original Holden-Day et Dover reissue, source sans édition/support.
+1430	multiple or undiscriminated manifestations	Kinsey Topology of Surfaces Springer plusieurs formats et tirages, source sans support.
+1432	multiple or undiscriminated manifestations	Armstrong McGraw-Hill original vs réédition Springer.
+1433	multiple or undiscriminated manifestations	Henle original vs Dover, pas de support/ordinal.
+1436	multiple or undiscriminated manifestations	Conway/Smith AK Peters vs CRC éditions distinctes.
+1440	multiple or undiscriminated manifestations	Steen/Seebach original vs Dover, source non discriminée.
+1555	linked or equivalent notice / collision concern	Analytic Combinatorics 2009 Cambridge, source Dadoun recommandation sans support et autre 1775, formats Cambridge distincts et version auteur en ligne.
+1568	multiple or undiscriminated manifestations	Hopcroft/Motwani/Ullman multiples 2e/3e éditions et éditions internationales; 1838 et 2745 autres notices.
+1585	multiple or undiscriminated manifestations	Winskel multiples notices 218/1860/2925 et plusieurs supports papier/numérique.
+1775	identity / title / bibliographic insufficiency	Analytic Combinatorics distinct 1555 2009, Cambridge papier/numérique et site auteur libre, aucune manifestation.
+1782	multiple or undiscriminated manifestations	Watkins Fundamentals of matrix computations plusieurs éditions Wiley.
+1805	multiple or undiscriminated manifestations	Peitgen/Jürgens/Saupe Springer première/seconde éditions, non précisées.
+1810	multiple or undiscriminated manifestations	Menezes et al BnF papier et site auteur libre, 802 apparentée, plusieurs supports.
+1830	identity / title / bibliographic insufficiency	Text algorithms source PDF légal en ligne, ne pas attribuer imprimé.
+1838	multiple or undiscriminated manifestations	Hopcroft et al éditions multiples, 1568/2745, aucun ordinal original.
+1858	multiple or undiscriminated manifestations	Barendregt North-Holland plusieurs éditions, non précisées.
+1860	multiple or undiscriminated manifestations	Winskel multiples éditions et supports ; notices 218/1585/2925 relatives ; lien non discriminant.
+1861	identity / title / bibliographic insufficiency	Foundations of Databases : PDF auteur et papier, ancre Koha Abiteboul réutilisée par 1869 pour autre ouvrage ; aucune manifestation exacte.
+1877	linked or equivalent notice / collision concern	Baader/Nipkow Cambridge plusieurs formats, autre 186 générique.
+1979	multiple or undiscriminated manifestations	Original donne Nathanson 1996, titre exact mais Springer plusieurs supports ; pas de lien discriminant.
+2100	article / course / non-commercial document	MATH3001 Berhuy notes de cours.
+2103	article / course / non-commercial document	Mourrain/Rouillier/Roy Bernstein’s basis and real root isolation version20 oct2004, manuscrit académique; ancien lien HTTP404.
+2111	article / course / non-commercial document	Arthan arXiv v1 2004, non livre.
+2112	article / course / non-commercial document	Rudin PNAS 1957 43 pp339–340 DOI10.1073/pnas.43.4.339 article.
+2116	article / course / non-commercial document	Bradley arXiv v1 2005, non livre.
+2142	article / course / non-commercial document	Downes AMS Short Math Guide LaTeX v1.09 22 mars2002; pas ISBN, autre révision Beeton exclue.
+2151	identity / title / bibliographic insufficiency	Baker notes p-adiques datées 12 août 2007, pas ISBN commercial de ce document.
+2158	article / course / non-commercial document	Acosta article American Mathematical Monthly 110/8 octobre2003 pp694–706.
+2159	identity / title / bibliographic insufficiency	Coste cours semialgebraic geometry daté octobre2002.
+2160	article / course / non-commercial document	Borwein article Ramanujan Journal 5/1 2001 DOI10.1023/A:1011497229317, manuscrit lié.
+2172	identity / title / bibliographic insufficiency	Thiéry source explicitement libre en ligne Beezer versions successives ; Lulu et press imprimés distincts.
+2177	multiple or undiscriminated manifestations	Cox/Little/O’Shea plusieurs éditions Springer, papier/numérique ; 53 apparenté, source Thiéry sans date ou lien.
+2184	multiple or undiscriminated manifestations	Cohen Springer plusieurs supports, bibliographie Thiéry sans date/lien ; distinct A Course 3157. Aucun ISBN spécifique.
+2185	multiple or undiscriminated manifestations	Cohen Springer titres Number Theory vol I/II, original nthiery HTML liste ouvrages sans date/édition/medium ; métadonnées 2007 ajoutées par autres témoins, plusieurs reliures et ISBN numériques, aucune manifestation discriminée.
+2186	multiple or undiscriminated manifestations	Cohen Springer titres Number Theory vol I/II, original nthiery HTML liste ouvrages sans date/édition/medium ; métadonnées 2007 ajoutées par autres témoins, plusieurs reliures et ISBN numériques, aucune manifestation discriminée.
+2212	identity / title / bibliographic insufficiency	Stewart/Tall ST15 source recommandation 2015, édition/medium inconnus.
+2216	multiple or undiscriminated manifestations	Garey/Johnson GJ79 original 1979, plusieurs reliures papier.
+2226	multiple or undiscriminated manifestations	Häggström Cambridge 2002 multiples manifestations, aucun support.
+2228	multiple or undiscriminated manifestations	Brémaud Markov Chains première 1999 vs seconde 2020, source 2017 donne seconde 2008 incohérente.
+2544	multiple or undiscriminated manifestations	Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+2545	multiple or undiscriminated manifestations	Appel trois versions C, Java et ML. Page de l'auteur distingue préliminaires 1997 et éditions étendues 1998 ; reliures papier diverses avant 2007. Aucun ISBN discriminé par l'archive.
+2546	multiple or undiscriminated manifestations	Appel trois versions C, Java et ML. Page de l'auteur distingue préliminaires 1997 et éditions étendues 1998 ; reliures papier diverses avant 2007. Aucun ISBN discriminé par l'archive.
+2547	multiple or undiscriminated manifestations	Appel trois versions C, Java et ML. Page de l'auteur distingue préliminaires 1997 et éditions étendues 1998 ; reliures papier diverses avant 2007. Aucun ISBN discriminé par l'archive.
+2557	identity / title / bibliographic insufficiency	Arnold MIR français 1988, pas d'ISBN exact établi ; Ellipses 2012 postérieure et autre éditeur.
+2560	identity / title / bibliographic insufficiency	Artin 1991 1re édition, différentes manifestations US/Inde, source Rennes n'identifie pas la variante.
+2578	multiple or undiscriminated manifestations	Éditions McGraw-Hill 1978 standard et international student; réédition Springer 1999 distincte; pas de choix sans support précis.
+2591	linked or equivalent notice / collision concern	Boas ISBN troisième édition déjà 522, quatrième édition différente avant 2007 et archive sans numéro.
+2603	multiple or undiscriminated manifestations	Reliures ou variantes géographiques originales concurrentes; aucun choix de manifestation.
+2634	multiple or undiscriminated manifestations	Courant/Hilbert volume 1 première édition anglaise 1953; réimpression Wiley 1989 avec ISBN ne prouve pas l'ISBN de l'original.
+2635	multiple or undiscriminated manifestations	Courant/Hilbert volume 2 première édition anglaise 1962; réimpression 1989 distincte, ISBN original non vérifié.
+2638	multiple or undiscriminated manifestations	Cvitanovic 1984 vs 1989 augmentée, non discriminées.
+2681	multiple or undiscriminated manifestations	Feller Wiley volumes I/II, éditions et reliures papier diverses antérieures à 2007, archive sans édition ; historique 2020 pas d'identifiant, 648/649 et 3189/3190 restent distinctes.
+2682	multiple or undiscriminated manifestations	Feller Wiley volumes I/II, éditions et reliures papier diverses antérieures à 2007, archive sans édition ; historique 2020 pas d'identifiant, 648/649 et 3189/3190 restent distinctes.
+2745	identity / title / bibliographic insufficiency	Hopcroft/Motwani/Ullman deuxième 2001 et troisième 2006 distinctes, toutes deux pré-2007.
+2750	linked or equivalent notice / collision concern	Jacobson Basic Algebra I/II, éditions Freeman antérieures à 2007, 3093/3094 deuxième édition datée ; volume II ISBN déjà 3094 ; archive non numérotée en édition.
+2751	linked or equivalent notice / collision concern	Jacobson Basic Algebra I/II, éditions Freeman antérieures à 2007, 3093/3094 deuxième édition datée ; volume II ISBN déjà 3094 ; archive non numérotée en édition.
+2756	multiple or undiscriminated manifestations	Knuth volume II 2020 imprime 9780201896842 (checksum invalide) pour fonds commun récent, mais archive 2007 sans ordinal et plusieurs éditions antérieures ; 740 citation récente à réexaminer et 3155 édition 1997 explicite. Pas d'attribution ici.
+2804	article / course / non-commercial document	MathWorks manuels propriétaires, aucune publication ISBN exacte établie.
+2843	linked or equivalent notice / collision concern	Identifiant équivalent présent sur autre notice ou décision de conserver manifestations distinctes.
+2872	multiple or undiscriminated manifestations	Rudin titres anglais McGraw-Hill, plusieurs éditions et reliures papier avant 2007, archive sans ordinal. Même réserve 893/894 (345).
+2873	multiple or undiscriminated manifestations	Rudin titres anglais McGraw-Hill, plusieurs éditions et reliures papier avant 2007, archive sans ordinal. Même réserve 893/894 (345).
+2884	multiple or undiscriminated manifestations	Sedgewick Algorithms Addison-Wesley, plusieurs éditions, langages et volumes, archive générique.
+2905	multiple or undiscriminated manifestations	Titchmarsh Oxford, très anciennes éditions et réimpressions ; aucun ordinal/date/reliure fourni.
+2921	multiple or undiscriminated manifestations	West Introduction to graph theory première 1996 et deuxième 2001 ISBN différents, auteur confirme.
+2940	multiple or undiscriminated manifestations	Rudin éditions 1974/1987, multiples supports, 894 et 2872 apparentés ; original Cachan et Scribd non discriminants.
+2962	multiple or undiscriminated manifestations	Roman Field Theory plusieurs éditions et supports Springer, 879 apparenté.
+2963	multiple or undiscriminated manifestations	Référence non physique; ISBN papier vérifié mais support de la citation non établi.
+3034	multiple or undiscriminated manifestations	Katznelson 3e 2004 plusieurs reliures, pas de manifestation exacte.
+3061	article / course / non-commercial document	Tonon cours académique PDF lié indisponible, pas ISBN commercial.
+3093	identity / title / bibliographic insufficiency	Jacobson Basic Algebra vol1 2e cited 1989, autres impressions/ISBN et 731/732/3094 ; édition insuffisante pour choisir manifestation.
+3095	multiple or undiscriminated manifestations	Reid 1995 Cambridge deux reliures papier distinctes, source sans reliure.
+3132	multiple or undiscriminated manifestations	Lang Analysis II vs titre ultérieur Real Analysis, identité édition non établie.
+3133	multiple or undiscriminated manifestations	Rudin Functional Analysis 1973/1991 et plusieurs supports, 893/2873 apparentés.
+3146	multiple or undiscriminated manifestations	Strogatz 1994 vs éditions ultérieures et formats, source sans année/support.
+3155	linked or equivalent notice / collision concern	Knuth troisième 1997 ISBN déjà 740 (349), no duplicate.
+3189	multiple or undiscriminated manifestations	Feller Wiley volume explicite mais multiples éditions, formats, 648/649/2681/2682 autres citations.
+3190	multiple or undiscriminated manifestations	Feller Wiley volume explicite mais multiples éditions, formats, 648/649/2681/2682 autres citations.
+3193	multiple or undiscriminated manifestations	Van der Vaart Cambridge plusieurs formats, source sans support.
+3194	multiple or undiscriminated manifestations	Billingsley Wiley vs 1978 réimpression, sans date source.

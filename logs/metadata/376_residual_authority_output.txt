@@ -1,0 +1,21 @@
+9782916352053 PPN ['129634719']
+010 a=978-2-91-635205-3 | b=rel. | d=42 EUR
+010 a=2-91-635205-8 | b=rel.
+073 a=9782916352053
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Souvenirs sur Sofia Kovalevskaya | f=Michèle Audin
+214 a=Paris | c=Calvage & Mounet | d=DL 2008
+215 a=1 vol. (IX-286 p.) | c=ill. en noir et en coul., couv. ill. | d=26 cm
+9781523266319 PPN ['192379208', '226947408']
+010 a=978-15232-6631-9 | b=br. | d=12 EUR.
+200 a=Corps finis | f=Dany-Jack Mercier
+215 a=1 vol. (154 p.) | c=couv. ill. en coul. | d=25 cm
+010 a=978-15232-6631-9 | b=br.
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Corps finis | f=Dany-Jack Mercier
+214 a=[Charleston] | c=CreateSpace Independent Publishing Platform
+214 d=C 2016
+215 a=1 vol. (154 p.) | c=couv. ill. en coul. | d=25 cm
+9781497490369 HTTPError HTTP Error 404: Not Found
+Audin 1
+identifier=http://catalogue.bnf.fr/ark:/12148/cb412262967 ; title=Souvenirs sur Sofia Kovalevskaya / Michèle Audin ; creator=Audin, Michèle (1954-2025). Auteur du texte ; publisher=Calvage & Mounet (Paris) ; date=2008 ; identifier=ISBN 9782916352053 ; format=1 vol. (IX-286 p.) : ill. en noir et en coul., couv. ill. en coul. ; 26 cm ; type=texte imprimé ; type=printed text ; type=text
