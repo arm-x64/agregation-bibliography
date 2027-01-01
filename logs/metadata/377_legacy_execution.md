@@ -1,0 +1,4 @@
+- 2027-01-01 23:00:22 UTC — `python3 scripts/review/inspect_377_legacy.py`; exit 0.
+- 2027-01-01 23:01:19 UTC — `python3 scripts/review/check_377_legacy_authority.py`; exit 0.
+- 2027-01-01 23:01:42 UTC — `python3 scripts/review/check_377_holdings.py`; exit 0, Sudoc independent public holdings metadata.
+- 2027-01-01 23:02:31 UTC — `python3 scripts/review/inspect_377_naereen.py`; exit 0.

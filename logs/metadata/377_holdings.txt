@@ -1,0 +1,7 @@
+09021434X records 94
+shortname BRUZ-ENS Rennes
+shortname RENNES-BU Beaulieu
+shortname PARIS-SACLAY-ORSAY
+117667250 records 116
+shortname RENNES-BU Beaulieu
+shortname PARIS-SACLAY-LUMEN

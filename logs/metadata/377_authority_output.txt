@@ -1,0 +1,16 @@
+9782729600013 PPN ['163059586']
+010 a=2-7296-0001-9
+200 a=Algèbre linéaire. 1 | f=Lang Serge
+215 a=212 | c=ill. ; 24 cm.
+9782729600020 PPN ['022526552']
+010 a=2-7296-0002-7 | b=br.
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Algèbre linéaire | h=2 | i=[Théorèmes de structure] | f=Serge Lang,... | g=texte français de Jean-Marc Braemer,... Denis Richard,...
+214 a=Paris | c=Inter Editions
+214 d=C 1976
+215 a=1 vol. (pagination multiple) | d=24 cm
+305 a=Autre tirage : 1989
+Lang 1
+identifier=http://catalogue.bnf.fr/ark:/12148/cb34577696f ; title=Algèbre linéaire... / texte français de Jean-Marc Braemer,... Denis Richard,... ; creator=Lang, Serge (1927-2005). Auteur du texte ; creator=Braemer, Jean-Marc (1938-....). Auteur du texte ; publisher=Interéditions (Paris) ; date=1976 ; format=2 vol., XII-XIV-363-[53] p. : graph. ; 24 cm ; type=texte imprimé ; type=printed text ; type=text
+Mascart HTTPError HTTP Error 429: Too Many Requests
+Ramis HTTPError HTTP Error 429: Too Many Requests

@@ -1,0 +1,2 @@
+1822 9782100511853 title Exercices et problèmes d’algorithmique (146 énoncés avec solutions détaillées) publisher None collision [] same author []
+1872 9782212116359 title Architecture des ordinateurs publisher Eyrolles collision [] same author []

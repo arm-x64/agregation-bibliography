@@ -1,0 +1,26 @@
+9782212116359 PPN ['09021434X']
+PPN 09021434X
+010 a=2-212-11635-7 | b=br. | d=39 EUR
+010 a=978-2-2121-1635-9
+073 a=9782212116359
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Architecture des ordinateurs | f=Jean-Jacques Schwarz
+214 a=Paris | c=Eyrolles | d=DL 2005
+214 d=C 2005
+215 a=1 vol. (XLI-412 p.) | c=graph., fig. | d=23 cm
+700 3=090214307 | a=Schwarz | b=Jean-Jacques | f=1948-.... | 4=070
+9782100511853 PPN ['117667250']
+PPN 117667250
+010 a=978-2-10-051185-3 | b=br.
+073 a=9782100511853
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Exercices et problèmes d'algorithmique | e=146 énoncés avec solutions détaillées | f=Bruno Baynat,... Philippe Chrétienne,... Claire Hanen... [et al.]
+205 a=2e édition
+214 a=Paris | c=Dunod | d=DL 2007
+215 a=1 vol. (XIV-461 p.) | c=ill., couv. ill. en coul. | d=24 cm
+305 a=Autre(s) tirage(s) : 2009
+700 3=052613496 | a=Baynat | b=Bruno | f=19..-.... | c=mathématicien | 4=070
+701 3=026788691 | a=Chrétienne | b=Philippe | f=1947-.... | c=professeur en recherche opérationnelle | 4=070
+701 3=032602065 | a=Hanen | b=Claire | f=1961-.... | 4=070
+Schwarz HTTPError HTTP Error 429: Too Many Requests
+Baynat HTTPError HTTP Error 429: Too Many Requests
