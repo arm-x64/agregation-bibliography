@@ -1,0 +1,20 @@
+2027-01-01T22:30:36+01:00 python scripts/review/inspect_isbn_368.py > /tmp/368-inspect.txt : exit=0, isolated clone 8b76c0e.
+2027-01-01T22:31:06+01:00 python scripts/review/check_isbn_368_sources.py > /tmp/368-context.txt : exit=1, archived Animathor complete section texts/links.
+2027-01-01T22:31:14+01:00 Initial failure ModuleNotFoundError bs4; replaced with Python standard library HTMLParser, no external dependency.
+2027-01-01T22:31:15+01:00 python scripts/review/check_isbn_368_sources.py > /tmp/368-context.txt : exit=0, archived Animathor complete section texts/links.
+2027-01-01T22:31:47+01:00 pdftotext -layout and pdfinfo -url data/original/pdf/benjamin.dadoun.free.fr__couplages.pdf : SUCCESS (read-only original text/URL review)
+2027-01-01T22:33:03+01:00 python scripts/review/isbn_queue_368.py ../catalogue366-root.json exit=0 New review: 55 Counter({'HOLD_CONCRET': 52, 'AJOUT_368': 3})
+All statuses: Counter({'HOLD_CONCRET': 1494, 'IDENTITE_A_PRECISER': 84, 'AJOUT_342': 24, 'AJOUT_344': 16, 'AJOUT_345': 12, 'AJOUT_354': 8, 'AJOUT_343': 8, 'AJOUT_349': 7, 'AJOUT_350': 6, 'AJOUT_346': 6, 'AJOUT_362': 5, 'AJOUT_353': 5, 'AJOUT_347': 5, 'AJOUT_348': 5, 'AJOUT_363': 4, 'AJOUT_351': 4, 'AJOUT_358': 4, 'AJOUT_368': 3, 'AJOUT_355': 3, 'AJOUT_356': 3, 'AJOUT_357': 3, 'AJOUT_366': 2, 'AJOUT_359': 2, 'AJOUT_352': 2, 'AJOUT_365': 1, 'AJOUT_360': 1})
+Remaining priority by unresolved status: Counter({('5_IDENTITE', 'HOLD_CONCRET'): 620, ('2_PRINT_SANS_DATE', 'HOLD_CONCRET'): 440, ('4_DATE', 'HOLD_CONCRET'): 258, ('1_PRINT_DATE', 'HOLD_CONCRET'): 139, ('5_IDENTITE', 'IDENTITE_A_PRECISER'): 84, ('3_NUMERIQUE_LIEN', 'HOLD_CONCRET'): 37})
+2027-01-01T22:33:03+01:00 python scripts/review/build_metadata_368.py exit=0
+2027-01-01T22:33:03+01:00 python scripts/review/metadata_368.py ../catalogue366-root.json data/review/editions-368.csv exit=0 3 fd4906a53f27057796d4288afe2dc812c9ffb8e27c3a256cb4d184b14235e6ce
+ISBN: 3 year: 0 edition: 0
+2027-01-01T22:33:03+01:00 python scripts/review/build_metadata_368.py finalize exit=0 3 fd4906a53f27057796d4288afe2dc812c9ffb8e27c3a256cb4d184b14235e6ce
+- 2027-01-01 21:33:15 UTC — `bash scripts/bash/restore_368_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg368-metadata-review-final` started, base 8b76c0ef7b63f2490dcb851f75046631f92dd593.
+2027-01-01T22:33:34+01:00 Found output-path typo in generated queue script overwrote local historical queue366; immediately restored exact HEAD version, changed path to queue368. Historical queue untouched in upstream.
+2027-01-01T22:33:34+01:00 python scripts/review/isbn_queue_368.py ../catalogue366-root.json final exit=0 New review: 55 Counter({'HOLD_CONCRET': 52, 'AJOUT_368': 3})
+All statuses: Counter({'HOLD_CONCRET': 1494, 'IDENTITE_A_PRECISER': 84, 'AJOUT_342': 24, 'AJOUT_344': 16, 'AJOUT_345': 12, 'AJOUT_354': 8, 'AJOUT_343': 8, 'AJOUT_349': 7, 'AJOUT_350': 6, 'AJOUT_346': 6, 'AJOUT_362': 5, 'AJOUT_353': 5, 'AJOUT_347': 5, 'AJOUT_348': 5, 'AJOUT_363': 4, 'AJOUT_351': 4, 'AJOUT_358': 4, 'AJOUT_368': 3, 'AJOUT_355': 3, 'AJOUT_356': 3, 'AJOUT_357': 3, 'AJOUT_366': 2, 'AJOUT_359': 2, 'AJOUT_352': 2, 'AJOUT_365': 1, 'AJOUT_360': 1})
+Remaining priority by unresolved status: Counter({('5_IDENTITE', 'HOLD_CONCRET'): 620, ('2_PRINT_SANS_DATE', 'HOLD_CONCRET'): 440, ('4_DATE', 'HOLD_CONCRET'): 258, ('1_PRINT_DATE', 'HOLD_CONCRET'): 139, ('5_IDENTITE', 'IDENTITE_A_PRECISER'): 84, ('3_NUMERIQUE_LIEN', 'HOLD_CONCRET'): 37})
+- Success: 3 ISBN additions only; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 6 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-01 21:33:35 UTC — validation exit 0. Reports retained in isolated scratch.
+2027-01-01T22:33:42+01:00 python scripts/review/check_isbn_368_queue.py exit=0 368 queue: exactly 55 changed identities, 1662 unchanged rows; 3 additions, 52 holds.
