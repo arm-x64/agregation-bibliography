@@ -1,0 +1,6 @@
+- 2027-01-01 17:35:04 UTC — `python3 -B scripts/review/extract_cyu_ebook_evidence.py data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.html`, exit 0, local archived guide; output retained.
+- 2027-01-01 17:35:04 UTC — `python3 -B scripts/review/extract_cyu_cover_evidence.py data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.html`, exit 0, local archived guide; output retained.
+- 2027-01-01 17:37:41 UTC — `python3 -B scripts/review/extract_cyu_ebook_evidence.py data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.html --ocr`, exit 0, local archived covers, report retained.
+- 2027-01-01 17:40:26 UTC — `bash scripts/bash/restore_342_publish_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/test342-publish` started, base 192460ef974f4aaf6729de29d15b83346d2e48a5.
+- Success: 21 protected fingerprints including dependency; exact preview/apply, rollback and replay, unaffected fields unchanged, independent restore and undo to 341, all 23 baseline fingerprints matched. SHA-256: 1b160c2719f7f3d0270befc1c5d2c945c78d30e161dad5db89a446748515c058  agregation-enriched-2320-342.dump.
+- 2027-01-01 17:40:45 UTC — publication validation exit 0. Reports retained in isolated scratch.
