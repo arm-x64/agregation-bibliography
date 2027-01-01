@@ -1,0 +1,6 @@
+- 2027-01-01 18:00:52 UTC — `pdftotext -layout data/original/pdf/agreg.org__data__uploads__rapports__rapport_2026.pdf - | grep -n -A9 -B8 "Initiation à la statistique avec R"`, lecture seule, exit 0; liste numérique source confirmée.
+- 2027-01-01 18:00:52 UTC — requête publique CY Koha notice 90899 (curl --max-time 15); réponse HTTP 200 mais page "Access Denied"; aucune tentative supplémentaire sur ce catalogue.
+- 2027-01-01 18:01:51 UTC — `python3 -B scripts/review/extract_cyu_cover_evidence.py data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.html --ocr`, exit 0, local archived covers, report retained.
+- 2027-01-01 18:05:05 UTC — `bash scripts/bash/restore_343_publish_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/test343-publish` started, base d48c0044e5de1408c8f52a3ebeb86a399af34ffb.
+- Success: 21 protected fingerprints including dependency; exact preview/apply, rollback and replay, unaffected fields unchanged, independent restore and undo to 342, all 23 baseline fingerprints matched. SHA-256: 31980a849b992defd374497d3c202aa5dcc91a0c5d47f7553b586cce188345f8  agregation-enriched-2320-343.dump.
+- 2027-01-01 18:05:28 UTC — publication validation exit 0. Reports retained in isolated scratch.
