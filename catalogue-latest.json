@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "checkpoint": 347,
-  "archive": "dump/agregation-enriched-2320-347.dump",
-  "sha256": "ca27085ef82738beb0b0672c607db02ba8e7085b532879db1d63d6879ef9c256",
-  "fingerprints": "dump/agregation-enriched-2320-347.fingerprints.txt",
+  "checkpoint": 348,
+  "archive": "dump/agregation-enriched-2320-348.dump",
+  "sha256": "a965ffdcb7d8e3600ca565fdc53ccb9c21f7e5404fb85b8452ebaba5a3319416",
+  "fingerprints": "dump/agregation-enriched-2320-348.fingerprints.txt",
   "books": 2320,
   "postgresql_major": 17,
-  "published_at": "2027-01-01T18:51:10Z",
-  "source_commit": "de6d0dfc98fa0525d111ca42e893773186b83f00"
+  "published_at": "2027-01-01T19:01:48Z",
+  "source_commit": "0c0b798541ddd928e80068c38bd39c11a785a634"
 }
