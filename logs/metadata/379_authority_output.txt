@@ -1,0 +1,38 @@
+9782842251673 PPN ['174988559']
+010 a=978-2-8422-5167-3 | b=br. | d=25 EUR
+073 a=9782842251673
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Exercices de mathématiques des oraux de l'École polytechnique et des Écoles normales supérieures | i=Analyse | h=Tome II | f=Serge Francinou, Hervé Gianella, Serge Nicolas
+205 a=3e édition
+214 a=Paris | c=Cassini | d=DL 2013
+215 a=1 vol. (372 p.) | c=ill., graph. | d=23 cm
+305 a=Autre tirage : 2019
+9782842251420 PPN ['139939024']
+010 a=978-2-84225-142-0 | b=br. | d=25 EUR
+073 a=9782842251420
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Exercices de mathématiques des oraux de l'École polytechnique et des Écoles normales supérieures | i=Algèbre | h=Tome II | f=Serge Francinou, Hervé Gianella, Serge Nicolas
+205 a=2e édition, revue et augmentée
+214 a=Paris | c=Cassini | d=DL 2009
+215 a=1 volume (268 pages) | d=23 cm
+305 a=Autres tirages : 2015, 2019
+9782706107153 HTTPError HTTP Error 503: Service Unavailable
+9782868834560 PPN ['006020178']
+010 a=978-2-7061-0715-3 | b=br.
+010 a=2-86883-456-6 | b=EDP Sciences | b=br.
+010 a=2-7061-0715-4 | b=PUG | b=br. | d=190 FRF
+073 a=9782706107153
+073 a=9782868834560
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Analyse numérique et équations différentielles | f=Jean-Pierre Demailly
+205 a=Nouvelle édition
+214 a=Grenoble | c=Presses universitaires de Grenoble | d=1996
+215 a=1 volume (309 pages) | c=illustrations, couverture en couleurs | d=25 cm | e=1 formulaire (15 p.)
+452 0=115709789 | t=Analyse numérique et équations différentielles | f=Jean-Pierre Demailly | c=Grenoble | n=Presses universitaires de Grenoble | n=EDP Sciences | d=1996
+FGN 6
+identifier=http://catalogue.bnf.fr/ark:/12148/cb426379268 ; title=Exercices de mathématiques des oraux de l'École polytechnique et des écoles normales supérieures. Analyse. Tome III / Serge Francinou, Hervé Gianella, Serge Nicolas ; creator=Francinou, Serge. Auteur du texte ; creator=Gianella, Hervé. Auteur du texte ; creator=Nicolas, Serge (1954-....). Auteur du texte ; publisher=Cassini (Paris) ; date=2010 ; identifier=ISBN 9782842250935 ; format=1 vol. (271 p.) : ill. ; 23 cm ; type=texte imprimé ; type=printed text ; type=text
+identifier=http://catalogue.bnf.fr/ark:/12148/cb437089386 ; title=Exercices de mathématiques des oraux de l'École polytechnique et des écoles normales supérieures. Analyse. Tome IV / Serge Francinou, Hervé Gianella, Serge Nicolas ; creator=Francinou, Serge. Auteur du texte ; creator=Gianella, Hervé. Auteur du texte ; creator=Nicolas, Serge (1954-....). Auteur du texte ; publisher=Cassini (Paris) ; date=2012 ; identifier=ISBN 9782842251574 ; format=1 vol. (346 p.) : graph., couv. ill. en coul. ; 23 cm ; type=texte imprimé ; type=printed text ; type=text
+identifier=http://catalogue.bnf.fr/ark:/12148/cb43709020w ; title=Exercices de mathématiques des oraux de l'École polytechnique et des écoles normales supérieures. Analyse. Tome I (2e éd. revue et augmentée) Serge Francinou, Hervé Gianella, Serge Nicolas ; creator=Francinou, Serge. Auteur du texte ; creator=Gianella, Hervé. Auteur du texte ; creator=Nicolas, Serge (1954-....). Auteur du texte ; publisher=Cassini (Paris) ; date=2007 ; identifier=ISBN 9782842251352 ; format=1 vol. (310 p.) : graph., couv. ill. en coul. ; 23 cm ; type=texte imprimé ; type=printed text ; type=text
+identifier=http://catalogue.bnf.fr/ark:/12148/cb43709013m ; title=Exercices de mathématiques des oraux de l'École polytechnique et des écoles normales supérieures. Analyse. Tome II (2e éd. revue et augmentée) Serge Francinou, Hervé Gianella, Serge Nicolas ; creator=Francinou, Serge. Auteur du texte ; creator=Gianella, Hervé. Auteur du texte ; creator=Nicolas, Serge (1954-....). Auteur du texte ; publisher=Cassini (Paris) ; date=2009 ; identifier=ISBN 9782842251413 ; format=1 vol. (370 p.) : graph., couv. ill. en coul. ; 23 cm ; type=texte imprimé ; type=printed text ; type=text
+identifier=http://catalogue.bnf.fr/ark:/12148/cb390366877 ; title=Exercices de mathématiques des oraux de l'École polytechnique et des écoles normales supérieures. Analyse. Tome 1 / Serge Francinou, Hervé Gianella, Serge Nicolas ; creator=Francinou, Serge. Auteur du texte ; creator=Gianella, Hervé. Auteur du texte ; creator=Nicolas, Serge (1954-....). Auteur du texte ; publisher=Cassini (Paris) ; date=2003 ; identifier=ISBN 284225032X ; format=296 p. : ill. ; 23 cm ; type=texte imprimé ; type=printed text ; type=text
+identifier=http://catalogue.bnf.fr/ark:/12148/cb44282698q ; title=Exercices de mathématiques des oraux de l'École polytechnique et des Écoles normales supérieures. Analyse. Tome II (3e éd.) Serge Francinou, Hervé Gianella, Serge Nicolas ; creator=Francinou, Serge. Auteur du texte ; creator=Gianella, Hervé. Auteur du texte ; creator=Nicolas, Serge (1954-....). Auteur du texte ; publisher=Cassini (Paris) ; date=2013 ; identifier=ISBN 9782842251673 ; format=1 vol. (372 p.) : ill. ; 23 cm ; type=texte imprimé ; type=printed text ; type=text

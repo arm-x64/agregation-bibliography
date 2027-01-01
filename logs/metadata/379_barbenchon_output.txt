@@ -1,0 +1,65 @@
+dfffd5eed2c02dbe3f0a9bb93a135463d3784e5038d1505b6863328b075c785c  ../bib-379-barbenchon-original/Agregation.pdf
+Pages:           528
+[BG10]    Sylvie BENZONI-GAVAGE. Calcul différentiel et équations différentielles. Dunod,
+          2010.
+[BL07]    Philippe BARBE and Michel LEDOUX. Probabilité. EDP Sciences, 2007.
+--
+[DNR04]     René DAVID, Karim NOUR, and Christophe RAFFALLI. Introduction à la logique :
+            Théorie de la démonstration. DUNOD, 2004.
+[DPV06]     Sanjoy DASGUPTA, Christos PAPADIMITRIOU, and Umesh VAZIRANI. Algo-
+--
+[EA08]      Mohammed EL AMRANI. Analyse de Fourier dans les espaces fonctionnels. Ellipses,
+            2008.
+[EA11]      Mohammed EL AMRANI. Suites et séries numériques, suites et séries de fonctions.
+--
+[FGN03]     Serge FRANCINOU, Hervé GIANELLA, and Serge NICOLAS. Oraux X-ENS,
+            Analyse 1. Cassini, 2003.
+[FGN09]     Serge FRANCINOU, Hervé GIANELLA, and Serge NICOLAS. Oraux X-ENS,
+            Algèbre 2. Cassini, 2009.
+[FGN12]     Serge FRANCINOU, Hervé GIANELLA, and Serge NICOLAS. Oraux X-ENS,
+            Analyse 4. Cassini, 2012.
+[FGN13a]    Serge FRANCINOU, Hervé GIANELLA, and Serge NICOLAS. Oraux X-ENS,
+            Algèbre 3. Cassini, 2013.
+[FGN13b]    Serge FRANCINOU, Hervé GIANELLA, and Serge NICOLAS. Oraux X-ENS,
+            Analyse 2. Cassini, 2013.
+[FGN14]     Serge FRANCINOU, Hervé GIANELLA, and Serge NICOLAS. Oraux X-ENS,
+            Analyse 3. Cassini, 2014.
+[FGN18]     Serge FRANCINOU, Hervé GIANELLA, and Serge NICOLAS. Oraux X-ENS,
+            Algèbre 1. Cassini, 2018.
+[FGS90]     Christine FROIDEVAUX, Marie-Claude GAUDEL, and Michèle SORIA. Type de
+--
+[GJ79]      Michael GAREY and David JOHNSON. Computers and Intractability : A Guide
+            to the Theory of Np-Completeness. Freeman, 1979.
+[GOU08a]    Xavier GOURDON. Algèbre. Ellipses, 2008.
+--
+[HAU07]     Bertrand HAUCHECORNE. Les contre-exemples en Mathématiques. Ellipses, 2007.
+[HIN08]     Marc HINDRY. Arithmétique. Calvage et Mounet, 2008.
+[HIRP05]    Bernard HERON, Françoise ISSARD-ROCH, and Colette PICARD. Analyse
+--
+[JOL16]     Paul JOLISSAINT. Fonctions d’une variable complexe, théorie de Cauchy élémen-
+            taire et applications. Ellipse, 2016.
+
+--
+[LES12]     Ahmed LESFARI. Distributions, analyse de Fourier et transformation de Laplace.
+            Ellipses, 2012.
+[LES15]     Ahmed LESFARI. Équations différentielles ordinaires et équations aux dérivées
+--
+[LS15]      Romain LEGENDRE and François SCHWARZENTRUBER. Compilation : Analyse
+            Lexicale et Syntaxique du Texte à sa Structure en Informatique. Ellipses, 2015.
+[MM16]      Roger MANSUY and Rached MNEIMNÉ. Algèbre Linéaire, Réduction des Endo-
+--
+[NN07]      Hanne Riis NIELSON and Flemming NIELSON. Semantics with applications.
+            Springer, 2007.
+[OUV98]     Jean-Yves OUVRARD. Probabilités 1. Cassini, 1998.
+--
+[QSS07]     Alfio QUARTERONI, Riccardo SACCO, and Fausto SALERI. Méthodes Numériques.
+            Springer, 2007.
+[QUE16]     Hervé QUEFFELEC. Topologie. Dunod, 2016.
+--
+[ROU09]     François ROUVIÈRE. Petit guide de calcul différentiel. Cassini, 2009.
+[RP02]      Jacques RAPPAZ and Marco PICASSO. Introduction à l’analyse numérique.
+            Ellipses, 2002.
+--
+[ST15]      Ian STEWART and David TALL. Algebraic Number Theory. Chapman and Hall,
+            2015.
+[TAU05]     Patrice TAUVEL. Géométrie. Dunod, 2005.

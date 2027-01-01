@@ -1,0 +1,26 @@
+2199 {'book_id': 2199, 'title': 'Oraux X-ENS : Analyse 2', 'subtitle': None, 'authors': 'Serge FRANCINOU; Hervé GIANELLA; Serge NICOLAS', 'publisher': 'Cassini', 'edition_label': None, 'volume': None, 'publication_year': 2013, 'language': None, 'isbn': None, 'subject': 'Analyse', 'notes': None}
+9782842251673 PPN ['174988559']
+010 a=978-2-8422-5167-3 | b=br. | d=25 EUR
+073 a=9782842251673
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Exercices de mathématiques des oraux de l'École polytechnique et des Écoles normales supérieures | i=Analyse | h=Tome II | f=Serge Francinou, Hervé Gianella, Serge Nicolas
+205 a=3e édition
+214 a=Paris | c=Cassini | d=DL 2013
+215 a=1 vol. (372 p.) | c=ill., graph. | d=23 cm
+305 a=Autre tirage : 2019
+700 3=035300345 | a=Francinou | b=Serge | f=19..-.... | 4=070
+701 3=035300353 | a=Gianella | b=Hervé | f=19..-.... | 4=070
+701 3=060376287 | a=Nicolas | b=Serge | f=1954-.... | c=mathématicien | 4=070
+2203 {'book_id': 2203, 'title': 'Oraux X-ENS : Algèbre 2', 'subtitle': None, 'authors': 'Serge FRANCINOU; Hervé GIANELLA; Serge NICOLAS', 'publisher': 'Cassini', 'edition_label': None, 'volume': None, 'publication_year': 2009, 'language': None, 'isbn': None, 'subject': 'Algèbre', 'notes': None}
+9782842251420 PPN ['139939024']
+010 a=978-2-84225-142-0 | b=br. | d=25 EUR
+073 a=9782842251420
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Exercices de mathématiques des oraux de l'École polytechnique et des Écoles normales supérieures | i=Algèbre | h=Tome II | f=Serge Francinou, Hervé Gianella, Serge Nicolas
+205 a=2e édition, revue et augmentée
+214 a=Paris | c=Cassini | d=DL 2009
+215 a=1 volume (268 pages) | d=23 cm
+305 a=Autres tirages : 2015, 2019
+700 3=035300345 | a=Francinou | b=Serge | f=19..-.... | 4=070
+701 3=035300353 | a=Gianella | b=Hervé | f=19..-.... | 4=070
+701 3=060376287 | a=Nicolas | b=Serge | f=1954-.... | c=mathématicien | 4=070

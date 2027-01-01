@@ -1,0 +1,1 @@
+coverage {'html': 20, 'pdf': 39, 'xhtml': 1} sources 42 errors [] hits 0 matched 0 types {}
