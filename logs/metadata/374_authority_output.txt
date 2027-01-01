@@ -1,0 +1,36 @@
+9780805380088 PPN ['021630828']
+010 a=0-8053-8008-6 | b=rel.
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Algorithms from P to NP | h=vol. 1 | i=Design & efficiency | f=B.M.E. Moret, H.D. Shapiro
+215 a=1 volume (xv-576 pages) | c=ill. | d=24 cm
+9782130314363 HTTPError HTTP Error 404: Not Found
+9782225814259 PPN ['007655525']
+010 a=2-225-81425-2 | b=br. | d=140 FRF
+073 a=9782225814259
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Analyse complexe | f=P. Dolbeault,...
+214 a=Paris | a=Milan | a=Barcelone [etc.] | c=Masson | d=1990
+215 a=1 vol. (VIII-242 p.) | d=24 cm | e=1 erratum inséré
+9782705614393 PPN ['008139296']
+010 a=2-7056-1439-7 | b=br. | d=140 FRF
+073 a=9782705614393
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Algèbre des matrices | f=Jean Fresnel,...
+214 a=Paris | c=Hermann | d=DL 1997
+215 a=1 volume (viii-231 pages) | c=couverture illustrée | d=24 cm
+9782705682705 PPN ['157418545']
+010 a=978-2-7056-8270-5 | b=br. | d=38 EUR
+073 a=9782705682705
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Algèbre des matrices | f=Jean Fresnel,...
+205 a=Nouvelle édition
+214 a=Paris | c=Hermann
+214 d=C 2011
+215 a=1 vol. (VIII-292 p). | c=ill., couv. ill. | d=24 cm
+Moret 1
+identifier=http://catalogue.bnf.fr/ark:/12148/cb373651237 ; title=Algorithms from P to NP / B.M.E. Moret, H.D. Shapiro ; creator=Moret, Bernard Marcel Edmond (1953-....). Auteur du texte ; creator=Shapiro, Henry D. (1947-....). Auteur du texte ; publisher=Benjamin/Cummings (Redwood City (Ca.)) ; date=1991 ; identifier=ISBN 0805380086 ; format=vol. (XV-576, p.) : ill. ; 24 cm ; type=texte imprimé ; type=printed text ; type=text
+Hammad 1
+identifier=http://catalogue.bnf.fr/ark:/12148/cb34775561c ; title=Exercices de probabilités : à l'usage des étudiants des premiers cycles universitaires et des élèves des grandes écoles / Pierre Hammad,... Armand Taranco,... ; creator=Hammad, Pierre. Auteur du texte ; creator=Taranco, Armand. Auteur du texte ; publisher=Cujas (Paris) ; date=1985 ; identifier=ISBN 2254850709 ; format=VIII-232 p. ; type=texte imprimé ; type=printed text ; type=text
+Gramain 1
+identifier=http://catalogue.bnf.fr/ark:/12148/cb351993274 ; title=Topologie des surfaces , par André Gramain,.. ; creator=Gramain, André (1943-....). Auteur du texte ; publisher=Presses universitaires de France (Paris) ; date=1971 ; format=1 vol. (120 p.) : ill. ; 18 cm ; type=texte imprimé ; type=printed text ; type=text
+exit=0

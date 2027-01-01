@@ -1,0 +1,21 @@
+9782254850709 ['000816078', '000845272', '000990744']
+010 a=2-254-85070-9 | b=br. | d=72 FRF | z=2-254-85070-2
+073 a=9782254840700
+200 a=Les mécanismes de l'économie | h=1 | e=Initiation | f=Jacques Lecaillon,...
+205 a=3e édition
+215 a=1 vol. (242 p.) | c=ill. | d=18 cm
+010 a=2-254-85070-9 | d=140 FF
+073 a=9782254850709
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Exercices de probabilités | e=à l'usage des étudiants des premiers cycles universitaires et des élèves des grandes écoles | f=Pierre Hammad,... Armand Taranco,...
+214 a=Paris | c=Cujas | d=1985
+215 a=1 vol. (VIII-232 p.) | c=ill., form., graph. | d=27 cm
+010 a=2-254-85070-9 | b=br.
+010 z=2-254-84070-6
+073 a=9782254850709
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Cours de probabilités | e=à l'usage des étudiants de premiers cycles universitaires et de leurs préparations aux grandes écoles | f=Pierre Hammad
+214 a=Paris | c=Cujas | d=1984
+215 a=1 vol. (X-230 p.) | c=ill. | d=27 cm
+9782254857098 HTTPError HTTP Error 404: Not Found
+exit=0

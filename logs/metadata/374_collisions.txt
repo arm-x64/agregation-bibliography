@@ -1,0 +1,19 @@
+200 9782841800100 equivalent: [] publisher: International Thomson Publishing France
+Related title/authors: []
+216 9782225846151 equivalent: [] publisher: Masson
+Related title/authors: []
+766 9782130375609 equivalent: [] publisher: PUF
+Related title/authors: []
+1210 9782705614300 equivalent: [] publisher: Hermann
+Related title/authors: []
+2257 9782100014705 equivalent: [] publisher: Dunod
+Related title/authors: []
+2282 9782748349658 equivalent: [] publisher: Publibook
+Related title/authors: []
+2324 9782701121284 equivalent: [] publisher: Belin
+Related title/authors: []
+209 9780805380088 equivalent: [] publisher: Benjamin/Cummings
+Related title/authors: []
+1222 9782705614393 equivalent: [] publisher: Hermann
+Related title/authors: []
+exit=0

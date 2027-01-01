@@ -1,0 +1,28 @@
+agregation-enriched-2320-373.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/374_metadata.inc:47: ERROR:  374 metadata: identity or provenance mismatch
+psql:sql/data/374_metadata.inc:47: ERROR:  374 metadata: identity or provenance mismatch
+psql:sql/data/374_metadata.inc:63: ERROR:  374 metadata: ISBN collision
+psql:sql/data/374_metadata.inc:87: ERROR:  374 metadata: unexpected old values, entire batch cancelled
+200|9782841800100||
+209|9780805380088||
+216|9782225846151||
+713|9782254850709||
+766|9782130375609||
+1210|9782705614300||
+1222|9782705614393||
+2257|9782100014705||
+2282|9782748349658||
+2324|9782701121284||
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/374_metadata.inc:87: ERROR:  374 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/374_metadata.inc:87: ERROR:  374 metadata: unexpected old values, entire batch cancelled
+374 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped
