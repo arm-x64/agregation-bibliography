@@ -1,0 +1,68 @@
+"""Checkpoint 365: last historical priority5 review, base data checkpoint363."""
+REVIEWED={}
+Q='data/review/isbn-queue-364.csv'
+H='data/review/metadata/'
+P='data/original/html/nicolas.patrois.free.fr__maths__agregation__index.xhtml'
+L='data/original/html/sites.google.com__site__lauragaymath__agregation__bibliographie.html'
+N='data/original/html/sites.google.com__view__newmegamaths__agregation.html'
+T='data/original/html/nthiery.github.io__agregation.html'
+def hold(i,reason,evidence=Q):
+ assert i not in REVIEWED
+ REVIEWED[i]=('HOLD_CONCRET',None,reason,evidence)
+def add(i,isbn,reason,evidence):
+ assert i not in REVIEWED
+ REVIEWED[i]=('AJOUT_365',isbn,reason,evidence)
+hold(2156,'Patrois lien PDF sur réduction Jordan, aucun auteur/éditeur/manifestation commerciale.',P+' ; '+H+'071_remaining_linked_documents.md:64')
+hold(2161,'Patrois PDF sous-groupes Rn anonyme, pas d’ISBN commercial.',P+' ; '+H+'071_remaining_linked_documents.md:64')
+hold(2165,'Patrois Saint Raymond source cours en ligne ; imprimés 897/3059 ISBN déjà distincts, pas de transfert.',P+' ; '+H+'071_remaining_linked_documents.md:54')
+hold(2172,'Thiéry source explicitement libre en ligne Beezer versions successives ; Lulu et press imprimés distincts.',T+' ; https://linear.pugetsound.edu/ ; '+H+'072_original_reference_keys.md:32')
+hold(2176,'Thiéry lien réédition électronique auteurs Dumas/Gomez/Salvy/Zimmermann, pas imprimé Masson 1995.',T+' ; https://members.loria.fr/PZimmermann/cfmd/ ; '+H+'072_original_reference_keys.md:33')
+hold(2178,'Thiéry nomme traduction Alain Denise, Thomson 1998 et Vuibert 2003 distincts 9782841809813/9782711748242, 1378 autre citation.',T+' ; https://www-cs-faculty.stanford.edu/~knuth/gkp.html ; https://www.librest.com/livres/mathematiques-concretes--fondations-pour-l-informatique-ronald-graham_0-165696_9782711748242.html')
+hold(2179,'Maltey MuPAD Springer papier 2001/2002 9782287597084 + CD-ROM confirmé ENP/Chlef, date/support original non établis; pas de preuve éditeur/nationale d’une manifestation unique.',T+' ; https://catalogue1.biblio.enp.edu.dz/index.php?id=13198&lvl=notice_display ; https://bu.univ-chlef.dz/index.php?id=421&lvl=coll_see')
+hold(2290,'Peyré Fourier 2004 2729818677 déjà1018, 1472/1623 autres notices, aucune édition.',L+' ; '+H+'048_undated_imprints_and_rosters.md:14')
+hold(2293,'Risler/Boyer Dunod 2006 9782100494989 déjà1064, 1305/1543/1981 apparentées.',L+' ; '+H+'073_laura_gay_bibliography.md:19')
+hold(2300,'Tauvel Algèbre agrégation abrégé, Masson/Dunod et 1321 autre, 918 ISBN déjà, ne pas choisir.',L+' ; '+H+'073_laura_gay_bibliography.md:40')
+hold(2310,'Debeaumarché volume3 Ellipses exact ISBN 9782729824747, mais 54 même volume sans discriminateur, ne pas arbitrer entre notices génériques.',L+' ; https://www.editions-ellipses.fr/fr/accueil/3205-13527-manuel-de-mathematiques-volume-3-analyse-et-geometrie-differentielle-2eme-annee-de-prepas-scientifiques-mp-mp-9782729824747.html')
+hold(2317,'MethodX Analyse/Algèbre collection agrégée, pas de titre ou tome unique.',L+' ; '+H+'073_laura_gay_bibliography.md:40')
+hold(2318,'Nourdin seul nom dans source, pas de titre/manifestation déterminés.',L)
+hold(2321,'Rapport jury générique, pas d’année ni document unique.',L)
+hold(2322,'Les 7 FGN agrégat de volumes, aucune manifestation unique.',L)
+hold(2324,'Claude Albert Topologie Belin/Espaces34 1997: vendeur donne ISBN9782701121284 et EAN alternatif 9782907293433, aucun éditeur/national exact accessible ni discriminateur des coéditions.',L+' ; https://www.chasse-aux-livres.fr/prix/2701121280/topologie-claude-albert-9782701121284 ; https://www.mollat.com/livres/1416045/claude-albert-topologie ; '+H+'073_laura_gay_bibliography.md:24')
+hold(2332,'Carrieu EDP papier 9782759800063 déjà554, plusieurs formats et 970/1169/1365 apparentées.',L+' ; https://laboutique.edpsciences.fr/produit/89/9782759801060/probabilite')
+hold(2335,'Chambert-Loir Analyse2 source CSV Algèbre incohérente, HTML Analyse corrigé, Masson/Dunod éditions différentes, 567/2991 et autres.',L+' ; '+H+'073_laura_gay_bibliography.md:30')
+hold(2336,'Chambert-Loir Analyse3 Masson 9782225853852 déjà568, 2618/1740 génériques; aucune attribution nouvelle.',L+' ; https://catalogue.bnf.fr/ark:/12148/cb361611244')
+hold(2337,'Choquet-Bruhat Masson 1973 ISBN10 2225358931 et 13 9782225358937 bibliographie scientifique/Google, ENS et CiNii titre physique sans ISBN ; absence d’un éditeur ou notice primaire exacte avec ISBN et original non daté.',L+' ; https://celebratio.org/ChoquetBruhat_Y/article/1071/ ; https://www.math.ens.psl.eu/bibliotheque-old/expositions/hommage-a-yvonne-choquet-bruhat-1923-2025/ ; https://ci.nii.ac.jp/ncid/BA03195919')
+hold(2338,'Ciarlet Analyse numérique matricielle titre abrégé, Masson 1982 581/Dunod 2007 1643 ISBN déjà, 1600 autre.',L+' ; '+H+'073_laura_gay_bibliography.md:41')
+hold(2340,'Cottrell/Duhamel Belin vs Cassini plusieurs éditions et rosters, 273/591/1447/2633 apparentées.',L+' ; https://store.cassini.fr/fr/enseignement-des-mathematiques/23-exercices-de-probabilites.html')
+hold(2351,'Madère Leçons analyse 1997 ISBN déjà1961, 1264/1772 génériques, aucune édition précisée.',L)
+hold(2352,'Madère Développements source abrégée, 9782729857080 déjà1691, autres non discriminées.',L)
+hold(2353,'Marco Pearson L2 2007 9782744072253 déjà499, 1099/1268 apparentées.',L+' ; '+H+'026_l2_rosters_and_partial_holds.md:3')
+hold(2354,'Marco Pearson L3 Analyse 9782744073502 déjà1096, 114/796/3040 apparentées.',L+' ; '+H+'024_l3_rosters_and_author_conflicts.md:14')
+hold(2361,'Rivoirard/Stoltz Vuibert 2009 vs 2012 seconde ISBN déjà1459, 876/1306/1366 génériques.',L+' ; '+H+'074_probability_and_monier.md:7')
+hold(2366,'Tisseron topologie espaces fonctionnels Hermann 1997 ISBN9782705660192 déjà1349, 173 générique.',L+' ; '+H+'052_french_imprints_and_rosters.md:21')
+hold(2382,'Mercier Collection Dossiers mathématiques, plusieurs dossiers autonomes sans volume unique.',N+' ; '+H+'074_probability_and_monier.md:30')
+hold(2384,'Dossiers mathématiques recueils de problèmes, collection non individualisée, aucun ISBN unique.',N)
+hold(2417,'Cartan Cours calcul différentiel Hermann Méthodes sans date, 1967/1971/1977 2612 ISBN déjà, 555/556/1171/3009 apparentées.',N+' ; '+H+'061_math_imprints_and_edition.md:10')
+hold(2524,'NewMegaMaths lien Archive.org annales 1966–2024 non complet, collection et non manifestation commerciale.',N+' ; https://archive.org/details/agregationexternemaths1966-2024')
+hold(2530,'Dossiers de Dany Jack Mercier agrégés, aucun dossier/volume individualisé.',N+' ; '+H+'074_probability_and_monier.md:30')
+hold(2936,'Caldero/Germoni Nouvelles histoires explicitement 1 et 2, deux volumes distincts 1102 et2237 déjà ISBN; pas un ISBN unique.',Q+' ; '+H+'075_remaining_print_imprints.md:8')
+hold(2973,'Artin Holt 1964 vs Dover 2015 papier 9780486789781 et eISBN9780486803005, source sans édition.',Q+' ; https://old.maa.org/node/109542')
+add(2983,'9782842250904','ENS Cachan 2019 CSV ligne54 titre exact Processus aléatoires pour les débutants Arthur Engel; ancien CEDIC 1978 volume titre distinct L’enseignement des probabilités et de la statistique tome2, APMEP et Mostaganem. Cassini titre exact 2011 seul imprimé, institution indépendante CU Aflou, aucun format numérique ni concurrent exact identifié; 635/636 distincts. Publisher NULL et autres champs inchangés.',Q+' ; https://cassini.fr/11-processus-aleatoires-pour-les-debutants.html ; https://www.apmep.fr/IMG/pdf/07-Bonneval_C.pdf#page=8 ; https://catalogue.univ-mosta.dz/fsei/index.php?id=565&lvl=coll_see ; https://pmb.cu-aflou.edu.dz/opac_css/index.php?dcote=&id=173&lcote=0&location=14&lvl=section_see&main=&nbr_lignes=344&nc=0&page=14&plettreaut=&ssub=0 ; https://apmep.fr/Processus-aleatoires-pour-les')
+hold(2984,'Bickel/Doksum 1977 vs seconde édition deux volumes, 1030 apparentée.',Q+' ; https://www.routledge.com/Mathematical-Statistics-Basic-Ideas-and-Selected-Topics-Volumes-I-II-/Bickel-Doksum/p/book/9781315369266')
+hold(2985,'Cadre/Vial ISBN9782729873233 déjà2231, 257 générique.',Q)
+hold(3016,'Féjoz cours académique PDF lié indisponible, pas ISBN commercial.',Q)
+hold(3061,'Tonon cours académique PDF lié indisponible, pas ISBN commercial.',Q)
+hold(3105,'Mneimné Vuibert source contraire Cassini, 811 ISBN déjà, 1276/2819 apparentées.',Q)
+hold(3109,'Berger CEDIC agrégat cinq volumes 1977–78 vs deux tomes 1990, aucun ISBN unique.',Q+' ; https://publimath.fr/AVM95020/')
+hold(3113,'Coxeter Projective Geometry Blaisdell/Toronto vs Springer et éditions distinctes.',Q+' ; https://link.springer.com/book/9780387406237')
+hold(3118,'Gonnord/Tosel ISBN9782729858520 déjà3031, 1229/1757 apparentées.',Q)
+hold(3121,'Bourbaki Hermann 1976 vs Springer 2006 distincts supports.',Q+' ; https://link.springer.com/book/10.1007/978-3-540-34038-6')
+hold(3122,'Choquet Topologie plusieurs éditions du volume, source non discriminante.',Q)
+hold(3126,'Chambert-Loir/Fermigier Analyse1 plusieurs éditions/imprints, crédit incomplet, autres ISBN présents.',Q)
+hold(3127,'Chambert-Loir/Fermigier Analyse2 plusieurs éditions/imprints, crédit incomplet, autres ISBN présents.',Q)
+hold(3132,'Lang Analysis II vs titre ultérieur Real Analysis, identité édition non établie.',Q+' ; https://ci.nii.ac.jp/ncid/BA04749040')
+hold(3148,'Aigner/Ziegler traductions françaises Springer différentes éditions et supports.',Q+' ; https://link.springer.com/book/10.1007/2-287-33846-2 ; https://link.springer.com/book/10.1007/978-2-8178-0400-2')
+hold(3180,'Neveu Masson1972 vs Dunod, 829 générique, pas d’édition.',Q+' ; https://mathshistory.st-andrews.ac.uk/Extras/Neveu_books/')
+hold(3184,'Athreya/Ney Springer vs Dover2004, source sans discriminateur.',Q+' ; https://link.springer.com/book/10.1007/978-3-642-65371-1')
+hold(3194,'Billingsley Wiley vs 1978 réimpression, sans date source.',Q+' ; https://obnb.uk/p9009579-ergodic-theory-and-information ; https://ci.nii.ac.jp/ncid/BA03488994')
+hold(3199,'Schrafstetter titre exact mentionné pièce USPTO p16, aucun éditeur/date/ISBN vérifié.',Q+' ; https://ttabvue.uspto.gov/ttabvue/ttabvue-91156493-OPP-16.pdf#page=16')
