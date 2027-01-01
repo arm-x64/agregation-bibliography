@@ -1,0 +1,69 @@
+# Étape 335 · Des séries aux fonctions holomorphes, à Fourier et aux applications
+
+Ce parcours prolonge [321 (analyse et topologie)](321_analysis_topology.md), [330 (EDP)](330_study_paths.md) et [334 (algèbre et arithmétique)](334_study_paths.md). Il ajoute dix liens, trois essentiels et sept recommandations. Le graphe attendu contient **76 dépendances directes** (35 essentielles, 41 recommandées), **173 couples accessibles**, 61 ouvrages reliés, une profondeur maximale de 6 et aucun cycle. Les 66 liens antérieurs sont préservés.
+
+## Parcours et critères de maîtrise
+
+Une dépendance essentielle désigne des compétences requises pour les parties indiquées, non l'obligation de lire le livre intégralement : un cours équivalent et les acquis antérieurs suffisent. Les liens recommandés constituent des détours facultatifs. Les ouvrages de Fourier proposés ci-dessous ne forment pas une série unique à lire dans l'ordre : le parcours classique de Stein–Shakarchi est distinct du parcours mesure/Fourier fonctionnel d'El Amrani. On peut commencer l'analyse complexe sans la transformée de Fourier, et les premiers chapitres de Pinsky sans un cours spécialisé de Fourier.
+
+| Lire d'abord → puis | Nature | Compétence à maîtriser et limite |
+| --- | --- | --- |
+| 1693 Rombaldi → 1498 El Amrani | Recommandé | Démontrer la convergence d'une suite monotone bornée, distinguer limite et continuité. El Amrani développe lui-même les bases des suites et séries. |
+| 1498 El Amrani → 453 Amar et Matheron | Recommandé | Déterminer le rayon de convergence d'une série entière, expliquer la convergence uniforme sur tout disque fermé intérieur. Applications aux développements holomorphes. Le lien 1693→453 de 321 reste valable comme autre préparation ; nul besoin de lire les deux ouvrages en totalité. |
+| 1498 El Amrani → 1077 Stein et Shakarchi | Essentiel | Expliquer la distinction entre convergence ponctuelle et convergence uniforme et justifier une intégration terme à terme lorsqu'elle est légitime. Le volume I introduit les séries de Fourier mais suppose déjà des bases d'analyse. |
+| 1487 Briane et Pagès → 2995 El Amrani | Essentiel | Appliquer convergence dominée, Fubini, Cauchy–Schwarz et vérifier l'appartenance à L¹ ou L² d'une fonction simple. Indispensable aux preuves sur convolution et transformée dans les espaces fonctionnels, pas à l'introduction élémentaire de Fourier. |
+| 2995 El Amrani → 735 Kahane et Lemarié-Rieusset | Recommandé | Expliquer le rôle d'une famille orthonormée dans une décomposition en L² et obtenir l'identité de Parseval dans un exemple. Préparation à la seconde partie sur les ondelettes ; la partie historique est accessible indépendamment. |
+| 2995 El Amrani → 3003 Bony | Recommandé | Retrouver la convolution de fonctions intégrables et sa transformée, puis comparer le calcul avec la notion de distribution. Bony introduit les outils classiques dans ses premiers chapitres. |
+| 1077 Stein et Shakarchi → 1529 Stein et Shakarchi | Recommandé | Revoir la transformation de Fourier et les conditions d'inversion (volume I) avant les applications par intégration sur des contours du volume II (chapitres 3 §7 et 4). Les premiers chapitres sur l'holomorphie sont indépendants. |
+| 1077 Stein et Shakarchi → 1018 Peyré | Recommandé | Calculer les caractères de Z/4Z, vérifier leur orthogonalité et la formule d'inversion de Fourier. Le chapitre 7 du volume I est une introduction facultative avant la théorie algébrique plus large de Peyré. |
+| 1064 Risler et Boyer → 1018 Peyré | Essentiel | Manipuler morphismes, quotients et corps ; déterminer un groupe cyclique et le noyau d'un morphisme. Ces notions sous-tendent dualité, caractères, représentations et transformées à valeurs dans les corps finis chez Peyré. Elles ne requièrent pas Galois ni la lecture d'autres livres d'algèbre avancée. |
+| 1077 Stein et Shakarchi → 3214 Pinsky | Recommandé | Développer une fonction simple en série de Fourier sur un intervalle, distinguer ondes périodiques et transformée intégrale. Le Pinsky retenu développe la série au chapitre 1 et la transformée au chapitre 5 ; les EDP scalaires et l'introduction ne dépendent pas de Stein. |
+
+**Choix de parcours.** Pour travailler les séries et les fonctions holomorphes, commencer par Rombaldi/El Amrani (au choix selon les acquis) puis Amar–Matheron. Pour le Fourier classique, utiliser El Amrani (séries), Stein–Shakarchi I, et choisir ensuite parmi le volume II (analyse complexe), Peyré (algèbre discrète ; revoir les groupes) ou Pinsky (EDP). Pour le Fourier fonctionnel, maîtriser l'intégration de Lebesgue chez Briane–Pagès, poursuivre avec El Amrani M1 puis, suivant l'objectif, les ondelettes de Kahane/Lemarié-Rieusset ou les distributions de Bony. Les liens de 330 concernant les EDO et le calcul différentiel de Pinsky demeurent distincts des recommandations Fourier.
+
+## Diagramme et décisions éditoriales
+
+Le [script de revue](../scripts/review/roadmap_fourier_335.py) montre les arcs résolus du [diagramme](../data/drawio/mathematics-roadmap.drawio). H170 relie H63 (analyse réelle) et H138 (analyse complexe) et prolonge le thème déjà exploité en 321. H161 relie H138 et H153 (analyse mathématique) mais n'est pas interprété comme une obligation de lire un livre complexe pour étudier tout Fourier réel. X159 relie H153 à H147 (analyse fonctionnelle) et X160 relie H147 à X1 (analyse avancée). Il n'existe pas de nœud analogue à un cours complet de Fourier relié à ces ouvrages dans la sélection des arcs : les neuf autres liens sont des choix pédagogiques fondés sur les contenus, pas des arcs fictifs. L'étiquette H170 désigne ici le thème d'analyse réelle vers complexe, non un lien exact entre ces deux éditions dans le diagramme. Aucun arc nouveau n'est déjà atteignable dans le graphe 334 ; le chemin facultatif 1693→1498→453 complète le lien existant 1693→453, sans supprimer ni durcir ce dernier.
+
+## Éditions et sources consultées le 1er janvier 2027
+
+| Notice | Évidence vérifiée |
+| --- | --- |
+| 1693 | Jean-Étienne Rombaldi, *Éléments d’analyse réelle*, EDP Sciences, 2004, 9782868836816. [Fiche Publimath, première édition](https://publimath.fr/mcs04004/), [description de cette édition](https://www.decitre.fr/livres/elements-d-analyse-reelle-9782868836816.html). Ne pas assimiler à l'édition augmentée actuelle. |
+| 1498 | Mohammed El Amrani, *Suites et séries numériques, suites et séries de fonctions*, Ellipses, 2011, 9782729870393. [Éditeur](https://www.editions-ellipses.fr/fr/accueil/3910-suites-et-series-numeriques-suites-et-series-de-fonctions-9782729870393.html). L'éditeur explicite le rôle des séries entières et de Fourier dans les deux domaines ; le livre traite ces sujets dès les premières années universitaires. |
+| 453 | Éric Amar, Étienne Matheron, *Analyse complexe*, Cassini, 2020, 9782842252670. [Éditeur](https://cassini.fr/38-analyse-complexe.html) : théorème de Cauchy, holomorphie et analyticité, résidus, homotopie. Les notions fondamentales sont présentées progressivement. La notice 2994 de 2004 reste distincte. |
+| 1077 | Elias M. Stein, Rami Shakarchi, *Fourier Analysis: An Introduction*, Princeton, 2003, 9780691113845. [Éditeur, sommaire de l'édition](https://press.princeton.edu/books/hardcover/9780691113845/fourier-analysis). Le premier volume des *Princeton Lectures in Analysis* suppose une connaissance élémentaire de l'analyse ; chapitres 2–3 sur séries de Fourier, chapitres 5–6 sur transformations et applications, chapitre 7 sur groupes abéliens finis. Aucune fusion avec 357. |
+| 1529 | Elias M. Stein, Rami Shakarchi, *Complex Analysis*, Princeton University Press, 2003, 9780691113852. [Éditeur, sommaire de l'édition](https://press.princeton.edu/books/hardcover/9780691113852/complex-analysis) : volume II, chapitre 3 §7 sur séries de Fourier et fonctions harmoniques et chapitre 4 sur la transformée. Les premiers chapitres introduisent eux-mêmes l'analyse complexe. Notice 1076 non assimilée. |
+| 1487 | Marc Briane, Gilles Pagès, *Théorie de l'intégration*, Vuibert, 2015, 6e éd., 9782311402261. [Notice universitaire exacte](https://pmb.univ-batna2.dz/opac_css/index.php?id=2573&lvl=author_see), [notice universitaire et contenu](https://catalogue-biblio.univ-setif.dz/pmb/opac_css/index.php?id=117600&lvl=notice_display). Couvre l'intégrale de Lebesgue et les applications dont la convolution et la transformation de Fourier. |
+| 2995 | Mohammed El Amrani, *Analyse de Fourier dans les espaces fonctionnels*, Ellipses, 2008, 9782729839031. [Éditeur](https://www.editions-ellipses.fr/fr/accueil/3908-14232-analyse-de-fourier-dans-les-espaces-fonctionnels-niveau-m1-9782729839031.html) : espaces de Hilbert, convolution, transformée et séries de Fourier. La notice avec ISBN est retenue sans fusionner avec 1606/2209. |
+| 735 | Jean-Pierre Kahane, Pierre Gilles Lemarié-Rieusset, *Séries de Fourier et ondelettes*, Cassini, 2016, 2e éd., 9782842251611. [Éditeur et sommaire](https://cassini.fr/14-series-de-fourier-et-ondelettes.html). Conserver distincte la 1re édition 2752. L'éditeur distingue une première partie historique et la théorie des ondelettes en seconde partie. |
+| 3003 | Jean-Michel Bony, *Cours d'analyse : théorie des distributions et analyse de Fourier*, Éditions de l'École polytechnique, 2006. [Notice universitaire datée 2006](https://catalogue1.biblio.enp.edu.dz/index.php?id=34132&lvl=notice_display) ; [éditeur et sommaire](https://portail.polytechnique.edu/editions/catalogue/sciences-fondamentales/mathematiques/cours-danalyse), [bibliothèque de l'École polytechnique](https://www.polytechnique.edu/bibliotheque/actualites/cours-danalyse). Les trois chapitres de préparation concernent intégration, espaces fonctionnels et fonctions différentiables ; les chapitres ultérieurs portent sur distributions, convolution et Fourier. L'édition textuelle est identifiée, la date 2006 est attestée par le catalogue universitaire, mais il peut s'agir d'un tirage du texte de 2001. L'ISBN reste NULL et la manifestation exacte n'est pas déduite d'un autre témoin ni de la notice 1486. |
+| 1018 | Gabriel Peyré, *L'algèbre discrète de la transformée de Fourier*, Ellipses, 2004, ISBN10 2729818677. [Site du livre, ISBN10 exact](https://adtf-livre.github.io/), [éditeur, ISBN13 équivalent](https://www.editions-ellipses.fr/fr/accueil/12783-23434-l-algebre-discrete-de-la-transformee-de-fourier-niveau-m1-9782729818678.html), [notice universitaire et contenu](https://catalogue.univ-mosta.dz/fst/index.php?id=965&lvl=coll_see). L'ouvrage part des groupes finis et de la dualité, puis traite des applications et représentations. |
+| 1064 | Jean-Jacques Risler, Pascal Boyer, *Algèbre pour la licence 3*, Dunod, 2006, 9782100494989. [Éditeur](https://www.dunod.com/sciences-techniques/algebre-pour-licence-3-groupes-anneaux-corps), [introduction et sommaire de cette édition](https://excerpts.numilog.com/books/9782100494989.pdf). |
+| 3214 | Mark A. Pinsky, *Partial Differential Equations and Boundary-Value Problems with Applications*, AMS, 2011, 3e éd., 9780821868898. [Notice exacte 2011](https://ci.nii.ac.jp/ncid/BB07129527), [verso et préface de la 3e éd. repris en 2011](https://www.math.stonybrook.edu/~mmovshev/mat341-fall18/Partial_Differential_Equations.pdf#page=5), [fiche et sommaire du même ISBN](https://www.wolfram.com/books/profile.cgi?id=8103). Voir [réserve de 330](330_study_paths.md) : le nœud L6 du diagramme peut aussi viser le titre antérieur *Introduction to Partial Differential Equations with Applications*. Le lien porte exclusivement sur l'édition AMS identifiée du catalogue, non sur l'identité incertaine du nœud. |
+
+Le garde SQL compare titre, auteurs ordonnés, éditeur, année, édition, volume, ISBN et sous-titre des douze notices et exige une source existante pour chacune. Aucun changement de métadonnée, de domaine ou de provenance ; aucune duplication d'ISBN. Les compétences requises sont des inférences pédagogiques à partir de ces contenus et préfaces, non une prétention que les auteurs imposent ces livres particuliers.
+
+## Application et retour arrière
+
+Après restauration du dump 334 vérifié, lancer séparément depuis la racine du dépôt dans une base de test PostgreSQL 17 :
+
+```bash
+psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_334 -f sql/data/335_study_paths_preview.sql
+psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_334 -f sql/data/335_study_paths.sql
+psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_334 -f scripts/tests/335_dependency_cycles.sql
+psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_334 -f sql/10_validate_database.sql
+```
+
+La prévisualisation effectue les mêmes opérations dans une transaction qui s'annule à la fin ; les anciennes dépendances doivent correspondre exactement à leurs manifestes, trigger de prévention des cycles actif. L'annulation suivante retire uniquement les dix lignes ajoutées si leurs clés, natures et notes sont intactes. Faire le retour arrière dans l'ordre inverse des modifications ultérieures ; le schéma ne permet pas de distinguer des lignes recréées à l'identique.
+
+```bash
+psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_334 -f sql/data/335_study_paths_undo.sql
+```
+
+Le [runner isolé](../scripts/bash/restore_335_graph_test.sh) vérifie le SHA-256 du dump 334, les 23 empreintes avant, les 22 empreintes hors dépendance après, les six refus attendus, l'égalité prévisualisation/application, l'annulation/rejeu, la fermeture transitive, les profondeurs, les ordres d'étude et trois refus de cycles. Il conserve son cluster arrêté et les résultats dans le nouveau répertoire de test. Utiliser PostgreSQL 17, port loopback 55484 libre et un chemin nouveau. Le [journal](../logs/metadata/335_graph_execution.md) documente les résultats observés.
+
+```bash
+python3 scripts/review/roadmap_fourier_335.py
+bash scripts/bash/restore_335_graph_test.sh /usr/lib/postgresql/17/bin ../test335-graph
+```
