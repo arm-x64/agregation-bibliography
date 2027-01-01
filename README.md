@@ -9,11 +9,11 @@ A catalogue of books for the French agrégation de mathématiques, with source c
 The explorer follows [the manifest on main](https://github.com/arm-x64/agregation-bibliography/blob/main/catalogue-latest.json).
 Keep `work` for historical revisions. See [how to publish and verify the next checkpoint](docs/catalogue_guide.md#publish-from-main).
 
-**[Download the enriched PostgreSQL 17 dump (step 332)](dump/agregation-enriched-2320-332.dump)** · [SHA-256](dump/agregation-enriched-2320-332.dump.sha256)
+**[Download the enriched PostgreSQL 17 dump (step 333)](dump/agregation-enriched-2320-333.dump)** · [SHA-256](dump/agregation-enriched-2320-333.dump.sha256)
 
-It contains 2,320 books, 1,222 authors, 3,884 contributor links, 3,221 citations and 564 inventory rows (1,236 recorded copies). Step 332 [classifies 347 more books](docs/332_subjects.md) and [adds eight study prerequisites](docs/332_study_paths.md) in geometry. [Earlier snapshots](docs/catalogue_guide.md#historical-checkpoints-and-review) remain available for replay.
+It contains 2,320 books, 1,222 authors, 3,884 contributor links, 3,221 citations and 564 inventory rows (1,236 recorded copies). Step 333 [classifies 713 more books](docs/333_subjects.md) and [adds eleven study prerequisites](docs/333_study_paths.md) in discrete mathematics, logic and algorithms. [Earlier snapshots](docs/catalogue_guide.md#historical-checkpoints-and-review) remain available for replay.
 
-[Step 329](docs/329_candidates.md) adds four print editions after the [six in step 326](docs/326_candidates.md). The diagram specifies no editions. The original Pinsky title remains uncertain. [Latest manifest](catalogue-latest.json) · [23 fingerprints](dump/agregation-enriched-2320-332.fingerprints.txt)
+[Step 329](docs/329_candidates.md) adds four print editions after the [six in step 326](docs/326_candidates.md). The diagram specifies no editions. The original Pinsky title remains uncertain. [Latest manifest](catalogue-latest.json) · [23 fingerprints](dump/agregation-enriched-2320-333.fingerprints.txt)
 
 For the study graph **before subject enrichment**, use [checkpoint 327](dump/agregation-enriched-2316-327.dump) (2,316 books, 3,217 citations and 32 dependencies). [SHA-256](dump/agregation-enriched-2316-327.dump.sha256) · [23 fingerprints](dump/agregation-enriched-2316-327.fingerprints.txt) · [Historical manifest](dump/catalogue-327.json) · [Restore and verify 327](docs/catalogue_guide.md#restore-and-verify-step-327)
 
@@ -23,28 +23,28 @@ Run from the repository root against a local PostgreSQL 17 server. Use an unused
 
 ```bash
 set -o pipefail
-(cd dump && sha256sum -c agregation-enriched-2320-332.dump.sha256) &&
-createdb -T template0 agregation_enriched_332 &&
+(cd dump && sha256sum -c agregation-enriched-2320-333.dump.sha256) &&
+createdb -T template0 agregation_enriched_333 &&
 pg_restore --single-transaction --no-owner --no-acl \
-  -d agregation_enriched_332 dump/agregation-enriched-2320-332.dump &&
-psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_332 \
-  -f scripts/tests/332_combined.sql \
-  -f scripts/tests/332_subjects.sql \
-  -f scripts/tests/332_dependency_cycles.sql \
+  -d agregation_enriched_333 dump/agregation-enriched-2320-333.dump &&
+psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_333 \
+  -f scripts/tests/333_combined.sql \
+  -f scripts/tests/333_subjects.sql \
+  -f scripts/tests/333_dependency_cycles.sql \
   -f sql/10_validate_database.sql \
   -f sql/diagnostics/audit_metadata_final_checkpoint.sql &&
-psql -XqAt -v ON_ERROR_STOP=1 -d agregation_enriched_332 \
+psql -XqAt -v ON_ERROR_STOP=1 -d agregation_enriched_333 \
   -f sql/diagnostics/reviewed_catalogue_fingerprints.sql |
-  cmp dump/agregation-enriched-2320-332.fingerprints.txt -
+  cmp dump/agregation-enriched-2320-333.fingerprints.txt -
 ```
 
-The graph test rolls back its trial writes. It expects 104 reachable pairs and depth 6. The final comparison is silent on success. Browse `public.book` in DBeaver or pgAdmin. To check the published dump against a fresh replay, [rebuild step 332 from step 331](docs/catalogue_guide.md#rebuild-step-332-from-step-331).
+The graph test rolls back its trial writes. It expects 128 reachable pairs and depth 6. The final comparison is silent on success. Browse `public.book` in DBeaver or pgAdmin. To check the published dump against a fresh replay, [rebuild step 333 from step 332](docs/catalogue_guide.md#rebuild-step-333-from-step-332).
 
 ## Study roadmap
 
 [Open the diagram](data/svg/mathematics-roadmap.drawio.svg) · [Draw.io source](data/drawio/mathematics-roadmap.drawio)
 
-A → B means study A before B (`book_id = B`, `prerequisite_id = A`). The dump already includes all eight graph steps below. **Do not reapply them.** To replay them in order, start with the [step 320 restore](docs/catalogue_guide.md#restore-step-320-for-replay).
+A → B means study A before B (`book_id = B`, `prerequisite_id = A`). The dump already includes all nine graph steps below. **Do not reapply them.** To replay them in order, start with the [step 320 restore](docs/catalogue_guide.md#restore-step-320-for-replay).
 
 | Step | Topic |
 | --- | --- |
@@ -56,12 +56,13 @@ A → B means study A before B (`book_id = B`, `prerequisite_id = A`). The dump 
 | [327](docs/327_study_paths.md) | Study paths for the six editions added in step 326 |
 | [330](docs/330_study_paths.md) | Study paths for the four editions added in step 329 |
 | [332](docs/332_study_paths.md) | Affine, projective and differential geometry |
+| [333](docs/333_study_paths.md) | Discrete mathematics, proofs, computability and algorithms |
 
-The graph has **46 direct dependencies** (25 essential, 21 recommended), 104 reachable pairs, maximum depth 6 and no cycles. To return to 331, run the [graph undo](sql/data/332_study_paths_undo.sql) then the [subject undo](sql/data/332_subjects_undo.sql) on a copy and compare the [331 fingerprints](dump/agregation-enriched-2320-331.fingerprints.txt).
+The graph has **57 direct dependencies** (29 essential, 28 recommended), 128 reachable pairs, maximum depth 6 and no cycles. To return to 332, run the [graph undo](sql/data/333_study_paths_undo.sql) then the [subject undo](sql/data/333_subjects_undo.sql) on a copy and compare the [332 fingerprints](dump/agregation-enriched-2320-332.fingerprints.txt).
 
 ### Subject coverage
 
-[Step 328](docs/328_subjects.md) fills the 13 missing subjects among the 28 linked books. [331](docs/331_subjects.md) raises coverage to 748 classified books. [332](docs/332_subjects.md) brings it to **1,095 classified and 1,225 without a subject**. Existing metadata stays intact. [Reviewed 332 CSV](data/review/domaines-332.csv) · [Combined test log](logs/metadata/332_execution.md)
+[Step 328](docs/328_subjects.md) fills the 13 missing subjects among the 28 linked books. [331](docs/331_subjects.md) raises coverage to 748 classified books. [332](docs/332_subjects.md) raises it to 1,095, and [333](docs/333_subjects.md) to **1,808 classified and 512 without a subject**. Existing metadata stays intact. [Reviewed 333 CSV](data/review/domaines-333.csv) · [Combined test log](logs/metadata/333_execution.md)
 
 ## Sources and development
 
