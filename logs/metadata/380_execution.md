@@ -1,0 +1,11 @@
+# Checkpoint 380 publication
+- 2027-01-01 23:54:16 UTC — `python3 -B scripts/review/check_isbn_380_queue.py`, exit 0.
+- 2027-01-01 23:54:16 UTC — `bash scripts/bash/restore_380_publish_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/test380-publish` started, base 8da3f64e27dbd85651d3b9b79e28b574d709832f.
+- 2027-01-01 23:54:25 UTC — `python3 -B scripts/review/update_380_documentation.py`, exit 0.
+- Success: 21 protected fingerprints including dependency; exact preview/apply, rollback and replay, unaffected fields unchanged, independent restore and undo to 379, all 23 baseline fingerprints matched. SHA-256: db8f1cf9560ca35aff8269cf3f07b83e074dbe1bdb632d816a5e722c1a0db251  agregation-enriched-2320-380.dump.
+- 2027-01-01 23:54:34 UTC — publication validation exit 0. Reports retained in isolated scratch.
+- 2027-01-01 23:54:51 UTC — page reference QA corrected Carton printed p17/PDF page18, canonical revised by agent. Prior tested evidence version and archive retained, not published.
+- 2027-01-01 23:54:52 UTC — `python3 -B scripts/review/check_isbn_380_queue.py` final corrected, exit 0.
+- 2027-01-01 23:54:52 UTC — `bash scripts/bash/restore_380_publish_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/test380-publish-final` started, base 8da3f64e27dbd85651d3b9b79e28b574d709832f.
+- Success: 21 protected fingerprints including dependency; exact preview/apply, rollback and replay, unaffected fields unchanged, independent restore and undo to 379, all 23 baseline fingerprints matched. SHA-256: 010385c8778133d6926b8e4568596077f546d41733b3f95b37e3eb86b512c474  agregation-enriched-2320-380.dump.
+- 2027-01-01 23:55:11 UTC — publication validation exit 0. Reports retained in isolated scratch.

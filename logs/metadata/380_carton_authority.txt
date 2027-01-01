@@ -1,0 +1,15 @@
+no literal/equivalent ISBN 9782311014006
+https://www.sudoc.fr/services/isbn2ppn/9782311014006 <?xml version="1.0" encoding="UTF-8"?>
+<sudoc service="isbn2ppn">
+<query><isbn>9782311014006</isbn><result><ppn>179350889</ppn></result></query>
+</sudoc>
+PPNs ['179350889']
+https://www.sudoc.fr/179350889.xml
+010 a=978-2-311-01400-6 b=br. d=26 EUR
+073 a=9782311014006
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Langages formels e=calculabilité et complexité e=cours et exercices corrigés f=Olivier Carton g=[préface, Dominique Perrin]
+205 a=[2e édition]
+214 a=Paris c=Vuibert d=DL 2014
+305 a=Autre tirage : 2020
+700 3=032992149 a=Carton b=Olivier f=19..-.... c=mathématicien 4=070

@@ -1,0 +1,32 @@
+https://amzn.to/49bZhpJ
+HTTP/1.1 200 OK
+HTTP/2 301
+location: https://www.amazon.fr/dp/2340105684
+https://amzn.to/47JSAsv
+HTTP/1.1 200 OK
+HTTP/2 301
+location: https://www.amazon.fr/dp/2340105536
+https://amzn.to/2RNwS0o
+HTTP/1.1 200 OK
+HTTP/2 301
+location: https://www.amazon.fr/131-d%C3%A9veloppements-pour-loral-Math%C3%A9matiques/dp/2100795562/ref=as_li_ss_tl
+https://amzn.to/3I9cW2Z
+HTTP/1.1 200 OK
+HTTP/2 301
+location: https://www.amazon.fr/exec/obidos/ASIN/2868834256
+https://amzn.to/2fH9KRQ
+HTTP/1.1 200 OK
+HTTP/2 301
+location: https://www.amazon.fr/Math%C3%A9matiques-pour-lagr%C3%A9gation-Alg%C3%A8bre-g%C3%A9om%C3%A9trie/dp/2807314376/ref=as_li_ss_tl
+https://amzn.to/3RMmJix
+HTTP/1.1 200 OK
+HTTP/2 301
+location: https://www.amazon.fr/Math%C3%A9matiques-g%C3%A9n%C3%A9rales-pour-lagr%C3%A9gation-Tauvel/dp/2225827338
+https://amzn.to/2Ja7Zs8
+HTTP/1.1 200 OK
+HTTP/2 301
+location: https://www.amazon.fr/Lessentiel-programme-lagr%C3%A9gation-math%C3%A9matiques-Alg%C3%A8bre/dp/234003017X/ref=as_li_ss_tl
+https://www.dunod.com/sciences-techniques/sciences-fondamentales/mathematiques/master-et-doctorat-capes-agreg/guide-du-calcul-avec-les-logicie
+HTTP/1.1 200 OK
+HTTP/2 301
+location: https://www.dunod.com/sciences-techniques/guide-du-calcul-avec-logiciels-libres

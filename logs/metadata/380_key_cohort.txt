@@ -1,0 +1,8 @@
+cohort refs 217 unique IDs 196 nonkey-source refs 1621 unique IDs with no keyed cohort 1337
+antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_devs.csv refs 12 IDs 10 keyed lines 39
+antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_lecons.csv refs 17 IDs 17 keyed lines 467
+coindesmaths.fr__files__agreg__livre.csv refs 22 IDs 22 keyed lines 540
+github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv refs 109 IDs 104 keyed lines 2
+perso.ens-rennes.fr__pierre.le-barbenchon__ref.csv refs 19 IDs 19 keyed lines 21
+webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.csv refs 38 IDs 38 keyed lines 124
+Naereen exact raw keys (not standardized bibliographic codes) 109

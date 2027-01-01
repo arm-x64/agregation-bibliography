@@ -1,0 +1,33 @@
+1094 9782340105683 occupied 1926 record {'book_id': 1094, 'title': 'Agrégation de mathématiques – 10 ans d’annales avec corrigés détaillés de questions fondamentales', 'subtitle': None, 'authors': 'Julien ROUYER; Valentin MASSICOT', 'publisher': 'Ellipses', 'edition_label': '1re édition', 'volume': None, 'publication_year': 2025, 'language': None, 'isbn': None, 'subject': 'Annales et préparation aux écrits', 'notes': None}
+1095 9782340105539 occupied 1925 record {'book_id': 1095, 'title': 'Maths Agrégation interne – Annales corrigées et commentées', 'subtitle': None, 'authors': 'Adrien FONTAINE; Alexandre GÉLIN; Axel ROGUE', 'publisher': 'Ellipses', 'edition_label': '1re édition', 'volume': None, 'publication_year': 2025, 'language': None, 'isbn': None, 'subject': 'Annales et préparation aux écrits', 'notes': None}
+2387 9782100795567 occupied 1944 record {'book_id': 2387, 'title': "131 développements pour l'oral", 'subtitle': None, 'authors': 'Pierre LE BARBENCHON; Didier LESESVRE; Pierre MONTAGNON; Théo PIERRON', 'publisher': 'Dunod', 'edition_label': None, 'volume': None, 'publication_year': 2020, 'language': None, 'isbn': None, 'subject': 'Mathématiques; informatique', 'notes': None}
+2489 9782868834256 occupied 882 record {'book_id': 2489, 'title': 'Analyse matricielle : Cours et exercices résolus', 'subtitle': None, 'authors': 'Jean-Étienne ROMBALDI', 'publisher': 'EDP Sciences', 'edition_label': None, 'volume': None, 'publication_year': 2000, 'language': None, 'isbn': None, 'subject': 'Algèbre linéaire', 'notes': None}
+2493 9782807314375 occupied None record {'book_id': 2493, 'title': "Mathématiques pour l'agrégation : Algèbre et géométrie", 'subtitle': None, 'authors': 'Jean-Étienne ROMBALDI', 'publisher': 'De Boeck Université', 'edition_label': None, 'volume': None, 'publication_year': 2017, 'language': None, 'isbn': None, 'subject': 'Algèbre; géométrie', 'notes': None}
+9782807314375 PPN ['204188180']
+010 a=978-2-8073-1437-5 | b=br.
+073 a=9782807314375
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Mathématiques pour l'agrégation | e=algèbre et géométrie | f=Jean-Etienne Rombaldi
+214 a=Louvain-la-Neuve | c=De Boeck Supérieur | d=DL 2017
+215 a=1 volume (x-772 pages) | c=couverture illustrée en couleurs | d=24 cm
+700 3=031770290 | a=Rombaldi | b=Jean-Étienne | f=19..-.... | c=mathématicien | 4=070
+2505 9782225827334 occupied None record {'book_id': 2505, 'title': "Mathématiques générales pour l'agrégation", 'subtitle': None, 'authors': 'Patrice TAUVEL', 'publisher': 'Masson', 'edition_label': None, 'volume': None, 'publication_year': 1995, 'language': None, 'isbn': None, 'subject': 'Algèbre; géométrie', 'notes': None}
+9782225827334 PPN ['002596555']
+010 a=2-225-82733-8 | b=br. | d=240 FRF
+073 a=9782225827334
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Mathématiques générales pour l'agrégation | f=Patrice Tauvel,...
+214 a=Paris | a=Milan | a=Barcelone [etc.] | c=Masson | d=DL 1992
+215 a=1 vol. (IX-398 p.) | c=ill. | d=24 cm
+305 a=Autres tirages : 1993, 1995 (3e tirage corrigé)
+700 3=029307074 | a=Tauvel | b=Patrice | f=1950-2023 | c=mathématicien | 4=070
+2513 9782340030176 occupied None record {'book_id': 2513, 'title': "L'essentiel du programme de l'agrégation de mathématiques : Algèbre et analyse", 'subtitle': None, 'authors': 'Xavier CHARVET', 'publisher': 'Ellipses', 'edition_label': None, 'volume': None, 'publication_year': 2019, 'language': None, 'isbn': None, 'subject': 'Algèbre; analyse', 'notes': None}
+9782340030176 PPN ['236282883']
+010 a=978-2-3400-3017-6 | b=br.
+073 a=9782340030176
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=L'essentiel du programme de l'agrégation de mathématiques | e=algèbre & analyse | f=Xavier Charvet
+214 a=Paris | c=Ellipses
+214 d=C 2019
+215 a=1 vol. (517 p.) | c=couv. ill. en coul. | d=24 cm
+700 3=236283235 | a=Charvet | b=Xavier | f=1981-.... | 4=070

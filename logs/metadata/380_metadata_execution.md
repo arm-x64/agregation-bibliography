@@ -1,0 +1,6 @@
+- 2027-01-01 23:54:03 UTC — `bash scripts/bash/restore_380_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg380-metadata-review-final` started, base 8da3f64e27dbd85651d3b9b79e28b574d709832f.
+- Success: 4 ISBN additions only; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 6 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-01 23:54:25 UTC — validation exit 0. Reports retained in isolated scratch.
+- 2027-01-01 23:54:47 UTC — `bash scripts/bash/restore_380_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg380-metadata-review-final2` started, base 8da3f64e27dbd85651d3b9b79e28b574d709832f.
+- Success: 4 ISBN additions only; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 6 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-01 23:55:09 UTC — validation exit 0. Reports retained in isolated scratch.

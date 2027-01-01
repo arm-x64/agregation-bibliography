@@ -1,0 +1,22 @@
+agregation-enriched-2320-379.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/380_metadata.inc:47: ERROR:  380 metadata: identity or provenance mismatch
+psql:sql/data/380_metadata.inc:47: ERROR:  380 metadata: identity or provenance mismatch
+psql:sql/data/380_metadata.inc:63: ERROR:  380 metadata: ISBN collision
+psql:sql/data/380_metadata.inc:87: ERROR:  380 metadata: unexpected old values, entire batch cancelled
+188|9782311014006||
+2493|9782807314375|2017|
+2505|9782225827334|1995|
+2513|9782340030176|2019|
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/380_metadata.inc:87: ERROR:  380 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/380_metadata.inc:87: ERROR:  380 metadata: unexpected old values, entire batch cancelled
+380 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped
