@@ -1,0 +1,51 @@
+"""Checkpoint 355: 35 first and 20 independent next priority5 recommendations."""
+REVIEWED={}
+Q='data/review/isbn-queue-354.csv'
+N='data/original/pdf/github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.pdf'
+P='data/original/pdf/imo.universite-paris-saclay.fr__damien.thomine__fr__archives__Enseignement2223__AgregationInterne__InformationsRentree.pdf'
+def hold(i,reason,evidence=Q):
+    assert i not in REVIEWED
+    REVIEWED[i]=('HOLD_CONCRET',None,reason,evidence)
+def add(i,isbn,reason,evidence):
+    assert i not in REVIEWED
+    REVIEWED[i]=('AJOUT_355',isbn,reason,evidence)
+hold(1860,'Winskel multiples éditions et supports ; notices 218/1585/2925 relatives ; lien non discriminant.',N+' ; docs/354_metadata.md')
+hold(1861,'Foundations of Databases : PDF auteur et papier, ancre Koha Abiteboul réutilisée par 1869 pour autre ouvrage ; aucune manifestation exacte.',N+' ; https://webdam.inria.fr/Alice/')
+hold(1867,'Dowek Le Pommier, éditions papier 2007/2011/2018, numérique distinct.',N+' ; https://catalogue.bnf.fr/ark:/12148/cb42521448c ; https://catalogue.bnf.fr/ark:/12148/cb41002961s')
+hold(1868,'Temps des algorithmes papier 9782746511750, numérique distinct ; Koha 12126 inaccessible.',N+' ; https://www.leslibraires.ca/livres/le-temps-des-algorithmes-serge-abiteboul-9782746511750.html')
+hold(1869,'Bot papier 9782746517523 et numérique 9782746517547, ancre Koha réutilisée par 1861.',N+' ; https://www.decitre.fr/ebooks/le-bot-qui-murmurait-a-l-oreille-de-la-vieille-dame-et-autres-nouvelles-numeriques-9782746517547_9782746517547_1.html')
+hold(1870,'Recommandation Tarissan, lien bibliothèque inaccessible ; manifestation ou support exact non démontré.',N)
+hold(1871,'Lonchamp, éditeur papier et PDF distincts, référence sans support exact.',N+' ; https://www.dunod.com/sciences-techniques/introduction-aux-systemes-informatiques-architectures-composants-mise-en-oeuvre')
+hold(1872,'Schwarz Architecture des ordinateurs, candidat 9782212116359 ; lien Koha inaccessible, unicité de manifestation pas suffisamment établie.',N+' ; https://www.editions-eyrolles.com/livre/architecture-des-ordinateurs')
+hold(1873,'Cazes/Delacroix plusieurs éditions, dont 3e et 6e, support non discriminé.',N+' ; https://www.hachette.fr/livre/architecture-des-machines-et-des-systemes-informatiques-6e-ed-9782100779475/')
+add(1883,'9782744076527','Original Paris-Saclay p.4 mentionne explicitement illustrations en Scilab ; 2e édition 2013 Pearson, trois auteurs, contrairement aux anciennes illustrations Maple/Mathematica. Exemplaire Chlef exact ISBN et compte rendu contemporain APMEP, libraire confirme papier. Aucun équivalent présent ; ne pas déduire une copie individuelle ni modifier année/édition.',P+' ; https://bu.univ-chlef.dz/index.php?dcote=&id=53&lcote=3&location=1&lvl=section_see&main=0&nb_per_page_custom=100&nbr_lignes=1277&nc=0&page=7&plettreaut=&ssub=0 ; https://apmep.fr/Mathematiques-MPSI-PCSI%2C5281 ; https://www.eyrolles.com/Sciences/Livre/mathematiques-mpsi-pcsi-9782744076527/')
+hold(1884,'MP/MP* source Scilab mais manifestations documentées Maple/Mathematica et eText ; édition exacte non démontrée.',P+' ; https://lib.lagh-univ.dz/pmb/opac_css/index.php?id=42930&lvl=author_see')
+hold(1885,'Pearson L1, autres notices 376/1267, liste de crédits et édition non discriminées.',P)
+add(1887,'9782729809317','Auliac/Caby cours titre complet, quatre sources dont NewMegaMaths collection CAPES/Agrégation ; Ellipses seul broché 2002 documenté, IREM cite ISBN10 exact, Saïda exemplaire. Distinct du recueil exercices corrigés 1677. Recherche concurrente négative ; aucun équivalent présent.',P+' ; data/original/html/sites.google.com__view__newmegamaths__agregation.html ; https://www.editions-ellipses.fr/fr/accueil/846-analyse-pour-le-capes-et-l-agregation-interne-de-mathematiques-9782729809317.html ; https://math.univ-lyon1.fr/irem/spip.php?id_article=373&page=agrint_biblio ; https://adminbuc.univ-saida.dz/opac_css/index.php?id=26613&lvl=notice_display ; https://www.editions-ellipses.fr/fr/accueil/847-exercices-corriges-d-analyse-pour-le-capes-et-l-agregation-interne-9782729822644.html')
+hold(1889,'Dupont 2015/2020, notices 1046/2373 apparentées, support et édition non discriminés.',P+' ; docs/345_metadata.md')
+hold(1890,'Perrin Mathématiques d’école Cassini anciennes et nouvelles éditions 9782842250577/9782842251581, source générique.',P+' ; https://www.apmep.fr/MATHEMATIQUES-D-ECOLE-Nombres-9641 ; https://store.cassini.fr/img/catalogues/Catalogue-Cassini-2022-2023.pdf#page=25')
+hold(1891,'Lehman Cassini 2016 9782842252090 mais Belin ancienne manifestation ; source sans édition, corroboration institutionnelle ISBN Cassini insuffisante.',P+' ; https://cassini.fr/47-mathematiques-pour-l-etudiant-de-1re-annee.html ; https://mediatheque.ifs.sn/index.php?id=50412&lvl=notice_display')
+add(1892,'9782729893576','Quatre crédits et titre analyse exacts dans source originale ; Ellipses seul broché 1993 identifié, ENP quatre crédits et ISBN exact sur exemplaire imprimé. Recherche concurrente négative, aucune autre notice plausible ni ISBN équivalent ; pas de copie individuelle supposée.',P+' ; https://www.editions-ellipses.fr/fr/accueil/12465-manuel-de-mathematiques-superieures-mathematiques-superieures-analyse-9782729893576.html ; https://catalogue1.biblio.enp.edu.dz/index.php?id=2296&lvl=notice_display')
+hold(1897,'Boualem/Brouzet ISBN 9782100059409 déjà 1158 ; aucun transfert.',P+' ; '+Q)
+hold(1898,'Rombaldi plusieurs éditions et supports, 1693/1020/1701/2491.',P)
+hold(1902,'Ladegaillerie 9782729821982 déjà 2451, autres citations 103/1648/2018.',P+' ; '+Q)
+hold(1905,'Mazet titre abrégé licence/CAPES ; 1270 déjà 9782729846725, 2810 apparenté.',P+' ; '+Q)
+for i in range(1907,1911):hold(i,'Original agrège quatre tomes Algèbre-Analyse ; aucun numéro individuel discriminant, anciennes/nouvelles séries non concordantes.',P+' ; https://cassini.fr/img/compagnons/PLAN-FGN.pdf ; docs/337_subjects.md')
+for i in (1911,1912):hold(i,'Sorosina Système D séries multiples, numérotation non établie ; 2021/22 et 2074/75 apparentés.',P+' ; docs/337_subjects.md')
+hold(1913,'Moisan/Vernotte/Tosel ISBN 9782729891688 déjà 814 ; aucun transfert.',P+' ; '+Q)
+hold(1914,'Moisan/Vernotte/Tosel ISBN 9782729892937 déjà 815 ; aucun transfert.',P+' ; '+Q)
+for i in (1915,1916):hold(i,'Leichtnam/Schauer volume thématique établi, mais impressions 1982/1992 ISBN distincts ; aucune édition discriminante.',P+' ; https://catalogue.bnf.fr/ark%3A/12148/cb37700087f ; https://www.editions-ellipses.fr/fr/accueil/12224-excomath-polytens-t1-alg1-9782729888336.html')
+hold(1917,'Merlin Methodix, recommandation globale analyse/algèbre pour écrit ; plusieurs métiers et volumes, aucun ISBN unique.',P+' ; docs/337_subjects.md')
+for i in range(1918,1925):hold(i,'Source Attali/Guillard/Tissier groupe sept tomes, surtout géométrie ; séries algèbre/analyse/géométrie8 séparées, numérotation non unique, aucun ISBN individuel attribuable.',P+' ; https://catalogue.univ-mosta.dz/fst/index.php?id=167&lvl=coll_see ; https://bu.univ-chlef.dz/index.php?id=136&lvl=author_see')
+hold(1972,'Original dog.pdf bibliographie donne FGN Algèbre 3 2006, non 1 ; incohérence titre/volume, préserver.', 'data/original/pdf/jill-jenn.net___static__dog.pdf')
+hold(1979,'Original donne Nathanson 1996, titre exact mais Springer plusieurs supports ; pas de lien discriminant.', 'data/original/pdf/jill-jenn.net___static__dog.pdf')
+hold(2030,'Allaire/Kaber ISBN 9782729810016 déjà 1442 ; aucun transfert.')
+hold(2031,'Dupuy PDF recommande série Lascaux/Théodor sans volume ; 390/391/758 apparentés.')
+hold(2034,'Demailly références génériques, éditions et imprints différents, support non discriminé.')
+hold(2036,'Filbet papier/eISBN déjà 1215/651/981, édition non précisée.')
+hold(2051,'Meunier tome3 9782130496366 déjà 807 ; aucun transfert.')
+for i in (2052,2053):hold(i,'Blog 2018 Monier 5e édition globalement livres de prépa ; aucun titre/volume/filière individuel déterminable.')
+hold(2068,'Daniel Li première/seconde édition distinctes, source générique ; historique 069.')
+hold(2069,'Daniel Li Intégration titre abrégé, 358 apparenté ; historique 069/353.')
+for i in (2074,2075):hold(i,'Blog dit seulement les deux Sorosina, autres 2021/22 et 1670/1687, aucun titre/édition/support déterminable.')
+for i in (2080,2081,2082):hold(i,'Blog dit les quatre De Boeck orange, liste Rodot/Antonini/Costantini/Basbois ; titres complets/volumes absents, 944–947 et 1675/1676/2422/2485 apparentés.')
