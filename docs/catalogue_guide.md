@@ -25,9 +25,18 @@
 | [Before edition review](../dump/agregation-enriched-2320-337.dump) · [SHA-256](../dump/agregation-enriched-2320-337.dump.sha256) | 2,320 | [Step 337 subjects](337_subjects.md) and [functional analysis paths](337_study_paths.md): 39 classifications and twelve edges. |
 | [Previous catalogue](../dump/agregation-enriched-2320-338.dump) · [SHA-256](../dump/agregation-enriched-2320-338.dump.sha256) | 2,320 | [Step 338 metadata](338_metadata.md) and [topology paths](338_study_paths.md): 14 ISBNs, one year and eight edges. |
 | [Previous catalogue](../dump/agregation-enriched-2320-339.dump) · [SHA-256](../dump/agregation-enriched-2320-339.dump.sha256) | 2,320 | [Step 339 metadata](339_metadata.md): 13 ISBNs, graph unchanged. |
-| [Current catalogue](../dump/agregation-enriched-2320-340.dump) · [SHA-256](../dump/agregation-enriched-2320-340.dump.sha256) | 2,320 | [Step 340 metadata](340_metadata.md): four ISBNs and nine edition labels, graph unchanged. |
+| [Step 340 catalogue](../dump/agregation-enriched-2320-340.dump) · [SHA-256](../dump/agregation-enriched-2320-340.dump.sha256) | 2,320 | [Step 340 metadata](340_metadata.md): four ISBNs and nine edition labels, graph unchanged. |
+| [Current catalogue](../dump/agregation-enriched-2320-341.dump) · [SHA-256](../dump/agregation-enriched-2320-341.dump.sha256) | 2,320 | [Step 341 metadata](341_metadata.md): six ISBNs, three years and six edition labels; graph unchanged. [Non-destructive duplicate review](341_duplicate_audit.md). |
 
-Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 340. Expect 2,320 records, 3,092 import rows, 3,221 citations, 564 inventory rows, 1,236 copies, 1,222 authors and 3,884 credits. The [graph test](../scripts/tests/338_dependency_cycles.sql) checks all 107 dependencies, the study order and cycle protection.
+Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 341. Expect 2,320 records, 3,092 import rows, 3,221 citations, 564 inventory rows, 1,236 copies, 1,222 authors and 3,884 credits. The [graph test](../scripts/tests/338_dependency_cycles.sql) checks all 107 dependencies, the study order and cycle protection.
+
+## Rebuild step 341 from step 340
+
+Run the [publication test and export driver](../scripts/bash/restore_341_publish_test.sh) from the root with PostgreSQL 17, Bash, GNU tools, locale C.utf8, port 55462 free and a new directory. It restores 340, checks all 23 baseline fingerprints, previews and applies the metadata lot, checks 21 protected fingerprints including every dependency and all unaffected catalogue fields, reverses and replays the lot, and restores the new archive independently. See the [publication log](../logs/metadata/341_execution.md) and [metadata log](../logs/metadata/341_metadata_execution.md).
+
+```sh
+bash scripts/bash/restore_341_publish_test.sh /usr/lib/postgresql/17/bin ../test341
+```
 
 ## Rebuild step 340 from step 339
 

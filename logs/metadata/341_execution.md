@@ -1,0 +1,5 @@
+- 2027-01-01 17:15:25 UTC — `python3 -B scripts/review/341_duplicate_audit.py ../catalogue340-root.json data/review/duplicates-341.csv` (projection 340 SHA vérifié, lecture seule), exit 0. Rapport: ../341-duplicate-audit.txt.
+- 2027-01-01 17:16:34 UTC — `python3 -B scripts/review/341_duplicate_priority.py data/review/duplicates-341.csv data/review/duplicates-341-priority.csv` (lecture seule), exit 0. Rapport: ../341-duplicate-priority.txt.
+- 2027-01-01 17:19:20 UTC — `bash scripts/bash/restore_341_publish_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/test341-publish` started, base f539e6d90409ba68046b847b9484cb8efb341045.
+- Success: 21 protected fingerprints including dependency; exact preview/apply, rollback and replay, unaffected fields unchanged, independent restore and undo to 340, all 23 baseline fingerprints matched. SHA-256: fe594b9d582fcd3450d9a465bec694cc1e4b46de43375d693f3d0eab9e73a86f  agregation-enriched-2320-341.dump.
+- 2027-01-01 17:19:38 UTC — publication validation exit 0. Reports retained in isolated scratch.
