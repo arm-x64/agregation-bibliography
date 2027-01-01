@@ -1,0 +1,11 @@
+# Checkpoint 332 — troisième lot de domaines
+
+- 2027-01-01 14:27:28 UTC — `python3 -B scripts/review/subjects_332.py /tmp/331-invariant.fun-catalogue.json data/review/domaines-332.csv`: exit 0. 351 d80c8d60cc1ac455a49be95c88768714987e2fa394877bb349c2f0671cf9d6fd ISBN absents : 275
+- 2027-01-01 14:28:10 UTC — correction de la revue (cas génériques douteux retirés ou précisés et titres explicites des nouvelles cibles du graphe inclus), `python3 -B scripts/review/subjects_332.py /tmp/331-invariant.fun-catalogue.json data/review/domaines-332.csv`: exit 0. 347 79089d3638f6a2f14a430af75f7f4f5aa96793d601c25933501bb3f0180ca489 ISBN absents : 273
+- 2027-01-01 14:28:52 UTC — `bash scripts/bash/restore_332_subjects_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/test332subject` started, base f8c8871cbc4b418975d2c00cc9d8238b3d460608.
+- Success: 347 subjects; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph 90 pairs/depth 6, 4 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-01 14:29:14 UTC — validation exit 0. Reports retained in isolated scratch.
+- 2027-01-01 14:29:55 UTC — précision des termes d’algèbre (anneaux seuls distingués des modules et des corps non commutatifs), `python3 -B scripts/review/subjects_332.py /tmp/331-invariant.fun-catalogue.json data/review/domaines-332.csv`: exit 0. 347 b389d43a4e59fd1bfb80e5b800e7f8373ed5ab618fb461e70553d6ff1dae9de0 ISBN absents : 273
+- 2027-01-01 14:29:55 UTC — `bash scripts/bash/restore_332_subjects_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/test332subject-final` started, base f8c8871cbc4b418975d2c00cc9d8238b3d460608.
+- Success: 347 subjects; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph 90 pairs/depth 6, 4 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-01 14:30:18 UTC — validation exit 0. Reports retained in isolated scratch.

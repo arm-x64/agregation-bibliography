@@ -1,0 +1,348 @@
+book_id,title,subtitle,authors,publisher,publication_year,edition_label,volume,isbn,subject,proposed_subject,evidence
+5,Analyse numérique et optimisation : une introduction à la modélisation mathématique et à la simulation numérique,,Grégoire ALLAIRE,,,,,,,Analyse numérique; optimisation,Titre/sous-titre/volume du catalogue 331 : Analyse numérique et optimisation : une introduction à la modélisation mathématique et à la simulation numérique
+12,"Cours de mathématiques, tome 1 : Algèbre",,Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX,,,,,,,Algèbre,"Titre/sous-titre/volume du catalogue 331 : Cours de mathématiques, tome 1 : Algèbre"
+19,Probabilités,,Philippe BARBE; Michel LEDOUX,,,,,,,Probabilités,Titre/sous-titre/volume du catalogue 331 : Probabilités
+20,Analyse complexe et équations différentielles,,Luís BARREIRA,EDP Sciences,2011,,,,,Analyse complexe; équations différentielles,Titre/sous-titre/volume du catalogue 331 : Analyse complexe et équations différentielles
+24,Combinatoire,,Claude BERGE,,,,,,,Combinatoire,Titre/sous-titre/volume du catalogue 331 : Combinatoire
+25,Geometry I and II,,Marcel BERGER,Springer,,,,,,Géométrie,Titre/sous-titre/volume du catalogue 331 : Geometry I and II
+26,Algebraic graph theory,,Norman L. BIGGS,Cambridge University Press,,,,,,Combinatoire; théorie des graphes,Titre/sous-titre/volume du catalogue 331 : Algebraic graph theory
+27,Probality and measure,,Patrick BILLINGSLEY,,,,,,,Mesure et intégration; probabilités,Titre/sous-titre/volume du catalogue 331 : Probality and measure
+30,Analyse fonctionelle,,Haïm BRÉZIS,,,,,,,Analyse fonctionnelle,Titre/sous-titre/volume du catalogue 331 : Analyse fonctionelle
+33,Elements de théorie des anneaux,,Josette CALAIS,,,,,,,Algèbre; anneaux,Titre/sous-titre/volume du catalogue 331 : Elements de théorie des anneaux
+37,Differential Geometry of curves and surfaces,,Manfredo P. DO CARMO,,,,,,,Géométrie différentielle,Titre/sous-titre/volume du catalogue 331 : Differential Geometry of curves and surfaces
+38,Théorie des fonctions analytiques d'une ou plusieurs variables complexes,,Henri CARTAN,,,,,,,Analyse complexe,Titre/sous-titre/volume du catalogue 331 : Théorie des fonctions analytiques d'une ou plusieurs variables complexes
+41,Exercices pour l'agrégation - Analyse 1,,Antoine CHAMBERT-LOIR,,,,,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Exercices pour l'agrégation - Analyse 1
+42,Exercices pour l'agrégation - Analyse 2,,Antoine CHAMBERT-LOIR,,,,,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Exercices pour l'agrégation - Analyse 2
+43,Exercices pour l'agrégation - Analyse 3,,Antoine CHAMBERT-LOIR,,,,,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Exercices pour l'agrégation - Analyse 3
+47,Algebraic number theory,,Henri COHEN,,,,,,,Théorie des nombres,Titre/sous-titre/volume du catalogue 331 : Algebraic number theory
+48,Measure Theory,,Donald L. COHN,Birkhäuser,,,,,,Mesure et intégration,Titre/sous-titre/volume du catalogue 331 : Measure Theory
+56,Analyse numérique et équation différentielle,,Jean-Pierre DEMAILLY,,,,,,,Analyse numérique; équations différentielles,Titre/sous-titre/volume du catalogue 331 : Analyse numérique et équation différentielle
+58,Convexité dans les espaces fonctionnels,,Françoise DEMENGEL; Gilbert DEMENGEL,Ellipses,,,,,,Analyse fonctionnelle,Titre/sous-titre/volume du catalogue 331 : Convexité dans les espaces fonctionnels
+60,Analyse numérique des EDP,,Laurent DI MENZA,Cassini,,,,,,Équations aux dérivées partielles; analyse numérique,Titre/sous-titre/volume du catalogue 331 : Analyse numérique des EDP
+62,Probability : Theory and examples,,Rick DURRETT,,,,,,,Probabilités,Titre/sous-titre/volume du catalogue 331 : Probability : Theory and examples
+63,Fourier Series and integrals,,Harry DYM; Henry P. MCKEAN,Academic Press,,,,,,Analyse de Fourier,Titre/sous-titre/volume du catalogue 331 : Fourier Series and integrals
+79,Algèbre et géométrie,,Jean FRESNEL; Michel MATIGNON,Hermann,,,,,,Algèbre; géométrie,Titre/sous-titre/volume du catalogue 331 : Algèbre et géométrie
+81,The theory of matrices,,Félix R. GANTMACHER,,,,,,,Algèbre linéaire,Titre/sous-titre/volume du catalogue 331 : The theory of matrices
+85,Thèmes de géométrie,,Rémi GOBLOT,Masson,,,,,,Géométrie,Titre/sous-titre/volume du catalogue 331 : Thèmes de géométrie
+87,Topologie et analyse fonctionnelle,,Stéphane GONNORD; Nicolas TOSEL,Ellipses,1996,,,,,Topologie; analyse fonctionnelle,Titre/sous-titre/volume du catalogue 331 : Topologie et analyse fonctionnelle
+90,Equation différentielle,,Stéphane GOURMELEN,Hermann,,,,,,Équations différentielles,Titre/sous-titre/volume du catalogue 331 : Equation différentielle
+94,Topologie générale et espaces normés,,Nawfal EL HAGE HASSAN,Dunod,,,,,,Topologie,Titre/sous-titre/volume du catalogue 331 : Topologie générale et espaces normés
+96,Analyse numérique,,Bernard HÉRON; Françoise ISSARD-ROCH; Colette PICARD,Dunod,,,,,,Analyse numérique,Titre/sous-titre/volume du catalogue 331 : Analyse numérique
+97,Arithmetics,,Marc HINDRY,Springer,2011,,,,,Théorie des nombres,Titre/sous-titre/volume du catalogue 331 : Arithmetics
+98,Elements d'analyse fonctionnelle cours et exercises avec réponses,,Francis HIRSCH; Gilles LACOMBE,,,,,,,Analyse fonctionnelle,Titre/sous-titre/volume du catalogue 331 : Elements d'analyse fonctionnelle cours et exercises avec réponses
+101,Complex Algebraic Curves,,Frances KIRWAN,Cambridge University Press,,,,,,Géométrie algébrique,Titre/sous-titre/volume du catalogue 331 : Complex Algebraic Curves
+102,Un bref aperçu de la géométrie projective,,Benoît KLOECKNER,,,,,,,Géométrie projective,"Titre/sous-titre/volume du catalogue 331 : Un bref aperçu de la géométrie projective ; Auteur, manuscrit (manifestation incertaine): https://perso.math.u-pem.fr/kloeckner.benoit/cours/Livre-geoproj2009.pdf#page=7"
+103,Géométrie,,Yves LADEGAILLERIE,Ellipses,,,,,,Géométrie,Titre/sous-titre/volume du catalogue 331 : Géométrie
+106,Calcul différentiel et intégral,,François LAUDENBACH,Éditions de l'École polytechnique,,,,,,Calcul différentiel; calcul intégral,Titre/sous-titre/volume du catalogue 331 : Calcul différentiel et intégral
+108,Oraux X-ENS Analyse,,Éric LEICHTNAM,,,,,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Oraux X-ENS Analyse
+109,Oraux X-ENS Algèbre,,Éric LEICHTNAM,,,,,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Oraux X-ENS Algèbre
+111,Developpements d'analyse,,Karine MADÈRE,Ellipses,,,,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Developpements d'analyse
+114,Mathématiques analyse L3,,Jean-Pierre MARCO; Hakim BOUMAZA; Benjamin COLLAS; Stéphane COLLION; Marie DELLINGER; Zoé FAGET; Laurent LAZZARINI; Florent SCHAFFHAUSER,Pearson Éducation,,,,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Mathématiques analyse L3
+118,Elements de géométrie,,Rached MNEIMNÉ,,,,,,,Géométrie,Titre/sous-titre/volume du catalogue 331 : Elements de géométrie
+119,Elementary methods in number theory,,Melvyn B. NATHANSON,Springer,,,,,,Théorie des nombres,Titre/sous-titre/volume du catalogue 331 : Elementary methods in number theory
+129,Géométrie algébrique,,Daniel PERRIN,,,,,,,Géométrie algébrique,Titre/sous-titre/volume du catalogue 331 : Géométrie algébrique
+130,Algèbre discrète de la transformée de Fourier,,Gabriel PEYRÉ,Ellipses,,,,,,Analyse de Fourier,Titre/sous-titre/volume du catalogue 331 : Algèbre discrète de la transformée de Fourier
+145,Equations différentielles,,Maurice ROSEAU,,,,,,,Équations différentielles,Titre/sous-titre/volume du catalogue 331 : Equations différentielles
+148,Real analysis,,Halsey L. ROYDEN,,,,,,,Analyse réelle,Titre/sous-titre/volume du catalogue 331 : Real analysis
+150,Analyse fonctionnelle,,Walter RUDIN,,,,,,,Analyse fonctionnelle,Titre/sous-titre/volume du catalogue 331 : Analyse fonctionnelle
+151,Principes d'analyse mathématiques,,Walter RUDIN,,,,,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Principes d'analyse mathématiques
+154,Algorithmes fondamentaux,,Philippe SAUX PICART,Ellipses,,,,,,Informatique > Algorithmique,Titre/sous-titre/volume du catalogue 331 : Algorithmes fondamentaux
+158,Matrices,,Denis SERRE,,,,,,,Algèbre linéaire,Titre/sous-titre/volume du catalogue 331 : Matrices
+159,Matrices (2ème édition anglaise),,Denis SERRE,Springer,2010,2nd edition,,,,Algèbre linéaire,Titre/sous-titre/volume du catalogue 331 : Matrices (2ème édition anglaise)
+165,Functional Analysis,,Elias M. STEIN; Rami SHAKARCHI,Princeton University Press,,,,,,Analyse fonctionnelle,Titre/sous-titre/volume du catalogue 331 : Functional Analysis
+168,Géométrie,,Patrice TAUVEL,,,,,,,Géométrie,Titre/sous-titre/volume du catalogue 331 : Géométrie
+170,Introduction à la théorie analytique et probabiliste des nombres,,Gérald TENENBAUM,,,,,,,Théorie des nombres,Titre/sous-titre/volume du catalogue 331 : Introduction à la théorie analytique et probabiliste des nombres
+171,Analyse mathématique,,Frédéric TESTARD,Calvage & Mounet,2012,,,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Analyse mathématique
+173,Topologie. Espaces fonctionnels,,Claude TISSERON,Hermann,,,,,,Topologie; analyse fonctionnelle,Titre/sous-titre/volume du catalogue 331 : Topologie. Espaces fonctionnels
+177,Cours de cryptographie,,Gilles ZÉMOR,Cassini,,,,,,Cryptographie,Titre/sous-titre/volume du catalogue 331 : Cours de cryptographie
+178,Elements d'analyse pour l'agrégation,,Claude ZUILY,,,,,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Elements d'analyse pour l'agrégation
+189,Logique pour l'informatique,,Serenella CERRITO,Vuibert,,,,,,Informatique > Logique et théorie des preuves,Titre/sous-titre/volume du catalogue 331 : Logique pour l'informatique
+190,Logique mathématique Tome 1,,René CORI; Daniel LASCAR,,,,,,,Logique mathématique,Titre/sous-titre/volume du catalogue 331 : Logique mathématique Tome 1
+191,Logique mathématique Tome 2,,René CORI; Daniel LASCAR,,,,,,,Logique mathématique,Titre/sous-titre/volume du catalogue 331 : Logique mathématique Tome 2
+192,Introduction à l'algorithmique,,Thomas H. CORMEN; Charles E. LEISERSON; Ronald L. RIVEST; Clifford STEIN,Dunod,,,,,,Informatique > Algorithmique,Titre/sous-titre/volume du catalogue 331 : Introduction à l'algorithmique
+194,Algorithms on string,,Maxime CROCHEMORE; Christophe HANCART; Thierry LECROQ,Cambridge University Press,,,,,,Informatique > Algorithmique du texte,Titre/sous-titre/volume du catalogue 331 : Algorithms on string
+195,Algorithms,,Sanjoy DASGUPTA; Christos H. PAPADIMITRIOU; Umesh V. VAZIRANI,McGraw-Hill,,,,,,Informatique > Algorithmique,Titre/sous-titre/volume du catalogue 331 : Algorithms
+196,Introduction à la logique,,René DAVID; Karim NOUR; Christophe RAFFALLI,Dunod,,,,,,Logique,Titre/sous-titre/volume du catalogue 331 : Introduction à la logique
+201,Types de données et algorithmes,,Christine FROIDEVAUX; Marie-Claude GAUDEL; Michèle SORIA,,,,,,,Informatique > Algorithmique,Titre/sous-titre/volume du catalogue 331 : Types de données et algorithmes
+205,Algorithm Design,,Jon KLEINBERG; Éva TARDOS,,,,,,,Informatique > Algorithmique,Titre/sous-titre/volume du catalogue 331 : Algorithm Design
+207,Algorithmique parallèle,,Arnaud LEGRAND; Yves ROBERT,Dunod,,,,,,Informatique > Algorithmique,Titre/sous-titre/volume du catalogue 331 : Algorithmique parallèle
+208,The design and analysis of algorithms,,Anany LEVITIN,,,,,,,Informatique > Algorithmique,Titre/sous-titre/volume du catalogue 331 : The design and analysis of algorithms
+209,Algorithms from P to NP,,Bernard M. E. MORET; Henry D. SHAPIRO,Benjamin/Cummings,,,,,,Informatique > Algorithmique,Titre/sous-titre/volume du catalogue 331 : Algorithms from P to NP
+211,Optimisation combinatoire,Concepts fondamentaux,Vangelis Th. PASCHOS,Hermès Science,,,1,,,Optimisation,Titre/sous-titre/volume du catalogue 331 : Optimisation combinatoire — Concepts fondamentaux — 1
+213,Number Theory in Function Fields,,Michael ROSEN,Springer,,,,,,Théorie des nombres,Titre/sous-titre/volume du catalogue 331 : Number Theory in Function Fields
+220,Topology,,James DUGUNDJI,,,,,,,Topologie,Titre/sous-titre/volume du catalogue 331 : Topology
+221,Algorithms and complexity,,Herbert S. WILF,,,,,,,Informatique > Algorithmique,Titre/sous-titre/volume du catalogue 331 : Algorithms and complexity
+222,Eléments d'algorithmique,,Danièle BEAUQUIER; Jean BERSTEL; Philippe CHRÉTIENNE,,,,,,,Informatique > Algorithmique,Titre/sous-titre/volume du catalogue 331 : Eléments d'algorithmique
+224,"Logique, réduction, résolution",,Michel DEMAZURE; René LALEMENT,Masson,1990,,,,,Logique,"Titre/sous-titre/volume du catalogue 331 : Logique, réduction, résolution"
+225,An Introduction to the Analysis of Algorithms,,Robert SEDGEWICK; Philippe FLAJOLET,Addison-Wesley,,,,,,Informatique > Algorithmique,Titre/sous-titre/volume du catalogue 331 : An Introduction to the Analysis of Algorithms
+226,Flexible Pattern Matching in Strings,,Gonzalo NAVARRO; Mathieu RAFFINOT,Cambridge University Press,,,,,,Informatique > Algorithmique du texte,Titre/sous-titre/volume du catalogue 331 : Flexible Pattern Matching in Strings
+229,Logique et fondements de l'informatique,,Michel DE ROUGEMONT; Richard LASSAIGNE,Hermès,,,,,,Informatique > Logique et théorie des preuves,Titre/sous-titre/volume du catalogue 331 : Logique et fondements de l'informatique
+230,The Design and Analysis of Algorithms,,Dexter KOZEN,Springer,,,,,,Informatique > Algorithmique,Titre/sous-titre/volume du catalogue 331 : The Design and Analysis of Algorithms
+231,Invitation to Fixed Parameter Algorithms,,Rolf NIEDERMEIER,Oxford University Press,,,,,,Informatique > Algorithmique,Titre/sous-titre/volume du catalogue 331 : Invitation to Fixed Parameter Algorithms
+234,Algèbre Géométrique,,Emil ARTIN,,,,,,,Algèbre; géométrie,Titre/sous-titre/volume du catalogue 331 : Algèbre Géométrique
+235,Algèbre MPSI: cours et 700 exercices corrigés,,Jean-Marie MONIER,Dunod,,,,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Algèbre MPSI: cours et 700 exercices corrigés
+238,Visual Complex Analysis,,Tristan NEEDHAM,Oxford University Press,,,,,,Analyse complexe,Titre/sous-titre/volume du catalogue 331 : Visual Complex Analysis
+239,"Topologie et analyse, 3ème année",,Georges SKANDALIS,Dunod,,,,,,Topologie; analyse,"Titre/sous-titre/volume du catalogue 331 : Topologie et analyse, 3ème année"
+240,Complex Analysis: an introduction to the theory of analytic functions,,Lars V. AHLFORS,McGraw-Hill,,,,,,Analyse complexe,Titre/sous-titre/volume du catalogue 331 : Complex Analysis: an introduction to the theory of analytic functions
+241,Analyse  complexe,,Pierre DOLBEAULT,Masson,,,,,,Analyse complexe,Titre/sous-titre/volume du catalogue 331 : Analyse  complexe
+244,Cours d'analyse,,Jean-Michel BONY,Éditions de l’X,,,,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Cours d'analyse
+247,Les isomorphismes exceptionnels entre les groupes classiques finis,,Jean DIEUDONNÉ,,1954,,,,,Théorie des groupes,Titre/sous-titre/volume du catalogue 331 : Les isomorphismes exceptionnels entre les groupes classiques finis
+253,Cours d'algèbre,,Renée ELKIK,Ellipses,,,,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Cours d'algèbre
+255,"Cours de calcul formel. Corps finis, systèmes polynomiaux, applications",,Philippe SAUX PICART; Éric RANNOU,Ellipses,,,,,,Algèbre; calcul formel,"Titre/sous-titre/volume du catalogue 331 : Cours de calcul formel. Corps finis, systèmes polynomiaux, applications"
+256,Cours de mathématiques pures et appliquées. Volume 1 : Algèbre et géométrie,,Jean-Pierre RAMIS; André WARUSFEL; François MOULIN et al.,De Boeck,,,,,,Algèbre; géométrie,Titre/sous-titre/volume du catalogue 331 : Cours de mathématiques pures et appliquées. Volume 1 : Algèbre et géométrie
+257,Statistique mathématique,,Benoît CADRE; Céline VIAL,Ellipses,,,,,,Statistique mathématique,Titre/sous-titre/volume du catalogue 331 : Statistique mathématique
+260,"Distributions, analyse de Fourier et transformation de Laplace",,Ahmed LESFARI,Ellipses,,,,,,Analyse de Fourier,"Titre/sous-titre/volume du catalogue 331 : Distributions, analyse de Fourier et transformation de Laplace"
+262,Invitation à l'algèbre,,Alain JEANNERET; Daniel LINES,Cépaduès,,,,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Invitation à l'algèbre
+263,Corps Finis,,Dany-Jack MERCIER,,,,,,,Algèbre; théorie des corps,Titre/sous-titre/volume du catalogue 331 : Corps Finis
+264,Extension de Corps - Théorie de Galois,,Josette CALAIS,Ellipses,,,,,,Algèbre; théorie des corps,Titre/sous-titre/volume du catalogue 331 : Extension de Corps - Théorie de Galois
+267,Algèbre linéaire réduction des endomorphismes,,Roger MANSUY; Rached MNEIMNÉ,,,,,,,Algèbre linéaire,Titre/sous-titre/volume du catalogue 331 : Algèbre linéaire réduction des endomorphismes
+268,Modules sur les anneaux commutatifs: Cours et exercices,,Claude QUITTÉ; Gema-Maria DÍAZ-TOCA; Henri LOMBARDI,Calvage & Mounet,,,,,,Algèbre; anneaux et modules,Titre/sous-titre/volume du catalogue 331 : Modules sur les anneaux commutatifs: Cours et exercices
+273,Exercices de probabilités,,Marie COTTRELL; Valentine GENON-CATALOT; Christian DUHAMEL; Thierry MEYRE,Cassini,,,,,,Probabilités,Titre/sous-titre/volume du catalogue 331 : Exercices de probabilités
+274,Cours d'analyse fonctionnelle,,Daniel LI,Ellipses,,,,,,Analyse fonctionnelle,Titre/sous-titre/volume du catalogue 331 : Cours d'analyse fonctionnelle
+275,Lambda Calculus With Types,,Henk BARENDREGT,,,,,,,Informatique > Lambda-calcul,Titre/sous-titre/volume du catalogue 331 : Lambda Calculus With Types
+280,Topologie générale et analyse fonctionnelle,,Laurent SCHWARTZ,Hermann,,,,,,Topologie; analyse fonctionnelle,Titre/sous-titre/volume du catalogue 331 : Topologie générale et analyse fonctionnelle
+281,Algèbre à l'agrégation,,Lucie JACQUET-MALO,Ellipses,,,,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Algèbre à l'agrégation
+289,Calcul différentiel (ellipses),,Gilles CHRISTOL; Anne COT; Charles-Michel MARLE,Ellipses,,,,,,Calcul différentiel,Titre/sous-titre/volume du catalogue 331 : Calcul différentiel (ellipses)
+291,Théorie des probabilités,,Bernard CANDELPERGHER,Calvage & Mounet,,,,,,Probabilités,Titre/sous-titre/volume du catalogue 331 : Théorie des probabilités
+293,Arithmétique,,François LIRET,Dunod,,,,,,Théorie des nombres,Titre/sous-titre/volume du catalogue 331 : Arithmétique
+296,Analyse complexe et applications,,Martine QUEFFÉLEC; Hervé QUEFFÉLEC,Calvage & Mounet,,,,,,Analyse complexe,Titre/sous-titre/volume du catalogue 331 : Analyse complexe et applications
+298,Algèbre : le grand combat: Cours et exercices,,Grégory BERHUY,Calvage & Mounet,,,,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Algèbre : le grand combat: Cours et exercices
+302,"A Guide to Algorithm Design: Paradigms, Methods, and Complexity Analysis",,Anne BENOÎT; Yves ROBERT; Frédéric VIVIEN,CRC Press,,,,,,Informatique > Algorithmique,"Titre/sous-titre/volume du catalogue 331 : A Guide to Algorithm Design: Paradigms, Methods, and Complexity Analysis"
+305,Cours de mathématiques spéciales tome 2 : algèbre et applications à la géométrie,,Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX,,,,,,,Algèbre; géométrie,Titre/sous-titre/volume du catalogue 331 : Cours de mathématiques spéciales tome 2 : algèbre et applications à la géométrie
+308,Algèbre et calcul formel,,Loïc FOISSY; Alain NINET,Ellipses,,,,,,Algèbre; calcul formel,Titre/sous-titre/volume du catalogue 331 : Algèbre et calcul formel
+309,Number Theory,,George E. ANDREWS,,,,,,,Théorie des nombres,Titre/sous-titre/volume du catalogue 331 : Number Theory
+311,L'essentiel en théorie des probabilités,,Jean JACOD; Philip PROTTER,Cassini,,,,,,Probabilités,Titre/sous-titre/volume du catalogue 331 : L'essentiel en théorie des probabilités
+315,La géométrie des nombres complexes,,Jean TRIGNAN,Bréal,,,,,,Géométrie,Titre/sous-titre/volume du catalogue 331 : La géométrie des nombres complexes
+318,Dualité en algèbre linéaire,,Dany-Jack MERCIER,,,,,,,Algèbre linéaire,Titre/sous-titre/volume du catalogue 331 : Dualité en algèbre linéaire
+320,"Méthodes numériques : Algorithmes, analyse et applications",,Alfio QUARTERONI; Riccardo SACCO; Fausto SALERI,Springer,,,,,,Analyse numérique,"Titre/sous-titre/volume du catalogue 331 : Méthodes numériques : Algorithmes, analyse et applications"
+322,Géométrie élémentaire,,Bernard TRUFFAULT,Ellipses,,,,,,Géométrie,Titre/sous-titre/volume du catalogue 331 : Géométrie élémentaire
+323,"Cours de mathématiques, topologie et éléments d'analyse Tome 3",,Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX,,,,,,,Topologie; analyse,"Titre/sous-titre/volume du catalogue 331 : Cours de mathématiques, topologie et éléments d'analyse Tome 3"
+329,Théorie des groupes (bis),,Jean DELCOURT,,,,,,,Théorie des groupes,Titre/sous-titre/volume du catalogue 331 : Théorie des groupes (bis)
+330,Cours de Mathématiques - 1 Algèbre,,Jean-Marie ARNAUDIÈS; Henri FRAYSSE,,,,,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Cours de Mathématiques - 1 Algèbre
+332,"Analyse (capes externe, agreg interne)",,Ariel DUFETEL,Vuibert,,,,,,Analyse,"Titre/sous-titre/volume du catalogue 331 : Analyse (capes externe, agreg interne)"
+333,Probabilités et statistiques pour l'épreuvre de modélisation à l'agrégation de mathématiques,,Marie-Line CHABANOL; Jean-Jacques RUCH,Ellipses,,,,,,Probabilités; statistique mathématique,Titre/sous-titre/volume du catalogue 331 : Probabilités et statistiques pour l'épreuvre de modélisation à l'agrégation de mathématiques
+338,Algèbre fondamentale - Arithmétique,,Georges GRAS; Marie-Nicole GRAS,Ellipses,,,,,,Théorie des nombres,Titre/sous-titre/volume du catalogue 331 : Algèbre fondamentale - Arithmétique
+339,Partial differential equations.,,Jeffrey RAUCH,Springer,,,,,,Équations aux dérivées partielles,Titre/sous-titre/volume du catalogue 331 : Partial differential equations.
+340,Probabilités et processus stochastiques,,Olivier GARET,,,,,,,Probabilités; processus stochastiques,Titre/sous-titre/volume du catalogue 331 : Probabilités et processus stochastiques
+345,Exercices corrigés de théorie analytique et probabiliste des nombres,,Gérald TENENBAUM; Jie WU,Société Mathématique de France,,,,,,Théorie des nombres,Titre/sous-titre/volume du catalogue 331 : Exercices corrigés de théorie analytique et probabiliste des nombres
+347,Topologie et analyse fonctionelle,,Claude WAGSCHAL,Hermann,,,,,,Topologie; analyse fonctionnelle,Titre/sous-titre/volume du catalogue 331 : Topologie et analyse fonctionelle
+348,Analyse mathématique,,Denis CHOIMET; Hervé QUEFFÉLEC,Calvage & Mounet,2009,,,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Analyse mathématique
+352,"Anneaux, corps, résultants",,Félix ULMER,Ellipses,,,,,,Algèbre,"Titre/sous-titre/volume du catalogue 331 : Anneaux, corps, résultants"
+357,Fourier Analysis,,Elias M. STEIN; Rami SHAKARCHI,Princeton University Press,,,,,,Analyse de Fourier,Titre/sous-titre/volume du catalogue 331 : Fourier Analysis
+358,Intégration et applications,,Daniel LI,Ellipses,,,,,,Mesure et intégration,Titre/sous-titre/volume du catalogue 331 : Intégration et applications
+360,Introduction to Lie Algebras and Representation Theory,,James E. HUMPHREYS,Springer,,,,,,Algèbre; groupes de Lie,Titre/sous-titre/volume du catalogue 331 : Introduction to Lie Algebras and Representation Theory
+361,Algèbre et probabilités,,Xavier GOURDON,Ellipses,,,,,,Algèbre; probabilités,Titre/sous-titre/volume du catalogue 331 : Algèbre et probabilités
+362,"Cours de mathématiques, Tome 4 : Algèbre bilinéaire et géométrie",,Jean-Marie ARNAUDIÈS; Henri FRAYSSE,,,,,,,Algèbre; géométrie,"Titre/sous-titre/volume du catalogue 331 : Cours de mathématiques, Tome 4 : Algèbre bilinéaire et géométrie"
+363,Calcul différentiel et calcul intégral,,Marc CHAPERON,Dunod,,,,,,Calcul différentiel; calcul intégral,Titre/sous-titre/volume du catalogue 331 : Calcul différentiel et calcul intégral
+368,Analyse numérique matricielle,,Luca AMODEI; Jean-Pierre DEDIEU,Dunod,,,,,,Analyse numérique,Titre/sous-titre/volume du catalogue 331 : Analyse numérique matricielle
+369,"Algèbre, vol. 2. Groupes",,Aviva SZPIRGLAS,Cassini,,,,,,Théorie des groupes,"Titre/sous-titre/volume du catalogue 331 : Algèbre, vol. 2. Groupes"
+373,Algèbre 3,,François ARNAULT; Gilles BAILLY-MAÎTRE; Yves BENJAMIN; Philippe DU BOIS; Lionel DUCOS; Aurélien GALATEAU; Henri LOMBARDI; Cécile POIRIER; Claude QUITTÉ; Maxime REBOUT; Matthieu ROMAGNY; Julien ROQUES; Aviva SZPIRGLAS,Pearson,,,,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Algèbre 3
+374,"Cours de mathématiques spéciales. Tome 2 : topologie, analyse réelle",,Bernard GOSTIAUX,PUF,,,,,,Topologie; analyse réelle,"Titre/sous-titre/volume du catalogue 331 : Cours de mathématiques spéciales. Tome 2 : topologie, analyse réelle"
+377,Mathématiques spéciales - Algèbre,,Jean FRANCHINI; Jean-Claude JACQUENS,Ellipses,,,,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Mathématiques spéciales - Algèbre
+378,Analyse fonctionnelle,,Gilles LACOMBE; Pascal MASSAT,Dunod,,,,,,Analyse fonctionnelle,Titre/sous-titre/volume du catalogue 331 : Analyse fonctionnelle
+379,Analyse numérique: exercices et problèmes corrigés,,Bernard HÉRON; Colette PICARD; Françoise ISSARD-ROCH,Dunod,,,,,,Analyse numérique,Titre/sous-titre/volume du catalogue 331 : Analyse numérique: exercices et problèmes corrigés
+380,Algebraic Number Theory,,Richard MOLLIN,Chapman & Hall/CRC,,,,,,Théorie des nombres,Titre/sous-titre/volume du catalogue 331 : Algebraic Number Theory
+381,Préparation à l'agregation : développements d'analyse,,Karine MADÈRE,Ellipses,,,,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Préparation à l'agregation : développements d'analyse
+384,Analyse hilbertienne,,Laurent SCHWARTZ,,,,,,,Analyse fonctionnelle,Titre/sous-titre/volume du catalogue 331 : Analyse hilbertienne
+385,Analyse_mathématique,,Laurent SCHWARTZ,,,,,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Analyse_mathématique
+387,Discrete and Combinatorial Mathematics: An Applied Introduction,,Ralph P. GRIMALDI,,,,,,,Combinatoire,Titre/sous-titre/volume du catalogue 331 : Discrete and Combinatorial Mathematics: An Applied Introduction
+390,"Analyse numérique matricielle appliquée à l'art de l'ingénieur, tome 1 : Méthodes directes",,Patrick LASCAUX; Raymond THÉODOR,,,,,,,Analyse numérique,"Titre/sous-titre/volume du catalogue 331 : Analyse numérique matricielle appliquée à l'art de l'ingénieur, tome 1 : Méthodes directes"
+391,"Analyse numérique matricielle appliquée à l'art de l'ingénieur, tome 2 : Méthodes itératives",,Patrick LASCAUX; Raymond THÉODOR,,,,,,,Analyse numérique,"Titre/sous-titre/volume du catalogue 331 : Analyse numérique matricielle appliquée à l'art de l'ingénieur, tome 2 : Méthodes itératives"
+392,Introduction à l'analyse complexe,,Noureddine EL JAOUHARI,Ellipses,,,,,,Analyse complexe,Titre/sous-titre/volume du catalogue 331 : Introduction à l'analyse complexe
+398,Classical topics in complex function theory,,Reinhold REMMERT,Springer,,,,,,Analyse complexe,Titre/sous-titre/volume du catalogue 331 : Classical topics in complex function theory
+399,Anneaux,,Jean FRESNEL,Hermann,,,,,,Algèbre; anneaux,Titre/sous-titre/volume du catalogue 331 : Anneaux
+401,Convexité dans les espaces fonctionnels,,Françoise DEMENGEL; Gilbert DEMENGEL,Ellipses,,,,,,Analyse fonctionnelle,Titre/sous-titre/volume du catalogue 331 : Convexité dans les espaces fonctionnels
+402,Chemins d'Analyse,,David CHIRON,Calvage & Mounet,,,,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Chemins d'Analyse
+404,Algèbre linéaire : Échappée décisive dans un territoire splendide,,Patrice TAUVEL,Calvage & Mounet,2023,,,,,Algèbre linéaire,Titre/sous-titre/volume du catalogue 331 : Algèbre linéaire : Échappée décisive dans un territoire splendide
+405,Calcul différentiel - une approche progressive et pratique enrichie de 215 exercices corrigés,,Mohammed EL AMRANI,Ellipses,,,,,,Calcul différentiel,Titre/sous-titre/volume du catalogue 331 : Calcul différentiel - une approche progressive et pratique enrichie de 215 exercices corrigés
+408,Probabilités : les 62 exercices incontournables pour intégrer - MP/MP*,,Adrien SCHNEIDER,Ellipses,2023,,,,,Probabilités,Titre/sous-titre/volume du catalogue 331 : Probabilités : les 62 exercices incontournables pour intégrer - MP/MP*
+409,"Analyse pour l'agrégation de mathématiques, 40 développements, 2de édition",,Julien BERNIS; Laurent BERNIS,Ellipses,2024,2e édition,,,,Analyse,"Titre/sous-titre/volume du catalogue 331 : Analyse pour l'agrégation de mathématiques, 40 développements, 2de édition"
+412,"Mathématiques pour l'agrégation, Analyse et probabilités",,Jean-Étienne ROMBALDI,De Boeck Supérieur,2023,1re édition,,,,Analyse; probabilités,"Titre/sous-titre/volume du catalogue 331 : Mathématiques pour l'agrégation, Analyse et probabilités"
+417,Algèbre Linéaire : Réduction des endomorphismes,,Roger MANSUY; Rached MNEIMNÉ,De Boeck Supérieur,2022,3e édition,,,,Algèbre linéaire,Titre/sous-titre/volume du catalogue 331 : Algèbre Linéaire : Réduction des endomorphismes
+418,Cours de mathématiques tome 1 : Algèbre,,Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS,,,,,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Cours de mathématiques tome 1 : Algèbre
+421,Exercices corrigés des probabilités,,Jean-Pascal ANSEL; Yves DUCEL,Ellipses,,,,,,Probabilités,Titre/sous-titre/volume du catalogue 331 : Exercices corrigés des probabilités
+422,Intégration: intégrale de Lebesgue et introduction à l'analyse fonctionnelle,,Thierry GOUDON,Ellipses,,,,,,Mesure et intégration; analyse fonctionnelle,Titre/sous-titre/volume du catalogue 331 : Intégration: intégrale de Lebesgue et introduction à l'analyse fonctionnelle
+423,"Géométrie, licence 3",,Bruno AEBISCHER,Vuibert,,,,,,Géométrie,"Titre/sous-titre/volume du catalogue 331 : Géométrie, licence 3"
+429,Mathématiques pour l'agrégation externe Probabilités,,Walter APPEL,De Boeck Supérieur,2024,1re édition,,,,Probabilités,Titre/sous-titre/volume du catalogue 331 : Mathématiques pour l'agrégation externe Probabilités
+430,Calcul différentiel et équations différentielles/ exercices corrigés,,Dominique AZÉ; Guillaume CONSTANS; Jean-Baptiste HIRIART-URRUTY,,,,,,,Calcul différentiel; équations différentielles,Titre/sous-titre/volume du catalogue 331 : Calcul différentiel et équations différentielles/ exercices corrigés
+437,Mathématiques pour l'agrégation externe. Analyse.,,Jean-Étienne ROMBALDI,De Boeck Supérieur,2024,1re édition,,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Mathématiques pour l'agrégation externe. Analyse.
+443,De l'Analyse fonctionnelle à la Théorie spectrale,,Athanasios BATAKIS; Michel ZINSMEISTER,Calvage & Mounet,2024,,,,,Analyse fonctionnelle,Titre/sous-titre/volume du catalogue 331 : De l'Analyse fonctionnelle à la Théorie spectrale
+444,Équations différentielles ordianaires avec applications,,Basem S. ATTILI; Rima CHEAYTOU,Ellipses,,,,,,Équations différentielles ordinaires,Titre/sous-titre/volume du catalogue 331 : Équations différentielles ordianaires avec applications
+446,L3 Géométrie,,Bruno AEBISCHER,Vuibert,,,,,,Géométrie,Titre/sous-titre/volume du catalogue 331 : L3 Géométrie
+447,Exercices de valeurs propres de matrices,,Mario AHUÉS; Françoise CHATELIN,Masson,1989,,,9782225817939,,Algèbre linéaire,Titre/sous-titre/volume du catalogue 331 : Exercices de valeurs propres de matrices
+450,Analyse numérique et optimisation,,Grégoire ALLAIRE,Éditions de l’X,,,,,,Analyse numérique; optimisation,Titre/sous-titre/volume du catalogue 331 : Analyse numérique et optimisation
+451,Analyse et géométrie différentielle,,Marie ALLANO-CHEVALIER; Xavier OUDOT,Hachette,,,,,,Analyse; géométrie différentielle,Titre/sous-titre/volume du catalogue 331 : Analyse et géométrie différentielle
+456,Exercices corrigés de Mathématiques,,Martin ANDLER; Jean-Daniel BLOCH; Bénédict MAILLIARD,Ellipses,,,Tome 1B- Fonctions numériques,9782729802097,,Analyse,Titre/sous-titre/volume du catalogue 331 : Exercices corrigés de Mathématiques — Tome 1B- Fonctions numériques
+457,Exercices corrigés de Mathématiques,,Martin ANDLER; Jean-Daniel BLOCH; Bénédict MAILLIARD,Ellipses,,,Tome 2- Suites et séries numériques,9782729886165,,Analyse,Titre/sous-titre/volume du catalogue 331 : Exercices corrigés de Mathématiques — Tome 2- Suites et séries numériques
+459,Exercices corrigés de Mathématiques,,Martin ANDLER; Jean-Daniel BLOCH; Bénédict MAILLIARD,Ellipses,,,"Tome 5- Algèbre générale, polynômes",9782729802042,,Algèbre,"Titre/sous-titre/volume du catalogue 331 : Exercices corrigés de Mathématiques — Tome 5- Algèbre générale, polynômes"
+462,Number Theory,,George E. ANDREWS,Dover,1994,,,,,Théorie des nombres,Titre/sous-titre/volume du catalogue 331 : Number Theory
+463,Probabilités pour non probabilistes,,Walter APPEL,H&K,,,,,,Probabilités,Titre/sous-titre/volume du catalogue 331 : Probabilités pour non probabilistes
+467,Exercices résolus d’analyse,,Jean-Marie ARNAUDIÈS; Pierre DELEZOIDE; Henri FRAYSSE,Dunod,1993,,,9782100014712,,Analyse,Titre/sous-titre/volume du catalogue 331 : Exercices résolus d’analyse
+468,Exercices résolus d’algèbre bilinéaire et géométrie du cours de Mathématiques tome 4,,Jean-Marie ARNAUDIÈS; Pierre DELEZOIDE; Henri FRAYSSE,Dunod,1996,,,9782100031023,,Algèbre; géométrie,Titre/sous-titre/volume du catalogue 331 : Exercices résolus d’algèbre bilinéaire et géométrie du cours de Mathématiques tome 4
+469,Cours de Mathématiques,,Jean-Marie ARNAUDIÈS; Henri FRAYSSE,Dunod,,,1. Algèbre,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Cours de Mathématiques — 1. Algèbre
+470,Cours de Mathématiques,,Jean-Marie ARNAUDIÈS; Henri FRAYSSE,Dunod,,,2. Analyse,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Cours de Mathématiques — 2. Analyse
+471,Cours de Mathématiques,,Jean-Marie ARNAUDIÈS; Henri FRAYSSE,Dunod,,,3. Compléments d’analyse,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Cours de Mathématiques — 3. Compléments d’analyse
+472,Cours de Mathématiques,,Jean-Marie ARNAUDIÈS; Henri FRAYSSE,Dunod,1990,,4. Algèbre bilinéaire et géométrie,9782040165505,,Algèbre; géométrie,Titre/sous-titre/volume du catalogue 331 : Cours de Mathématiques — 4. Algèbre bilinéaire et géométrie
+473,Cours de Mathématiques,,Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS,Dunod,,,Tome 1 pour M-M’ : Algèbre,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Cours de Mathématiques — Tome 1 pour M-M’ : Algèbre
+474,Cours de Mathématiques,,Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS,Dunod,,,Tome 1 pour MP AA’ : Algèbre,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Cours de Mathématiques — Tome 1 pour MP AA’ : Algèbre
+475,Cours de Mathématiques,,Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS,Dunod,,,Tome 2 : Analyse,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Cours de Mathématiques — Tome 2 : Analyse
+478,Chapitres supplémentaires de la théorie des équations différentielles ordinaires,,Vladimir ARNOLD,MIR,1980,,,,,Équations différentielles ordinaires,Titre/sous-titre/volume du catalogue 331 : Chapitres supplémentaires de la théorie des équations différentielles ordinaires
+479,Équations différentielles ordinaires,,Vladimir ARNOLD,MIR,,,,,,Équations différentielles ordinaires,Titre/sous-titre/volume du catalogue 331 : Équations différentielles ordinaires
+480,Lectures on partial differential equations,,Vladimir ARNOLD,Springer,,,,9783540404484,,Équations aux dérivées partielles,Titre/sous-titre/volume du catalogue 331 : Lectures on partial differential equations
+481,Algèbre géométrique,,Emil ARTIN,Gauthier Villars,,,,,,Algèbre; géométrie,Titre/sous-titre/volume du catalogue 331 : Algèbre géométrique
+482,Algèbre géométrique,,Emil ARTIN,Jacques Gabay,,,,,,Algèbre; géométrie,Titre/sous-titre/volume du catalogue 331 : Algèbre géométrique
+483,Algebra,,Michael ARTIN,Prentice Hall,2011,,,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Algebra
+485,Géométrie de la licence à l’agrégation,,Michèle AUDIN,Belin,1998,,,,,Géométrie,Titre/sous-titre/volume du catalogue 331 : Géométrie de la licence à l’agrégation
+486,Arithmétique et cryptologie,,Gilles BAILLY-MAÎTRE,Ellipses,2012,,,9782729874889,,Théorie des nombres; cryptographie,Titre/sous-titre/volume du catalogue 331 : Arithmétique et cryptologie
+488,Analyse numérique,,Jacques BARANGER,Hermann,,,,,,Analyse numérique,Titre/sous-titre/volume du catalogue 331 : Analyse numérique
+489,Probabilité (De la licence à l’agrégation),,Michel LEDOUX,Belin,,,,,,Probabilités,Titre/sous-titre/volume du catalogue 331 : Probabilité (De la licence à l’agrégation)
+490,Algèbre,,Bénédicte BASILI; Christian PESKINE,"Diderot, éditeur Arts",,,,9782841340002,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Algèbre
+500,Exercices de calcul intégral,,Joël BENOIST; Alain SALINIER,Dunod,2001,,,9782100057412,,Mesure et intégration,Titre/sous-titre/volume du catalogue 331 : Exercices de calcul intégral
+501,Calcul différentiel et équations différentielles,,Sylvie BENZONI-GAVAGE,Dunod,2014,2e édition,,9782100706112,,Calcul différentiel; équations différentielles,Titre/sous-titre/volume du catalogue 331 : Calcul différentiel et équations différentielles
+504,Géométrie,,Marcel BERGER,Cédic/Nathan,,,"1. Action de groupes, espaces affines et projectifs",,,Géométrie,"Titre/sous-titre/volume du catalogue 331 : Géométrie — 1. Action de groupes, espaces affines et projectifs"
+505,Géométrie,,Marcel BERGER,Cédic/Nathan,,,"2. Espaces euclidiens, triangles, cercles et sphères",,,Géométrie,"Titre/sous-titre/volume du catalogue 331 : Géométrie — 2. Espaces euclidiens, triangles, cercles et sphères"
+506,Géométrie,,Marcel BERGER,Cédic/Nathan,1978,,"3. Convexes et polytopes, polyèdres réguliers, aires et volumes",9782712407032,,Géométrie,"Titre/sous-titre/volume du catalogue 331 : Géométrie — 3. Convexes et polytopes, polyèdres réguliers, aires et volumes"
+507,Géométrie,,Marcel BERGER,Cédic/Nathan,1978,,"4. Formes quadratiques, quadriques et coniques",9782712407049,,Géométrie,"Titre/sous-titre/volume du catalogue 331 : Géométrie — 4. Formes quadratiques, quadriques et coniques"
+508,Géométrie,,Marcel BERGER,Cédic/Nathan,,,"5. La sphère pour elle-même, géométrie hyperbolique, l’espace des sphères",9782712407056,,Géométrie,"Titre/sous-titre/volume du catalogue 331 : Géométrie — 5. La sphère pour elle-même, géométrie hyperbolique, l’espace des sphères"
+509,Géométrie tome 2,,Marcel BERGER,Nathan,1990,,,9782091917313,,Géométrie,Titre/sous-titre/volume du catalogue 331 : Géométrie tome 2
+510,Géométrie vivante,,Marcel BERGER,Cassini,,,,9782842250355,,Géométrie,Titre/sous-titre/volume du catalogue 331 : Géométrie vivante
+511,Problèmes de géométrie commentés et rédigés,,Marcel BERGER; Jean-Pic BERRY; Pierre PANSU; Xavier SAINT-RAYMOND,Cédic/Nathan,1982,,,9782712407209,,Géométrie,Titre/sous-titre/volume du catalogue 331 : Problèmes de géométrie commentés et rédigés
+512,Géométrie différentielle,,Marcel BERGER; Bernard GOSTIAUX,Armand Colin,1972,,,,,Géométrie différentielle,Titre/sous-titre/volume du catalogue 331 : Géométrie différentielle
+513,"Algèbre, le grand combat",,Grégory BERHUY,Calvage & Mounet,,,,,,Algèbre,"Titre/sous-titre/volume du catalogue 331 : Algèbre, le grand combat"
+514,"Groupes finis, journées X-UPS 2000",,Nicole BERLINE; Claude SABBAH,Éditions de l’X,,,,9782730207515,,Théorie des groupes,"Titre/sous-titre/volume du catalogue 331 : Groupes finis, journées X-UPS 2000"
+516,Matrix Analysis,,Rajendra BHATIA,Springer,,,,,,Algèbre linéaire,Titre/sous-titre/volume du catalogue 331 : Matrix Analysis
+518,Discrete mathematics,,Norman L. BIGGS,Oxford Science Publications,,,,,,Mathématiques discrètes,Titre/sous-titre/volume du catalogue 331 : Discrete mathematics
+521,Les corps non commutatifs,,André BLANCHARD,PUF,1972,,,9782130322535,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Les corps non commutatifs
+527,Cours d’analyse,,Jean-Michel BONY,Éditions de l’X,2001,,,9782730207751,,Analyse,Titre/sous-titre/volume du catalogue 331 : Cours d’analyse
+531,Éléments de Mathématique,,Nicolas BOURBAKI,Hermann,,,"Topologie générale, chapitres V à X",,,Topologie,"Titre/sous-titre/volume du catalogue 331 : Éléments de Mathématique — Topologie générale, chapitres V à X"
+532,Éléments de Mathématique,,Nicolas BOURBAKI,Hermann,,,"Fonctions d’une variable réelle, chapitres I à VII",,,Analyse réelle,"Titre/sous-titre/volume du catalogue 331 : Éléments de Mathématique — Fonctions d’une variable réelle, chapitres I à VII"
+533,Éléments de Mathématique,,Nicolas BOURBAKI,Hermann,,,"Fonctions d’une variable réelle, chapitres I à III",,,Analyse réelle,"Titre/sous-titre/volume du catalogue 331 : Éléments de Mathématique — Fonctions d’une variable réelle, chapitres I à III"
+534,Éléments de Mathématique,,Nicolas BOURBAKI,Hermann,,,"Fascicule XIII Intégration, chapitres I à IV",,,Mesure et intégration,"Titre/sous-titre/volume du catalogue 331 : Éléments de Mathématique — Fascicule XIII Intégration, chapitres I à IV"
+536,Groupes,,Alain BOUVIER; Denis RICHARD,Hermann,1979,2e édition revue et corrigée,,2705613838,,Théorie des groupes,Titre/sous-titre/volume du catalogue 331 : Groupes
+540,"Théorie de l’intégration Cours et exercices, 3ème édition",,Marc BRIANE; Gilles PAGÈS,Vuibert,2004,3e édition revue et augmentée,,9782711771264,,Mesure et intégration,"Titre/sous-titre/volume du catalogue 331 : Théorie de l’intégration Cours et exercices, 3ème édition"
+551,Cours d’analyse II,,Bernard CALVO,Armand Colin,1976,,,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Cours d’analyse II
+553,Théorie des corps,,Jean-Claude CARREGA,Hermann,2001,Nouvelle édition augmentée,,9782705614492,,Algèbre; théorie des corps,Titre/sous-titre/volume du catalogue 331 : Théorie des corps
+555,Cours de calcul différentiel (1971),,Henri CARTAN,Hermann,,,,,,Calcul différentiel,Titre/sous-titre/volume du catalogue 331 : Cours de calcul différentiel (1971)
+556,Calcul différentiel,,Henri CARTAN,Hermann,1971,,,,,Calcul différentiel,Titre/sous-titre/volume du catalogue 331 : Calcul différentiel
+558,Théorie élémentaire des fonctions analytiques,,Henri CARTAN,Hermann,1997,,,9782705652159,,Analyse complexe,Titre/sous-titre/volume du catalogue 331 : Théorie élémentaire des fonctions analytiques
+565,Introduction à l’analyse complexe,,Boris CHABAT,Mir,,,,,,Analyse complexe,Titre/sous-titre/volume du catalogue 331 : Introduction à l’analyse complexe
+566,Algèbre corporelle,,Antoine CHAMBERT-LOIR,Éditions de l’X,2005,,,,,Algèbre; théorie des corps,Titre/sous-titre/volume du catalogue 331 : Algèbre corporelle
+567,Exercices de mathématiques pour l’agrégation,,Antoine CHAMBERT-LOIR; Stéfane FERMIGIER,Masson,1995,,Analyse 2,9782225848858,,Analyse,Titre/sous-titre/volume du catalogue 331 : Exercices de mathématiques pour l’agrégation — Analyse 2
+568,Exercices de mathématiques pour l’agrégation,,Antoine CHAMBERT-LOIR; Stéfane FERMIGIER,Masson,1996,,Analyse 3,9782225853852,,Analyse,Titre/sous-titre/volume du catalogue 331 : Exercices de mathématiques pour l’agrégation — Analyse 3
+569,Exercices de mathématiques pour l’agrégation Analyse 1 (seconde édition revue et corrigée),,Antoine CHAMBERT-LOIR; Stéfane FERMIGIER; Vincent MAILLOT,Masson,1997,2e édition revue et corrigée,,9782225855160,,Analyse,Titre/sous-titre/volume du catalogue 331 : Exercices de mathématiques pour l’agrégation Analyse 1 (seconde édition revue et corrigée)
+575,A concrete introduction to Higher Algebra,,Lindsay N. CHILDS,Springer Verlag,2009,,,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : A concrete introduction to Higher Algebra
+576,chemins d’analyse Tome 1,,David CHIRON,Calvage & Mounet,2020,,,9782916352886,,Analyse,Titre/sous-titre/volume du catalogue 331 : chemins d’analyse Tome 1
+577,Analyse mathématique,,Denis CHOIMET; Hervé QUEFFÉLEC,Cassini,,,,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Analyse mathématique
+578,Cours d’analyse Tome II : Topologie,,Gustave CHOQUET,Masson,,,,,,Topologie,Titre/sous-titre/volume du catalogue 331 : Cours d’analyse Tome II : Topologie
+579,L’enseignement de la géométrie,,Gustave CHOQUET,Hermann,1964,,,,,Géométrie,Titre/sous-titre/volume du catalogue 331 : L’enseignement de la géométrie
+582,"Au-delà des ponts de Königsberg. Théorie des graphes. Problèmes, théorie, algorithmes",,Olivier COGIS; Claudine ROBERT,Vuibert,2003,,,9782711753215,,Combinatoire; théorie des graphes,"Titre/sous-titre/volume du catalogue 331 : Au-delà des ponts de Königsberg. Théorie des graphes. Problèmes, théorie, algorithmes"
+583,Algebra Volume 1,,Paul M. COHN,John Wiley,1982,2e édition,,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Algebra Volume 1
+590,Théorie des groupes,,Anne CORTELLA,Vuibert,2011,,,9782311002775,,Théorie des groupes,Titre/sous-titre/volume du catalogue 331 : Théorie des groupes
+591,Exercices de probabilités,,Marie COTTRELL; Valentine GENON-CATALOT; Christian DUHAMEL; Thierry MEYRE,Cassini,2016,,,,,Probabilités,Titre/sous-titre/volume du catalogue 331 : Exercices de probabilités
+595,Introduction to Geometry,,Harold Scott MacDonald COXETER,John Wiley,1989,2e édition,,9780471504580,,Géométrie,Titre/sous-titre/volume du catalogue 331 : Introduction to Geometry
+596,Recueil de problèmes de calcul des probabilités,,Didier DACUNHA-CASTELLE; Daniel REVUZ; Michel SCHREIBER,Masson,1970,2e édition revue et augmentée,,,,Probabilités,Titre/sous-titre/volume du catalogue 331 : Recueil de problèmes de calcul des probabilités
+598,Groupes finis et treillis de leurs sous-groupes,,Alain DEBREIL,Calvage & Mounet,,,,,,Théorie des groupes,Titre/sous-titre/volume du catalogue 331 : Groupes finis et treillis de leurs sous-groupes
+600,"Face au jury du CAPES : Préparer les leçons d’Analyse, l’oral du CAPES de mathématiques",,Stephan DE BIÈVRE,Ellipses,2007,,,9782729832186,,Analyse,"Titre/sous-titre/volume du catalogue 331 : Face au jury du CAPES : Préparer les leçons d’Analyse, l’oral du CAPES de mathématiques"
+601,L’intégrale,,Paul DEHEUVELS,PUF,1980,,,9782130366485,,Mesure et intégration,Titre/sous-titre/volume du catalogue 331 : L’intégrale
+604,Géométrie et compléments,,Robert DELTHEIL; Daniel CAIRE,Jacques Gabay,1989,,,2876470500,,Géométrie,Titre/sous-titre/volume du catalogue 331 : Géométrie et compléments
+605,Analyse numérique et équations différentielles,,Jean-Pierre DEMAILLY,PU Grenoble,,,,,,Analyse numérique; équations différentielles,Titre/sous-titre/volume du catalogue 331 : Analyse numérique et équations différentielles
+615,Algèbre linéaire et géométrie élémentaire,,Jean DIEUDONNÉ,Hermann,1968,3e édition corrigée et augmentée,,,,Algèbre; géométrie,Titre/sous-titre/volume du catalogue 331 : Algèbre linéaire et géométrie élémentaire
+617,Sur les groupes classiques,,Jean DIEUDONNÉ,Hermann,1967,3e édition revue et corrigée,,,,Théorie des groupes,Titre/sous-titre/volume du catalogue 331 : Sur les groupes classiques
+618,Éléments d’Analyse.,,Jean DIEUDONNÉ,Gauthier Villars,,,Fondements de l’analyse moderne,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Éléments d’Analyse. — Fondements de l’analyse moderne
+619,Éléments d’Analyse.,,Jean DIEUDONNÉ,Gauthier Villars,,,Éléments d’Analyse Tome 2.,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Éléments d’Analyse. — Éléments d’Analyse Tome 2.
+623,"Analyse : recueil d’exercices et aide-mémoire, volume 1",,Jacques DOUCHET,Presses poly techniques et univ. romandes,,,,,,Analyse,"Titre/sous-titre/volume du catalogue 331 : Analyse : recueil d’exercices et aide-mémoire, volume 1"
+624,"Analyse : recueil d’exercices et aide-mémoire, volume 2",,Jacques DOUCHET,Presses poly techniques et univ. romandes,2004,,,9782880745707,,Analyse,"Titre/sous-titre/volume du catalogue 331 : Analyse : recueil d’exercices et aide-mémoire, volume 2"
+625,Calcul différentiel et intégral,,Jacques DOUCHET; Bruno ZWAHLEN,Presses poly techniques et univ. romandes,,,,,,Calcul différentiel; calcul intégral,Titre/sous-titre/volume du catalogue 331 : Calcul différentiel et intégral
+626,Applied regression analysis,,Norman R. DRAPER; Harry SMITH,Wiley,,,,,,Statistique mathématique,Titre/sous-titre/volume du catalogue 331 : Applied regression analysis
+627,Initiation à la cryptographie,,Gilles DUBERTRET,PUF,,,,,,Cryptographie,Titre/sous-titre/volume du catalogue 331 : Initiation à la cryptographie
+628,Géométrie plane,,Serge DUBUC,PUF,1971,,,9782130316688,,Géométrie,Titre/sous-titre/volume du catalogue 331 : Géométrie plane
+629,Abstract Algebra,,David S. DUMMIT,Wiley,,,,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Abstract Algebra
+632,Géométrie analytique classique,,Jean-Denis EIDEN,Calvage & Mounet,2009,,,9782916352084,,Géométrie,Titre/sous-titre/volume du catalogue 331 : Géométrie analytique classique
+637,(OVAERT J.L. VERLEY J.L.) Exercices et problèmes,,Jean-Louis OVAERT; Jean-Luc VERLEY,Cédic/Nathan,,,Analyse. Volume 1,,,Analyse,Titre/sous-titre/volume du catalogue 331 : (OVAERT J.L. VERLEY J.L.) Exercices et problèmes — Analyse. Volume 1
+638,(OVAERT J.L. VERLEY J.L.) Exercices et problèmes,,Jean-Louis OVAERT; Jean-Luc VERLEY,Cédic/Nathan,,,Algèbre.,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : (OVAERT J.L. VERLEY J.L.) Exercices et problèmes — Algèbre.
+640,Lectures on linear partial differential equations,,Gregory ESKIN,AMS,2011,,,9780821852842,,Équations aux dérivées partielles,Titre/sous-titre/volume du catalogue 331 : Lectures on linear partial differential equations
+643,Notions modernes de mathématiques,,Jean-Marie EXBRAYAT; Pierre MAZET,Hatier,,,Analyse 2 : Éléments de topologie générale,,,Topologie,Titre/sous-titre/volume du catalogue 331 : Notions modernes de mathématiques — Analyse 2 : Éléments de topologie générale
+644,Recueil d’exercices d’Algèbre Supérieure,,Dmitry K. FADDEEV; Ilya S. SOMINSKII,MIR,,,,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Recueil d’exercices d’Algèbre Supérieure
+647,"Arithmétique Cours, Exercices et Travaux Pratiques sur Micro-Ordinateur",,Jacques FARAUT; Elisabeth KHALILI,Ellipses,1990,,,9782729890124,,Théorie des nombres,"Titre/sous-titre/volume du catalogue 331 : Arithmétique Cours, Exercices et Travaux Pratiques sur Micro-Ordinateur"
+648,An introduction to probability theory and its applications,,William FELLER,John Wiley,,,Volume 1,,,Probabilités,Titre/sous-titre/volume du catalogue 331 : An introduction to probability theory and its applications — Volume 1
+649,An introduction to probability theory and its applications,,William FELLER,John Wiley,,,Volume 2,,,Probabilités,Titre/sous-titre/volume du catalogue 331 : An introduction to probability theory and its applications — Volume 2
+654,Exercices de topologie et analyse avec solutions,,Georges FLORY,Vuibert,,,"Tome 3- Fonctions différentiables, intégrales multiples",9782711721474,,Calcul différentiel; calcul intégral,"Titre/sous-titre/volume du catalogue 331 : Exercices de topologie et analyse avec solutions — Tome 3- Fonctions différentiables, intégrales multiples"
+656,Algèbre et calcul formel,,Loïc FOISSY; Alain NINET,Ellipses,2017,1re édition,,9782340016682,,Algèbre; calcul formel,Titre/sous-titre/volume du catalogue 331 : Algèbre et calcul formel
+658,Mathématiques Spéciales,,Jean FRANCHINI; Jean-Claude JACQUENS,Ellipses,,,Algèbre,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Mathématiques Spéciales — Algèbre
+659,Exercices de mathématiques Oraux X-ens Algèbre 1,,Serge FRANCINOU; Hervé GIANELLA; Serge NICOLAS,Cassini,2001,1re édition,,9782842250300,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Exercices de mathématiques Oraux X-ens Algèbre 1
+660,Exercices de mathématiques Oraux X-ens Algèbre 2,,Serge FRANCINOU; Hervé GIANELLA; Serge NICOLAS,Cassini,,,,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Exercices de mathématiques Oraux X-ens Algèbre 2
+661,Exercices de mathématiques Oraux X-ens Algèbre 3,,Serge FRANCINOU; Hervé GIANELLA; Serge NICOLAS,Cassini,,,,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Exercices de mathématiques Oraux X-ens Algèbre 3
+662,Exercices de mathématiques Oraux X-ens Analyse 1,,Serge FRANCINOU; Hervé GIANELLA; Serge NICOLAS,Cassini,2003,1re édition,,9782842250317,,Analyse,Titre/sous-titre/volume du catalogue 331 : Exercices de mathématiques Oraux X-ens Analyse 1
+663,Exercices de mathématiques Oraux X-ens Analyse 2,,Serge FRANCINOU; Hervé GIANELLA; Serge NICOLAS,Cassini,2005,1re édition,,9782842250331,,Analyse,Titre/sous-titre/volume du catalogue 331 : Exercices de mathématiques Oraux X-ens Analyse 2
+664,Exercices de mathématiques Oraux X-ens Analyse 3,,Serge FRANCINOU; Hervé GIANELLA; Serge NICOLAS,Cassini,,,,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Exercices de mathématiques Oraux X-ens Analyse 3
+665,Exercices de mathématiques Oraux X-ens Analyse 4,,Serge FRANCINOU; Hervé GIANELLA; Serge NICOLAS,Cassini,,,,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Exercices de mathématiques Oraux X-ens Analyse 4
+666,Exercices de Mathématiques Algèbre 1,,Serge FRANCINOU; Hervé GIANELLA,Masson,1994,,,9782225843662,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Exercices de Mathématiques Algèbre 1
+668,Algèbre et géométrie : Recueil d’exercices corrigés,,Jean FRESNEL; Michel MATIGNON,Hermann,2011,,,9782705680701,,Algèbre; géométrie,Titre/sous-titre/volume du catalogue 331 : Algèbre et géométrie : Recueil d’exercices corrigés
+670,Algebraic Topology A first course,,William FULTON,Springer,1995,,,,,Topologie,Titre/sous-titre/volume du catalogue 331 : Algebraic Topology A first course
+672,"Mesure, Intégration, Probabilités",,Thierry GALLOUËT; Raphaèle HERBIN,Ellipses,2013,,,,,Mesure et intégration; probabilités,"Titre/sous-titre/volume du catalogue 331 : Mesure, Intégration, Probabilités"
+673,Théorie des matrices,,Félix R. GANTMACHER,Dunod,1966,,Tome 1,,,Algèbre linéaire,Titre/sous-titre/volume du catalogue 331 : Théorie des matrices — Tome 1
+674,Théorie des matrices,,Félix R. GANTMACHER,Dunod,1966,,Tome 2,,,Algèbre linéaire,Titre/sous-titre/volume du catalogue 331 : Théorie des matrices — Tome 2
+680,Petits problèmes d’analyse,,Jean-Michel GHIDAGLIA,Springer,1999,,,9783540640745,,Analyse,Titre/sous-titre/volume du catalogue 331 : Petits problèmes d’analyse
+682,Algèbre commutative,,Rémi GOBLOT,Masson,1996,,,9782225853081,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Algèbre commutative
+683,Thèmes de géométrie,,Rémi GOBLOT,Masson,1998,,,9782225831492,,Géométrie,Titre/sous-titre/volume du catalogue 331 : Thèmes de géométrie
+684,Analyse,,Roger GODEMENT,Springer,,,Tome 1,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Analyse — Tome 1
+685,Analyse,,Roger GODEMENT,Springer,,,Tome 2,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Analyse — Tome 2
+686,Analyse,,Roger GODEMENT,Springer,,,Tome 3,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Analyse — Tome 3
+687,Cours d’Algèbre,,Roger GODEMENT,Hermann,1966,,,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Cours d’Algèbre
+690,Thèmes d’Analyse pour l’agrégation,,Stéphane GONNORD; Nicolas TOSEL,Ellipses,1998,,Calcul différentiel,,,Calcul différentiel,Titre/sous-titre/volume du catalogue 331 : Thèmes d’Analyse pour l’agrégation — Calcul différentiel
+691,Cours de mathématiques spéciales,,Bernard GOSTIAUX,PUF,1993,,Tome 1- Algèbre,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Cours de mathématiques spéciales — Tome 1- Algèbre
+692,Cours de mathématiques spéciales,,Bernard GOSTIAUX,PUF,1993,,Tome 2- Topologie et analyse réelle,,,Topologie; analyse réelle,Titre/sous-titre/volume du catalogue 331 : Cours de mathématiques spéciales — Tome 2- Topologie et analyse réelle
+693,Cours de mathématiques spéciales,,Bernard GOSTIAUX,PUF,1993,,Tome 3- Analyse fonctionnelle et calcul différentiel,,,Analyse fonctionnelle; calcul différentiel,Titre/sous-titre/volume du catalogue 331 : Cours de mathématiques spéciales — Tome 3- Analyse fonctionnelle et calcul différentiel
+694,Cours de mathématiques spéciales,,Bernard GOSTIAUX,PUF,1995,,Tome 4- Géométrie affine et métrique,9782130470274,,Géométrie,Titre/sous-titre/volume du catalogue 331 : Cours de mathématiques spéciales — Tome 4- Géométrie affine et métrique
+695,Cours de mathématiques spéciales,,Bernard GOSTIAUX,PUF,1995,,Tome 5- Géométrie : arcs et nappes,9782130471318,,Géométrie,Titre/sous-titre/volume du catalogue 331 : Cours de mathématiques spéciales — Tome 5- Géométrie : arcs et nappes
+697,Intégration,,Thierry GOUDON,Ellipses,,,,,,Mesure et intégration,Titre/sous-titre/volume du catalogue 331 : Intégration
+698,"Les maths en tête, mathématiques pour M’",,Xavier GOURDON,Ellipses,,,Algèbre Probabilités,,,Algèbre; probabilités,"Titre/sous-titre/volume du catalogue 331 : Les maths en tête, mathématiques pour M’ — Algèbre Probabilités"
+699,"Les maths en tête, mathématiques pour M’",,Xavier GOURDON,Ellipses,,,Algèbre,,,Algèbre,"Titre/sous-titre/volume du catalogue 331 : Les maths en tête, mathématiques pour M’ — Algèbre"
+700,"Les maths en tête, mathématiques pour M’",,Xavier GOURDON,Ellipses,,,Analyse,,,Analyse,"Titre/sous-titre/volume du catalogue 331 : Les maths en tête, mathématiques pour M’ — Analyse"
+704,Débuter en algorithmique avec Matlab et Scilab,,Jean-Pierre GRENIER,Ellipses,2007,,,9782729831387,,Informatique > Algorithmique,Titre/sous-titre/volume du catalogue 331 : Débuter en algorithmique avec Matlab et Scilab
+705,Linear Algebra,,Werner GREUB,Springer Verlag,,,,,,Algèbre linéaire,Titre/sous-titre/volume du catalogue 331 : Linear Algebra
+706,Algèbre linéaire,,Joseph GRIFONE,Cepadues,,,,,,Algèbre linéaire,Titre/sous-titre/volume du catalogue 331 : Algèbre linéaire
+707,Probability (an introduction),,Geoffrey GRIMMETT; Dominic WELSH,Oxford,,,,,,Probabilités,Titre/sous-titre/volume du catalogue 331 : Probability (an introduction)
+709,Cours et exercices résolus,,Daniel GUININ; François AUBONNET; Bernard JOPPIN,Bréal,,,Algèbre-Géométrie MPSI,,,Algèbre; géométrie,Titre/sous-titre/volume du catalogue 331 : Cours et exercices résolus — Algèbre-Géométrie MPSI
+713,Exercices de probabilités,,Pierre HAMMAD; Armand TARANCO,Cujas,,,,,,Probabilités,Titre/sous-titre/volume du catalogue 331 : Exercices de probabilités
+716,Théorie des probabilités et quelques applications,,Paul-Louis HENNEQUIN; Albert TORTRAT,Masson,1965,,,,,Probabilités,Titre/sous-titre/volume du catalogue 331 : Théorie des probabilités et quelques applications
+717,Applied and Computational Complex Analysis,,Peter HENRICI,Wiley Interscience,1974,,Volume 1,,,Analyse complexe,Titre/sous-titre/volume du catalogue 331 : Applied and Computational Complex Analysis — Volume 1
+718,Applied and Computational Complex Analysis,,Peter HENRICI,Wiley Interscience,1977,,Volume 2,,,Analyse complexe,Titre/sous-titre/volume du catalogue 331 : Applied and Computational Complex Analysis — Volume 2
+719,Applied and Computational Complex Analysis,,Peter HENRICI,Wiley Interscience,1986,,Volume 3,,,Analyse complexe,Titre/sous-titre/volume du catalogue 331 : Applied and Computational Complex Analysis — Volume 3
+720,Les fonctions analytiques,,Michel HERVÉ,PUF,1982,,,9782130373483,,Analyse complexe,Titre/sous-titre/volume du catalogue 331 : Les fonctions analytiques
+721,Arithmétique,,Marc HINDRY,Calvage & Mounet,2008,,,9782916352046,,Théorie des nombres,Titre/sous-titre/volume du catalogue 331 : Arithmétique
+724,Analyse mathématique : cours et exercices,,Christian HOUZEL,Belin,,,,9782701119649,,Analyse,Titre/sous-titre/volume du catalogue 331 : Analyse mathématique : cours et exercices
+731,Basic Algebra,,Nathan JACOBSON,Freeman and Co,,,Tome I,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Basic Algebra — Tome I
+732,Basic Algebra,,Nathan JACOBSON,Freeman and Co,,,Tome II,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Basic Algebra — Tome II
+734,Éléments de mathématiques discrètes,,Mathieu JAUME,Ellipses,2016,,,9782340014800,,Mathématiques discrètes,Titre/sous-titre/volume du catalogue 331 : Éléments de mathématiques discrètes
+735,Séries de Fourier et ondelettes,,Jean-Pierre KAHANE; Pierre Gilles LEMARIÉ-RIEUSSET,Cassini,2016,2e édition,,9782842251611,,Analyse de Fourier,Titre/sous-titre/volume du catalogue 331 : Séries de Fourier et ondelettes
+736,Géométrie des courbes et des surfaces,,Yvan KERBRAT; Jean-Marc BRAEMER,Hermann,1976,,,9782705658410,,Géométrie différentielle,Titre/sous-titre/volume du catalogue 331 : Géométrie des courbes et des surfaces
+738,Un bref aperçu de la géométrie projective,,Benoît KLOECKNER,Calvage & Mounet,2012,,,9782916352206,,Géométrie projective,"Titre/sous-titre/volume du catalogue 331 : Un bref aperçu de la géométrie projective ; Auteur, manuscrit: https://perso.math.u-pem.fr/kloeckner.benoit/cours/Livre-geoproj2009.pdf#page=7"
+739,The art of computer programming,,Donald E. KNUTH,Addison Wesley,,,Volume 1 : Fundamental algorithms,,,Informatique > Algorithmique,Titre/sous-titre/volume du catalogue 331 : The art of computer programming — Volume 1 : Fundamental algorithms
+740,The art of computer programming,,Donald E. KNUTH,Addison Wesley,,,Volume 2 : Seminumerical algorithms,,,Informatique > Algorithmique,Titre/sous-titre/volume du catalogue 331 : The art of computer programming — Volume 2 : Seminumerical algorithms
+742,A course in number theory and cryptography,,Neal KOBLITZ,Springer,,,,,,Théorie des nombres; cryptographie,Titre/sous-titre/volume du catalogue 331 : A course in number theory and cryptography
+745,Introduction à l’algèbre,,Alexeï KOSTRIKIN,MIR,,,,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Introduction à l’algèbre
+750,Combinatorics : the Rota way,,Joseph P. S. KUNG; Gian-Carlo ROTA; Catherine H. YAN,Cambridge,2009,,,,,Combinatoire,Titre/sous-titre/volume du catalogue 331 : Combinatorics : the Rota way
+751,"Mesures, intégration et transformée de Fourier des fonctions",,El Haj LAAMRI,Dunod,2001,,,9782100057009,,Mesure et intégration; analyse de Fourier,"Titre/sous-titre/volume du catalogue 331 : Mesures, intégration et transformée de Fourier des fonctions"
+752,Introduction aux variétés différentielles,,Jacques LAFONTAINE,PUF,,,,,,Géométrie différentielle,Titre/sous-titre/volume du catalogue 331 : Introduction aux variétés différentielles
+753,Algèbre linéaire,,Serge LANG,InterEditions,1976,,Tome 1,,,Algèbre linéaire,Titre/sous-titre/volume du catalogue 331 : Algèbre linéaire — Tome 1
+755,Algebra,,Serge LANG,Addison Wesley,1993,3e édition,,9780201555400,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Algebra
+757,Escapades arithmétiques,,Frédéric LAROCHE,Ellipses,2010,,,9782729860097,,Théorie des nombres,Titre/sous-titre/volume du catalogue 331 : Escapades arithmétiques
+760,Géométrie pour le CAPES et l’Agrégation,,Guy LAVILLE,Ellipses,,,,,,Géométrie,Titre/sous-titre/volume du catalogue 331 : Géométrie pour le CAPES et l’Agrégation
+764,Calcul différentiel et géométrie,,Daniel LEBORGNE,PUF,1982,,,9782130374954,,Calcul différentiel; géométrie,Titre/sous-titre/volume du catalogue 331 : Calcul différentiel et géométrie
+765,Géométrie. Classe de Mathématiques,,Camille LEBOSSÉ; Corentin HÉMERY,Jacques Gabay,,,,9782876470774,,Géométrie,Titre/sous-titre/volume du catalogue 331 : Géométrie. Classe de Mathématiques
+766,Géométrie et topologie des surfaces,,Daniel LEHMANN; Carlos SACRÉ,PUF,,,,,,Géométrie; topologie,Titre/sous-titre/volume du catalogue 331 : Géométrie et topologie des surfaces
+767,Mathématiques supérieures et spéciales,,Hervé LEHNING,Masson,1985,,Tome 1 : Topologie,,,Topologie,Titre/sous-titre/volume du catalogue 331 : Mathématiques supérieures et spéciales — Tome 1 : Topologie
+769,Mathématiques supérieures et spéciales,,Hervé LEHNING,Masson,1985,,Tome 3 : Intégration et sommation,,,Mesure et intégration,Titre/sous-titre/volume du catalogue 331 : Mathématiques supérieures et spéciales — Tome 3 : Intégration et sommation
+770,Mathématiques supérieures et spéciales,,Hervé LEHNING,Masson,,,Tome 4 : Analyse en dimension finie,,,Analyse,Titre/sous-titre/volume du catalogue 331 : Mathématiques supérieures et spéciales — Tome 4 : Analyse en dimension finie
+771,Mathématiques supérieures et spéciales,,Hervé LEHNING,Masson,1988,,Tome 5 : Analyse fonctionnelle,,,Analyse fonctionnelle,Titre/sous-titre/volume du catalogue 331 : Mathématiques supérieures et spéciales — Tome 5 : Analyse fonctionnelle
+772,Exercices corrigés de mathématiques posés aux oraux X-ENS,,Éric LEICHTNAM; Xavier SCHAUER,Ellipses,,,Tome I- Algèbre 1,9782729888336,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Exercices corrigés de mathématiques posés aux oraux X-ENS — Tome I- Algèbre 1
+773,Exercices corrigés de mathématiques posés aux oraux X-ENS,,Éric LEICHTNAM; Xavier SCHAUER,Ellipses,,,Tome 2- Algèbre et géométrie,9782729888343,,Algèbre; géométrie,Titre/sous-titre/volume du catalogue 331 : Exercices corrigés de mathématiques posés aux oraux X-ENS — Tome 2- Algèbre et géométrie
+774,Exercices corrigés de mathématiques posés aux oraux X-ENS,,Éric LEICHTNAM; Xavier SCHAUER,Ellipses,,,Tome 3- Analyse 1,9782729801533,,Analyse,Titre/sous-titre/volume du catalogue 331 : Exercices corrigés de mathématiques posés aux oraux X-ENS — Tome 3- Analyse 1
+775,Exercices corrigés de mathématiques posés aux oraux X-ENS,,Éric LEICHTNAM; Xavier SCHAUER,Ellipses,,,Tome 4- Analyse 2,9782729888350,,Analyse,Titre/sous-titre/volume du catalogue 331 : Exercices corrigés de mathématiques posés aux oraux X-ENS — Tome 4- Analyse 2
+777,Les fondements de la géométrie,,Jacqueline LELONG-FERRAND,PUF,1985,,,9782130388517,,Géométrie,Titre/sous-titre/volume du catalogue 331 : Les fondements de la géométrie
+778,exercices résolus d’analyse,,Jacqueline LELONG-FERRAND,Dunod,1977,,,9782040089955,,Analyse,Titre/sous-titre/volume du catalogue 331 : exercices résolus d’analyse
+782,Algèbre pour la licence Cours et exercices (2ème édition),,Georges LION,Vuibert,,2e édition,,9782711789603,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Algèbre pour la licence Cours et exercices (2ème édition)
+784,Algèbre 1,,François LIRET; Dominique MARTINAIS,Dunod,,,,,,Algèbre,Titre/sous-titre/volume du catalogue 331 : Algèbre 1
+785,Algebraic combinatorics on words,,M. Lothaire,Cambridge,2002,Relié,,9780521812207,,Combinatoire,Titre/sous-titre/volume du catalogue 331 : Algebraic combinatorics on words
+3115,Topology from the Differentiable Viewpoint,,John W. MILNOR,Princeton,1997,Revised reprint,,9780691048338,,Topologie différentielle,Titre/sous-titre/volume du catalogue 331 : Topology from the Differentiable Viewpoint ; Éditeur Princeton: https://press.princeton.edu/books/paperback/9780691048338/topology-from-the-differentiable-viewpoint
