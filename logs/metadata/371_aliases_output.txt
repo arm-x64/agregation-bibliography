@@ -1,0 +1,83 @@
+=== ../bib-370-metadata/data/original/pdf/agreg.skyost.eu__bibliographie.pdf ===
+   2  Annotation    https://www.editions-ellipses.fr/accueil/3908-14232-analyse-de-fourier-dans-les-espaces-fonctionnels-niveau-m1-9782729839031.html
+   2  Annotation    https://www.editions-ellipses.fr/accueil/3910-14234-suites-et-series-numeriques-suites-et-series-de-fonctions-9782729870393.html
+   4  Annotation    https://www.deboecksuperieur.com/ouvrage/9782807359550-analyse-theorie-de-l-integration
+   5  Annotation    https://www.deboecksuperieur.com/ouvrage/9782807332904-mathematiques-pour-l-agregation-analyse-et-probabilites
+   6  Annotation    https://www.editions-ellipses.fr/accueil/3543-13866-lecons-pour-lagregation-de-mathematiques-preparation-a-loral-9782340030183.html
+   7  Annotation    https://www.editions-ellipses.fr/accueil/14799-algebre-et-calcul-formel-agregation-de-mathematiques-option-c-2e-edition-9782340078567.html
+   9  Annotation    https://www.editions-ellipses.fr/accueil/4593-14919-de-l-integration-aux-probabilites-2e-edition-augmentee-9782340030206.html
+   9  Annotation    https://www.editions-ellipses.fr/accueil/10446-les-maths-en-tete-analyse-3e-edition-9782340038561.html
+  10  Annotation    https://www.editions-ellipses.fr/accueil/13722-25266-les-maths-en-tete-algebre-et-probabilites-3e-edition-9782340056763.html
+  11  Annotation    https://www.editions-ellipses.fr/accueil/4897-15223-theorie-de-galois-niveau-l3-m1-2e-edition-9782729842772.html
+  11  Annotation    https://www.cepadues.com/livres/algebre-lineaire-edition-9782364936737.html
+  12  Annotation    https://www.editions-ellipses.fr/accueil/5328-les-contre-exemples-en-mathematiques-9782729834180.html
+  12  Annotation    https://www.editions-ellipses.fr/accueil/15218-28346-loral-a-lagregation-de-mathematiques-une-selection-de-developpements-2e-edition-9782340086487.html
+  13  Annotation    https://www.editions-ellipses.fr/accueil/6558-cours-danalyse-fonctionnelle-avec-200-exercices-corriges-9782729883058.html
+  14  Annotation    https://www.editions-ellipses.fr/accueil/7778-18110-cours-d-algebre-agregation-9782729855529.html
+  16  Annotation    https://laboutique.edpsciences.fr/produit/1082/9782759823789/elements-d-analyse-reelle
+  16  Annotation    https://laboutique.edpsciences.fr/produit/1101/9782759824199/analyse-matricielle-cours-et-exercices-resolus
+  17  Annotation    https://www.deboecksuperieur.com/ouvrage/9782807332201-mathematiques-pour-l-agregation-algebre-et-geometrie
+  18  Annotation    https://www.deboecksuperieur.com/ouvrage/9782807339880-formulaire-de-maths
+  19  Annotation    https://www.editions-ellipses.fr/accueil/9852-20186-anneaux-corps-resultants-algebre-pour-l3-m1-agregation-9782340025752.html
+  19  Annotation    https://www.editions-ellipses.fr/accueil/13760-25304-theorie-des-groupes-2e-edition-9782340057241.html
+=== ../bib-370-metadata/data/original/pdf/h-k.fr__antoine.barrier.pdf ===
+
+=== skyost archived HTML identifiers ===
+9782340025752
+9782340030183
+9782340030206
+9782340038561
+9782340056763
+9782340057241
+9782340078567
+9782340086487
+9782364936737
+9782729834180
+9782729839031
+9782729842772
+9782729855529
+9782729870393
+9782729883058
+9782759823789
+9782759824199
+9782807332201-
+9782807332904-
+9782807339880-
+9782807359550-
+
+=== source links for 1995/1998 ===
+   4  Annotation    https://www.amazon.fr/dp/2340120845?tag=les-livres.net-21&linkCode=osi&th=1&psc=1
+   4  Annotation    https://www.amazon.fr/dp/2340120845?tag=les-livres.net-21&linkCode=osi&th=1&psc=1
+   4  Annotation    https://www.amazon.fr/dp/2340120845?tag=les-livres.net-21&linkCode=osi&th=1&psc=1
+   4  Annotation    https://www.amazon.fr/dp/2340120845?tag=les-livres.net-21&linkCode=osi&th=1&psc=1
+   4  Annotation    https://www.awin1.com/cread.php?awinmid=12665&awinaffid=368893&ued=https%3A%2F%2Fwww.fnac.com%2FSearchResult%2FResultList.aspx%3FSearch%3D9782340120846%26sft%3D1%26sa%3D0
+   5  Annotation    https://www.amazon.fr/dp/234009979X?tag=les-livres.net-21&linkCode=osi&th=1&psc=1
+   5  Annotation    https://www.amazon.fr/dp/234009979X?tag=les-livres.net-21&linkCode=osi&th=1&psc=1
+   5  Annotation    https://www.amazon.fr/dp/234009979X?tag=les-livres.net-21&linkCode=osi&th=1&psc=1
+   5  Annotation    https://www.amazon.fr/dp/234009979X?tag=les-livres.net-21&linkCode=osi&th=1&psc=1
+   5  Annotation    https://www.awin1.com/cread.php?awinmid=12665&awinaffid=368893&ued=https%3A%2F%2Fwww.fnac.com%2FSearchResult%2FResultList.aspx%3FSearch%3D9782340099791%26sft%3D1%26sa%3D0
+                                Développements abordables et détaillés pour l'agrégation de
+                                Mathématiques
+                                Léon Lévy
+                                Ellipses · 2026 · 254 pages · Broché
+
+                                   Voir le prix sur Amazon               Acheter sur Fnac                  Essai Kindle gratuit
+
+
+--
+                                66 leçons pour l'agrégation de mathématiques avec 10 fiches
+                                de synthèse
+                                Mathieu Kieffer
+                                Ellipses · 2025 · 689 pages · Broché
+
+                                   Voir le prix sur Amazon               Acheter sur Fnac                  Essai Kindle gratuit
+
+
+1569-            </div><div style="width: 262px;" class="slick-slide" data-slick-index="3" aria-hidden="true" tabindex="-1">
+1570:                                                                                <a href="https://univ-scholarvox-com.bibdocs.u-cergy.fr/book/88947406" class="" target="_blank" aria-label="Livre : Mathématiques Tout-en-un pour la Licence 2" tabindex="-1">
+1571-                                                            <img loading="lazy" src="./cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681_files/9782100811304-475x500-1.webp" class="" alt="Livre : Mathématiques Tout-en-un pour la Licence 2" style="">
+--
+1732-            </div><div style="width: 262px;" class="slick-slide slick-cloned" data-slick-index="30" aria-hidden="true" tabindex="-1">
+1733:                                                                                <a href="https://univ-scholarvox-com.bibdocs.u-cergy.fr/book/88947406" class="" target="_blank" aria-label="Livre : Mathématiques Tout-en-un pour la Licence 2" tabindex="-1">
+1734-                                                            <img loading="lazy" src="./cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681_files/9782100811304-475x500-1.webp" class="" alt="Livre : Mathématiques Tout-en-un pour la Licence 2" style="">
+exit=0
