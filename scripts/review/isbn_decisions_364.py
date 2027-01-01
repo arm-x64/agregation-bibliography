@@ -1,0 +1,70 @@
+"""Checkpoint 364: next historical priority5 review."""
+REVIEWED={}
+Q='data/review/isbn-queue-363.csv'
+H='data/review/metadata/'
+N='data/original/pdf/github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.pdf'
+D='data/original/pdf/jill-jenn.net___static__dog.pdf'
+C='data/original/pdf/maths.ac-noumea.nc__IMG__pdf__bibliographie-agreg-int-maths.pdf'
+M='data/original/html/megamathsblog.blogspot.com__2018__05__ils-ont-reussi-lagregation-interne-2018.html'
+P="data/original/html/nicolas.patrois.free.fr__maths__agregation__index.xhtml"
+def hold(i,reason,evidence=Q):
+ assert i not in REVIEWED
+ REVIEWED[i]=('HOLD_CONCRET',None,reason,evidence)
+def add(i,isbn,reason,evidence):
+ assert i not in REVIEWED
+ REVIEWED[i]=('AJOUT_364',isbn,reason,evidence)
+hold(1819,'Naereen original p11 dit poly imprimé libre des auteurs et ouvrage épuisé ; ne pas assigner ISBN commercial au poly, 222 générique.',N+' ; '+H+'006_source_credits.md:13')
+hold(1820,'Source dit 4e dans prose mais sous-titre exact 3e déjà1550 ; lien ENS14810 non résolu, maintenir contradiction.',N+' ; '+H+'067_cs_rosters.md:12 ; https://catalogue.bnf.fr/ark:/12148/cb42363501z')
+hold(1829,'Vuibert 2001 ISBN10 2711786285 vs version libre révisée 2011 par auteurs, citation sans support ; pas de choix arbitraire.',N+' ; https://www-igm.univ-mlv.fr/~mac/CHL/CHL.html ; https://catalogue1.biblio.enp.edu.dz/index.php?id=11887&lvl=notice_display ; https://igm.univ-mlv.fr/~mac/CHL/CHL-2011.pdf#page=5')
+hold(1832,'Fournier Hermès 2006 9782746212473 vs 2011 seconde 9782746232150/eISBN9782746241732 ; original mentionne aussi deux tomes malle, pas de date.',N+' ; https://catalogue1.biblio.enp.edu.dz/index.php?id=34134&lvl=notice_display ; https://www.apmep.fr/Theorie-des-graphes-et-9875 ; https://e.lavoisier.fr/produit/23577/9782746232150/theorie-des-graphes-et-applications-avec-exercices-et-problemes-2-ed-revue-et-augmentee')
+hold(1838,'Hopcroft et al éditions multiples, 1568/2745, aucun ordinal original.',N+' ; '+H+'070_linked_documents.md:7')
+hold(1854,'Goubault/Mackie malle physique mais Kluwer/Springer et plusieurs impressions, 1561 générique, pas d’ISBN univoque.',N+' ; '+H+'068_cs_imprints_editions.md:15 ; https://link.springer.com/book/9781402003684')
+hold(1855,'Lassaigne/de Rougemont source titre français, prose évoque anglais 2004 mais pas de choix ; édition anglaise Springer ne pas transférer.',N+' ; '+H+'068_cs_imprints_editions.md:16 ; https://link.springer.com/book/10.1007/978-0-85729-392-3')
+hold(1874,'Zanella et al nombreuses éditions Dunod, citation ni date ni ordinal.',N+' ; https://www.hachette.fr/livre/architecture-et-technologie-des-ordinateurs-7e-ed-9782100892860/')
+hold(1877,'Baader/Nipkow Cambridge plusieurs formats, autre 186 générique.',N+' ; https://www.cambridge.org/core/books/term-rewriting-and-all-that/71768055278D0DEF4FFC74722DE0D707')
+hold(1971,'Dog original cite Algèbre3 2006 Cassini, ISBN édition ancienne 9782842250928 déjà1219 ; autres 661/1972/1610, aucun transfert.',D+' ; '+Q)
+hold(1973,'Dog original cite Analyse1 2008, 2007 seconde éd ISBN déjà3019, 2003 première déjà662, pas de nouveau tirage discriminé.',D+' ; '+Q)
+hold(1976,'Dog bibliographie 2008 Algèbre Gourdon 2e 9782729850142 déjà1100 ; autres génériques.',D+' ; '+Q)
+hold(1977,'Dog bibliographie 2008 Analyse Gourdon, plusieurs éditions, ISBN de 2e déjà autre notice ; aucun transfert.',D+' ; '+Q)
+hold(1982,'Dog cite RMS n110 2000, revue périodique, aucun numéro d’issue ni ISBN commercial vérifié.',D+' ; '+H+'012_dated_isbn.md:22')
+hold(1984,'Dog cite PUF Serre 1995, plusieurs réimpressions, 1631/2888 apparentées ; aucun équivalent distinct.',D+' ; docs/340_metadata.md:41')
+hold(1985,'Dog Szpirglas Pearson 2009 L3 Algèbre, ISBN déjà1097 ; 373/1777/1640 apparentées.',D+' ; '+Q)
+hold(2002,'Nouméa Monier Analyse MPSI, recommande des manuels physiques mais sans année/ordinal, nombreux tirages Dunod.',C+' ; '+Q)
+hold(2003,'Nouméa Monier Algèbre MPSI, pas d’édition, plusieurs éditions et supports.',C+' ; '+Q)
+hold(2004,'Nouméa Monier Analyse MP, programme et édition non précisés, multiples manifestations.',C+' ; '+Q)
+hold(2005,'Nouméa Monier Algèbre/géométrie MP, éditions et variantes, pas de date ni ordinal.',C+' ; '+Q)
+hold(2006,'Beck/Selon H prépa MP/MP* source dit tout un volume, plusieurs manifestations et rééditions, pas d’ordinal.',C+' ; '+Q)
+hold(2009,'Ramis/Warusfel L1 Dunod plusieurs éditions/équipes, source pas de date.',C+' ; '+Q)
+hold(2011,'Ramis/Warusfel L3 Dunod plusieurs éditions/équipes, source pas de date.',C+' ; '+Q)
+hold(2016,'Roudier 2008 Vuibert 9782711724857 déjà887 ; source sans année, pas transfert.',C+' ; '+Q)
+hold(2018,'Ladegaillerie 2002 9782729811488 déjà2450, autre 1648, exercices corrigés distincts 2451.',C+' ; '+Q)
+hold(2020,'Audin EDP Géométrie 2006 9782868838834 déjà1481, digital 1720, source recommande imprimé mais aucune autre manifestation discriminée.',C+' ; '+Q)
+hold(2021,'Sorosina Système D Analyse Edisciences, 2074 autre citation, multiples éditions et séries.',C+' ; '+Q)
+hold(2022,'Sorosina Système D Algèbre et géométrie Edisciences, 2075 apparentée, plusieurs éditions.',C+' ; '+Q)
+hold(2028,'FGN Analyse3 ancienne série, diverses éditions et 1452 ISBN 9782842252144 déjà attribué; 664/1749/2200 apparentées.',C+' ; '+H+'069_math_imprints_credits.md:10')
+hold(2059,'Ouvrard Probabilités titre agrégé sans tome, multiples volumes Cassini.',M+' ; https://cassini.fr/21-probabilites-i-capes-agregation.html ; https://store.cassini.fr/fr/enseignement-des-mathematiques/25-probabilites-ii-maitrise-agregation.html')
+hold(2060,'Candelpergher Probabilités abrégé, 552 9782916352138 déjà, 291/1406 génériques.',M+' ; '+H+'069_math_imprints_credits.md:12')
+hold(2065,'Mercier Géométrie titre trop générique, 2461 Cours de géométrie ISBN déjà, 2282 apparentée.',M+' ; '+H+'069_math_imprints_credits.md:20')
+hold(2070,'Ulmer Groupes article mai2018 exclut 2021 seconde, mais 2012 première 9782729876319 déjà1534, pas de nouveau ISBN.',M+' ; '+H+'069_math_imprints_credits.md:16')
+hold(2071,'Mansuy/Mneimné article 2018, 2012 Vuibert et 2016 seconde déjà1470, pas d’ordinal, 267/794 apparentées.',M+' ; '+H+'069_math_imprints_credits.md:20')
+hold(2072,'Freslon MP/MP* article mai2018, éditions antérieures ou 2018 3e 9782100776634, pas d’ordinal; MPSI 1029 distincte.',M+' ; '+H+'069_math_imprints_credits.md:17 ; https://catalogue1.biblio.enp.edu.dz/index.php?id=40320&lvl=notice_display')
+hold(2073,'Blog mai2018 Tec&Doc référence collection générique sans auteur ni titre précis.',M+' ; '+H+'069_math_imprints_credits.md:20')
+hold(2077,'Blog petits livres Mercier moindres carrés, titre abrégé, dossiers possibles, aucune manifestation précise.',M+' ; '+H+'069_math_imprints_credits.md:20')
+hold(2078,'Blog petits livres Mercier codes secrets, titre abrégé, dossiers possibles, aucune manifestation précise.',M+' ; '+H+'069_math_imprints_credits.md:20')
+hold(2084,'Blog pour la géométrie Ladegaillerie et Combes, aucun titre ni édition.',M+' ; '+H+'069_math_imprints_credits.md:20')
+hold(2086,'Blog mentionne seulement De Biasi, plusieurs volumes et éditions.',M+' ; '+H+'069_math_imprints_credits.md:20')
+hold(2087,'Blog le Kieffer 2018, 2017 ISBN9782340017870 déjà1954, 1998 autre ouvrage possible, 2025 postérieur; aucune manifestation exacte.',M+' ; https://www.editions-ellipses.fr/fr/accueil/5817-66-lecons-pour-l-agregation-de-mathematiques-avec-10-fiches-de-synthese-9782340017870.html')
+hold(2090,'Blog les Bréal collection, aucun volume/titre/édition.',M+' ; '+H+'069_math_imprints_credits.md:20')
+hold(2091,'Blog Pommelet générique, ISBN9782729894160 déjà1344.',M+' ; '+H+'069_math_imprints_credits.md:20')
+hold(2094,'Patrois original lien vers correction avril2000 licence cours IRMAR Moret-Bailly, non commercial.',P+' ; '+H+'070_linked_documents.md:19')
+hold(2098,'Patrois Rombaldi extrait PDF 7 pages, imprimé non identifié.',P+' ; '+H+'070_linked_documents.md:23')
+hold(2104,'Patrois bibliographie.pdf générique, aucun ISBN commercial identifié.',P)
+hold(2120,'Patrois Gourévitch page web imprimée, pas de manifestation commerciale.',P+' ; '+H+'070_linked_documents.md:43')
+hold(2133,'Patrois PDF anonyme géométrie différentielle, aucun ISBN identifié.',P)
+hold(2137,'Patrois PDF anonyme intégrale eulérienne, aucun ISBN identifié.',P)
+hold(2141,'Patrois deux articles Mohammad regroupés années distinctes, pas ISBN unique.',P)
+hold(2143,'Patrois lien PDF disparu; Framabook 2008 première ISBN9782352091493, 2013 deuxième 9791092674002 et PDF multiples, aucune attribution.',P+' ; https://archives.framabook.org/tout-sur-latex/')
+hold(2145,'Patrois trois glossaires regroupés, Larroche seulement troisième, aucun ISBN unique.',P)
+hold(2146,'Patrois Mathematica dinosaurus lien mort, aucun imprint/ISBN.',P)
+hold(2152,'Patrois pi.pdf anonyme, aucune manifestation commerciale établie.',P)
+hold(2153,'Patrois preuve PDF anonyme, aucune manifestation commerciale établie.',P)
