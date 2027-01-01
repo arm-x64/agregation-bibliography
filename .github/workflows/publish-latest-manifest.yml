@@ -1,8 +1,11 @@
 name: Publish latest catalogue manifest
 on:
   push:
-    branches: [work]
+    branches: [main]
     paths:
+      - ".github/workflows/publish-latest-manifest.yml"
+      - "scripts/review/catalogue_manifest.py"
+      - "scripts/tests/catalogue_manifest_test.py"
       - "dump/agregation-enriched-*-*.dump"
       - "dump/agregation-enriched-*-*.dump.sha256"
       - "dump/agregation-enriched-*-*.fingerprints.txt"
@@ -16,12 +19,15 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: work
+          ref: main
           fetch-depth: 0
+      - name: Test historical pins and publication in an isolated checkout
+        run: python3 -B scripts/tests/catalogue_manifest_test.py
       - name: Verify latest release and write its manifest
         run: python3 -B scripts/review/catalogue_manifest.py
       - name: Commit manifest if changed
@@ -31,4 +37,4 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add catalogue-latest.json
           git commit -m "Publish latest catalogue manifest"
-          git push
+          git push origin HEAD:refs/heads/main

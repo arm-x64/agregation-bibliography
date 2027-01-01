@@ -6,6 +6,9 @@ A catalogue of books for the French agrégation de mathématiques, with source c
 
 ## Which catalogue do I get?
 
+The explorer follows [the manifest on main](https://github.com/arm-x64/agregation-bibliography/blob/main/catalogue-latest.json).
+Keep `work` for historical revisions. See [how to publish and verify the next checkpoint](docs/catalogue_guide.md#publish-from-main).
+
 **[Download the enriched PostgreSQL 17 dump (step 330)](dump/agregation-enriched-2320-330.dump)** · [SHA-256](dump/agregation-enriched-2320-330.dump.sha256)
 
 It contains 2,320 books, 1,222 authors, 3,884 contributor links, 3,221 citations and 564 inventory rows (1,236 recorded copies). [Step 330](docs/330_study_paths.md) connects books 3211–3214 to the study graph. [Earlier snapshots](docs/catalogue_guide.md#historical-checkpoints-and-review) remain available for replay.

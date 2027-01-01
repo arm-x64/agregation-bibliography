@@ -7,6 +7,11 @@ import re
 import subprocess
 import sys
 
+# PR #2 grouped the original commits. Resolve old paths in the frozen history,
+# never at the moving tip of either branch. A full checkout includes both.
+LEGACY_TIP = "cecf5541f55ef061d5806270e51f69f30ef8f5b4"
+LEGACY_LAST = 330
+
 
 def latest(checkpoint=None):
     releases = {}
@@ -35,10 +40,17 @@ def latest(checkpoint=None):
         if [row[1] for row in rows if row[0] == table] != [str(books)]:
             raise ValueError(f"Unexpected {table} count")
     paths = [archive, checksum, fingerprints]
+    subprocess.run(["git", "ls-files", "--error-unmatch", "--", *paths],
+                   stdout=subprocess.DEVNULL, check=True)
     subprocess.run(["git", "diff", "--quiet", "HEAD", "--", *paths], check=True)
+    history = LEGACY_TIP if step <= LEGACY_LAST else "HEAD"
+    # Refuse missing or replaced legacy files even when a newer release exists.
+    subprocess.run(["git", "diff", "--quiet", "--no-renames", "--diff-filter=DMT",
+                    LEGACY_TIP, "HEAD", "--", "dump"], check=True)
     commit, timestamp = subprocess.check_output(
-        ["git", "log", "-1", "--format=%H %ct", "--", *paths], text=True
+        ["git", "log", "-1", "--format=%H %ct", history, "--", *paths], text=True
     ).split()
+    subprocess.run(["git", "diff", "--quiet", commit, "HEAD", "--", *paths], check=True)
     published = datetime.datetime.fromtimestamp(int(timestamp), datetime.timezone.utc)
     return dict(schema_version=1, checkpoint=step, archive=archive.as_posix(), sha256=sha,
                 fingerprints=fingerprints.as_posix(), books=books, postgresql_major=17,
@@ -52,8 +64,12 @@ if __name__ == "__main__":
         sys.exit(0)
     data = latest()
     path = Path("catalogue-latest.json")
-    if path.exists() and json.loads(path.read_text())["checkpoint"] > data["checkpoint"]:
-        raise ValueError("Refusing to downgrade the manifest")
+    if path.exists():
+        previous = json.loads(path.read_text())
+        if previous["checkpoint"] > data["checkpoint"]:
+            raise ValueError("Refusing to downgrade the manifest")
+        if previous["checkpoint"] == data["checkpoint"] and previous != data:
+            raise ValueError("Refusing to replace a published checkpoint")
     output = json.dumps(data, indent=2) + "\n"
     if sys.argv[1:] == ["--stdout"]:
         print(output, end="")

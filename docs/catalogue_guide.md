@@ -83,6 +83,65 @@ bash scripts/bash/export_metadata_checkpoint_327.sh /usr/lib/postgresql/17/bin .
 
 The [historical manifest](../dump/catalogue-327.json) pins the commit containing the archive. From a full checkout, run `python3 -B scripts/review/catalogue_manifest.py --checkpoint 327` to print it. Automatic synchronization reads [the latest manifest](../catalogue-latest.json), which continues to select the highest complete checkpoint.
 
+## Publish from main
+
+[PR #2](https://github.com/arm-x64/agregation-bibliography/pull/2) grouped 53 commits
+into 12 plus a merge. At the transition, `47fabcf5` on main and `cecf5541` on work
+had tree `f1dd26c47688d07f77ac41648c487c1e23f94091`. The two histories diverge
+at `75118597`. A three-dot diff includes changes that are already present.
+Use a two-tip diff for the content comparison.
+
+| Policy | Consequence |
+| --- | --- |
+| Keep publishing on work | Existing readers continue to work. Each release needs a second integration into main. |
+| Publish on both branches | Concurrent generators can give the same files different source commits and dates. |
+| Publish only on main (selected) | One public manifest for sync, staging, promotion and the version dialog. Historical commits stay reachable on work. |
+
+Keep `work` at `cecf5541f55ef061d5806270e51f69f30ef8f5b4`. Its historical workflow
+still exists there. Do not dispatch it or push exports there. Keep both histories,
+including the original archive commits `672196dd` (327) and `fb4966cf` (330).
+For archives through 330 the generator looks up paths at that fixed history tip.
+For later releases it uses the latest commit touching the verified triplet on
+the checked-out history. A full clone including work is required.
+
+1. Fetch both branches. Start a release branch from current `origin/main`.
+   Append the reviewed migration, tests, audit log, documentation and export.
+   Give the dump, SHA-256 file and fingerprints a new checkpoint number. Restore
+   on clean PostgreSQL 17 and compare counts, fingerprints and graph closure.
+   Keep all previous archives and leave `catalogue-latest.json` to the publisher.
+2. Commit the triplet before previewing it. Run the checks below. Review the
+   candidate checkpoint, SHA-256, book count and source commit. The historical
+   comparison must be silent. The isolated test uses a synthetic 331.
+
+   ```sh
+   git fetch origin main work
+   git rev-list --left-right --count 47fabcf5...cecf5541
+   git diff --exit-code 47fabcf5 cecf5541
+   git diff --exit-code --no-renames --diff-filter=DMT origin/main HEAD -- dump/
+   python3 -B scripts/tests/catalogue_manifest_test.py
+   python3 -B scripts/review/catalogue_manifest.py --checkpoint 327 | cmp dump/catalogue-327.json -
+   python3 -B scripts/review/catalogue_manifest.py --stdout
+   ```
+
+3. Integrate the reviewed changes into main. Check [Publish latest catalogue manifest](https://github.com/arm-x64/agregation-bibliography/actions/workflows/publish-latest-manifest.yml)
+   on push, manual dispatch on main or its 15-minute schedule. A normal push
+   rejects concurrent changes. After a conflict run again from current main.
+   From the updated clean main checkout, verify the final manifest. A squash can
+   change the candidate commit. The published commit must contain the triplet.
+
+   ```sh
+   python3 -B scripts/review/catalogue_manifest.py --stdout | cmp catalogue-latest.json -
+   git diff --exit-code 47fabcf5 HEAD -- dump/catalogue-327.json
+   git ls-remote origin refs/heads/work
+   ```
+
+4. Wait for [explorer sync](https://github.com/arm-x64/agregation-bibliography-ie/actions/workflows/sync-catalogue.yml).
+   Compare both manifests, the staged catalogue and graph, then follow the
+   [manual promotion procedure](https://github.com/arm-x64/agregation-bibliography-ie#promote-a-staged-catalogue).
+   Verify both domains after promotion. If verification fails, stop promotion.
+   Revert faulty tooling with a new commit. Correct published data with a
+   higher checkpoint, preserving prior manifests and archives.
+
 [Export log](../logs/metadata/327_export_VjjpwDuj.md) · [Independent replay](../logs/metadata/327_export_YUUaIioe.md) · [Explorer checks](../logs/metadata/327_archive.md)
 
 ## Rebuild step 326 from step 325
