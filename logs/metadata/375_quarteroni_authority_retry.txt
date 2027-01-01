@@ -1,0 +1,61 @@
+LOCAL 133 Methodes numériques pour le calcul scientifique None Springer
+LOCAL 320 Méthodes numériques : Algorithmes, analyse et applications None Springer
+LOCAL 852 Méthodes numériques None Springer
+LOCAL 853 Calcul scientifique 9788847016750 Springer
+LOCAL 2211 Méthodes numériques : algorithmes, analyse et applications None Springer
+9782287597015 PPN ['05896214X', '134728785']
+PPN 05896214X
+010 a=978-2-287-59701-5 | b=broché
+010 a=2-287-59701-8 | b=broché | d=39,95 EUR
+073 a=9782287597015
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Méthodes numériques pour le calcul scientifique | e=programmes en MATLAB | f=Alfio Quarteroni, [Riccardo Sacco, Fausto Saleri] | g=[traduit de l'italien par Jean-Frédéric Gerbeau]
+214 a=Paris | a=Berlin | a=Heidelberg [etc.] | c=Springer
+214 d=C 2000
+215 a=1 volume (XV-444 pages) | c=illustrations, couverture illustrée | d=24 cm
+700 3=033567646 | a=Quarteroni | b=Alfio | f=1952-.... | c=mathématicien | 4=070
+701 3=059869747 | a=Sacco | b=Riccardo | f=1962-.... | 4=070
+701 3=059869658 | a=Saleri | b=Fausto | f=1965-2007 | 4=070
+701 3=052672581 | a=Gerbeau | b=Jean-Frédéric | f=1970-.... | 4=730
+PPN 134728785
+010 a=2-287-59701-8 | b=br.
+073 a=9782287597015
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Méthodes numériques pour le calcul scientifique | e=programmes en MATLAB | f=Alfio Quarteroni, Riccardo Sacco, Fausto Saleri | g=[préface Alfio Quarteroni, Riccardo Sacco, Fausto Saleri] | g=[traduction réalisée par Jean-Frédéric Gerbeau,...]
+205 a=[Édition augmentée]
+214 a=Paris | a=Berlin | a=Heidelberg [etc.] | c=Springer | d=DL 2001
+215 a=1 vol. (XV-446 p.) | c=ill., couv. ill. en coul. | d=24 cm
+305 a=Autre tirage : 2005
+700 3=033567646 | a=Quarteroni | b=Alfio | f=1952-.... | c=mathématicien | 4=070 | 4=080
+701 3=052672581 | a=Gerbeau | b=Jean-Frédéric | f=1970-.... | 4=730
+702 3=059869747 | a=Sacco | b=Riccardo | f=1962-.... | 4=070 | 4=080
+702 3=059869658 | a=Saleri | b=Fausto | f=1965-2007 | 4=070 | 4=080
+9788847004955 PPN ['113410948']
+PPN 113410948
+010 a=978-88-470-0495-5 | b=br. | d=38 EUR
+073 a=9788847004955
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Méthodes numériques | e=algorithmes, analyse et applications | f=Alfio Quarteroni, Riccardo Sacco, Fausto Saleri | g=[traduit de l'italien par Jean-Frédéric Gerbeau]
+205 a=[Édition revue et augmentée]
+214 a=Milan | c=Springer
+214 d=C 2007
+215 a=1 volume (xvi-537 pages) | c=couverture illustrée en couleurs | d=24 cm
+305 a=Édition revue et augmentée du livre intitulé "Méthodes numériques pour le calcul scientifique", publié par Springer en 2000
+305 a=Autre tirage : 2011
+452 0=12373276X | t=Méthodes Numériques | o=Algorithmes, analyse et applications | f=Alfio Quarteroni, Riccardo Sacco, Fausto Saleri | d=20XX | c=Milano | n=Springer Milan | n=Springer e-books | y=978-88-470-0496-2
+700 3=033567646 | a=Quarteroni | b=Alfio | f=1952-.... | c=mathématicien | 4=070
+701 3=059869747 | a=Sacco | b=Riccardo | f=1962-.... | 4=070
+701 3=059869658 | a=Saleri | b=Fausto | f=1965-2007 | 4=070
+701 3=052672581 | a=Gerbeau | b=Jean-Frédéric | f=1970-.... | 4=730
+9788847004962 PPN ['12373276X']
+PPN 12373276X
+010 a=978-88-470-0496-2 | b=édition électronique
+183 6=z01 | a=ceb | 2=RDAfrCarrier
+200 a=Méthodes Numériques | e=Algorithmes, analyse et applications | f=Alfio Quarteroni, Riccardo Sacco, Fausto Saleri
+214 a=Milano | c=Springer Milan | c=Springer e-books
+214 a=Cham | c=Springer Nature | d=[20..]
+452 0=113410948 | t=Méthodes numériques | o=algorithmes, analyse et applications | f=Alfio Quarteroni, Riccardo Sacco, Fausto Saleri | e=[Édition revue et augmentée] | d=2007 | c=Milan | n=Springer | p=1 volume (xvi-537 pages) | y=978-88-470-0495-5
+700 3=033567646 | a=Quarteroni | b=Alfio | f=1952-.... | c=mathématicien | 4=070
+701 3=059869747 | a=Sacco | b=Riccardo | f=1962-.... | 4=070
+701 3=059869658 | a=Saleri | b=Fausto | f=1965-2007 | 4=070
+701 3=052672581 | a=Gerbeau | b=Jean-Frédéric | f=1970-.... | 4=730

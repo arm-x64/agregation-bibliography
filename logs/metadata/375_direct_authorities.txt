@@ -1,0 +1,30 @@
+9782100065318 PPN ['069337438']
+PPN 069337438
+010 a=2-10-006531-9 | b=br. | d=29 EUR
+073 a=9782100065318
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Algorithmique parallèle | e=cours et exercices corrigés | f=Arnaud Legrand,... Yves Robert,..
+214 a=Paris | c=Dunod | d=DL 2003
+215 a=1 volume (xi-297 pages) | c=illustrations, figures, couverture illustrée en couleurs | d=24 cm
+700 3=069338191 | a=Legrand | b=Arnaud | f=1977-.... | c=informaticien | 4=070
+701 3=029813611 | a=Robert | b=Yves | f=1958-.... | c=professeur en informatique | 4=070
+9782100513789 PPN ['118628658']
+PPN 118628658
+010 a=978-2-10-051378-9 | b=br. | d=25 EUR
+073 a=9782100513789
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Agrégation de mathématiques | e=questions délicates en algèbre et géométrie | f=Annette Paugam
+214 a=Paris | c=Dunod | d=DL 2007
+215 a=1 vol. (VIII-271 p.) | d=24 cm
+700 3=118629530 | a=Paugam | b=Annette | f=19..-.... | 4=070
+Legrand 1
+identifier=http://catalogue.bnf.fr/ark:/12148/cb388979497 ; title=Algorithmique parallèle : cours et exercices corrigés / Arnaud Legrand,... Yves Robert,... ; creator=Legrand, Arnaud. Auteur du texte ; creator=Robert, Yves (1958-.... ; professeur d'informatique). Auteur du texte ; publisher=Dunod (Paris) ; date=2003 ; identifier=ISBN 2100065319 ; format=XI-297 p. : ill., couv. ill. en coul. ; 24 cm ; type=texte imprimé ; type=printed text ; type=text
+Paugam 1
+identifier=http://catalogue.bnf.fr/ark:/12148/cb411454467 ; title=Agrégation de mathématiques : questions délicates en algèbre et géométrie / Annette Paugam,... ; creator=Paugam, Annette. Auteur du texte ; publisher=Dunod (Paris) ; date=2007 ; identifier=ISBN 9782100513789 ; format=1 vol. (VIII-271 p.) : ill., couv. ill. en coul. ; 24 cm ; type=texte imprimé ; type=printed text ; type=text
+Lesieur 1
+identifier=http://catalogue.bnf.fr/ark:/12148/cb346142491 ; title=Compléments d'algèbre linéaire : mathématiques spéciales, 1G cycle, 1Q année / Léonce Lesieur,... Roger Témam,... Jean Lefebvre,... ; creator=Lesieur, Léonce (1914-2002). Auteur du texte ; creator=Temam, Roger. Auteur du texte ; creator=Lefebvre, Jean (1914-....). Auteur du texte ; publisher=A. Colin (Paris) ; date=1978 ; format=379 p. : ill. ; 23 cm ; type=texte imprimé ; type=printed text ; type=text
+Quarteroni 4
+identifier=http://catalogue.bnf.fr/ark:/12148/cb37192899z ; title=Méthodes numériques pour le calcul scientifique : programmes en MATLAB / Alfio Quarteroni ; creator=Quarteroni, Alfio (1952-....). Auteur du texte ; publisher=Springer (Paris) ; date=2000 ; identifier=ISBN 2287597018 ; format=XV-444 p. : ill., couv. et jaquette ill. ; 24 cm ; type=texte imprimé ; type=printed text ; type=text
+identifier=http://catalogue.bnf.fr/ark:/12148/cb447187725 ; title=Méthodes Numériques : Algorithmes, analyse et applications / Alfio Quarteroni, Riccardo Sacco, Fausto Saleri ; creator=Quarteroni, Alfio (1952-....). Auteur du texte ; publisher=Springer Milan (Milano) ; publisher=Springer e-books (Milano) ; date=2007 ; identifier=ISBN 9788847004962 ; format=1 online resource ; type=texte imprimé ; type=printed text ; type=text
+identifier=http://catalogue.bnf.fr/ark:/12148/cb41150297k ; title=Méthodes numériques : algorithmes, analyse et applications (Ed. revue et augmentée) Alfio Quarteroni, Riccardo Sacco, Fausto Saleri ; [traduit de l'italien par Jean-Frédéric Gerbeau] ; creator=Quarteroni, Alfio (1952-....). Auteur du texte ; creator=Sacco, Ricardo. Auteur du texte ; creator=Saleri, Fausto. Auteur du texte ; publisher=Springer (Milan) ; date=2007 ; identifier=ISBN 9788847004955 ; format=1 vol. (XVI-537 p.) : ill. ; 24 cm ; type=texte imprimé ; type=printed text ; type=text
+identifier=http://catalogue.bnf.fr/ark:/12148/cb376380498 ; title=Méthodes numériques pour le calcul scientifique : programmes en MATLAB ([Nouv. éd.]) Alfio Quarteroni, Ricardo Sacco, Fausto Saleri ; [trad. de l'italien] ; creator=Quarteroni, Alfio (1952-....). Auteur du texte ; creator=Sacco, Ricardo. Auteur du texte ; creator=Saleri, Fausto. Auteur du texte ; publisher=Springer (Paris) ; date=2001 ; identifier=ISBN 2287597018 ; format=XV-446 p. : ill., couv. ill. ; 24 cm ; type=texte imprimé ; type=printed text ; type=text

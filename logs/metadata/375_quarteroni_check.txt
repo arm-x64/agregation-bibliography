@@ -1,0 +1,4 @@
+133 {'book_id': 133, 'title': 'Methodes numériques pour le calcul scientifique', 'subtitle': None, 'authors': 'Alfio QUARTERONI; Riccardo SACCO; Fausto SALERI', 'publisher': 'Springer', 'edition_label': None, 'volume': None, 'publication_year': None, 'language': None, 'isbn': None, 'subject': 'Analyse numérique', 'notes': None}
+reason: Quarteroni trois auteurs, titre exact Méthodes numériques mais papier 2000 et supports Springer ultérieurs ; source sans support.
+evidence: data/original/html/agreg-maths.fr__livres.html ; https://catalogue.univ-mosta.dz/fst/index.php?id=6212&lvl=notice_display ; docs/345_metadata.md
+source: agreg-maths.fr__livres.csv:133

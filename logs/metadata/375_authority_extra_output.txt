@@ -1,0 +1,39 @@
+9782100065318 PPN ['069337438']
+010 a=2-10-006531-9 | b=br. | d=29 EUR
+073 a=9782100065318
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Algorithmique parallèle | e=cours et exercices corrigés | f=Arnaud Legrand,... Yves Robert,..
+214 a=Paris | c=Dunod | d=DL 2003
+215 a=1 volume (xi-297 pages) | c=illustrations, figures, couverture illustrée en couleurs | d=24 cm
+9782100513789 PPN ['118628658']
+010 a=978-2-10-051378-9 | b=br. | d=25 EUR
+073 a=9782100513789
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Agrégation de mathématiques | e=questions délicates en algèbre et géométrie | f=Annette Paugam
+214 a=Paris | c=Dunod | d=DL 2007
+215 a=1 vol. (VIII-271 p.) | d=24 cm
+9782729849672 PPN ['045332037']
+010 a=2-7298-4967-X | b=br. | d=195 FRF
+073 a=9782729849672
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Exercices corrigés de mathématiques posés à l'oral des concours de Polytechnique et des E.N.S. | h=Tome algèbre et géométrie | f=solutions proposées par Éric Leichtnam,...
+214 a=Paris | c=Ellipses | d=DL 1999
+215 a=1 volume (399 pages) | c=illustrations, graphiques | d=25 cm
+9782287004162 PPN ['013249266']
+010 a=978-3-540-56899-5
+010 a=3-540-56899-9 | z=9-540-56899-5 | b=br. | b=Berlin
+010 a=2-287-00416-5 | b=bbr. | b=Paris
+073 a=9783540568995
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Complexité et décidabilité | f=Patrick Dehornoy
+214 a=Paris | a=Berlin | a=New York [etc.] | c=Springer-Verlag
+214 d=C 1993
+215 a=1 vol. (200 p.) | d=25 cm
+305 a=Autre tirage : 2010
+Legrand HTTPError HTTP Error 429: Too Many Requests
+Leichtnam 3
+identifier=http://catalogue.bnf.fr/ark:/12148/cb37081749h ; title=Exercices corrigés de mathématiques posés à l'oral des concours de Polytechnique et des ENS. Tome Algèbre et géométrie ([Nouv. éd.]) solutions proposées par Éric Leichtnam,... ; creator=Leichtnam, Éric (1960-....). Auteur du texte ; publisher=Ellipses (Paris) ; date=1999 ; identifier=ISBN 272984967X ; format=399 p. : ill., couv. ill. ; 25 cm ; type=texte imprimé ; type=printed text ; type=text
+identifier=http://catalogue.bnf.fr/ark:/12148/cb35569355f ; title=Exercices corrigés de mathématiques. Tome 2, Algèbre II, géométrie : posés à l'oral des concours de Polytechnique et des Écoles normales supérieures : options M', P' / solutions proposées par Éric Leichtnam,... Xavier Schauer,... ; creator=Leichtnam, Éric (1960-....). Auteur du texte ; creator=Schauer, Xavier. Auteur du texte ; publisher=Ellipses (Paris) ; date=1992 ; identifier=ISBN 2729888349 ; format=176 p. : ill., couv. ill. ; 25 cm ; type=texte imprimé ; type=printed text ; type=text
+identifier=http://catalogue.bnf.fr/ark:/12148/cb37700087f ; title=Exercices corrigés de mathématiques posés à l'oral des concours de Polytechnique et des écoles normales supérieures : solutions proposées / par Éric Leichtnam, Xavier Schauer ; creator=Leichtnam, Éric (1960-....). Auteur du texte ; creator=Schauer, Xavier. Auteur du texte ; publisher=Marketing (Paris) ; date=1983 ; identifier=ISBN 272980157X ; format=4 vol., 190 p., 176 p., 157 p., 140 p. ; type=texte imprimé ; type=printed text ; type=text
+Paugam 1
+identifier=http://catalogue.bnf.fr/ark:/12148/cb411454467 ; title=Agrégation de mathématiques : questions délicates en algèbre et géométrie / Annette Paugam,... ; creator=Paugam, Annette. Auteur du texte ; publisher=Dunod (Paris) ; date=2007 ; identifier=ISBN 9782100513789 ; format=1 vol. (VIII-271 p.) : ill., couv. ill. en coul. ; 24 cm ; type=texte imprimé ; type=printed text ; type=text

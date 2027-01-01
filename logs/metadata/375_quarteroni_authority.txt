@@ -1,0 +1,6 @@
+LOCAL 133 Methodes numériques pour le calcul scientifique None Springer
+Traceback (most recent call last):
+  File "/workspace/scratch/f5694eebb020/bib-375-root-audit/scripts/review/check_375_quarteroni.py", line 5, in <module>
+    if 'QUARTERONI' in b['authors'].upper(): print('LOCAL',b['book_id'],b['title'],b['isbn'],b['publisher'])
+                       ^^^^^^^^^^^^^^^^^^
+AttributeError: 'NoneType' object has no attribute 'upper'

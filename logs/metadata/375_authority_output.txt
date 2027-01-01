@@ -1,0 +1,36 @@
+9782711720699 PPN ['128652705']
+010 a=978-2-7117-2069-9 | b=br. | d=25 EUR
+073 a=9782711720699
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Logique pour l'informatique | e=introduction à la déduction automatique | e=cours et exercices, licence d'informatique | f=Serenella Cerrito | g=préface de Delia Kesner
+214 a=Paris | c=Vuibert | d=DL 2008
+215 a=1 vol. (XII-178 p.) | c=couv. ill. en coul. | d=24 cm
+9782711748082 PPN ['077619048']
+010 a=978-2-7117-4808-2 | b=br. | d=40 EUR
+010 a=2-7117-4808-1 | b=br. | z=2-7117-4808-0
+073 a=9782711748082
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Calculabilité, complexité et approximation | f=Jean-François Rey | g=[préface de Jean Berstel]
+214 a=Paris | c=Vuibert Informatique | d=DL 2004
+215 a=1 vol. (XVIII-363 p.) | c=ill., couv. ill. | d=24 cm
+9782748354102 PPN ['146874943']
+010 a=978-2-7483-5410-2 | b=br. | d=26 EUR
+073 a=9782748354102
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Fondamentaux d'algèbre & d'arithmétique | f=Dany-Jack Mercier
+214 a=Paris | c=Publibook | d=2010
+215 a=1 vol. (194 p.) | d=23 cm
+9782853947251 PPN ['003441059']
+010 a=2-85394-725-4 | b=br. | d=125 F
+073 a=9782853947251
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Précis de mathématiques | h=Tome 2 | i=Algèbre 2 | e=classes préparatoires, premier cycle universitaire | f=par Daniel Guinin,... François Aubonnet,... Bernard Joppin,...
+205 a=3e édition
+214 a=Rosny | c=Bréal | d=DL 1994
+215 a=1 vol. (222 p.) | d=24 cm
+Cerrito 1
+identifier=http://catalogue.bnf.fr/ark:/12148/cb41352459d ; title=Logique pour l'informatique : introduction à la déduction automatique : cours & exercices : licence d'informatique / Serenella Cerrito ; préface de Delia Kesner ; creator=Cerrito, Serenella. Auteur du texte ; publisher=Vuibert (Paris) ; date=2008 ; identifier=ISBN 9782711720699 ; format=1 vol. (XII-178 p.) : ill., couv. ill. en coul. ; 24 cm ; type=texte imprimé ; type=printed text ; type=text
+Rey HTTPError HTTP Error 429: Too Many Requests
+Mercier 2
+identifier=http://catalogue.bnf.fr/ark:/12148/cb422313285 ; title=Fondamentaux d'algèbre & d'arithmétique / Dany-Jack Mercier ; creator=Mercier, Dany-Jack. Auteur du texte ; publisher=Publibook (Paris) ; date=2010 ; identifier=ISBN 9782748354102 ; format=1 vol. (194 p.) ; 24 cm ; type=texte imprimé ; type=printed text ; type=text
+identifier=http://catalogue.bnf.fr/ark:/12148/cb435297786 ; title=Acquisition des fondamentaux pour les concours. Volume I, 540 questions sur les nombres, l'algèbre, l'arithmétique et les polynômes / Dany-Jack Mercier ; creator=Mercier, Dany-Jack. Auteur du texte ; publisher=Publibook (Paris) ; date=2013 ; identifier=ISBN 9782748399455 ; format=1 vol. (506 p.) : ill., couv. ill. en coul. ; 24 cm ; type=texte imprimé ; type=printed text ; type=text

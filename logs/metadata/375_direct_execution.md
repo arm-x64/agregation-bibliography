@@ -1,0 +1,9 @@
+- 2027-01-01 22:30:24 UTC — `python3 scripts/review/inspect_375_direct.py ../bib-374/data/review/isbn-queue-374.csv ../catalogue374-root.json`; exit 0, isolated read-only screening, output 375_direct_screen.txt. Base 54a29a3.
+- 2027-01-01 22:30:35 UTC — `python3 scripts/review/inspect_375_sources.py ../catalogue374-root.json`; exit 0.
+- 2027-01-01 22:30:41 UTC — `python3 scripts/review/inspect_375_candidates.py ../bib-374/data/review/isbn-queue-374.csv ../catalogue374-root.json 207 2934 1901 1224 852 579 241`; exit 0.
+- 2027-01-01 22:31:42 UTC — `python3 scripts/review/check_375_direct_authorities.py`; exit 0, national bibliographic metadata only, output 375_direct_authorities.txt.
+- 2027-01-01 22:31:49 UTC — `python3 scripts/review/inspect_375_candidates.py ../bib-374/data/review/isbn-queue-374.csv ../catalogue374-root.json 133`; exit 0.
+- 2027-01-01 22:32:06 UTC — `python3 scripts/review/check_375_quarteroni.py`; exit 1.
+- 2027-01-01 22:32:25 UTC — `python3 scripts/review/check_375_quarteroni.py`; exit 0, null-safe retry; output 375_quarteroni_authority_retry.txt.
+- 2027-01-01 22:32:40 UTC — `python3 scripts/review/inspect_375_supplemental.py ../bib-374/data/review/isbn-queue-374.csv`; exit 0.
+- Publication formatting: trailing spaces removed from two new candidate-screen logs; raw outputs retained in isolated scratch.

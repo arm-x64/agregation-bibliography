@@ -1,0 +1,28 @@
+207 {'book_id': 207, 'title': 'Algorithmique parallèle', 'subtitle': None, 'authors': 'Arnaud LEGRAND; Yves ROBERT', 'publisher': 'Dunod', 'edition_label': None, 'volume': None, 'publication_year': None, 'language': None, 'isbn': None, 'subject': 'Informatique > Algorithmique', 'notes': None}
+reason: Algorithmique parallèle papier 9782100065318 confirmé par deux bibliothèques, source mononyme sans date ni support ; éditeur courant non corroboré pour manifestation unique.
+evidence: data/original/html/agreg-maths.fr__livres.html ; https://pmbdoc.eivp-paris.fr/opac/index.php?id=4058&lvl=notice_display ; https://catalogue.univ-mosta.dz/bc/index.php?id=2859&lvl=notice_display
+source: agreg-maths.fr__livres.csv:207
+2934 {'book_id': 2934, 'title': 'Agrégation de mathématiques : questions délicates en algèbre et géométrie', 'subtitle': None, 'authors': 'Annette PAUGAM', 'publisher': 'Dunod', 'edition_label': None, 'volume': None, 'publication_year': None, 'language': None, 'isbn': None, 'subject': 'Algèbre; géométrie', 'notes': None}
+reason: Paugam 9782100513789 imprimé Dunod 2007 confirmé par deux catalogues, mais source recommandation 2019 «pas BA», sans support ; éditeur/BnF non retrouvés, unicité non prouvée.
+evidence: https://catalogue.univ-mosta.dz/fsei/index.php?id=692&lvl=notice_display ; https://bu.univ-chlef.dz/index.php?id=194941&lvl=author_see ; data/review/isbn-queue-355.csv
+source: web.archive.org__web__20221024215927__https__minerve.bretagne.ens-cachan.fr__images__Biblioagreg.csv:5
+1901 {'book_id': 1901, 'title': "Compléments d'algèbre linéaire", 'subtitle': None, 'authors': 'Léonce LESIEUR; Roger TEMAM; Jean LEFEBVRE', 'publisher': 'Armand Colin', 'edition_label': None, 'volume': None, 'publication_year': 1978, 'language': None, 'isbn': None, 'subject': 'Algèbre linéaire', 'notes': None}
+reason: Lesieur/Temam/Lefebvre 1978 Armand Colin confirmé mais BnF et USTO sans ISBN ; l’ISBN 9782200210397 concerne autre titre première année.
+evidence: data/review/metadata/069_math_imprints_credits.md:8 ; https://catalogue.bnf.fr/ark:/12148/cb346142491 ; https://maktabati.univ-usto.dz/pmb_centrale/index.php?id=1532&lvl=author_see
+source: imo.universite-paris-saclay.fr__damien.thomine__fr__archives__Enseignement2223__AgregationInterne__InformationsRentree.csv:19
+1224 {'book_id': 1224, 'title': "Algèbre et géométrie. Un recueil d'exercices", 'subtitle': None, 'authors': 'Jean FRESNEL; Michel MATIGNON', 'publisher': 'Hermann', 'edition_label': None, 'volume': None, 'publication_year': None, 'language': None, 'isbn': None, 'subject': 'Algebra; Geometry', 'notes': None}
+reason: Archive Lyon 2010 titre Un recueil d'exercices ; version 2011 Hermann ISBN déjà 668 postérieure, BnF identifie ancien recueil Université Bordeaux 1, contradiction d'éditeur non corrigée ici.
+evidence: https://catalogue.bnf.fr/rechercher.do?index=SujConstr&numNotice=11931530_ ; https://www.math.u-bordeaux.fr/~mmatigno/preprints.html
+source: agregmaths.free.fr__doc__divers__malle-lyon.csv:87
+852 {'book_id': 852, 'title': 'Méthodes numériques', 'subtitle': None, 'authors': 'Alfio QUARTERONI; Riccardo SACCO; Fausto SALERI', 'publisher': 'Springer', 'edition_label': None, 'volume': None, 'publication_year': None, 'language': None, 'isbn': None, 'subject': 'Analyse numérique', 'notes': None}
+reason: Titre abrégé : 2007 titre exact et 2000 titre voisin avec mêmes trois auteurs.
+evidence: data/original/pdf/agreg.org__data__uploads__rapports__rapport_2026.pdf ; https://link.springer.com/book/10.1007/978-88-470-0496-2 ; https://catalogue.univ-mosta.dz/fst/index.php?id=6212&lvl=notice_display
+source: agreg.org__data__uploads__rapports__rapport_2026.csv:346
+579 {'book_id': 579, 'title': 'L’enseignement de la géométrie', 'subtitle': None, 'authors': 'Gustave CHOQUET', 'publisher': 'Hermann', 'edition_label': None, 'volume': None, 'publication_year': 1964, 'language': None, 'isbn': None, 'subject': 'Géométrie', 'notes': 'Merged 2621. Les citations donnent Gustave Choquet, le titre français et Hermann. La BnF et les catalogues institutionnels décrivent le volume de 1964, 168 pages. La fiche de Mostaganem indiquant 1971 dans le champ éditeur laisse la date de publication vide et donne la même pagination. Aucun tirage ou nouvelle édition distincte ne peut être attribué à cette mention. La traduction anglaise n’est pas concernée.'}
+reason: BnF édition 1964 sans ISBN exact; ISBN 9782705652388 associé chez Hermann à publication 1997, exposition Lisbonne catalogue 1964 mentionne ISBN sans montrer code sur l'exemplaire, pas de transfert.
+evidence: data/review/duplicate_edition_holds.md ; https://catalogue.bnf.fr/ark:/12148/cb32950422n ; https://www.editions-hermann.fr/livre/l-enseignement-de-la-geometrie-gustave-choquet ; https://jss100.campus.ciencias.ulisboa.pt/Exposicoes/Vitrinas/Vitrina_5/Livro_9.pdf#page=1
+source: agreg.org__data__uploads__rapports__rapport_2026.csv:110; web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv:91
+241 {'book_id': 241, 'title': 'Analyse  complexe', 'subtitle': None, 'authors': 'Pierre DOLBEAULT', 'publisher': 'Masson', 'edition_label': None, 'volume': None, 'publication_year': None, 'language': None, 'isbn': None, 'subject': 'Analyse complexe', 'notes': None}
+reason: Dolbeault Analyse complexe Masson 1990 imprimé 9782225814259 attesté, mais source générique non datée et version auteur évoquée dans anciens liens; pas de preuve source du support.
+evidence: data/original/html/agreg-maths.fr__livres.html ; data/review/metadata/056_math_imprints_article_credit.md:32 ; https://www.ummto.dz/fgei/opac-fgei/index.php?id=12361&lvl=notice_display
+source: agreg-maths.fr__livres.csv:241
