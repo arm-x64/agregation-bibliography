@@ -46,16 +46,17 @@
 | [Step 358](../dump/agregation-enriched-2320-358.dump) · [SHA-256](../dump/agregation-enriched-2320-358.dump.sha256) | 2,320 | [Step 358 ISBNs](358_metadata.md): 4 verified ISBNs only; graph unchanged. |
 | [Step 359](../dump/agregation-enriched-2320-359.dump) · [SHA-256](../dump/agregation-enriched-2320-359.dump.sha256) | 2,320 | [Step 359 ISBNs](359_metadata.md): 2 verified ISBNs only; graph unchanged. |
 | [Step 360](../dump/agregation-enriched-2320-360.dump) · [SHA-256](../dump/agregation-enriched-2320-360.dump.sha256) | 2,320 | [Step 360 ISBNs](360_metadata.md): 1 verified ISBN only; graph unchanged. |
-| [Current catalogue](../dump/agregation-enriched-2320-362.dump) · [SHA-256](../dump/agregation-enriched-2320-362.dump.sha256) | 2,320 | [Step 362 ISBNs](362_metadata.md): 5 verified ISBNs only; graph unchanged. |
+| [Step 362](../dump/agregation-enriched-2320-362.dump) · [SHA-256](../dump/agregation-enriched-2320-362.dump.sha256) | 2,320 | [Step 362 ISBNs](362_metadata.md): 5 verified ISBNs only; graph unchanged. |
+| [Current catalogue](../dump/agregation-enriched-2320-363.dump) · [SHA-256](../dump/agregation-enriched-2320-363.dump.sha256) | 2,320 | [Step 363 ISBNs](363_metadata.md): 4 verified ISBNs only; graph unchanged. |
 
-Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 362. Expect 2,320 records, 3,092 import rows, 3,221 citations, 564 inventory rows, 1,236 copies, 1,222 authors and 3,884 credits. The [graph test](../scripts/tests/338_dependency_cycles.sql) checks all 107 dependencies, the study order and cycle protection.
+Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 363. Expect 2,320 records, 3,092 import rows, 3,221 citations, 564 inventory rows, 1,236 copies, 1,222 authors and 3,884 credits. The [graph test](../scripts/tests/338_dependency_cycles.sql) checks all 107 dependencies, the study order and cycle protection.
 
-## Rebuild step 362 from step 360
+## Rebuild step 363 from step 362
 
-Run the [publication test and export driver](../scripts/bash/restore_362_publish_test.sh) from the root with PostgreSQL 17, Bash, GNU tools, locale C.utf8, port 55482 free and a new directory. It restores 360, checks all 23 baseline fingerprints, previews and applies the ISBN lot, checks 21 protected fingerprints including every dependency and all unaffected catalogue fields, reverses and replays the lot, and restores the new archive independently. See the [publication log](../logs/metadata/362_execution.md) and [metadata log](../logs/metadata/362_metadata_execution.md).
+Run the [publication test and export driver](../scripts/bash/restore_363_publish_test.sh) from the root with PostgreSQL 17, Bash, GNU tools, locale C.utf8, port 55483 free and a new directory. It restores 362, checks all 23 baseline fingerprints, previews and applies the ISBN lot, checks 21 protected fingerprints including every dependency and all unaffected catalogue fields, reverses and replays the lot, and restores the new archive independently. See the [publication log](../logs/metadata/363_execution.md) and [metadata log](../logs/metadata/363_metadata_execution.md).
 
 ```sh
-bash scripts/bash/restore_362_publish_test.sh /usr/lib/postgresql/17/bin ../test362
+bash scripts/bash/restore_363_publish_test.sh /usr/lib/postgresql/17/bin ../test363
 ```
 
 ## Rebuild step 341 from step 340
