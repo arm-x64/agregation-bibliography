@@ -9,11 +9,11 @@ A catalogue of books for the French agrégation de mathématiques, with source c
 The explorer follows [the manifest on main](https://github.com/arm-x64/agregation-bibliography/blob/main/catalogue-latest.json).
 Keep `work` for historical revisions. See [how to publish and verify the next checkpoint](docs/catalogue_guide.md#publish-from-main).
 
-**[Download the enriched PostgreSQL 17 dump (step 339)](dump/agregation-enriched-2320-339.dump)** · [SHA-256](dump/agregation-enriched-2320-339.dump.sha256)
+**[Download the enriched PostgreSQL 17 dump (step 340)](dump/agregation-enriched-2320-340.dump)** · [SHA-256](dump/agregation-enriched-2320-340.dump.sha256)
 
-It contains 2,320 books, 1,222 authors, 3,884 contributor links, 3,221 citations and 564 inventory rows (1,236 recorded copies). Step 339 [adds 13 verified ISBNs](docs/339_metadata.md) without changing the graph, subjects or inventory. [Earlier snapshots](docs/catalogue_guide.md#historical-checkpoints-and-review) remain available for replay.
+It contains 2,320 books, 1,222 authors, 3,884 contributor links, 3,221 citations and 564 inventory rows (1,236 recorded copies). Step 340 [adds four verified ISBNs and nine edition labels](docs/340_metadata.md) without changing the graph, subjects or inventory. [Earlier snapshots](docs/catalogue_guide.md#historical-checkpoints-and-review) remain available for replay.
 
-[Step 329](docs/329_candidates.md) adds four print editions after the [six in step 326](docs/326_candidates.md). The diagram specifies no editions. The original Pinsky title remains uncertain. [Latest manifest](catalogue-latest.json) · [23 fingerprints](dump/agregation-enriched-2320-339.fingerprints.txt)
+[Step 329](docs/329_candidates.md) adds four print editions after the [six in step 326](docs/326_candidates.md). The diagram specifies no editions. The original Pinsky title remains uncertain. [Latest manifest](catalogue-latest.json) · [23 fingerprints](dump/agregation-enriched-2320-340.fingerprints.txt)
 
 For the study graph **before subject enrichment**, use [checkpoint 327](dump/agregation-enriched-2316-327.dump) (2,316 books, 3,217 citations and 32 dependencies). [SHA-256](dump/agregation-enriched-2316-327.dump.sha256) · [23 fingerprints](dump/agregation-enriched-2316-327.fingerprints.txt) · [Historical manifest](dump/catalogue-327.json) · [Restore and verify 327](docs/catalogue_guide.md#restore-and-verify-step-327)
 
@@ -23,22 +23,22 @@ Run from the repository root against a local PostgreSQL 17 server. Use an unused
 
 ```bash
 set -o pipefail
-(cd dump && sha256sum -c agregation-enriched-2320-339.dump.sha256) &&
-createdb -T template0 agregation_enriched_339 &&
+(cd dump && sha256sum -c agregation-enriched-2320-340.dump.sha256) &&
+createdb -T template0 agregation_enriched_340 &&
 pg_restore --single-transaction --no-owner --no-acl \
-  -d agregation_enriched_339 dump/agregation-enriched-2320-339.dump &&
-psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_339 \
-  -f scripts/tests/339_metadata.sql \
+  -d agregation_enriched_340 dump/agregation-enriched-2320-340.dump &&
+psql -X -v ON_ERROR_STOP=1 -d agregation_enriched_340 \
+  -f scripts/tests/340_metadata.sql \
   -f scripts/tests/337_subjects.sql \
   -f scripts/tests/338_dependency_cycles.sql \
   -f sql/10_validate_database.sql \
   -f sql/diagnostics/audit_metadata_final_checkpoint.sql &&
-psql -XqAt -v ON_ERROR_STOP=1 -d agregation_enriched_339 \
+psql -XqAt -v ON_ERROR_STOP=1 -d agregation_enriched_340 \
   -f sql/diagnostics/reviewed_catalogue_fingerprints.sql |
-  cmp dump/agregation-enriched-2320-339.fingerprints.txt -
+  cmp dump/agregation-enriched-2320-340.fingerprints.txt -
 ```
 
-The graph test rolls back its trial writes. It expects 267 reachable pairs and depth 6. The final comparison is silent on success. Browse `public.book` in DBeaver or pgAdmin. To check the published dump against a fresh replay, [rebuild step 339 from step 338](docs/catalogue_guide.md#rebuild-step-339-from-step-338).
+The graph test rolls back its trial writes. It expects 267 reachable pairs and depth 6. The final comparison is silent on success. Browse `public.book` in DBeaver or pgAdmin. To check the published dump against a fresh replay, [rebuild step 340 from step 339](docs/catalogue_guide.md#rebuild-step-340-from-step-339).
 
 ## Study roadmap
 
@@ -63,11 +63,11 @@ A → B means study A before B (`book_id = B`, `prerequisite_id = A`). The dump 
 | [337](docs/337_study_paths.md) | Measure, functional analysis, operators and distributions |
 | [338](docs/338_study_paths.md) | Differential forms, algebraic topology and Riemann surfaces |
 
-The graph has **107 direct dependencies** (50 essential, 57 recommended), 267 reachable pairs, maximum depth 6 and no cycles. To return to 338, run the [metadata undo](sql/data/339_metadata_undo.sql) on a copy and compare the [338 fingerprints](dump/agregation-enriched-2320-338.fingerprints.txt). No graph change was made in 339.
+The graph has **107 direct dependencies** (50 essential, 57 recommended), 267 reachable pairs, maximum depth 6 and no cycles. To return to 339, run the [metadata undo](sql/data/340_metadata_undo.sql) on a copy and compare the [339 fingerprints](dump/agregation-enriched-2320-339.fingerprints.txt). No graph change was made in 339 or 340.
 
 ### Subject coverage
 
-[Step 328](docs/328_subjects.md) fills the 13 missing subjects among the 28 linked books. [331](docs/331_subjects.md) raises coverage to 748 classified books. [332](docs/332_subjects.md) raises it to 1,095, [333](docs/333_subjects.md) to 1,808, [334](docs/334_subjects.md) to 1,970, [335](docs/335_subjects.md) to 2,066, [336](docs/336_subjects.md) to 2,217, and [337](docs/337_subjects.md) to **2,256 classified and 64 without a subject**. Step 336’s 129 generalist classifications use the explicit subject “Mathématiques générales”; unresolved references remain without a subject. The [64 unresolved references](data/review/domaines-337-hold.csv) are documented individually. [338](docs/338_metadata.md) fills 14 ISBNs and one year; [339](docs/339_metadata.md) fills 13 more, for **593 recorded ISBNs**. [Reviewed 339 CSV](data/review/editions-339.csv) · [Publication test log](logs/metadata/339_execution.md)
+[Step 328](docs/328_subjects.md) fills the 13 missing subjects among the 28 linked books. [331](docs/331_subjects.md) raises coverage to 748 classified books. [332](docs/332_subjects.md) raises it to 1,095, [333](docs/333_subjects.md) to 1,808, [334](docs/334_subjects.md) to 1,970, [335](docs/335_subjects.md) to 2,066, [336](docs/336_subjects.md) to 2,217, and [337](docs/337_subjects.md) to **2,256 classified and 64 without a subject**. Step 336’s 129 generalist classifications use the explicit subject “Mathématiques générales”; unresolved references remain without a subject. The [64 unresolved references](data/review/domaines-337-hold.csv) are documented individually. [338](docs/338_metadata.md) filled 14 ISBNs and one year; [339](docs/339_metadata.md) filled 13 ISBNs; [340](docs/340_metadata.md) adds four ISBNs and nine editions, for **597 recorded ISBNs and 354 edition labels**. [Reviewed 340 CSV](data/review/editions-340.csv) · [Publication test log](logs/metadata/340_execution.md)
 
 ## Sources and development
 
