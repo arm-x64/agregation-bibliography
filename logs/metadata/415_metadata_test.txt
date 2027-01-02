@@ -1,0 +1,28 @@
+agregation-enriched-2320-414.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/415_metadata.inc:46: ERROR:  415 metadata: identity or provenance mismatch
+psql:sql/data/415_metadata.inc:46: ERROR:  415 metadata: identity or provenance mismatch
+psql:sql/data/415_metadata.inc:86: ERROR:  415 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/415_metadata.inc:86: ERROR:  415 metadata: unexpected old values, entire batch cancelled
+563|9780132114677|1996|Nouvelle édition
+956||1988|Reprint
+1255|||Traduction de la 2e édition anglaise
+1256|||Traduction de la 2e édition anglaise
+1404|||Traduction française du russe
+1476|9782040165017|1991|Tirage de 1991 de l’édition de 1988
+2181|||Traduction française du russe
+2544||1994|Réimpression Dover de l’édition Saunders (1971)
+2843||1988|Réimpression Dover de l’édition de 1970
+2926|||Réimpression Dover de l’édition Holden-Day (1968)
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/415_metadata.inc:86: ERROR:  415 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/415_metadata.inc:86: ERROR:  415 metadata: unexpected old values, entire batch cancelled
+415 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped

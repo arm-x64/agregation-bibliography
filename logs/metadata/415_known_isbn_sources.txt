@@ -1,0 +1,160 @@
+1476 9782040165017
+PPN ['002451018', '020971648']
+https://www.sudoc.fr/002451018.xml
+010 a=2-04-016501-0 b=br. d=290 FRF
+010 a=2-10-003144-9 b=rel.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours de mathématiques h=2 i=Analyse f=J.-M. Arnaudiès,... H. Fraysse,...
+214 a=Paris c=Dunod d=DL 1988
+305 a=Autres tirages : 1989, 1991, 1994
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=029114519 a=Fraysse b=Henri f=19..-.... 4=070
+https://www.sudoc.fr/020971648.xml
+010 a=2-04-016450-2 b=vol. 1
+010 a=2-04-016501-0 b=vol. 2
+010 a=2-04-016525-8 b=vol. 3
+010 a=2-04-016550-9 b=vol. 4
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours de mathématiques f=Jean-Marie Arnaudiès, Henri Fraysse
+210 a=Paris c=Dunod d=c1987-
+300 a=Chaque volume comporte des références bibliographiques et un index
+300 a=La couv. porte en plus : "Classes préparatoires, 1er cycle universitaire."
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=029114519 a=Fraysse b=Henri f=19..-.... 4=070
+---
+2992 9782040165253
+PPN ['001415360', '020971648']
+https://www.sudoc.fr/001415360.xml
+010 a=2-04-016525-8 b=relié
+010 a=2-10-003337-9 b=rel.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours de mathématiques h=3 i=Compléments d'analyse f=par Jean-Marie Arnaudiès,... Henri Fraysse,...
+214 a=Paris c=Dunod d=DL 1989
+305 a=Autres tirages : 1990, 1995
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=029114519 a=Fraysse b=Henri f=19..-.... 4=070
+https://www.sudoc.fr/020971648.xml
+010 a=2-04-016450-2 b=vol. 1
+010 a=2-04-016501-0 b=vol. 2
+010 a=2-04-016525-8 b=vol. 3
+010 a=2-04-016550-9 b=vol. 4
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours de mathématiques f=Jean-Marie Arnaudiès, Henri Fraysse
+210 a=Paris c=Dunod d=c1987-
+300 a=Chaque volume comporte des références bibliographiques et un index
+300 a=La couv. porte en plus : "Classes préparatoires, 1er cycle universitaire."
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=029114519 a=Fraysse b=Henri f=19..-.... 4=070
+---
+1215 9782100522538
+PPN ['133064069']
+https://www.sudoc.fr/133064069.xml
+010 a=978-2-10-052253-8 b=br. d=29 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse numérique, modélisation e=algorithme et étude mathématique e=cours et exercices corrigés f=Francis Filbet,...
+214 a=Paris c=Dunod d=2009
+700 3=060323477 a=Filbet b=Francis f=1975-.... 4=070
+---
+1685 9782100804559
+PPN ['242124453']
+https://www.sudoc.fr/242124453.xml
+010 a=978-2-10-080455-9 b=br. d=34,90 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=51 leçons pour la première épreuve orale d'exposé e=agrégation interne-CAERPA, mathématiques f=coécrit par Jamal Karmati et Sévan Polteau
+214 a=Malakoff c=Dunod d=DL 2019
+700 3=24212528X a=Karmati b=Jamal f=19..-.... 4=070
+701 3=242125042 a=Polteau b=Sévan f=19..-.... 4=070
+---
+1697 9782100881895
+PPN ['28332614X', '293710600', '298563118']
+https://www.sudoc.fr/28332614X.xml
+010 a=978-21-0088-189-5
+101 a=fre 2=639-2
+183 6=z01 a=ceb 2=RDAfrCarrier
+200 a=Maths Licence e=Les 150 théorèmes d'analyse incontournables e=Assimilez les démonstration et raisonnements par la pratique f=Franck Ellul
+214 a=Malakoff c=Dunod
+214 a=Paris c=Cyberlibris d=2025
+300 a=Couverture u=https://static2.cyberlibris.com/books_upload/136pix/9782100881895.jpg
+700 3=142455059 a=Ellul b=Franck f=19..-.... 4=070
+https://www.sudoc.fr/293710600.xml
+010 a=978-2-10088-189-5
+101 a=fre 2=639-2
+183 6=z01 a=ceb 2=RDAfrCarrier
+200 a=Maths.Licence. Les 150 théorèmes d'analyse incontournables e=Assimilez les démonstrations et raisonnements par la pratique f=Franck Ellul
+214 a=Paris b=5 Rue Laromiguière 75005 c=Dunod
+214 a=Paris c=Cairn d=2025
+700 3=142455059 a=Ellul b=Franck f=19..-.... 4=070
+https://www.sudoc.fr/298563118.xml
+010 a=978-2-1008-8189-5
+101 a=fre d=fre 2=639-2
+183 6=z01 a=ceb 2=RDAfrCarrier
+200 a=Maths Licence e=les 150 théorèmes d'analyse incontournables e=assimilez les démonstrations et raisonnements par la pratique f=Franck Ellul
+214 a=Malakoff c=Dunod
+214 a=Malakoff c=Numilog d=2025
+700 3=142455059 a=Ellul b=Franck f=19..-.... 4=070
+---
+2218 9782351412985
+PPN ['170021335']
+https://www.sudoc.fr/170021335.xml
+010 a=978-2-35141-298-5 b=relié
+101 a=fre e=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Probabilités pour les non-probabilistes f=Walter Appel
+214 a=Paris c=H&K éditions d=2013
+700 3=050838989 a=Appel b=Walter f=1970-.... 4=070
+---
+725 9782711771486
+PPN ['109146875']
+https://www.sudoc.fr/109146875.xml
+010 a=978-2-7117-7148-6 b=br.
+010 a=2-7117-7148-2 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Calcul scientifique h=Premier volume i=Équations algébriques, traitement du signal et géométrie effective f=Florence Hubert & John Hubbard
+214 a=Paris c=Vuibert d=DL 2006
+305 a=Autre tirage : 2007
+700 3=109147448 a=Hubert b=Florence f=1969-.... c=mathématicienne 4=070
+701 3=032703910 a=Hubbard b=John Hamal f=1946-.... c=mathématicien 4=070
+---
+726 9782711771493
+PPN ['109196163']
+https://www.sudoc.fr/109196163.xml
+010 a=978-2-7117-7149-3 b=br.
+010 a=2-7117-7149-0 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Calcul scientifique h=Second volume i=Équations différentielles et équations aux dérivées partielles f=Florence Hubert & John Hubbard
+214 a=Paris c=Vuibert d=DL 2006
+305 a=Autre tirage : 2007
+700 3=109147448 a=Hubert b=Florence f=1969-.... c=mathématicienne 4=070
+701 3=032703910 a=Hubbard b=John Hamal f=1946-.... c=mathématicien 4=070
+---
+2899 9782903594121
+PPN ['008703639']
+https://www.sudoc.fr/008703639.xml
+010 a=2-903594-12-0 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Introduction à la théorie analytique et probabiliste des nombres f=Gérald Tenenbaum
+214 a=Vandoeuvre-lès-Nancy c=Institut Elie Cartan d=DL 1990
+700 3=030247799 a=Tenenbaum b=Gérald f=1952-.... c=mathématicien, scénariste 4=070
+---
+1944 9782100795567
+PPN ['24888509X']
+https://www.sudoc.fr/24888509X.xml
+010 a=978-2-1007-9556-7 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=131 développements pour l'oral e=agrégation externe mathématiques-informatique f=D. Lesesvre, P. Montagnon, P. Le Barbenchon... [et al.]
+214 a=Paris c=Dunod d=DL 2020
+700 3=242599702 a=Lesesvre b=Didier f=1989-.... 4=070
+701 3=195223357 a=Montagnon b=Pierre f=1990-.... 4=070
+701 3=24888574X a=Le Barbenchon b=Pierre f=1996-.... 4=070
+701 3=238380076 a=Pierron b=Théo f=1995-.... 4=070
+---

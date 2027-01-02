@@ -1,0 +1,12 @@
+563 agreg.org__data__uploads__rapports__rapport_2026.csv 98 {}
+563 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv 85 {'title': 'Digital Image Processing', 'author': 'CASTELMAN K.R.', 'publisher': 'Prentice Hall'}
+956 agreg.org__data__uploads__rapports__rapport_2026.csv 444 {}
+1255 agregmaths.free.fr__doc__divers__malle-lyon.csv 118 {'title': 'Algèbre linéaire 1', 'author': 'Lang', 'publisher': '', 'year': '', 'edition': ''}
+1256 agregmaths.free.fr__doc__divers__malle-lyon.csv 119 {'title': 'Algèbre linéaire 2', 'author': 'Lang', 'publisher': '', 'year': '', 'edition': ''}
+1404 animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv 31 {'title': 'Équations différentielles ordinaires', 'author': 'Vladimir Arnold', 'publisher': '', 'year': '', 'edition': ''}
+2178 nthiery.github.io__agregation.csv 8 {'title': 'Mathématiques Concrètes, Fondations pour l’informatique', 'author': 'Ronald Graham; Donald E. Knuth; Oren Patashnik', 'publisher': '', 'year': '', 'edition': 'Traduction d’Alain Denise'}
+2181 nthiery.github.io__agregation.csv 11 {'title': 'Théorie des matrices', 'author': 'Gantmacher', 'publisher': '', 'year': '', 'edition': ''}
+2843 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv 10 {'title': 'Geometry - A comprehensive course', 'author': 'PEDOE D.', 'publisher': 'Dover Publications'}
+2544 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv 14 {'title': 'Number Theory', 'author': 'ANDREWS G.', 'publisher': 'Dover Publications'}
+2926 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv 93 {'title': 'Geometry and Symmetry', 'author': 'YALE P.B.', 'publisher': 'Dover Publications'}
+1476 antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_lecons.csv 1 {'title': 'Cours de mathématiques, tome 2 : Analyse', 'author': 'J.M. Arnaudiès; H. Fraysse', 'publisher': 'Dunod', 'year': '1991', 'edition': ''}

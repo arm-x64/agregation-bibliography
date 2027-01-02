@@ -1,0 +1,16 @@
+452 agreg.org__data__uploads__rapports__rapport_2026.csv 8 {}
+452 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv 5 {'title': 'Automatic sequences theory, applications, generalizations', 'author': 'ALLOUCHE J. P., SHALLIT J.', 'publisher': 'Cambridge'}
+563 agreg.org__data__uploads__rapports__rapport_2026.csv 98 {}
+563 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv 85 {'title': 'Digital Image Processing', 'author': 'CASTELMAN K.R.', 'publisher': 'Prentice Hall'}
+725 agreg.org__data__uploads__rapports__rapport_2026.csv 239 {}
+726 agreg.org__data__uploads__rapports__rapport_2026.csv 240 {}
+1215 agregmaths.free.fr__doc__divers__malle-lyon.csv 78 {'title': 'Analyse numérique. Algorithmes et étude mathématique. Cours et exercices corrigés', 'author': 'Filbet', 'publisher': '', 'year': '', 'edition': ''}
+1476 antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_lecons.csv 1 {'title': 'Cours de mathématiques, tome 2 : Analyse', 'author': 'J.M. Arnaudiès; H. Fraysse', 'publisher': 'Dunod', 'year': '1991', 'edition': ''}
+1685 cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv 39 {'title': "51 leçons pour la première épreuve orale d'exposé : agrégation interne/CAERPA mathématiques", 'author': '', 'publisher': '', 'year': '', 'edition': ''}
+1697 cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv 51 {'title': "Maths Licence : les 150 théorèmes d'analyse incontournables", 'author': '', 'publisher': '', 'year': '', 'edition': ''}
+1944 irems.u-paris.fr__bibliographie-pour-lagregation-de-mathematiques-preparation-a-loral.csv 8 {'title': '131 développements pour l’oral : agrégation externe, mathématiques-informatique', 'author': 'D. Lesesvre; P. Montagnon; P. Le Barbenchon', 'publisher': '', 'year': '2020', 'edition': ''}
+2218 agreg-maths.fr__livres.csv 249 {'title': 'Probabilités pour les non-probabilistes', 'author': 'Walter Appel', 'publisher': '', 'year': ''}
+2218 perso.lpsm.paris__~ozindy__Agregation_optionA_2017.csv 2 {'title': 'Probabilités pour les non-probabilistes', 'author': 'Walter Appel', 'publisher': 'H&H', 'year': '2013', 'edition': ''}
+2899 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv 66 {'title': 'Introduction à la théorie analytique et probabiliste des nombres', 'author': 'TENENBAUM G.', 'publisher': 'Institut Elie Cartan'}
+2992 agreg-maths.fr__livres.csv 365 {'title': "Cours de mathématiques, Tome 3 : Compléments d'analyse", 'author': 'Arnaudiès, Fraysse', 'publisher': '', 'year': ''}
+2992 webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.csv 2 {'title': 'Cours de mathématiques, tome 3 : Compléments d’analyse', 'author': 'J.M. Arnaudiès; H. Fraysse', 'publisher': 'Dunod', 'year': '1989', 'edition': ''}

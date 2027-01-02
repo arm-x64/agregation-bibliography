@@ -95,9 +95,18 @@
 | [Step 411](../dump/agregation-enriched-2320-411.dump) · [SHA-256](../dump/agregation-enriched-2320-411.dump.sha256) | 2,320 | [Step 411 metadata](411_metadata.md): 1 publication years and 8 edition labels; graph unchanged. |
 | [Step 412](../dump/agregation-enriched-2320-412.dump) · [SHA-256](../dump/agregation-enriched-2320-412.dump.sha256) | 2,320 | [Step 412 metadata](412_metadata.md): 2 publication years and 7 edition labels; graph unchanged. |
 | [Step 413](../dump/agregation-enriched-2320-413.dump) · [SHA-256](../dump/agregation-enriched-2320-413.dump.sha256) | 2,320 | [Step 413 metadata](413_metadata.md): 1 publication years and 9 edition labels; graph unchanged. |
-| [Current catalogue](../dump/agregation-enriched-2320-414.dump) · [SHA-256](../dump/agregation-enriched-2320-414.dump.sha256) | 2,320 | [Step 414 metadata](414_metadata.md): 15 edition labels; graph unchanged. |
+| [Step 414](../dump/agregation-enriched-2320-414.dump) · [SHA-256](../dump/agregation-enriched-2320-414.dump.sha256) | 2,320 | [Step 414 metadata](414_metadata.md): 15 edition labels; graph unchanged. |
+| [Current catalogue](../dump/agregation-enriched-2320-415.dump) · [SHA-256](../dump/agregation-enriched-2320-415.dump.sha256) | 2,320 | [Step 415 metadata](415_metadata.md): 10 edition labels; graph unchanged. |
 
-Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 414. Expect 2,320 records, 3,092 import rows, 3,221 citations, 564 inventory rows, 1,236 copies, 1,222 authors and 3,884 credits. The [graph test](../scripts/tests/338_dependency_cycles.sql) checks all 107 dependencies, the study order and cycle protection.
+Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 415. Expect 2,320 records, 3,092 import rows, 3,221 citations, 564 inventory rows, 1,236 copies, 1,222 authors and 3,884 credits. The [graph test](../scripts/tests/338_dependency_cycles.sql) checks all 107 dependencies, the study order and cycle protection.
+
+## Rebuild step 415 from step 414
+
+Run the [publication test and export driver](../scripts/bash/restore_415_publish_test.sh) from the root with PostgreSQL 17, Bash, GNU tools, locale C.utf8, port 55533 free and a new directory. It restores 414, checks all 23 baseline fingerprints, previews and applies the date and edition lot, checks 21 protected fingerprints including every dependency and all unaffected catalogue fields, reverses and replays the lot, and restores the new archive independently. See the [publication log](../logs/metadata/415_execution.md) and [metadata log](../logs/metadata/415_metadata_execution.md).
+
+```sh
+bash scripts/bash/restore_415_publish_test.sh /usr/lib/postgresql/17/bin ../test415
+```
 
 ## Rebuild step 414 from step 413
 

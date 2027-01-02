@@ -1,0 +1,5 @@
+book_id	decision	evidence	reason
+2926	YEAR_HOLD	https://openlibrary.org/books/OL3309576M/Geometry_and_symmetry ; https://books.google.com/books?id=UlLvAAAAMAAJ	Found Dover Phoenix 2004 separately catalogued physical ISBN9780486438351 and original Dover 1988 ISBN. Both before Rennes holdings; no date or ISBN selected.
+1255;1256;1404;2181	YEAR_HOLD	See exact edition evidence in date-edition-decisions-415.csv	Translation qualifier only invariant across dated manifestations; no source-specific date assigned.
+2178	YEAR_HOLD	https://cs.stanford.edu/people/knuth/gkp.html ; https://bu.univ-chlef.dz/index.php?id=3767&lvl=indexint_see	Explicit existing translation label preserved; French dates1997/98 and Vuibert2003 reprint not selected.
+2992	HOLD_EDITION	Root independent national catalogue exact volume3 review	DL1989 and 1990/1995 additional tirages with no explicit ordinal; source no exact later printing discriminator.
