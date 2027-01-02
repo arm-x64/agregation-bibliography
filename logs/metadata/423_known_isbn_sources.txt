@@ -1,0 +1,375 @@
+535 9782842250874
+PPN ['095207309']
+https://www.sudoc.fr/095207309.xml
+010 a=2-84225-087-7 b=br. d=25 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Olympiades internationales de mathématiques e=1976-2005 f=Paul Bourgade g=[préface de Serge Francinou]
+214 a=Paris c=Cassini d=DL 2005
+700 3=095206876 a=Bourgade b=Paul f=1982-.... c=mathématicien 4=070
+702 3=035300345 a=Francinou b=Serge f=19..-.... 4=080
+---
+572 9782842250584
+PPN ['073025933']
+https://www.sudoc.fr/073025933.xml
+010 a=2-8422-5058-3 b=broché d=15 EUR z=2-8422-5058-3
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Leçons de mathématiques d'aujourd'hui h=Volume 2 f=Gilles Godefroy, Jean-Yves Girard, Gérald Tenenbaum... [et al.] g=présentées par Éric Charpentier, Laurent Habsieger et Nicolaï Nikolski g=[organisées par École doctorale de mathématiques et informatique de Bordeaux]
+214 a=Paris c=Cassini d=DL 2003
+700 3=035315687 a=Godefroy b=Gilles f=1953-.... c=mathématicien 4=070
+701 3=026892669 a=Girard b=Jean-Yves f=1947-.... c=mathématicien-logicien 4=070
+701 3=030247799 a=Tenenbaum b=Gérald f=1952-.... c=mathématicien, scénariste 4=070
+701 3=034479651 a=Morain b=François f=1963-.... c=chercheur en informatique 4=070
+701 3=031661564 a=Waldschmidt b=Michel f=1946-.... c=mathématicien 4=070
+701 3=072229802 a=David b=Guy f=1957-.... c=mathématicien 4=070
+701 3=083182616 a=Bardos b=Claude f=1940-2026 c=mathématicien 4=070
+701 3=032009208 a=Karoubi b=Max f=1938-.... c=mathématicien 4=070
+701 3=061645559 a=Fontaine b=Jean-Marc f=1944-2019 c=mathématicien 4=070
+701 3=032617909 a=Hindry b=Marc f=1957-.... c=mathématicien 4=070
+701 3=060236914 a=Raynaud b=Michel f=1938-2018 c=mathématicien 4=070
+701 3=031670415 a=Keane b=Michael S. f=1940-.... c=mathématicien 4=070
+701 3=073379123 a=Charpentier b=Éric f=1963-.... c=mathématicien 4=651
+701 3=029262615 a=Habsieger b=Laurent f=1963-.... c=mathématicien 4=651
+701 3=073752231 a=Nikolʹskij b=Nikolaj Kapitonovič f=1940-.... c=mathématicien 4=651
+---
+573 9782842250829
+PPN ['113015917']
+https://www.sudoc.fr/113015917.xml
+010 a=978-2-8422-5082-9 b=broché d=15 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Leçons de mathématiques d'aujourd'hui h=Volume 3 f=Benoît Perthame, Jeffrey Rauch, Nicole El Karoui... [et al.] g=présentées par Éric Charpentier et Nikolaï Nikolski g=[organisées par École doctorale de mathématiques et informatique de Bordeaux]
+214 a=Paris c=Cassini d=DL 2007
+700 3=033111596 a=Perthame b=Benoît f=1959-.... c=mathématicien 4=070
+701 3=031761925 a=Rauch b=Jeffrey f=1945-.... c=mathématicien 4=070
+701 3=031664393 a=El Karoui b=Nicole f=1944-.... c=mathématicienne 4=070
+701 3=073379123 a=Charpentier b=Éric f=1963-.... c=mathématicien 4=651
+701 3=073752231 a=Nikolʹskij b=Nikolaj Kapitonovič f=1940-.... c=mathématicien 4=651
+---
+574 9782842251147
+PPN ['149677901']
+https://www.sudoc.fr/149677901.xml
+010 a=978-2-8422-5114-7 b=broché d=15 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Leçons de mathématiques d'aujourd'hui h=Volume 4 f=Michèle Audin, Alain Guichardet, Philippe Biane... [et al.] g=présentées par Frédéric Bayart et Éric Charpentier g=[École doctorale de mathématiques et informatique de Bordeaux]
+214 a=Paris c=Cassini d=DL 2010
+305 a=Recueil d'exposés issus des "Leçons de mathématiques d'aujourd'hui" organisées par l'École doctorale de mathématiques et informatique de Bordeaux, 1993-2005
+700 3=031771955 a=Audin b=Michèle f=1954-2025 4=070
+701 3=026907631 a=Guichardet b=Alain f=1930-.... 4=070
+701 3=076569454 a=Biane b=Philippe f=1962-.... c=mathématicien 4=070
+701 3=070378304 a=Bayart b=Frédéric f=1975-.... 4=651
+701 3=073379123 a=Charpentier b=Éric f=1963-.... c=mathématicien 4=651
+---
+724 9782701119649
+PPN ['003977919']
+https://www.sudoc.fr/003977919.xml
+010 a=978-2-7011-1964-9 b=br. d=165 FRF
+010 a=2-7011-1964-2 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse mathématique e=cours et exercices f=Christian Houzel,...
+214 a=Paris c=Belin d=DL 1996
+700 3=03165455X a=Houzel b=Christian f=1937-.... c=mathématicien 4=070
+---
+748 9782842250379
+PPN ['071001328']
+https://www.sudoc.fr/071001328.xml
+010 a=2-84225-037-0 b=br. d=25 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de mathématiques pour physiciens e=corrigés et commentés f=Hubert Krivine g=[préface de Jean-Pierre Kahane]
+214 a=Paris c=Cassini d=DL 2003
+700 3=071001867 a=Krivine b=Hubert f=1941-.... c=physicien 4=070
+702 3=029861306 a=Kahane b=Jean-Pierre f=1926-2017 c=mathématicien 4=080
+---
+810 9782701126500
+PPN ['059219416']
+https://www.sudoc.fr/059219416.xml
+010 a=2-907293-74-5 b=Espaces 34 br.
+010 a=2-7011-2650-9 b=Belin b=br. d=22,9 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Statistique f=X. Milhaud,...
+214 a=Paris c=Belin a=Montpellier c=Editions Espaces 34 d=DL 2001
+700 3=059219238 a=Milhaud b=Xavier f=19..-.... c=mathématicien 4=070
+---
+961 9782842251499
+PPN ['152684581']
+https://www.sudoc.fr/152684581.xml
+010 a=978-2-84225-149-9 b=br. d=18 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Problèmes de distributions et d'équations aux dérivées partielles f=Claude Zuily
+214 a=Paris c=Cassini d=DL 2010
+700 3=031769101 a=Zuily b=Claude f=1945-.... c=mathématicien 4=070
+---
+1057 9782842250102
+PPN ['055850901']
+https://www.sudoc.fr/055850901.xml
+010 a=2-84225-010-9 b=vol. 2 b=br. d=240 FRF
+010 a=2-84225-011-7 b=éd. complète
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Probabilités h=Tome II i=maîtrise-agrégation f=Jean-Yves Ouvrard
+214 a=Paris c=Cassini d=DL 2000
+700 3=050696807 a=Ouvrard b=Jean-Yves f=1945-.... c=auteur en mathématiques 4=070
+---
+1059 9782842250218
+PPN ['054261422']
+https://www.sudoc.fr/054261422.xml
+010 a=2-8422-5021-4 b=br. d=140 FRF
+101 a=fre e=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre, arithmétique et Maple f=Bernadette Perrin-Riou
+214 a=Paris c=Cassini d=DL 2000
+700 3=028618998 a=Perrin-Riou b=Bernadette f=1955-.... c=mathématicienne 4=070
+---
+1219 9782842250928
+PPN ['123415063']
+https://www.sudoc.fr/123415063.xml
+010 a=978-2-84225-092-8 b=br. d=25 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de mathématiques des oraux de l'École polytechnique et des Écoles normales supérieures i=Algèbre h=Tome III f=Serge Francinou, Hervé Gianella, Serge Nicolas
+214 a=Paris c=Cassini d=DL 2008
+305 a=Autre tirage : 2010
+700 3=035300345 a=Francinou b=Serge f=19..-.... 4=070
+701 3=035300353 a=Gianella b=Hervé f=19..-.... 4=070
+701 3=060376287 a=Nicolas b=Serge f=1954-.... c=mathématicien 4=070
+---
+1251 9780821834473
+PPN ['087587149']
+https://www.sudoc.fr/087587149.xml
+010 a=0-8218-3447-9 b=relié d=65,71 EUR
+101 a=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=A companion to analysis e=a second first and first second course in analysis f=T.W. Körner
+214 a=Providence (R.I.) c=American Mathematical Society
+214 d=C 2004
+700 3=03262526X a=Körner b=Thomas William f=1946-.... 4=070
+---
+1372 9782842250539
+PPN ['139939989', '073025917']
+https://www.sudoc.fr/139939989.xml
+010 a=978-2-84225-053-9 b=br. d=32 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Calcul intégral f=Bernard Candelpergher
+214 a=Paris c=Cassini d=DL 2009
+700 3=03198441X a=Candelpergher b=Bernard f=1953-.... c=mathématicien 4=070
+https://www.sudoc.fr/073025917.xml
+010 a=2-8422-5053-2 b=Br d=10 EUR
+101 a=fre 2=639-2
+200 a=L'intégrale de Lebesgue en pratique f=Bernard Candelpergher
+210 a=Paris c=Cassini d=2002
+700 3=03198441X a=Candelpergher b=Bernard f=1953-.... 4=070
+---
+1529 9780691113852
+PPN ['075844990']
+https://www.sudoc.fr/075844990.xml
+010 a=978-0-691-11385-2 b=brelié
+010 a=0-691-11385-8 b=brelié
+101 a=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Complex analysis f=Elias M. Stein & Rami Shakarchi
+214 a=Princeton (N.J.) a=Oxford c=Princeton University Press
+214 d=C 2003
+700 3=032914644 a=Stein b=Elias M. f=1931-2018 c=mathématicien 4=070
+701 3=05037186X a=Shakarchi b=Rami f=1975-.... 4=070
+---
+1535 9782842250201
+PPN ['055133134']
+https://www.sudoc.fr/055133134.xml
+010 a=2-84225-020-6 b=br. d=160 FRF
+101 a=fre e=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours de cryptographie f=Gilles Zémor
+214 a=Paris c=Cassini d=DL 2000
+700 3=029489229 a=Zémor b=Gilles f=1963-.... c=cryptographe 4=070
+---
+1653 9782748309959
+PPN ['091973937']
+https://www.sudoc.fr/091973937.xml
+010 a=2-7483-0995-2 b=br. d=39 EUR
+010 a=978-2-7483-0995-9 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices pour le CAPES mathématiques (externe et interne) [et] l'agrégation interne h=Volume I i=Algèbre, arithmétique et géométrie f=Dany-Jack Mercier
+214 a=Paris c=Publibook d=2005
+700 3=08092719X a=Mercier b=Dany-Jack f=1957-.... 4=070
+---
+1654 9782748336306
+PPN ['115802339']
+https://www.sudoc.fr/115802339.xml
+010 a=978-2-7483-3630-6 b=br. d=35 EUR
+101 a=fre e=fre f=fre g=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices pour le CAPES mathématiques (externe et interne) [et] l'agrégation interne h=Volume II i=Algèbre, arithmétique, géométrie et probabilités f=Dany-Jack Mercier
+214 a=Paris c=Publibook
+214 d=2007
+305 a=Autre tirage : 2008
+700 3=08092719X a=Mercier b=Dany-Jack f=1957-.... 4=070
+---
+1655 9782342009408
+PPN ['172335507']
+https://www.sudoc.fr/172335507.xml
+010 a=978-2-342-00940-8 b=br. d=22 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Annales de l'agrégation interne de mathématiques 2005 à 2013 e=18 problèmes corrigés avec rappels de cours f=Dany-Jack Mercier, Jean-Etienne Rombaldi
+214 a=Paris c=Publibook d=2013
+700 3=08092719X a=Mercier b=Dany-Jack f=1957-.... 4=070
+701 3=031770290 a=Rombaldi b=Jean-Étienne f=19..-.... c=mathématicien 4=070
+---
+1656 9782748355086
+PPN ['14731237X']
+https://www.sudoc.fr/14731237X.xml
+010 a=978-2-7483-5508-6 b=br. d=29 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Annales de l'agrégation interne de mathématiques 2008 à 2010 e=6 problèmes corrigés f=D.-J. Mercier, J.-E. Rombaldi
+214 a=Paris c=Publibook d=2010
+700 3=08092719X a=Mercier b=Dany-Jack f=1957-.... 4=070
+701 3=031770290 a=Rombaldi b=Jean-Étienne f=19..-.... c=mathématicien 4=070
+---
+1929 9782342009415
+PPN ['172335329']
+https://www.sudoc.fr/172335329.xml
+010 a=978-2-342-00941-5 b=br. d=22 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Annales 2013-B Agrégation interne de mathématiques e=2 problèmes corrigés de la session 2013 avec rappels de cours f=Dany-Jack Mercier, Jean-Etienne Rombaldi
+214 a=Paris c=Publibook d=2013
+700 3=08092719X a=Mercier b=Dany-Jack f=1957-.... 4=070
+701 3=031770290 a=Rombaldi b=Jean-Étienne f=19..-.... c=mathématicien 4=070
+---
+1931 9782748335972
+PPN ['117114340']
+https://www.sudoc.fr/117114340.xml
+010 a=978-2-7483-3597-2 b=br. d=32 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Annales de l'agrégation interne de mathématiques, 2005 à 2007 e=6 problèmes corrigés f=D.-J. Mercier, J.-E. Rombaldi
+214 a=Paris c=Publibook d=2007
+700 3=08092719X a=Mercier b=Dany-Jack f=1957-.... 4=070
+701 3=031770290 a=Rombaldi b=Jean-Étienne f=19..-.... c=mathématicien 4=070
+---
+2039 9782842250737
+PPN ['137809484']
+https://www.sudoc.fr/137809484.xml
+010 a=978-2-84225-073-7 b=br. d=22 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse numérique des équations aux dérivées partielles f=Laurent Di Menza
+214 a=Paris c=Cassini d=DL 2009
+700 3=137810857 a=Di Menza b=Laurent 4=070
+---
+2049 2701121310
+PPN ['045177996']
+https://www.sudoc.fr/045177996.xml
+010 a=2-7011-2131-0 b=Belin d=145 FRF
+010 a=2-907293-45-1 b=Espaces 34 d=145 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Probabilité f=Ph. Barbe,... M. Ledoux,...
+214 a=Paris c=Belin a=Montpellier c=Espaces 34 d=DL 1998
+700 3=034335846 a=Barbe b=Philippe f=1965-.... 4=070
+701 3=032636075 a=Ledoux b=Michel f=1958-.... c=mathématicien 4=070
+---
+2282 9782748349658
+PPN ['138986088']
+https://www.sudoc.fr/138986088.xml
+010 a=978-2-7483-4965-8 b=broché d=28 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Fondamentaux de géométrie pour les concours e=grandes écoles, CAPES, agrégation,... f=Dany-Jack Mercier
+214 a=Paris c=Publibook d=2009
+700 3=08092719X a=Mercier b=Dany-Jack f=1957-.... 4=070
+---
+2284 9782748363692
+PPN ['152593241']
+https://www.sudoc.fr/152593241.xml
+010 a=978-2-7483-6369-2 b=broché d=34 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Annales du CAPES externe de mathématiques 2009 à 2011 + 2 problèmes d'entraînement e== 8 problèmes corrigés f=D.-J. Mercier et J.-E. Rombaldi
+214 a=Paris c=Publibook d=DL 2011
+700 3=08092719X a=Mercier b=Dany-Jack f=1957-.... 4=070
+701 3=031770290 a=Rombaldi b=Jean-Étienne f=19..-.... c=mathématicien 4=070
+---
+2324 9782701121284
+PPN ['004364775']
+https://www.sudoc.fr/004364775.xml
+010 a=2-7011-2128-0 b=Belin b=broché d=130 FRF
+010 a=2-907293-43-5 b=Éd. Espaces 34 b=broché
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Topologie f=Claude Albert,...
+214 a=Paris c=Belin a=Montpellier c=Éd. Espaces 34
+214 d=C 1997
+700 3=028296974 a=Albert b=Claude f=1944-.... 4=070
+---
+2420 9782842918392
+PPN ['067225462']
+https://www.sudoc.fr/067225462.xml
+010 a=2-84291-839-8 b=br. d=34 EUR z=2-8429-1839-8
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre bilinéaire e=agrégation, CAPES, licence, maîtrise f=Michel Cognet,...
+214 a=Rosny c=Bréal d=DL 2002
+700 3=052447227 a=Cognet b=Michel f=19..-.... 4=070
+---
+2468 9782842918408
+PPN ['069222320']
+https://www.sudoc.fr/069222320.xml
+010 a=2-84291-840-1 b=broché d=34 EUR
+101 a=fre e=fre f=fre g=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse à plusieurs variables réelles f=Jean-Noël Mialet,... Christophe Schneider,... Alain Tissier,...
+214 a=Rosny-sous-Bois c=Bréal d=DL 2002
+700 3=055117406 a=Mialet b=Jean-Noël f=1966-.... 4=070
+701 3=069677778 a=Schneider b=Christophe f=19..-.... c=agrégé de mathématiques 4=070
+701 3=028811186 a=Tissier b=Alain f=19..-.... c=mathématicien 4=070
+---
+2498 9782842913953
+PPN ['045317704']
+https://www.sudoc.fr/045317704.xml
+010 a=2-8429-1395-7 b=br d=198 FRF
+010 a=978-2-84291-395-3
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Les plus grands classiques des concours f=par Steeve Sarfati,... Hervé Muller,...
+214 a=Rosny-sous-Bois c=Bréal d=DL 2010
+300 a=La couverture porte en plus : "tous les sujets les plus classiques de ces 20 dernières années, et ceux des 20 prochaines années
+305 a=Autres tirages : 2008
+700 3=031915388 a=Sarfati b=Steeve 4=070
+701 3=035811625 a=Muller b=Hervé f=1960-.... 4=070
+---
+2509 9782842916077
+PPN ['05298818X']
+https://www.sudoc.fr/05298818X.xml
+010 a=2-84291-607-7 b=broché
+010 a=2-8429-1607-7 b=broché d=225 FRF = 36,90 EUR
+101 a=fre e=fre f=efi g=sco 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse à une variable réelle e=agrégation, CAPES, licence, maîtrise f=Jean-Noël Mialet,... Alain Tissier,...
+214 a=Rosny c=Bréal éd. d=DL 2000
+700 3=055117406 a=Mialet b=Jean-Noël f=1966-.... 4=070
+701 3=028811186 a=Tissier b=Alain f=19..-.... c=mathématicien 4=070
+---
+2994 9782842250522
+PPN ['076743446']
+https://www.sudoc.fr/076743446.xml
+010 a=978-2-8422-5267-0 b=br. d=42 EUR
+010 a=2-8422-5052-4 b=br. d=38 EUR
+101 a=fre d=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse complexe f=Éric Amar, Étienne Matheron
+214 a=Paris c=Cassini d=DL 2004
+305 a=Il est mentionné (par erreur) "2è édition 2020 avec l'ISBN
+305 a=Autres tirages : 2020, 2024
+700 3=031654789 a=Amar b=Éric f=1947-.... c=mathématicien 4=070
+701 3=076750779 a=Matheron b=Étienne f=19..-.... 4=070
+---

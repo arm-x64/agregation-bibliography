@@ -1,0 +1,3 @@
+- 2027-01-02 11:52:13 UTC — screen_423_french.py produced 470 remaining candidate fields, original CSV and Lamboley PDF p535 confirmed explicit 2012 citations. Targeted institutional and author evidence documented. Independent parent 31 exact ISBN cohort found no additional 205.
+- Final 3-field freeze canonical 1f957b1b0a8f0b1bb816634050d0478fbf96db328d05530512f40271414e86da; CSV65912faa5156a535473b95440acdeccd6643aeb207c4fccdc45e9bd2618e286a; queue4db97affab1c810587447640a097a5c6c1212498bf020166bf9084daccd0ec5c. Builder and queue verification exit0.
+- Standalone PostgreSQL17.12 validation exit0, see 423_metadata_execution.md and 423_metadata_test.txt.
