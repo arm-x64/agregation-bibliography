@@ -1,0 +1,1 @@
+Candidates 28 {'edition_label': 7, 'publication_year': 21} not decisions; verify exact source, timing, media and edition.

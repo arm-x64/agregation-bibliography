@@ -1,0 +1,7 @@
+- 2027-01-02 04:41:15 UTC — python scripts/review/screen_390_editions.py ../catalogue389-root.json; exit0.
+- 2027-01-02 04:43:33 UTC — python scripts/review/check_390_publishers.py; exit observed output retained, sanitized with scripts/review/sanitize_390_logs.py; raw local preserved.
+- 2027-01-02 04:43:44 UTC — python scripts/review/build_metadata_390.py ../catalogue389-root.json preliminary; result recorded in 390_date_build.txt.
+- 2027-01-02 04:44:54 UTC — `bash scripts/bash/restore_390_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg390-metadata-review-final` started, base 6d343f414a54c1fb346360e721f9049cec13167b.
+- Success: 5 publication years and 13 edition labels, zero ISBN changes; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 6 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-02 04:45:17 UTC — validation exit 0. Reports retained in isolated scratch.
+- 2027-01-02 04:44:54 UTC — python scripts/review/check_390_authority.py terminé (100 ID, 6 erreurs HTTP documentées); python scripts/review/build_390_sql_tests.py exit0, garde négative fixture920.
