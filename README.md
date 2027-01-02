@@ -12,6 +12,7 @@ Keep `work` for historical revisions. See [how to publish and verify the next ch
 **[Download the enriched PostgreSQL 17 dump (step 384)](dump/agregation-enriched-2320-384.dump)** · [SHA-256](dump/agregation-enriched-2320-384.dump.sha256)
 
 It contains 2,320 books, 1,222 authors, 3,884 contributor links, 3,221 citations and 564 inventory rows (1,236 recorded copies). Step 384 [adds 1 verified ISBN](docs/384_metadata.md) without changing the graph, subjects or inventory. [Earlier snapshots](docs/catalogue_guide.md#historical-checkpoints-and-review) remain available for replay.
+[ISBN completion report](docs/385_isbn_completion.md): 192 identifiers added (795 total), 1,525 documented holds, zero active queue entries; checkpoint 384 remains current.
 
 [Step 329](docs/329_candidates.md) adds four print editions after the [six in step 326](docs/326_candidates.md). The diagram specifies no editions. The original Pinsky title remains uncertain. [Latest manifest](catalogue-latest.json) · [23 fingerprints](dump/agregation-enriched-2320-384.fingerprints.txt)
 
