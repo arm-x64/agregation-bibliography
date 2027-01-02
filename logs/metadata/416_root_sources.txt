@@ -1,0 +1,32 @@
+133 agreg-maths.fr__livres.csv 133 {'title': 'Methodes numériques pour le calcul scientifique', 'author': 'Quarteroni', 'publisher': '', 'year': ''}
+320 agreg-maths.fr__livres.csv 320 {'title': 'Méthodes numériques : Algorithmes, analyse et applications', 'author': 'Quarteroni, Sacco, Saleri', 'publisher': '', 'year': ''}
+487 agreg.org__data__uploads__rapports__rapport_2026.csv 30 {}
+487 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv 40 {'title': 'Méthodes numériques', 'author': 'BAKHVALOV N.', 'publisher': 'MIR'}
+538 agreg.org__data__uploads__rapports__rapport_2026.csv 74 {}
+538 agregmaster.fr__blog__bibliographie-ideale-agregation.csv 11 {'title': 'Analyse fonctionnelle', 'author': 'Brézis', 'publisher': '', 'year': '', 'edition': ''}
+538 agregmaths.free.fr__page=livres.csv 29 {'title': 'Analyse fonctionnelle', 'author': 'Haïm Brézis', 'publisher': 'Masson', 'year': '1983', 'edition': ''}
+538 formations.univ-brest.fr__fr__master-XB_INR9ACG9_INR9AFHK__INR9AICJ.csv 5 {'title': 'Analyse fonctionnelle', 'author': 'H. Brézis', 'publisher': '', 'year': '', 'edition': ''}
+538 github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv 33 {'title': 'Analyse fonctionnelle', 'author': 'Brézis', 'publisher': '', 'year': '', 'edition': ''}
+538 sites.google.com__site__lauragaymath__agregation__bibliographie.csv 75 {'title': 'Analyse fonctionnelle', 'author': 'Brézis', 'publisher': '', 'year': '', 'edition': ''}
+538 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv 70 {'title': 'Analyse fonctionnelle, théorie et applications', 'author': 'BREZIS H.', 'publisher': 'Masson'}
+538 www.scribd.com__document__916078441__Bibliographie-Pour-l-Agregation.csv 43 {'title': 'Analyse fonctionnelle', 'author': 'Brézis, Haim', 'publisher': '', 'year': '', 'edition': ''}
+557 agreg.org__data__uploads__rapports__rapport_2026.csv 92 {}
+601 agreg.org__data__uploads__rapports__rapport_2026.csv 134 {}
+601 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv 6 {'title': "L'intégrale", 'author': 'DEHEUVELS P.', 'publisher': 'PUF'}
+694 agreg.org__data__uploads__rapports__rapport_2026.csv 213 {}
+695 agreg.org__data__uploads__rapports__rapport_2026.csv 213 {}
+703 agreg.org__data__uploads__rapports__rapport_2026.csv 219 {}
+703 agregmaths.free.fr__doc__divers__malle-lyon.csv 99 {'title': 'Géométrie élémentaire', 'author': 'Gramain', 'publisher': '', 'year': '', 'edition': ''}
+703 sites.google.com__view__newmegamaths__agregation.csv 62 {'title': 'Géométrie élémentaire', 'author': 'A. Gramain', 'publisher': 'Hermann', 'year': '1997', 'edition': ''}
+703 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv 83 {'title': 'Géométrie élémentaire', 'author': 'GRAMAIN A.', 'publisher': 'Hermann'}
+852 agreg.org__data__uploads__rapports__rapport_2026.csv 346 {}
+1034 agreg.org__data__uploads__rapports__rapport_2026.csv 80 {}
+1034 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv 77 {'title': 'Éléments de théorie des anneaux', 'author': 'CALAIS J.', 'publisher': 'PUF'}
+1038 agreg.org__data__uploads__rapports__rapport_2026.csv 127 {}
+1038 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv 2 {'title': 'Probabilités et Statistiques 1. Problèmes à temps fixe', 'author': 'DACUNHA-CASTELLE D. & DUFLO M.', 'publisher': 'Masson'}
+1446 agreg-maths.fr__livres.csv 251 {'title': 'Analyse fonctionnelle - Théorie et applications', 'author': 'Brezis, Haim', 'publisher': '', 'year': ''}
+1446 agreg.org__data__uploads__rapports__rapport_2026.csv 75 {}
+1446 agregmaths.free.fr__doc__divers__malle-lyon.csv 26 {'title': 'Analyse fonctionnelle, théorie et applications', 'author': 'Brezis', 'publisher': '', 'year': '', 'edition': ''}
+1446 antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_devs.csv 5 {'title': 'Analyse fonctionnelle : théorie et applications', 'author': 'H. Brézis', 'publisher': 'Dunod', 'year': '1999', 'edition': ''}
+1446 antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_lecons.csv 13 {'title': 'Analyse fonctionnelle : théorie et applications', 'author': 'H. Brézis', 'publisher': 'Dunod', 'year': '1999', 'edition': ''}
+2645 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv 7 {'title': "L'intégrale", 'author': 'DEHEUVELS P.', 'publisher': 'Que-sais-je? PUF'}

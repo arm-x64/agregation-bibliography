@@ -1,0 +1,131 @@
+557 9782705667177
+PPN ['122883632']
+https://www.sudoc.fr/122883632.xml
+010 a=978-27056-6717-7 b=br. d=33 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Formes différentielles e=éléments de calcul des variations e=applications de la méthode du repère mobile à la théorie des courbes et surfaces f=Henri Cartan g=[préface de Joseph Kouneiher]
+214 a=Paris c=Hermann
+214 d=2007
+305 a=Autre tirage : 2020
+700 3=031853943 a=Cartan b=Henri f=1904-2008 c=mathématicien 4=070
+702 3=080017649 a=Kouneiher b=Joseph f=1962-.... 4=080
+---
+538 9782225771989
+PPN ['000750085']
+https://www.sudoc.fr/000750085.xml
+010 z=2-225-771981-7
+010 a=2-225-77198-7 b=br. d=125 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse fonctionnelle e=théorie et applications f=Haïm Brezis
+214 a=Paris [etc.] c=Masson d=1983
+305 a=Autres tirages : 1986, 1987, 1992, 1993, 1996
+700 3=032438249 a=Brézis b=Haïm f=1944-2024 4=070
+---
+1446 9782100043149
+PPN ['045274029']
+https://www.sudoc.fr/045274029.xml
+010 a=2-10-004314-5 b=br. d=29,90 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse fonctionnelle e=théorie et applications f=Haïm Brezis,... g=sous la direction de P. G. Ciarlet et J. L. Lions
+214 a=Paris c=Dunod d=DL 1999
+305 a=Autre tirage : 2002
+700 3=032438249 a=Brézis b=Haïm f=1944-2024 4=070
+701 3=026789272 a=Ciarlet b=Philippe Gaston f=1938-.... c=mathématicien 4=651
+701 3=026991195 a=Lions b=Jacques-Louis f=1928-2001 c=mathématicien 4=651
+---
+1034 9782130523529
+PPN ['060265590']
+https://www.sudoc.fr/060265590.xml
+010 a=2-13-052352-8 b=br. d=22,50 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Anneaux - corps h=Vol. 1 i=Eléments de théorie des anneaux f=Josette Calais
+214 a=Paris c=Presses universitaires de France
+214 d=C 2002
+700 3=028295501 a=Calais b=Josette f=1931-2022 c=mathématicienne 4=070
+---
+703 9782705663339
+PPN ['094710899']
+https://www.sudoc.fr/094710899.xml
+010 a=978-2-7056-6333-9 b=br.
+010 a=2-7056-6333-9 b=br. d=160 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie élémentaire f=André Gramain
+214 a=Paris c=Hermann d=DL 1997
+305 a=Autres tirages : 1999, 2007
+700 3=029272718 a=Gramain b=André f=1943-.... 4=070
+---
+601 9782130366485
+PPN ['000485462']
+https://www.sudoc.fr/000485462.xml
+010 a=2-13-036648-1 b=br. d=44.49 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=L'intégrale f=Paul Deheuvels,...
+214 a=Paris c=Presses universitaires de France
+214 d=C 1980
+700 3=026817861 a=Deheuvels b=Paul f=1948-2026 c=statisticien 4=070
+---
+2645 9782130391739
+PPN ['001086790']
+https://www.sudoc.fr/001086790.xml
+010 a=2-13-039173-7 b=br. d=22,40 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=L'intégrale f=Paul Deheuvels
+214 a=Paris c=Presses universitaires de France d=DL 1986
+700 3=026817861 a=Deheuvels b=Paul f=1948-2026 c=statisticien 4=070
+---
+694 9782130470274
+PPN ['003698661']
+https://www.sudoc.fr/003698661.xml
+010 a=2-13-047027-0 b=br. d=198 FRF z=2-1304-7027-0
+010 a=978-2-13-047027-4 b=br
+101 a=fre d=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours de mathématiques spéciales h=Tome 4 i=Géométrie affine et métrique f=Bernard Gostiaux
+214 a=Paris c=Presses universitaires de France d=DL 1995
+700 3=034772162 a=Gostiaux b=Bernard f=19..-.... 4=070
+---
+695 9782130471318
+PPN ['003735745', '061458546']
+https://www.sudoc.fr/003735745.xml
+010 a=978-2-13-047131-8 b=br
+010 a=2-13-047131-5 b=br. d=248 FRF
+101 a=fre d=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours de mathématiques spéciales h=Tome 5 i=Géométrie, arcs et nappes f=Bernard Gostiaux
+214 a=Paris c=Presses universitaires de France d=DL 1995
+305 a=Autre tirage : 2019
+700 3=034772162 a=Gostiaux b=Bernard f=19..-.... 4=070
+https://www.sudoc.fr/061458546.xml
+010 a=2-13-047131-5
+101 a=fre 2=639-2
+200 a=Cours de mathématiques spéciales f=Bernard Gostiaux h=5 i=Géométrie :arc et nappes
+210 a=Paris c=Presses universitaires de France d=1995
+700 3=034772162 a=Gostiaux b=Bernard f=19..-.... 4=070
+---
+1038 9782225745478
+PPN ['00513904X', '020660251']
+https://www.sudoc.fr/00513904X.xml
+010 a=2-225-74547-1 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Probabilités et statistiques h=Tome 1 i=Problèmes à temps fixe f=Didier Dacunha-Castelle,... Marie Duflo,...
+214 a=Paris [etc.] c=Masson d=1982
+305 a=Autre tirage : 1990 (2e tirage)
+700 3=028257391 a=Dacunha-Castelle b=Didier f=1937-.... c=mathématicien 4=070
+701 3=028257405 a=Duflo b=Marie f=1940-2019 c=mathématicienne 4=070
+https://www.sudoc.fr/020660251.xml
+010 a=2-225-74547-1 b=vol. 1
+010 a=2-225-76989-3 b=vol. 2
+101 a=fre 2=639-2
+200 a=Probabilités et statistiques f=Didier Dacunha-Castelle, Marie Duflo
+210 a=Paris a=New-York c=Masson d=1982-1983
+700 3=028257391 a=Dacunha-Castelle b=Didier f=1937-.... c=mathématicien 4=070
+701 3=028257405 a=Duflo b=Marie f=1940-2019 c=mathématicienne 4=070
+---

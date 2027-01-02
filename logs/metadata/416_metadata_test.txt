@@ -1,0 +1,24 @@
+agregation-enriched-2320-415.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/416_metadata.inc:46: ERROR:  416 metadata: identity or provenance mismatch
+psql:sql/data/416_metadata.inc:46: ERROR:  416 metadata: identity or provenance mismatch
+psql:sql/data/416_metadata.inc:86: ERROR:  416 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/416_metadata.inc:86: ERROR:  416 metadata: unexpected old values, entire batch cancelled
+320|||Édition revue et augmentée, traduite de l’italien
+487||1976|Traduction française du russe
+538|9782225771989|1983|1re édition
+557|9782705667177|2007|Nouveau tirage 2007
+852|||Traduction française de l’italien
+1446|9782100043149|1999|Nouvelle édition (1999)
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/416_metadata.inc:86: ERROR:  416 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/416_metadata.inc:86: ERROR:  416 metadata: unexpected old values, entire batch cancelled
+416 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped

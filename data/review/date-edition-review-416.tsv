@@ -1,0 +1,6 @@
+book_id	decision	evidence	reason
+133	HOLD_EDITION	https://www.sudoc.fr/05896214X.xml ; https://www.sudoc.fr/134728785.xml	2000 and 2001 augmented under same ISBN; existing hold retained; no ordinal or printing selected.
+320;852	YEAR_HOLD	https://link.springer.com/book/10.1007/978-88-470-0496-2 ; https://catalogue-biblio.univ-setif.dz/opac-science/index.php?id=1759&lvl=notice_display	2007 paper and 2008 ebook; jury abbreviated title also earlier 2000/2001 editions. No year or ISBN inferred.
+487	EDITION_ORDINAL_HOLD	https://documentation.univ-biskra.dz/bibsenv/opac_css/index.php?id=5058&lvl=notice_display	Translation qualifier exact, not ordinal; source stock does not identify printing.
+1553	YEAR_HOLD	Original Dadoun bibliography row18 et MathDoc RMS records	Exercise 212 issue number not precisely identified; volume110 spans1999–2000.
+1034;703;601;2645;694;695;1038	HOLD_EDITION	Root independent authoritative review	No explicit verified ordinal or qualifier identified, preserve prior values.
