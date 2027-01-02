@@ -1,0 +1,92 @@
+9 9782705666552
+PPN ['112083609']
+https://www.sudoc.fr/112083609.xml
+010 a=2-7056-6655-9 b=br. d=42 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Résultant et sous-résultants e=le cas d'une variable e=avec exercices corrigés f=François Apéry, Jean-Pierre Jouanolou
+214 a=Paris c=Hermann d=2006
+700 3=032738943 a=Apéry b=François f=19..-.... c=mathématicien 4=070
+701 3=031655408 a=Jouanolou b=Jean-Pierre f=1941-.... c=mathématicien 4=070
+---
+1149 9782705658557
+PPN ['000586323']
+https://www.sudoc.fr/000586323.xml
+010 a=978-2-7056-5855-7 b=broché
+010 a=2-7056-5855-6 b=broché d=36 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Introduction à l'analyse numérique f=Jacques Baranger
+214 a=Paris c=Hermann d=DL 1977
+305 a=Autres tirages : 1987, 1993
+700 3=026703807 a=Baranger b=Jacques f=1940-.... c=mathématicien 4=070
+---
+940 9782705664565
+PPN ['070827370']
+https://www.sudoc.fr/070827370.xml
+010 a=2-7056-6456-4 b=br. d=40 €
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Fonctions holomorphes, équations différentielles e=exercices corrigés f=Claude Wagschal
+214 a=Paris c=Hermann d=DL 2003
+700 3=058859381 a=Wagschal b=Claude f=19..-.... 4=070
+---
+942 9782705680817
+PPN ['149579039']
+https://www.sudoc.fr/149579039.xml
+010 a=978-2-7056-8081-7 b=rectifié z=978-2-7056-8082-4 b=br. d=46 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Distributions, analyse microlocale, équations aux dérivées partielles f=Claude Wagschal
+214 a=Paris c=Hermann
+214 d=C 2011
+700 3=058859381 a=Wagschal b=Claude f=19..-.... 4=070
+---
+538 9782225771989
+PPN ['000750085']
+https://www.sudoc.fr/000750085.xml
+010 z=2-225-771981-7
+010 a=2-225-77198-7 b=br. d=125 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse fonctionnelle e=théorie et applications f=Haïm Brezis
+214 a=Paris [etc.] c=Masson d=1983
+305 a=Autres tirages : 1986, 1987, 1992, 1993, 1996
+700 3=032438249 a=Brézis b=Haïm f=1944-2024 4=070
+---
+1446 9782100043149
+PPN ['045274029']
+https://www.sudoc.fr/045274029.xml
+010 a=2-10-004314-5 b=br. d=29,90 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse fonctionnelle e=théorie et applications f=Haïm Brezis,... g=sous la direction de P. G. Ciarlet et J. L. Lions
+214 a=Paris c=Dunod d=DL 1999
+305 a=Autre tirage : 2002
+700 3=032438249 a=Brézis b=Haïm f=1944-2024 4=070
+701 3=026789272 a=Ciarlet b=Philippe Gaston f=1938-.... c=mathématicien 4=651
+701 3=026991195 a=Lions b=Jacques-Louis f=1928-2001 c=mathématicien 4=651
+---
+1200 9782130366478
+PPN ['000400890']
+https://www.sudoc.fr/000400890.xml
+010 a=2-13-036647-3 b=br. d=38,60 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Topologie générale f=Jacques Dixmier
+214 a=Paris c=Presses universitaires de France d=1981
+700 3=031628443 a=Dixmier b=Jacques f=1924-.... 4=070
+---
+811 9782842250034
+PPN ['004134834']
+https://www.sudoc.fr/004134834.xml
+010 a=978-2-84225-003-4 b=rel.
+010 a=2-8422-5003-6 b=rel.
+010 a=2-84225-003-6 b=rel. d=200 FRF z=2-8422-5003-6
+010 a=2-84225-002-8 b=série complète
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Eléments de géométrie e=actions de groupes f=Rached Mneimné
+214 a=Paris c=Cassini d=DL 1997
+700 3=028806026 a=Mneimné b=Rached f=1951-.... 4=070
+---

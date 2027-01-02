@@ -1,0 +1,26 @@
+agregation-enriched-2320-410.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/411_metadata.inc:46: ERROR:  411 metadata: identity or provenance mismatch
+psql:sql/data/411_metadata.inc:46: ERROR:  411 metadata: identity or provenance mismatch
+psql:sql/data/411_metadata.inc:86: ERROR:  411 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/411_metadata.inc:86: ERROR:  411 metadata: unexpected old values, entire batch cancelled
+9|9782705666552|2006|1re édition
+940|9782705664565|2003|1re édition
+949|||2nd edition
+1374|||Traduction française de l’anglais avec notes d’Ian Stewart
+2653||1998|2nd edition
+2848|||Revised and enlarged translation of the 4th German edition (1970)
+2849|||Revised and enlarged translation of the 4th German edition (1970)
+3116|||1st edition
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/411_metadata.inc:86: ERROR:  411 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/411_metadata.inc:86: ERROR:  411 metadata: unexpected old values, entire batch cancelled
+411 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped
