@@ -1,0 +1,547 @@
+263 9781523266319
+PPN ['192379208', '226947408']
+https://www.sudoc.fr/192379208.xml
+010 a=978-15232-6631-9 b=br. d=12 EUR.
+101 a=fre 2=639-2
+200 a=Corps finis f=Dany-Jack Mercier
+210 a=[Charleston] c=CreateSpace Independent Publishing Platform d=cop. 2015
+700 3=08092719X a=Mercier b=Dany-Jack f=1957-.... 4=070
+https://www.sudoc.fr/226947408.xml
+010 a=978-15232-6631-9 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Corps finis f=Dany-Jack Mercier
+214 a=[Charleston] c=CreateSpace Independent Publishing Platform
+214 d=C 2016
+700 3=08092719X a=Mercier b=Dany-Jack f=1957-.... 4=070
+---
+272 9782748354102
+PPN ['146874943']
+https://www.sudoc.fr/146874943.xml
+010 a=978-2-7483-5410-2 b=br. d=26 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Fondamentaux d'algèbre & d'arithmétique f=Dany-Jack Mercier
+214 a=Paris c=Publibook d=2010
+700 3=08092719X a=Mercier b=Dany-Jack f=1957-.... 4=070
+---
+318 9781492940685
+PPN ['182859657']
+https://www.sudoc.fr/182859657.xml
+010 a=978-14929-4068-5 b=br. d=6,75 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Dualité en algèbre linéaire f=Dany-Jack Mercier
+214 a=[Charleston] c=CreateSpace Independent Publishing Platform
+214 d=C cop. 2013
+305 a=CSIPP : Plateforme d'édition à compte d'auteur
+700 3=08092719X a=Mercier b=Dany-Jack f=1957-.... 4=070
+---
+490 9782841340002
+PPN ['00385938X']
+https://www.sudoc.fr/00385938X.xml
+010 a=2-84134-000-7 b=br. d=175 FRF
+010 a=2-8413-4000-7 b=br. d=175 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+183 6=z02 a=cde 2=RDAfrCarrier
+200 a=Algèbre f=Bénédicte Basili, Christian Peskine
+214 a=Paris a=New York a=Amsterdam c=Diderot éd., arts et sciences d=DL 1995
+700 3=034417524 a=Basili b=Bénédicte 4=070
+701 3=030492408 a=Peskine b=Christian f=1943-.... c=mathématicien 4=070
+---
+510 9782842250355
+PPN ['137705603']
+https://www.sudoc.fr/137705603.xml
+010 a=978-2-84225-035-5 b=rel.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie vivante ou L'échelle de Jacob f=Marcel Berger
+214 a=Paris c=Cassini d=DL 2009
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+---
+713 9782254850709
+PPN ['000816078', '000845272', '000990744']
+https://www.sudoc.fr/000816078.xml
+010 a=2-254-85070-9 b=br. d=72 FRF z=2-254-85070-2
+101 a=fre 2=639-2
+200 a=Les mécanismes de l'économie h=1 e=Initiation f=Jacques Lecaillon,...
+205 a=3e édition
+210 a=Paris c=Cujas d=1984 e=41-Vendôme g=Impr. PUF
+700 3=02697634X a=Lecaillon b=Jacques f=1925-2014 c=économiste 4=070
+https://www.sudoc.fr/000845272.xml
+010 a=2-254-85070-9 d=140 FF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de probabilités e=à l'usage des étudiants des premiers cycles universitaires et des élèves des grandes écoles f=Pierre Hammad,... Armand Taranco,...
+214 a=Paris c=Cujas d=1985
+700 3=028310306 a=Hammad b=Pierre 4=070
+701 3=085705306 a=Taranco b=Armand f=19..-.... c=économiste 4=070
+https://www.sudoc.fr/000990744.xml
+010 a=2-254-85070-9 b=br.
+010 z=2-254-84070-6
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours de probabilités e=à l'usage des étudiants de premiers cycles universitaires et de leurs préparations aux grandes écoles f=Pierre Hammad
+214 a=Paris c=Cujas d=1984
+700 3=028310306 a=Hammad b=Pierre 4=070
+---
+1032 9791069909472
+PPN ['204375568']
+https://www.sudoc.fr/204375568.xml
+010 a=979-10-699-0947-2 b=broché
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algorithmes efficaces en calcul formel f=Alin Bostan, Frédéric Chyzak, Marc Giusti,... [et autres]
+214 a=Palaiseau c=Frédéric Chyzak d=DL 2017
+700 3=195962540 a=Bostan b=Alin f=19..-.... 4=070
+701 3=15406257X a=Chyzak b=Frédéric f=19..-.... 4=070
+701 3=145029239 a=Giusti b=Marc f=19..-.... c=mathématicien 4=070
+701 3=172400112 a=Lebreton b=Romain f=1986-.... 4=070
+701 3=224127241 a=Lecerf b=Grégoire f=19..-.... c=mathématicien 4=070
+701 3=034200274 a=Salvy b=Bruno f=19..-.... c=chercheur en informatique et en automatique 4=070
+701 3=14874737X a=Schost b=Eric f=19..-.... 4=070
+---
+1040 9782916352190
+PPN ['152093826']
+https://www.sudoc.fr/152093826.xml
+010 a=978-2-91-635219-0 b=br. d=69 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Invitation aux formes quadratiques f=Clément de Seguins Pazzis
+214 a=Paris c=Calvage & Mounet d=DL 2011
+700 3=083501320 a=Seguins Pazzis b=Clément de f=1978-.... c=mathématicien 4=070
+---
+1042 9782891135009
+PPN ['004299086']
+https://www.sudoc.fr/004299086.xml
+010 a=2-89113-500-8 b=broché d=35 CAD : 29,95 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Introduction à la théorie des nombres f=Jean-Marie de Koninck, Armel Mercier
+214 a=Mont-Royal (Québec) c=Modulo d=DL 1994
+700 3=032870906 a=De Koninck b=Jean-Marie f=1948-.... c=mathématicien 4=070
+701 3=03526103X a=Mercier b=Armel f=1943-.... 4=070
+---
+1051 9782254857012
+ERROR HTTP Error 404: Not Found
+---
+1188 9782842450175
+PPN ['050117181']
+https://www.sudoc.fr/050117181.xml
+010 a=2-84245-017-5 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Merveilleux nombres premiers e=voyage au cœur de l'arithmétique f=Jean-Paul Delahaye
+214 a=Paris c=Belin c=Pour la science d=DL 2000
+305 a=Autre tirage : 2003
+700 3=029008247 a=Delahaye b=Jean-Paul f=1952-.... 4=070
+---
+1385 9782916352855
+PPN ['245357521']
+https://www.sudoc.fr/245357521.xml
+010 a=978-2-916352-85-5 b=br. d=23 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Le groupe symétrique S4 et ses métamorphoses e=une introduction à la symétrie f=Alain Debreil, Rached Mneimné
+214 a=Paris c=Calvage & Mounet d=DL 2020
+700 3=191403369 a=Debreil b=Alain f=19..-.... 4=070
+701 3=028806026 a=Mneimné b=Rached f=1951-.... 4=070
+---
+1420 9782916352305
+PPN ['185647928']
+https://www.sudoc.fr/185647928.xml
+010 a=978-2-91-635230-5 b=rel. d=69 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre et géométries f=Boyer Pascal
+214 a=Paris c=Calvage & Mounet d=DL 2015
+700 3=098849875 a=Boyer b=Pascal f=1970-.... c=mathématicien 4=070
+---
+1438 9782916352053
+PPN ['129634719']
+https://www.sudoc.fr/129634719.xml
+010 a=978-2-91-635205-3 b=rel. d=42 EUR
+010 a=2-91-635205-8 b=rel.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Souvenirs sur Sofia Kovalevskaya f=Michèle Audin
+214 a=Paris c=Calvage & Mounet d=DL 2008
+700 3=031771955 a=Audin b=Michèle f=1954-2025 4=070
+---
+1570 9782729879815
+PPN ['048354007']
+https://www.sudoc.fr/048354007.xml
+010 a=2-7298-7981-1 b=br. d=195 FRF
+010 a=978-2-72987-981-5
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices corrigés de mathématiques posés à l'oral des concours de Polytechnique et des E.N.S. h=Tome Analyse f=solutions proposées par Eric Leichtnam,...
+214 a=Paris c=Marketing c=Ellipses d=DL 2000
+702 3=028606590 a=Leichtnam b=Éric f=1960-.... c=mathématicien 4=070
+---
+1619 9782356710291
+PPN ['16780586X']
+https://www.sudoc.fr/16780586X.xml
+010 a=978-2-35671-029-1 b=br. d=29 EUR
+010 a=2-35671-029-9 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Mathématiques h=3 i=Fonctions d'une variable complexe e=cours et exercices f=Francis Maisonneuve g=[préface de Nicolas Cheimanoff,...]
+214 a=Paris c=Presses des Mines-Transvalor d=DL 2013
+700 3=168645513 a=Maisonneuve b=Francis 4=070
+702 3=033614334 a=Cheimanoff b=Nicolas f=1963-.... 4=080
+---
+1676 9782804188108
+PPN ['180869833']
+https://www.sudoc.fr/180869833.xml
+010 a=978-2-8041-8810-8 b=br.
+101 a=fre e=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse e=MP - MP* e=2e année e=cours, exercices corrigés e=conforme au nouveau programme 2014 f=Olivier Rodot
+214 a=Bruxelles c=De Boeck d=DL 2014
+700 3=14660590X a=Rodot b=Olivier f=19..-.... 4=070
+---
+1816 9782916352657
+PPN ['198336268']
+https://www.sudoc.fr/198336268.xml
+010 a=978-2-916352-65-7 b=br. d=35 EUR
+010 a=2-916352-65-1
+101 a=fre e=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Les clefs pour l'info f=Ismael Belghiti, Roger Mansuy & Jill-Jênn Vie
+214 a=Paris c=Calvage & Mounet d=DL 2017
+700 3=198336373 a=Belghiti b=Ismael 4=070
+701 3=084542187 a=Mansuy b=Roger f=1977-.... c=mathématicien 4=070
+701 3=192337890 a=Vie b=Jill-Jênn f=19..-.... 4=070
+---
+1823 9782311003505
+PPN ['167625802']
+https://www.sudoc.fr/167625802.xml
+010 a=978-2-311-00350-5 b=br. d=17 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=L'épreuve écrite d'algorithmique X, ENS, ESPCI e=cours abrégé & annales corrigées f=Gonzague de Monicault g=préface d'André Warusfel
+214 a=Paris c=Vuibert d=DL 2013
+700 3=109273567 a=Monicault b=Gonzague de 4=070
+702 3=027193187 a=Warusfel b=André f=1936-2016 c=mathématicien 4=080
+---
+1824 9782841801053
+PPN ['004066219']
+https://www.sudoc.fr/004066219.xml
+010 a=2-84180-105-5 b=br. d=198 FRF
+010 a=2-8418-0105-5 b=br. d=198 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices d'algorithmique e=oraux d'ENS f=Jean-Claude Bajard, Hubert Comon, Claire Kenion... [et autres] g=coordination, Jean-Claude Bajard
+214 a=Paris a=Albany a=Belmont c=International Thomson publ. France
+214 d=1997
+300 a=ENS = École normale supérieure
+702 3=034996915 a=Bajard b=Jean-Claude f=1957-.... c=mathématicien 4=651
+---
+1866 9782866311889
+PPN ['154024880']
+https://www.sudoc.fr/154024880.xml
+010 a=978-2-86631-188-9 b=br. d=20 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Une introduction à la science informatique e=pour les enseignants de la discipline en lycée f=dirigé par Gilles Dowek g=préface de Gérard Berry,...
+214 a=Paris c=Centre régional de documentation pédagogique de l'académie de Paris d=2011
+700 3=02935093X a=Dowek b=Gilles f=1966-2025 c=informaticien et logicien 4=651
+702 3=059760214 a=Berry b=Gérard f=1948-.... c=informaticien 4=080
+---
+1870 9782746516663
+PPN ['23544538X']
+https://www.sudoc.fr/23544538X.xml
+010 a=978-2-7465-1666-3 b=br. d=17 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Au cœur des réseaux e=des sciences aux citoyens f=Fabien Tarissan
+214 a=Paris c=Le Pommier d=DL 2019
+700 3=113149719 a=Tarissan b=Fabien f=1978-.... 4=070
+---
+1878 9782351414224
+PPN ['289130743']
+https://www.sudoc.fr/289130743.xml
+010 a=978-2-35141-422-4 b=broché d=24,90 EUR
+101 a=fre d=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=MP, MPI e=mathématiques, informatique e=2025 f=sous la coordination de William Aufort,... Benjamin Monmege,... Vincent Puyhaubert,... g=par William Aufort,... Antoine Barrier,... Jason Bridoux,... [et autres]
+214 a=Paris c=H&K d=DL 2025
+304 a=MP = Mathématiques physique
+304 a=MPI = Mathématiques physique et informatique
+700 3=203864352 a=Aufort b=William f=1993-.... 4=070 4=651
+701 3=176828885 a=Monmege b=Benjamin f=1985-.... 4=651
+701 3=09129519X a=Puyhaubert b=Vincent f=1978-.... 4=070 4=651
+701 3=257578404 a=Barrier b=Antoine f=1996-.... c=docteur en mathématiques 4=070
+701 3=280154623 a=Bridoux b=Jason f=19..-.... 4=070
+701 3=203721438 a=Cornet b=Sélim f=1992-.... 4=070
+701 3=104486643 a=Danjean b=Vincent f=19..-.... c=auteur en informatique 4=070
+701 3=171533992 a=Fiszka b=Christophe f=1986-.... 4=070
+701 3=271773820 a=Houdaigoui b=Sarah f=19..-.... 4=070
+701 3=271774819 a=Jean b=Loïc f=19..-.... 4=070
+701 3=272588962 a=Le Vourc'h b=Pierrick f=19..-.... 4=070
+701 3=257299130 a=Leclercq b=Titouan f=19..-.... 4=070
+701 3=180372564 a=Limoges b=Thierry f=19..-.... 4=070
+701 3=28015481X a=Moutte b=Théotime f=19..-.... 4=070
+701 3=204166713 a=Ravat b=Cyril f=19..-.... 4=070
+701 3=272588954 a=Vermande b=Quentin f=1999-.... 4=070
+---
+1879 9782351414149
+PPN ['28010944X']
+https://www.sudoc.fr/28010944X.xml
+010 a=978-2-35141-414-9 b=br. d=24,90 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=MP, MPI e=mathématiques, informatique e=2024 f=sous la coordination de William Aufort,... Florian Metzger,... Vincent Puyhaubert,... g=par William Aufort,... Antoine Barrier,... Céline Chevalier,... [et al.]
+214 a=Paris c=H&K d=DL 2024
+304 a=MP = Mathématiques physique
+304 a=MPI = Mathématiques physique et informatique
+700 3=203864352 a=Aufort b=William f=1993-.... 4=070 4=651
+701 3=219933057 a=Metzger b=Florian f=1986-.... 4=651
+701 3=09129519X a=Puyhaubert b=Vincent f=1978-.... 4=070 4=651
+701 3=257578404 a=Barrier b=Antoine f=1996-.... c=docteur en mathématiques 4=070
+701 3=091517427 a=Chevalier b=Céline f=1984-.... 4=070
+701 3=203721438 a=Cornet b=Sélim f=1992-.... 4=070
+701 3=029353300 a=Faugère b=Pierre f=19..-.... 4=070
+701 3=171533992 a=Fiszka b=Christophe f=1986-.... 4=070
+701 3=271773820 a=Houdaigoui b=Sarah f=19..-.... 4=070
+701 3=272588962 a=Le Vourc'h b=Pierrick f=19..-.... 4=070
+701 3=280111835 a=LLorca b=Victor f=19..-.... 4=070
+701 3=09129519X a=Puyhaubert b=Vincent f=1978-.... 4=070
+701 3=204166713 a=Ravat b=Cyril f=19..-.... 4=070
+701 3=280111770 a=Soenen b=Guillaume f=19..-.... 4=070
+701 3=204166764 a=Wiel b=Bertrand f=19..-.... 4=070
+701 3=280111622 a=Yjjou b=Youssef f=19..-.... 4=070
+---
+1880 9782351413951
+PPN ['264266692']
+https://www.sudoc.fr/264266692.xml
+010 a=978-2-35141-395-1 b=br. d=24,90 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=PC e=mathématiques, informatique e=2022 f=sous la coordination de William Aufort,... Florian Metzger,... Vincent Puyhaubert,... g=par Virgile Andreani..., William Aufort..., Antoine Barrier... [et al.]
+214 a=Paris c=H&K d=DL 2022
+304 a=PC = Physique chimie
+700 3=203864352 a=Aufort b=William f=1993-.... 4=070 4=651
+701 3=219933057 a=Metzger b=Florian f=1986-.... 4=070 4=651
+701 3=09129519X a=Puyhaubert b=Vincent f=1978-.... 4=651
+701 3=180697250 a=Andreani b=Virgile f=19..-.... 4=070
+701 3=257578404 a=Barrier b=Antoine f=1996-.... c=docteur en mathématiques 4=070
+701 3=257083049 a=Bosch b=Pierre f=19..-.... 4=070
+701 3=091517427 a=Chevalier b=Céline f=1984-.... 4=070
+701 3=180372564 a=Limoges b=Thierry f=19..-.... 4=070
+701 3=257083227 a=Michel b=David f=19..-.... 4=070
+701 3=181328623 a=Poullaouec b=Tristan f=19..-.... 4=070
+701 3=204166713 a=Ravat b=Cyril f=19..-.... 4=070
+---
+1881 9782351413937
+PPN ['264266994']
+https://www.sudoc.fr/264266994.xml
+010 a=978-2-35141-393-7 b=br. d=24,90 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=MP e=mathématiques, informatique e=2022 f=sous la coordination de William Aufort..., Florian Metzger..., Vincent Puyhaubert... g=par Virgile Andreani..., Hicham Assakaf... , William Aufort..., [et al.]
+214 a=Paris c=H&K d=DL 2022
+304 a=MP = Mathématiques Physique
+700 3=203864352 a=Aufort b=William f=1993-.... 4=070 4=651
+701 3=219933057 a=Metzger b=Florian f=1986-.... 4=070 4=651
+701 3=09129519X a=Puyhaubert b=Vincent f=1978-.... 4=070 4=651
+701 3=180697250 a=Andreani b=Virgile f=19..-.... 4=070
+701 3=264284097 a=Assakaf b=Hicham f=19..-.... 4=070
+701 3=257578404 a=Barrier b=Antoine f=1996-.... c=docteur en mathématiques 4=070
+701 3=237725266 a=Bonnet b=Jean-Paul f=19..-.... c=professeur 4=070
+701 3=171533992 a=Fiszka b=Christophe f=1986-.... 4=070
+701 3=249107368 a=Gauthier b=Julie f=19..-.... c=professeur agrégé de mathématiques 4=070
+701 3=176828885 a=Monmege b=Benjamin f=1985-.... 4=070
+701 3=230170412 a=Niclas b=Angèle f=19..-.... 4=070
+701 3=204166713 a=Ravat b=Cyril f=19..-.... 4=070
+701 3=091616069 a=Starynkévitch b=Jean f=1979-.... 4=070
+---
+1882 9782351413821
+PPN ['257297359']
+https://www.sudoc.fr/257297359.xml
+010 a=978-2-35141-382-1 b=br. d=22,90 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=MP e=mathématiques, informatique e=2021 f=sous la coordination de William Aufort,... Florian Metzger,... Vincent Puyhaubert,... g=par Virgile Andreani,... Antoine Barrier,... Jean-Paul Bonnet,... [et al.]
+214 a=Paris c=H&K d=DL 2021
+304 a=MP = Mathématiques Physique
+700 3=203864352 a=Aufort b=William f=1993-.... 4=651
+701 3=219933057 a=Metzger b=Florian f=1986-.... 4=070 4=651
+701 3=09129519X a=Puyhaubert b=Vincent f=1978-.... 4=070 4=651
+701 3=180697250 a=Andreani b=Virgile f=19..-.... 4=070
+701 3=257578404 a=Barrier b=Antoine f=1996-.... c=docteur en mathématiques 4=070
+701 3=237725266 a=Bonnet b=Jean-Paul f=19..-.... c=professeur 4=070
+701 3=203721438 a=Cornet b=Sélim f=1992-.... 4=070
+701 3=16902525X a=Dumont b=Julien f=1979-.... c=professeur de mathématiques 4=070
+701 3=171533992 a=Fiszka b=Christophe f=1986-.... 4=070
+701 3=257299130 a=Leclercq b=Titouan f=19..-.... 4=070
+701 3=257299335 a=Luton b=Pacôme 4=070
+701 3=230170412 a=Niclas b=Angèle f=19..-.... 4=070
+701 3=181328623 a=Poullaouec b=Tristan f=19..-.... 4=070
+701 3=204166713 a=Ravat b=Cyril f=19..-.... 4=070
+701 3=091616069 a=Starynkévitch b=Jean f=1979-.... 4=070
+701 3=204166764 a=Wiel b=Bertrand f=19..-.... 4=070
+---
+1941 9782383952381
+PPN ['293933278']
+https://www.sudoc.fr/293933278.xml
+010 a=978-2-38395-238-1 b=broché
+101 a=fre f=fre g=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=33 leçons d'algèbre pour l'agrégation interne de mathématiques e=oral 1 f=Guillaume Pruneau
+214 a=Toulouse c=Cépadués-Éditions d=DL 2025
+700 3=293927642 a=Pruneau b=Guillaume 4=070
+---
+1942 9782383952466
+PPN ['293927553']
+https://www.sudoc.fr/293927553.xml
+010 a=978-2-38395-246-6 b=broché
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=33 leçons d'analyse pour l'agrégation interne de mathématiques e=oral 1 f=Guillaume Pruneau
+214 a=Toulouse c=Cépadués-Éditions d=DL 2025
+700 3=293927642 a=Pruneau b=Guillaume 4=070
+---
+1964 9782869110458
+PPN ['009258930']
+https://www.sudoc.fr/009258930.xml
+010 a=2-86911-045-6 b=br. d=24,39 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Vade-mecum de l'oral d'analyse e=agrégation de mathématiques, concours externe f=François Guénard,...
+210 a=Paris c=Ed. Eska d=1991, DL 1990, cop. 1990
+700 3=028829867 a=Guénard b=François f=1953-.... 4=070
+---
+2279 9782729849672
+PPN ['045332037']
+https://www.sudoc.fr/045332037.xml
+010 a=2-7298-4967-X b=br. d=195 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices corrigés de mathématiques posés à l'oral des concours de Polytechnique et des E.N.S. h=Tome algèbre et géométrie f=solutions proposées par Éric Leichtnam,...
+214 a=Paris c=Ellipses d=DL 1999
+700 3=028606590 a=Leichtnam b=Éric f=1960-.... c=mathématicien 4=070
+---
+2407 2705660933
+PPN ['002552779']
+https://www.sudoc.fr/002552779.xml
+010 a=2-7056-6093-3 b=broché z=2-7056-6093-2
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse numérique f=J. Baranger g=avec la collaboration de Claude Brezinski, Claude Carasso, Jean-Marc Chassery... [et autres]
+214 a=Paris c=Hermann d=DL 1991
+700 3=026703807 a=Baranger b=Jacques f=1940-.... c=mathématicien 4=070
+701 3=026752255 a=Brezinski b=Claude f=1941-.... c=mathématicien 4=205
+701 3=030486947 a=Carasso b=Claude f=19..-.... c=mathématicien 4=205
+701 3=030915937 a=Chassery b=Jean-Marc f=1949-.... c=mathématicien 4=205
+---
+2409 9782712407018
+PPN ['000261408', '000261416', '001159852', '017066751']
+https://www.sudoc.fr/000261408.xml
+010 a=2-7124-0701-6 b=vol. 1
+010 a=2-7124-0702-4 b=vol. 2
+010 a=2-7124-0703-2 b=vol. 3
+010 a=2-7124-0704-0 b=vol. 4
+010 a=2-7124-0705-9 b=vol. 5
+010 a=2-7124-0706-7 b=index
+010 a=2-7124-0700-8 b=édition complète
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie f=Marcel Berger
+210 a=Paris c=CEDIC c=F. Nathan d=1977-1979
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+https://www.sudoc.fr/000261416.xml
+010 a=2-7124-0701-6 b=vol. 1, br. d=76 F z=2-7124-0710-6
+010 a=2-7124-0700-8 b=éd. complète
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie h=1 i=Action de groupes, espaces affines et projectifs f=Marcel Berger
+214 a=Paris c=CEDIC c=Fernand Nathan d=DL 1977
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+https://www.sudoc.fr/001159852.xml
+010 a=2-7124-0701-6 d=150 F
+101 a=fre 2=639-2
+200 a=Géométrie f=Marcel Berger h=1 i=Action de groupes, espaces affines et projectifs
+205 a=2e éd. rev
+210 a=Paris c=Cedic c=F. Nathan d=1985 e=Paris g=Impr. Jouve
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+https://www.sudoc.fr/017066751.xml
+010 a=2-7124-0700-8 b=Ed. complète
+010 a=2-7124-0701-6 b=br. d=76 F
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie h=1 i=Action de groupes, espaces affines et projectifs f=Marcel Berger
+205 a=2e édition revue et corrigée
+214 a=Paris c=CEDIC c=F. Nathan d=1979
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+---
+2422 9782804166274
+PPN ['171677072']
+https://www.sudoc.fr/171677072.xml
+010 a=978-2-8041-6627-4 b=br. d=36,00 EUR
+101 a=fre e=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse e=MPSI-PCSI 1ère année e=cours, exercices corrigés f=Gilles Costantini
+214 a=[Bruxelles] c=De Boeck d=DL 2013
+700 3=171677323 a=Costantini b=Gilles 4=070
+---
+2636 9782840741145
+PPN ['003641627']
+https://www.sudoc.fr/003641627.xml
+010 a=2-84074-114-8 b=broché d=200 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Approche fonctionnelle de la programmation f=Guy Cousineau,... et Michel Mauny,...
+214 a=Paris c=Ediscience international d=1995
+700 3=034265945 a=Cousineau b=Guy f=19..-.... 4=070
+701 3=030026822 a=Mauny b=Michel 4=070
+---
+2901 9782856290453
+PPN ['028296184']
+https://www.sudoc.fr/028296184.xml
+010 a=2-85629-045-0 b=br. d=200 FF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices corrigés de théorie analytique et probabiliste des nombres f=Gérald Tenenbaum,... g=en collaboration avec Jie Wu,...
+214 a=Paris c=Société mathématique de France d=DL 1996
+300 a=Ce fascicule a pour principal objet de fournir l'intégralité des solutions des exercices du livre "Introduction à la théorie analytique et probabiliste des nombres" Cours spécialisés, 1 (1995)
+700 3=030247799 a=Tenenbaum b=Gérald f=1952-.... c=mathématicien, scénariste 4=070
+701 3=03530118X a=Wu b=Jie f=1964-.... c=mathématicien 4=205
+---
+3167 9782225850172
+PPN ['003804151']
+https://www.sudoc.fr/003804151.xml
+010 a=2-225-85017-8 b=broché d=175 FRF
+010 a=978-2-225-85017-2 b=broché
+101 a=fre e=fre e=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Introduction au calcul scientifique f=Brigitte Lucquin,... Olivier Pironneau,...
+214 a=Paris a=Milan a=Barcelone c=Masson d=DL 1996
+700 3=034487263 a=Lucquin b=Brigitte 4=070
+701 3=027075079 a=Pironneau b=Olivier f=1945-.... c=mathématicien 4=070
+---
+3182 9782710803515
+PPN ['007166303']
+https://www.sudoc.fr/007166303.xml
+010 a=2-7108-0351-8 b=br. d=120 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Théories et méthodes de la statistique f=par G. Saporta,... g=[publié par l'] École nationale supérieure du pétrole et des moteurs ; Centre d'études supérieures d'économie pétrolière
+214 a=Paris c=Éditions Technip d=DL 1978
+305 a=Cours de l'Ecole nationale supérieure du pétrole et des moteurs
+305 a=Autre tirage : 1982
+700 3=027122565 a=Saporta b=Gilbert f=1946-.... c=chercheur en statistique appliquée 4=070
+---
+3187 9780534030650
+PPN ['025768840']
+https://www.sudoc.fr/025768840.xml
+010 a=0-534-03065-3 d=$$34.95
+101 a=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Brownian motion and martingales in analysis f=Richard Durrett
+214 a=Belmont, Calif. c=Wadsworth Advanced Books & Software
+214 d=C 1984
+700 3=031971377 a=Durrett b=Richard f=1951-.... c=mathématicien 4=070
+---
