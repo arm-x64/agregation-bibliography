@@ -1,0 +1,4 @@
+book_id	decision	evidence	reason
+25;339;1431;1432;1864;3184	YEAR_HOLD	See edition decisions	Distinct manifestation dates and supports still possible; only invariant edition qualifier retained.
+2864	YEAR_HOLD	https://link.springer.com/book/9783540659792 ; https://catalogue-biblio.univ-setif.dz/pmb/opac_css/index.php?id=110497&lvl=notice_display	Publisher release late1999 and institutional bibliography2000 same exact title; do not resolve date or transfer ISBN from874.
+497;2578	HOLD_EDITION_YEAR	https://link.springer.com/book/10.1007/978-1-4757-3069-2 ; https://ci.nii.ac.jp/ncid/BA23656242?l=en ; https://openlibrary.org/books/OL9659873M/Advanced_Mathematical_Methods_for_Scientists_and_Engineers	1978 McGraw-Hill and international edition, 1981 paperback listed as new edition; not proven same edition and date. 1999 retitled Springer reprint excluded by original publisher.

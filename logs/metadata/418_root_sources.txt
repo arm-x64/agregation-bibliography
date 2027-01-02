@@ -1,0 +1,7 @@
+25 agreg-maths.fr__livres.csv 25 {'title': 'Geometry I and II', 'author': 'Berger', 'publisher': '', 'year': ''}
+339 agreg-maths.fr__livres.csv 339 {'title': 'Partial differential equations.', 'author': 'Rauch', 'publisher': '', 'year': ''}
+1431 animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv 58 {'title': 'Using the Borsuk-Ulam Theorem', 'author': 'Jiří Matoušek', 'publisher': '', 'year': '', 'edition': ''}
+1432 animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv 59 {'title': 'Basic Topology', 'author': 'M. A. Armstrong', 'publisher': '', 'year': '', 'edition': ''}
+1864 github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv 137 {'title': 'Introduction pratique aux bases de données relationnelles', 'author': 'Meier', 'publisher': '', 'year': '', 'edition': ''}
+2864 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv 31 {'title': 'Théorie asymptotique des processus aléatoires faiblement dépendants', 'author': 'RIO E.', 'publisher': 'Springer'}
+3184 www.scribd.com__document__916078441__Bibliographie-Pour-l-Agregation.csv 97 {'title': 'Branching Processes', 'author': 'Athreya, Krishna et Peter Ney', 'publisher': '', 'year': '', 'edition': ''}

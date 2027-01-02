@@ -1,0 +1,25 @@
+agregation-enriched-2320-417.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/418_metadata.inc:46: ERROR:  418 metadata: identity or provenance mismatch
+psql:sql/data/418_metadata.inc:46: ERROR:  418 metadata: identity or provenance mismatch
+psql:sql/data/418_metadata.inc:86: ERROR:  418 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/418_metadata.inc:86: ERROR:  418 metadata: unexpected old values, entire batch cancelled
+25|||English translation of the French edition (1977)
+339|||1st edition
+1431|||1st edition
+1432|||1st edition
+1864|||Traduction française de l’allemand
+2864|||1re édition
+3184|||1st edition
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/418_metadata.inc:86: ERROR:  418 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/418_metadata.inc:86: ERROR:  418 metadata: unexpected old values, entire batch cancelled
+418 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped

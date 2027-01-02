@@ -1,0 +1,224 @@
+447 9782225817939
+PPN ['001545183']
+https://www.sudoc.fr/001545183.xml
+010 a=2-225-81793-6 b=br. d=130 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de valeurs propres de matrices avec solutions f=Mario Ahuès,... Françoise Chatelin,...
+214 a=Paris c=Masson d=1989
+214 a=58-Clamecy c=Impr. Laballery
+700 3=033332126 a=Ahues Blanchait b=Mario Paul f=1952-.... c=mathématicien 4=070
+701 3=029039134 a=Chatelin b=Françoise f=1941-2020 c=mathématicienne 4=070
+---
+525 9782225849923
+PPN ['003773299']
+https://www.sudoc.fr/003773299.xml
+010 a=2-225-84992-7 b=br. d=200 FRF
+101 a=fre e=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Fiabilité des systèmes e=méthodes mathématiques f=Jean-Louis Bon,...
+214 a=Paris a=Milan a=Barcelone c=Masson d=DL 1995
+700 3=029676983 a=Bon b=Jean-Louis 4=070
+---
+567 9782225848858
+PPN ['003760812']
+https://www.sudoc.fr/003760812.xml
+010 a=2-225-84885-8 b=br. d=148 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de mathématiques pour l'agrégation i=Analyse h=2 f=Antoine Chambert-Loir,... Stéfane Fermigier,...
+214 a=Paris a=Milan b=Barcelone c=Masson d=DL 1995
+700 3=033880794 a=Chambert-Loir b=Antoine f=1971-.... c=mathématicien 4=070
+701 3=03388076X a=Fermigier b=Stéfane f=1969-.... 4=070
+---
+568 9782225853852
+PPN ['004073754']
+https://www.sudoc.fr/004073754.xml
+010 a=2-225-85385-1 b=br. d=145 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de mathématiques pour l'agrégation i=Analyse h=3 f=Antoine Chambert-Loir,... Stéfane Fermigier,...
+214 a=Paris c=Masson d=DL 1996
+700 3=033880794 a=Chambert-Loir b=Antoine f=1971-.... c=mathématicien 4=070
+701 3=03388076X a=Fermigier b=Stéfane f=1969-.... 4=070
+---
+580 9782225358937
+PPN ['002236729']
+https://www.sudoc.fr/002236729.xml
+010 a=2-225-35893-1 b=br. z=2-225-35893-X
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Distributions e=théorie et problèmes f=par Y. Choquet-Bruhat,...
+214 a=Paris c=Masson et Cie d=1973
+700 3=029265886 a=Choquet-Bruhat b=Yvonne f=1923-2025 c=mathématicienne, physicienne 4=070
+702 5=751032301:705267490 3=17996903X a=Béra b=Michel f=19..-.... 4=320
+---
+666 9782225843662
+PPN ['003326012']
+https://www.sudoc.fr/003326012.xml
+010 a=2-225-84366-X b=br. d=145 F
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de mathématiques pour l'agrégation i=Algèbre 1 f=Serge Francinou,... Hervé Gianella,... g=préface de Daniel Perrin,...
+214 a=Paris a=Milan a=Barcelone c=Masson d=1994
+305 a=Autre tirage : 1995
+700 3=035300345 a=Francinou b=Serge f=19..-.... 4=070
+701 3=035300353 a=Gianella b=Hervé f=19..-.... 4=070
+702 3=027066657 a=Perrin b=Daniel f=1946-.... c=mathématicien 4=080
+---
+682 9782225853081
+PPN ['003921131']
+https://www.sudoc.fr/003921131.xml
+010 a=2-225-85308-8 b=br. d=175 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre commutative e=cours et exercices résolus f=Rémi Goblot,...
+214 a=Paris a=Milan a=Barcelone c=Masson d=DL 1996
+305 a=Autre tirage : 1997
+700 3=030489385 a=Goblot b=Rémy f=19..-.... 4=070
+---
+683 9782225831492
+PPN ['011072474']
+https://www.sudoc.fr/011072474.xml
+010 a=2-225-83149-1 b=br. d=215 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Thèmes de géométrie e=géométrie affine et euclidienne f=Rémi Goblot,... g=[préface de R. Gergondey]
+214 a=Paris [etc.] c=Masson d=DL 1998
+700 3=030489385 a=Goblot b=Rémy f=19..-.... 4=070
+702 3=137448414 a=Gergondey b=Robert f=19..-.... c=mathématicien 4=080
+---
+776 9782225539886
+PPN ['006149448']
+https://www.sudoc.fr/006149448.xml
+010 a=2-225-53988-X b=broché
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie différentielle e=tenseurs - formes différentielles f=par Jacqueline Lelong-Ferrand,...
+214 a=Paris c=Masson et Cie, éditeurs d=1963
+700 3=032659687 a=Lelong-Ferrand b=Jacqueline f=1918-2014 c=mathématicienne 4=070
+---
+790 9782225699719
+PPN ['005154537']
+https://www.sudoc.fr/005154537.xml
+010 a=2-225-69971-2 b=br. d=88,00 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Les groupes finis et leurs représentations complexes f=M.P. Malliavin,...
+214 a=Paris [etc.] c=Masson d=1981
+305 a=Autre tirage : 1982
+700 3=03166234X a=Malliavin b=Marie-Paule f=1935-2019 c=mathématicienne 4=070
+---
+791 9782225686405
+PPN ['005154596', '051287129']
+https://www.sudoc.fr/005154596.xml
+010 a=2-225-68640-8 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre linéaire et géométrie classique e=exercices f=M.-P. Malliavin,... et A. Warusfel,...
+214 a=Paris [etc.] c=Masson d=1981
+700 3=03166234X a=Malliavin b=Marie-Paule f=1935-2019 c=mathématicienne 4=070
+701 3=027193187 a=Warusfel b=André f=1936-2016 c=mathématicien 4=070
+https://www.sudoc.fr/051287129.xml
+010 b=Br. d=92,70 F + 51,50 F
+010 a=2-225-66693-8 d=92,70 F + 51,50 F
+010 a=2-225-68640-8 b=vol. 2
+101 a=fre 2=639-2
+200 a=Algèbre linéaire et géométrie classique f=J.E. Bertin,... [M.-P. Malliavin, A. Warusfel] g=avec la collaboration de M.J. Bertin
+210 a=Paris a=New York a=Barcelone c=Masson d=1981 e=Paris g=impr. Jouve
+700 3=068913931 a=Bertin b=Jean-Etienne f=19..-.... c=mathématicien 4=070
+701 3=03166234X a=Malliavin b=Marie-Paule f=1935-2019 c=mathématicienne 4=070
+701 3=027193187 a=Warusfel b=André f=1936-2016 c=mathématicien 4=070
+702 3=031769896 a=Bertin b=Marie-José f=19..-.... c=mathématicienne 4=070
+---
+827 9782225827037
+PPN ['002575159']
+https://www.sudoc.fr/002575159.xml
+010 a=2-225-82703-6 b=br. d=280 FRF : 36 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algorithmique algébrique e=avec exercices corrigés f=Patrice Naudin,... Claude Quitté,... g=préface de Francis Sergeraert
+214 a=Paris a=Milan a=Barcelone [etc.] c=Masson d=DL 1992
+700 3=031263607 a=Naudin b=Patrice 4=070
+701 3=031263623 a=Quitté b=Claude f=19..-.... c=mathématicien 4=070
+702 3=03048460X a=Sergeraert b=Francis f=19..-.... c=mathématicien 4=080
+---
+859 9782225634048
+PPN ['000289310']
+https://www.sudoc.fr/000289310.xml
+010 a=2-225-63404-1 b=br. d=228 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours de mathématiques spéciales h=2 i=Algèbre et applications à la géométrie e=classes préparatoires et enseignement supérieur (1er cycle) f=par E. Ramis,... C. Deschamps,... J. Odoux,...
+214 a=Paris a=Milan a=Barcelone [etc.] c=Masson d=1979
+305 a=Autres tirages : 1987, 1990, 1992, 1993, 1995, 1997
+700 3=02861903X a=Ramis b=Edmond f=1918-1996 4=070
+701 3=026826623 a=Deschamps b=Claude f=1941-2022 4=070
+701 3=028619005 a=Odoux b=Jacques 4=070
+---
+864 9782225800986
+PPN ['001052616', '061214442', '070764204']
+https://www.sudoc.fr/001052616.xml
+010 a=2-225-80578-4 b=vol. 2
+010 a=2-225-80098-7 b=vol. 1
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse e=exercices avec solutions f=par E. Ramis,... C. Deschamps,... J. Odoux,...
+210 a=Paris a=New York a=Barcelone c=Masson d=1984, 1985
+305 a=Autres tirages : 1991, 1993
+700 3=02861903X a=Ramis b=Edmond f=1918-1996 4=070
+701 3=026826623 a=Deschamps b=Claude f=1941-2022 4=070
+701 3=028619005 a=Odoux b=Jacques 4=070
+https://www.sudoc.fr/061214442.xml
+010 a=2-225-80098-7 b=br. b=vol. 1
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse e=exercices avec solutions h=1 f=E. Ramis,... C. Deschamps,... J. Odoux,...
+214 a=Paris a=Milan a=Barcelone [etc.] c=Masson d=DL 1984
+305 a=Autre(s) tirage(s) : 1991
+700 3=02861903X a=Ramis b=Edmond f=1918-1996 4=070
+701 3=026826623 a=Deschamps b=Claude f=1941-2022 4=070
+701 3=028619005 a=Odoux b=Jacques 4=070
+https://www.sudoc.fr/070764204.xml
+010 a=2-225-80098-7
+101 a=fre 2=639-2
+200 a=Analyse f=E.Ramis, C.Deschamps et J. Odoux
+210 a=Paris c=Masson d=1983,1984
+700 3=02861903X a=Ramis b=Edmond f=1918-1996 4=070
+701 3=026826623 a=Deschamps b=Claude f=1941-2022 4=070
+701 3=028619005 a=Odoux b=Jacques 4=070
+---
+865 9782225805783
+PPN ['001052616', '021625565']
+https://www.sudoc.fr/001052616.xml
+010 a=2-225-80578-4 b=vol. 2
+010 a=2-225-80098-7 b=vol. 1
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse e=exercices avec solutions f=par E. Ramis,... C. Deschamps,... J. Odoux,...
+210 a=Paris a=New York a=Barcelone c=Masson d=1984, 1985
+305 a=Autres tirages : 1991, 1993
+700 3=02861903X a=Ramis b=Edmond f=1918-1996 4=070
+701 3=026826623 a=Deschamps b=Claude f=1941-2022 4=070
+701 3=028619005 a=Odoux b=Jacques 4=070
+https://www.sudoc.fr/021625565.xml
+010 a=2-225-80578-4 b=br. d=118 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse e=exercices avec solutions h=2 f=E. Ramis,... C. Deschamps,... J. Odoux,...
+214 a=Paris a=New York a=Barcelone [etc.] c=Masson d=DL 1985
+305 a=Autre tirage : 1993
+700 3=02861903X a=Ramis b=Edmond f=1918-1996 4=070
+701 3=026826623 a=Deschamps b=Claude f=1941-2022 4=070
+701 3=028619005 a=Odoux b=Jacques 4=070
+---
+918 9782225844416
+PPN ['003355233']
+https://www.sudoc.fr/003355233.xml
+010 a=2-225-84441-0 b=br. d=148 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de mathématiques pour l'agrégation i=Algèbre 2 f=Patrice Tauvel,...
+214 a=Paris a=Milan a=Barcelone c=Masson d=1994
+700 3=029307074 a=Tauvel b=Patrice f=1950-2023 c=mathématicien 4=070
+---

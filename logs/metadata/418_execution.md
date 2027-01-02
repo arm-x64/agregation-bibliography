@@ -1,0 +1,9 @@
+- 2027-01-02 10:41:12 UTC: `python3 -B scripts/review/screen_418_known_isbn.py` exit0; known ISBNs with edition still missing; previous TSV reviews excluded.
+- 2027-01-02 10:41:34 UTC: `python3 -B scripts/review/check_418_known_isbn.py` exit 0; exact Masson ISBN national edition data in 418_known_isbn_sources.txt.
+- 2027-01-02 10:42:02 UTC: `python3 -B scripts/review/inspect_418_sources.py 25 339 1431 1432 1864 2864 3184` exit0; original raw bibliographic sources.
+- 2027-01-02 10:42:14 UTC: exact ISBN queries and publisher corroborations documented in docs/418_known_isbn_edition_review.md; no root edition decisions.
+- 2027-01-02 10:42:34 UTC: `python3 -B scripts/review/check_date_edition_418_queue_root.py ../catalogue417-root.json` exit 0.
+- 2027-01-02 10:42:34 UTC: `python3 -B scripts/review/update_418_documentation.py` exit 0.
+- 2027-01-02 10:42:57 UTC — `bash scripts/bash/restore_418_publish_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/test418-root` started, base 33013d0e9fe32b0b7c62e57dc6d62bf236bedb29.
+- Success: 21 protected fingerprints including dependency; exact preview/apply, rollback and replay, unaffected fields unchanged, independent restore and undo to 417, all 23 baseline fingerprints matched. SHA-256: 08580cccf4ee51c06b435c2197694c13ee9f1f9ed311cb859ef1405fb652c8aa  agregation-enriched-2320-418.dump.
+- 2027-01-02 10:43:17 UTC — publication validation exit 0. Reports retained in isolated scratch.
