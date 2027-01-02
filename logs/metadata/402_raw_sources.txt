@@ -1,0 +1,20 @@
+256 agreg-maths.fr__livres.csv 256 {'title': 'Cours de mathématiques pures et appliquées. Volume 1 : Algèbre et géométrie', 'author': 'Jean-Pierre Ramis, André Warusfel', 'publisher': '', 'year': ''}
+369 agreg-maths.fr__livres.csv 369 {'title': 'Algèbre, vol. 2. Groupes', 'author': 'Aviva Szpirglas', 'publisher': '', 'year': ''}
+989 agreg.org__data__uploads__rapports__rapport_2026-online.csv 28 {}
+990 agreg.org__data__uploads__rapports__rapport_2026-online.csv 29 {}
+1099 agreg.math.univ-toulouse.fr__conseils-bibliographiques.csv 4 {'title': 'Mathématiques L2 (collection Pearson)', 'author': 'Auteurs non identifiés dans la description', 'publisher': 'Pearson Éducation', 'year': '', 'edition': ''}
+1103 agreg.math.univ-toulouse.fr__conseils-bibliographiques.csv 8 {'title': 'Notes sur la réduction des endomorphismes', 'author': 'Olivier Debarre', 'publisher': 'Notes de cours (ENS)', 'year': '', 'edition': ''}
+1873 github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv 146 {'title': 'Architecture des machines et des systèmes informatiques', 'author': 'Cazes; Delacroix', 'publisher': '', 'year': '', 'edition': ''}
+1874 github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv 147 {'title': 'Architecture et technologie des ordinateurs : cours et exercices corrigés', 'author': 'Zanella', 'publisher': '', 'year': '', 'edition': ''}
+2432 sites.google.com__view__newmegamaths__agregation.csv 54 {'title': 'Analyse mathématique I : Convergence, fonctions élémentaires', 'author': 'R. Godement', 'publisher': 'Springer-Verlag', 'year': '', 'edition': ''}
+2433 sites.google.com__view__newmegamaths__agregation.csv 55 {'title': 'Analyse mathématique II : Calcul différentiel et intégral, séries de Fourier, fonctions holomorphes', 'author': 'R. Godement', 'publisher': 'Springer-Verlag', 'year': '', 'edition': ''}
+499 agreg.org__data__uploads__rapports__rapport_2026.csv 41 {}
+635 agreg.org__data__uploads__rapports__rapport_2026.csv 168 {}
+636 agreg.org__data__uploads__rapports__rapport_2026.csv 168 {}
+671 agreg.org__data__uploads__rapports__rapport_2026.csv 196 {}
+671 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv 62 {'title': 'Matrices, géométrie, algèbre linéaire', 'author': 'GABRIEL P.', 'publisher': 'Cassini'}
+892 agreg.org__data__uploads__rapports__rapport_2026.csv 383 {}
+892 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv 38 {'title': 'Analyse réelle et complexe', 'author': 'RUDIN W.', 'publisher': 'Masson'}
+1268 agregmaths.free.fr__doc__divers__malle-lyon.csv 131 {'title': 'Mathématiques L2 : cours complet avec 700 tests et exercices corrigés', 'author': 'Marco; Thieullen; Weil', 'publisher': '', 'year': '', 'edition': ''}
+2353 agreg-maths.fr__livres.csv 439 {'title': 'Mathématiques L2', 'author': 'Marco', 'publisher': '', 'year': ''}
+2353 sites.google.com__site__lauragaymath__agregation__bibliographie.csv 99 {'title': 'Mathématiques L2', 'author': 'Marco', 'publisher': '', 'year': '', 'edition': ''}
