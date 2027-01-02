@@ -118,9 +118,18 @@
 | [Step 434](../dump/agregation-enriched-2320-434.dump) · [SHA-256](../dump/agregation-enriched-2320-434.dump.sha256) | 2,320 | [Step 434 metadata](434_metadata.md): 8 edition labels; graph unchanged. |
 | [Step 435](../dump/agregation-enriched-2320-435.dump) · [SHA-256](../dump/agregation-enriched-2320-435.dump.sha256) | 2,320 | [Step 435 metadata](435_metadata.md): 12 edition labels; graph unchanged. |
 | [Step 436](../dump/agregation-enriched-2320-436.dump) · [SHA-256](../dump/agregation-enriched-2320-436.dump.sha256) | 2,320 | [Step 436 metadata](436_metadata.md): 9 edition labels; graph unchanged. |
-| [Current catalogue](../dump/agregation-enriched-2320-437.dump) · [SHA-256](../dump/agregation-enriched-2320-437.dump.sha256) | 2,320 | [Step 437 metadata](437_metadata.md): 14 edition labels; graph unchanged. |
+| [Step 437](../dump/agregation-enriched-2320-437.dump) · [SHA-256](../dump/agregation-enriched-2320-437.dump.sha256) | 2,320 | [Step 437 metadata](437_metadata.md): 14 edition labels; graph unchanged. |
+| [Current catalogue](../dump/agregation-enriched-2320-438.dump) · [SHA-256](../dump/agregation-enriched-2320-438.dump.sha256) | 2,320 | [Step 438 metadata](438_metadata.md): 16 edition labels; graph unchanged. |
 
-Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 437. Expect 2,320 records, 3,092 import rows, 3,221 citations, 564 inventory rows, 1,236 copies, 1,222 authors and 3,884 credits. The [graph test](../scripts/tests/338_dependency_cycles.sql) checks all 107 dependencies, the study order and cycle protection.
+Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 438. Expect 2,320 records, 3,092 import rows, 3,221 citations, 564 inventory rows, 1,236 copies, 1,222 authors and 3,884 credits. The [graph test](../scripts/tests/338_dependency_cycles.sql) checks all 107 dependencies, the study order and cycle protection.
+
+## Rebuild step 438 from step 437
+
+Run the [publication test and export driver](../scripts/bash/restore_438_publish_test.sh) from the root with PostgreSQL 17, Bash, GNU tools, locale C.utf8, port 55556 free and a new directory. It restores 437, checks all 23 baseline fingerprints, previews and applies the date and edition lot, checks 21 protected fingerprints including every dependency and all unaffected catalogue fields, reverses and replays the lot, and restores the new archive independently. See the [publication log](../logs/metadata/438_execution.md) and [metadata log](../logs/metadata/438_metadata_execution.md).
+
+```sh
+bash scripts/bash/restore_438_publish_test.sh /usr/lib/postgresql/17/bin ../test438
+```
 
 ## Rebuild step 437 from step 436
 

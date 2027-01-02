@@ -1,0 +1,34 @@
+agregation-enriched-2320-437.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/438_metadata.inc:46: ERROR:  438 metadata: identity or provenance mismatch
+psql:sql/data/438_metadata.inc:46: ERROR:  438 metadata: identity or provenance mismatch
+psql:sql/data/438_metadata.inc:86: ERROR:  438 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/438_metadata.inc:86: ERROR:  438 metadata: unexpected old values, entire batch cancelled
+497||1978|Original English-language version
+578|||Version française du texte original
+618|||Traduction française de l’anglais
+619|||Version française du texte original
+684|||Version française du texte original
+685|||Version française du texte original
+686|||Version française du texte original
+750||2009|Original edition (first published 2009)
+830||1956|Original edition (first published 1956)
+1052||1993|Original edition (first published 1993)
+1175|||Version française du texte original
+1197|||Traduction française de l’anglais
+1831|||Version française du texte original
+2578||1978|Original English-language version
+2622|||Version française du texte original
+3122|||Version française du texte original
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/438_metadata.inc:86: ERROR:  438 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/438_metadata.inc:86: ERROR:  438 metadata: unexpected old values, entire batch cancelled
+438 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped
