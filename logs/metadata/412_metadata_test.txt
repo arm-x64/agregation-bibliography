@@ -1,0 +1,27 @@
+agregation-enriched-2320-411.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/412_metadata.inc:46: ERROR:  412 metadata: identity or provenance mismatch
+psql:sql/data/412_metadata.inc:46: ERROR:  412 metadata: identity or provenance mismatch
+psql:sql/data/412_metadata.inc:86: ERROR:  412 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/412_metadata.inc:86: ERROR:  412 metadata: unexpected old values, entire batch cancelled
+151|||Traduction française de l’anglais
+388||1992|
+445||2011|
+644|||Traduction française du russe
+745|||Traduction française du russe
+786|||Traduction française de l’anglais
+898|9782711748075|2003|1re édition
+1312|||Traduction française de l’anglais
+2557|||Traduction française du russe
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/412_metadata.inc:86: ERROR:  412 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/412_metadata.inc:86: ERROR:  412 metadata: unexpected old values, entire batch cancelled
+412 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped

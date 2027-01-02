@@ -1,0 +1,119 @@
+803 9782868838209
+PPN ['096246510']
+https://www.sudoc.fr/096246510.xml
+010 a=2-86883-820-0 b=br. d=64 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Nombres et algèbre f=Jean-Yves Mérindol
+214 a=Les Ulis c=EDP Sciences d=DL 2006
+214 a=53-Bonchamp-lès-Laval c=Impr. Barnéoud
+700 3=05405589X a=Mérindol b=Jean-Yves f=1955-.... 4=070
+---
+1371 9782868839121
+PPN ['110287371']
+https://www.sudoc.fr/110287371.xml
+010 a=2-86883-912-6 b=broché d=21 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Calcul intégral f=Jacques Faraut
+214 a=Les Ulis c=EDP sciences d=DL 2006
+305 a=2020
+700 3=030362709 a=Faraut b=Jacques f=1940-.... c=mathématicien 4=070
+---
+1693 9782868836816
+PPN ['076454533']
+https://www.sudoc.fr/076454533.xml
+010 a=2-86883-681-X b=br. d=39 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Éléments d'analyse réelle e=CAPES et agrégation interne de mathématiques f=Jean-Étienne Rombaldi,...
+214 a=Les Ulis c=EDP Sciences d=DL 2004
+700 3=031770290 a=Rombaldi b=Jean-Étienne f=19..-.... c=mathématicien 4=070
+---
+1210 9782705614300
+PPN ['002329360', '284595454']
+https://www.sudoc.fr/002329360.xml
+010 a=2-7056-1430-3 b=br. d=148 FRF
+010 z=2-7056-1430-0 b=br. d=148 FRF
+101 a=fre e=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=L'équation diophantienne du second degré f=Alain Faisant
+214 a=Paris c=Hermann d=DL 1991
+700 3=026857111 a=Faisant b=Alain f=1945-.... c=mathématicien 4=070
+https://www.sudoc.fr/284595454.xml
+010 a=978-2-7056-1430-0
+101 a=fre 2=639-2
+183 6=z01 a=ceb 2=RDAfrCarrier
+200 a=L'Équation diophantienne du second dégré
+214 a=Paris b=6, rue de la Sorbonne 75005 c=Hermann
+214 a=Paris c=Cairn d=2025
+---
+1349 9782705660192
+PPN ['001310542']
+https://www.sudoc.fr/001310542.xml
+010 a=2-7056-6019-4 b=br. d=130 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Notions de topologie e=introduction aux espaces fonctionnels f=Claude Tisseron
+214 a=Paris c=Hermann d=DL 1985
+305 a=Autre tirage : 1996
+700 3=032499736 a=Tisseron b=Claude f=19..-.... c=mathématicien 4=070
+702 5=751142308:846826372 3=031405746 a=Mongin b=Philippe f=1950-2020 4=390
+---
+3043 9782705660406
+PPN ['001149644']
+https://www.sudoc.fr/001149644.xml
+010 a=978-2-7056-6040-6 d=45 EUR
+010 a=2-7056-6040-2 b=br. d=168 FRF : 30 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Introduction à la théorie des groupes de Lie classiques f=Rached Mneimné, Frédéric Testard
+214 a=Paris c=Hermann d=DL 1986
+304 a=Autres tirages : 1997, 2005, 2009
+700 3=028806026 a=Mneimné b=Rached f=1951-.... 4=070
+701 3=028806018 a=Testard b=Frédéric f=1961-2018 4=070
+702 5=751032301:708350739 3=17996903X a=Béra b=Michel f=19..-.... 4=320
+---
+1063 9782705658625
+PPN ['000373338']
+https://www.sudoc.fr/000373338.xml
+010 a=2-7056-5862-9 b=br. d=72 FRF z=2-7056-5862-5
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de calcul différentiel f=François Rideau
+214 a=Paris c=Hermann
+214 d=C 1979
+305 a=Autres tirages : 1982, 1989, 1990
+700 3=052735516 a=Rideau b=François 4=070
+---
+2679 9782916352008
+PPN ['099453584']
+https://www.sudoc.fr/099453584.xml
+010 a=2-916352-00-7 b=br. d=33 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse sur les groupes de Lie e=une introduction f=Jacques Faraut
+214 a=Paris c=Calvage & Mounet d=DL 2006
+700 3=030362709 a=Faraut b=Jacques f=1940-.... c=mathématicien 4=070
+---
+898 9782711748075
+PPN ['073030570']
+https://www.sudoc.fr/073030570.xml
+010 a=2-7117-4807-3 b=rel. d=60 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Eléments de théorie des automates f=Jacques Sakarovitch
+214 a=Paris c=Vuibert informatique d=DL 2003
+300 a=Information sur l'ouvrage à l'adresse u=http://perso.telecom-paristech.fr/~jsaka/ETA/eta.html
+700 3=050289500 a=Sakarovitch b=Jacques f=1947-.... 4=070
+---
+2179 9782287597084
+PPN ['060229950']
+https://www.sudoc.fr/060229950.xml
+010 a=2-287-59708-5 b=br. d=45 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Calcul formel avec MUPAD f=François Maltey
+214 a=Paris a=Berlin a=Heidelberg [etc.] c=Springer d=DL 2001
+700 3=06022973X a=Maltey b=François 4=070
+---

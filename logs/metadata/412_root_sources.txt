@@ -1,0 +1,13 @@
+803 agreg.org__data__uploads__rapports__rapport_2026.csv 304 {}
+898 agreg.org__data__uploads__rapports__rapport_2026.csv 389 {}
+1063 agreg.org__data__uploads__rapports__rapport_2026.csv 361 {}
+1063 agreg.org__data__uploads__rapports__rapport_2026.csv 362 {}
+1063 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv 30 {'title': 'Exercices de calcul différentiel', 'author': 'RIDEAU F.', 'publisher': 'Hermann'}
+1210 agregmaths.free.fr__doc__divers__malle-lyon.csv 73 {'title': 'Équation diophantienne du second degré', 'author': 'Faisant', 'publisher': '', 'year': '', 'edition': ''}
+1349 agregmaths.free.fr__page=livres.csv 20 {'title': 'Notions de topologie : introduction aux espaces fonctionnels', 'author': 'Claude Tisseron', 'publisher': 'Hermann', 'year': '1997', 'edition': ''}
+1349 agregmaths.free.fr__page=livres.csv 44 {'title': 'Notions de topologie : Introduction aux espaces fonctionnels', 'author': 'Claude Tisseron', 'publisher': 'Hermann', 'year': '1985', 'edition': ''}
+1371 agregmaths.free.fr__page=livres.csv 43 {'title': 'Calcul intégral (L3M1)', 'author': 'Jacques Faraut', 'publisher': 'EDP Sciences', 'year': '2006', 'edition': ''}
+1693 cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv 47 {'title': "Éléments d'analyse réelle : CAPES et agrégation interne de mathématiques", 'author': '', 'publisher': '', 'year': '', 'edition': ''}
+2179 nthiery.github.io__agregation.csv 9 {'title': 'Calcul formel avec MuPAD', 'author': 'François Maltey', 'publisher': '', 'year': '', 'edition': ''}
+2679 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv 41 {'title': 'Analyse sur les groupes de Lie', 'author': 'FARAUT J.', 'publisher': 'Calvage et Mounet'}
+3043 webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.csv 53 {'title': 'Théorie des groupes de Lie classiques', 'author': 'R. Mneimé; F. Testard', 'publisher': 'Hermann', 'year': '1986', 'edition': ''}

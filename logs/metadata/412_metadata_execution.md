@@ -1,0 +1,5 @@
+- 2027-01-02 09:42:32 UTC — `bash scripts/bash/restore_412_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg412-metadata-review-final` started, base ddb0faf92fe3703dbc05aead4371eb912757acc0.
+- 2027-01-02 09:42:39 UTC — validation exit 1. Reports retained in isolated scratch.
+- 2027-01-02 09:43:00 UTC — `bash scripts/bash/restore_412_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg412-metadata-review-fixed` started, base ddb0faf92fe3703dbc05aead4371eb912757acc0.
+- Success: 2 publication years and 7 edition labels, zero ISBN changes; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 6 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-02 09:43:18 UTC — validation exit 0. Reports retained in isolated scratch.

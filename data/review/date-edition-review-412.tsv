@@ -1,0 +1,6 @@
+book_id	decision	evidence	reason
+150	HOLD	https://catalogue.bnf.fr/ark%3A/12148/cb36155523n	Raw sole citation misspells author Rduin; prior identity and multiple-source ambiguity. No new exact source discriminator.
+421	HOLD	https://www.editions-ellipses.fr/fr/accueil/10942-exercices-corriges-en-theorie-des-probabilites-9782729846886.html ; https://www.editions-ellipses.fr/fr/accueil/658-exercices-corriges-en-theorie-des-probabilites-9782340017436.html	Same publisher exact title 1996 and 2017 new edition. Original title abbreviated and only Ansel named, not enough.
+644;745;2557;786;151;1312	YEAR_HOLD	See exact edition evidence in date-edition-decisions-412.csv	Translation language invariant across identified manifestations. Dates and ordinals cannot discriminate original French printing; no ISBN.
+1210;1063	HOLD	Existing exact ISBN review and digital publication records	Root review: later digital publication than print; exact publication ordinal unavailable.
+803;1371;1693;1349;3043;2679;2179	HOLD	Existing exact ISBN prior national/publisher evidence	Root review: no explicit ordinal found; no inferred first edition.

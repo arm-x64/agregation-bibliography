@@ -1,0 +1,14 @@
+150 agreg-maths.fr__livres.csv 150 {'title': 'Analyse fonctionnelle', 'author': 'Rduin', 'publisher': '', 'year': ''}
+151 agreg-maths.fr__livres.csv 151 {'title': "Principes d'analyse mathématiques", 'author': 'Rudin', 'publisher': '', 'year': ''}
+644 agreg.org__data__uploads__rapports__rapport_2026.csv 173 {}
+644 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv 39 {'title': "Recueil d'exercices d'Algèbre Supérieure", 'author': 'FADDEEV D. & SOMINSKI I.', 'publisher': 'MIR'}
+745 agreg.org__data__uploads__rapports__rapport_2026.csv 257 {}
+786 agreg.org__data__uploads__rapports__rapport_2026.csv 290 {}
+1312 agregmaths.free.fr__doc__divers__malle-lyon.csv 175 {'title': "Principes d'analyse mathématique", 'author': 'Rudin', 'publisher': '', 'year': '', 'edition': ''}
+1312 animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv 3 {'title': "Principes d'analyse mathématique", 'author': 'Walter Rudin', 'publisher': '', 'year': '', 'edition': ''}
+1312 formations.univ-brest.fr__fr__master-XB_INR9ACG9_INR9AFHK__INR9AICJ.csv 6 {'title': "Principes d'analyse mathématique", 'author': 'W. Rudin', 'publisher': '', 'year': '', 'edition': ''}
+2557 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv 27 {'title': 'Equations différentielles ordinaires', 'author': 'ARNOLD V.', 'publisher': 'MIR'}
+388 agreg-maths.fr__livres.csv 388 {'title': 'Algorithmique algébrique', 'author': 'P. Naudin, C. Quitté', 'publisher': '', 'year': ''}
+421 agreg-maths.fr__livres.csv 421 {'title': 'Exercices corrigés des probabilités', 'author': 'Ansel', 'publisher': '', 'year': ''}
+445 agreg.org__data__uploads__rapports__rapport_2026.csv 1 {}
+898 agreg.org__data__uploads__rapports__rapport_2026.csv 389 {}

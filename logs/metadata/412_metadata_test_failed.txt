@@ -1,0 +1,7 @@
+agregation-enriched-2320-411.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/412_metadata.inc:46: ERROR:  412 metadata: identity or provenance mismatch
+waiting for server to shut down.... done
+server stopped
