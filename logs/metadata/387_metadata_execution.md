@@ -1,0 +1,10 @@
+- 2027-01-02 03:40:20 UTC — python scripts/review/screen_387_legacy.py ../catalogue386-root.json > logs/metadata/387_legacy_screen.txt; success.
+- 2027-01-02 03:40:33 UTC — python scripts/review/list_387_candidates.py ../catalogue386-root.json; success.
+- 2027-01-02 03:43:06 UTC — python scripts/review/check_387_springer.py > logs/metadata/387_springer_authority.txt; exit0. Individual HTTP failures preserved.
+- 2027-01-02 03:43:27 UTC — python scripts/review/check_387_authority.py > logs/metadata/387_sudoc_authority.txt; exit0. Individual HTTP errors preserved.
+- 2027-01-02 03:44:08 UTC — python scripts/review/build_metadata_387.py ../catalogue386-root.json; stdout 387_date_build.txt.
+- 2027-01-02 03:44:13 UTC — python scripts/review/build_387_sql_tests.py; success.
+- 2027-01-02 03:44:17 UTC — regenerated test target IDs prior to execution, generator exit0.
+- 2027-01-02 03:44:17 UTC — `bash scripts/bash/restore_387_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg387-metadata-review-final` started, base 805055ec4264ed966af65933872d239c6f9c3e77.
+- Success: 1 publication years and 14 edition labels, zero ISBN changes; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 6 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-02 03:44:41 UTC — validation exit 0. Reports retained in isolated scratch.

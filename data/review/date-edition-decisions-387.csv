@@ -1,0 +1,33 @@
+book_id,field,status,value,evidence,reason
+480,edition_label,AJOUT_387,1st edition,https://link.springer.com/book/9783540404484 ; https://www.sudoc.fr/075901439.xml,Publisher explicitly edition number 1 for English softcover exact ISBN; independent Sudoc print. Preserve conflicting year.
+558,edition_label,AJOUT_387,6e édition,https://www.sudoc.fr/082848254.xml,Sudoc field205 explicitly Sixième édition for exact Hermann printed ISBN; year remains unchanged.
+607,edition_label,AJOUT_387,2e édition mise à jour et refondue,https://www.sudoc.fr/135366674.xml ; docs/384_wrapped_citations_audit.md,National field205 explicitly 2e mise à jour et refondue at matching 2008 print; prior 384 B14 identifies same second edition.
+791,publication_year,AJOUT_387,1981,https://www.sudoc.fr/005154596.xml ; https://www.sudoc.fr/051287129.xml ; https://pmb.univ-guelma.dz/opac_css/index.php?dcote=&id=28&lcote=0&location=1&lvl=section_see&main=&nb_per_page_custom=50&nbr_lignes=45531&nc=0&page=15&plettreaut=&ssub=0,Exact Masson exercises title and authors Guelma 1981 with valid ISBN13. Sudoc both physical records 1981 and historically malformed ISBN10; no individual printing asserted.
+816,edition_label,AJOUT_387,2e édition,https://www.sudoc.fr/00401863X.xml,Exact ISBN13 Analyse II Monier Dunod 1996 field205 2e conforme aux nouveaux programmes.
+817,edition_label,AJOUT_387,2e édition,https://www.sudoc.fr/004237447.xml,Exact ISBN13 Monier Analyse III Dunod 1997 field205 bracketed 2e and explicit field305 earlier 1e DL1995; not inferred.
+818,edition_label,AJOUT_387,Nouvelle édition,https://www.sudoc.fr/004237552.xml ; https://www.sudoc.fr/051287242.xml,Exact ISBN Monier Analyse IV 1997. One national record has bracketed 2e and the second explicit Nouvelle édition; retain conservative nonordinal label.
+820,edition_label,AJOUT_387,2e édition,https://www.sudoc.fr/004074467.xml,Exact ISBN Monier Algèbre II 1997 field205 explicitly 2e.
+836,edition_label,AJOUT_387,1re édition,https://link.springer.com/book/9783540602262,Publisher softcover ISBN exact and edition number 1; publisher 1995 differs existing 1996 so no year change.
+874,edition_label,AJOUT_387,1re édition,https://link.springer.com/book/9783540659792 ; https://www.sudoc.fr/048436313.xml,Exact Springer softcover and edition number 1; Sudoc physical. Conflicting 1999 release and 2000 copyright year unchanged.
+887,edition_label,AJOUT_387,3e édition revue et augmentée,https://www.sudoc.fr/128712384.xml,Exact ISBN Roudier Vuibert 2008 field205 ordinal and qualifier explicit.
+888,edition_label,AJOUT_387,1re édition,https://link.springer.com/book/9780387692128 ; https://www.sudoc.fr/131004956.xml,Publisher exact hardcover and edition number 1; conflicting dates preserved.
+908,edition_label,AJOUT_387,Nouvelle édition refondue et mise à jour,https://www.sudoc.fr/002563789.xml ; https://www.sudoc.fr/284594342.xml,Exact physical ISBN volume II field205 and explicit field305 author refondue/mise à jour 1992 after 1967 original; 1997 tirage remains ambiguous.
+1003,edition_label,AJOUT_387,2e édition,https://www.sudoc.fr/255174276.xml,Exact ISBN10 equivalent of printed Dantzer 2021 field205 explicitly 2e. Different digital ISBN not assigned.
+1069,edition_label,AJOUT_387,2e édition,https://www.sudoc.fr/052991687.xml,Exact physical Sidler Dunod 2000 field205 explicit 2e.
+457,edition_label,HOLD_EDITION,,https://www.sudoc.fr/005497043.xml,Cataloguer-supplied bracketed Nouvelle édition not independently confirmed beyond national record.
+458,publication_year,HOLD_DATE,,https://www.sudoc.fr/003400514.xml ; https://www.editions-ellipses.fr/fr/210-analyse?page=5,Sudoc 1988 conflicts publisher 1985.
+509,edition_label,HOLD_EDITION,,https://www.sudoc.fr/002092433.xml ; https://www.sudoc.fr/051334569.xml,Both national records bracket Nouvelle édition not independently explicit label.
+510,publication_year,HOLD_DATE,,data/review/metadata/079_historical_jury_identifiers.md,Prior explicit reservation for inconsistent dates persists.
+453,edition_label,HOLD_EDITION,,https://www.sudoc.fr/076743446.xml,Field305 warns 2e édition 2020 printed erroneously; same title reprint.
+581,edition_label,HOLD_EDITION,,https://www.sudoc.fr/00542741X.xml,Second printing is not second edition.
+765,edition_label,HOLD_EDITION,,https://www.sudoc.fr/008661138.xml,Bracketed facsimile reproduction is not explicit numbered edition.
+823,edition_label,HOLD_EDITION,,https://www.sudoc.fr/059545429.xml,Nouvelle présentation is not established revised edition.
+845,edition_label,HOLD_EDITION,,https://link.springer.com/book/9783540636403,Edition number 1 in current publisher storefront despite earlier English issue and corrected reprint; no exact ordinal asserted.
+846,edition_label,HOLD_EDITION,,https://link.springer.com/book/9783540636861,Edition number 1 in current publisher storefront despite earlier English issue and corrected reprint; no exact ordinal asserted.
+922,edition_label,HOLD_EDITION,,https://www.sudoc.fr/004139542.xml ; https://www.sudoc.fr/09798082X.xml,1997 and 2000 second revised edition share exact ISBN; no discriminator.
+922,publication_year,HOLD_DATE,,https://www.sudoc.fr/004139542.xml ; https://www.sudoc.fr/09798082X.xml,1997 and 2000 second revised edition share exact ISBN; no discriminator.
+1019,edition_label,HOLD_EDITION,,https://www.sudoc.fr/241407400.xml,Nouveau tirage 2019 with same ISBN is not numbered edition.
+1028,edition_label,HOLD_EDITION,,https://www.sudoc.fr/002421739.xml,2e tirage corrigé not numbered edition.
+1035,edition_label,HOLD_EDITION,,https://www.sudoc.fr/000816213.xml ; https://www.sudoc.fr/003858758.xml ; https://www.sudoc.fr/010584277.xml,Same ISBN 1984 original and 1996 2e and 1998 3e.
+1035,publication_year,HOLD_DATE,,https://www.sudoc.fr/000816213.xml ; https://www.sudoc.fr/003858758.xml ; https://www.sudoc.fr/010584277.xml,Same ISBN 1984 original and 1996 2e and 1998 3e.
+1062,edition_label,HOLD_EDITION,,https://link.springer.com/book/9780387982212 ; https://www.sudoc.fr/004476158.xml ; https://www.sudoc.fr/237612585.xml,Same hardcover ISBN first publisher edition and 2019 corrected publication; title identity exact but historical edition held.

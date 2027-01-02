@@ -1,0 +1,1 @@
+15 deba04c6160b42b36cd40a4f6f17f521a5ccdc6bdd5728492630f95e9c714788 Counter({'edition_label': 14, 'publication_year': 1}) Counter({'A_REVOIR': 3122, 'AJOUT_386': 115, 'HOLD_DATE': 23, 'AJOUT_387': 15, 'HOLD_EDITION': 13})
