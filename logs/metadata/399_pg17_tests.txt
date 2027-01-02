@@ -1,0 +1,27 @@
+agregation-enriched-2320-398.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/399_metadata.inc:46: ERROR:  399 metadata: identity or provenance mismatch
+psql:sql/data/399_metadata.inc:46: ERROR:  399 metadata: identity or provenance mismatch
+psql:sql/data/399_metadata.inc:86: ERROR:  399 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/399_metadata.inc:86: ERROR:  399 metadata: unexpected old values, entire batch cancelled
+223||2001|1st edition
+392||2023|
+1810|||1st edition
+1827||2014|1re édition
+1868||2017|
+1871||2017|
+2323||2009|1re édition
+2735|9783540591108|1995|1st edition
+3024|9783540632122|1998|1re édition
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/399_metadata.inc:86: ERROR:  399 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/399_metadata.inc:86: ERROR:  399 metadata: unexpected old values, entire batch cancelled
+399 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped

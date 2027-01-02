@@ -1,0 +1,16 @@
+25 agreg-maths.fr__livres.csv 25 {'title': 'Geometry I and II', 'author': 'Berger', 'publisher': '', 'year': ''}
+58 agreg-maths.fr__livres.csv 58 {'title': 'Convexité dans les espaces fonctionnels', 'author': 'Demerzel', 'publisher': '', 'year': ''}
+223 agreg-maths.fr__livres.csv 223 {'title': 'Handbook of Automated Reasoning', 'author': 'Alan Robinson, Andrei Voronkov', 'publisher': '', 'year': ''}
+372 agreg-maths.fr__livres.csv 372 {'title': "Thèmes pour l'agrégation de mathématiques - Eléments de cours, développements et exercices corrigés", 'author': 'Houkari', 'publisher': '', 'year': ''}
+383 agreg-maths.fr__livres.csv 383 {'title': 'Chaînes de Markov : cours, exercices et corrigés détaillés', 'author': 'Carl Graham', 'publisher': '', 'year': ''}
+392 agreg-maths.fr__livres.csv 392 {'title': "Introduction à l'analyse complexe", 'author': 'Noureddine El Jahouari', 'publisher': '', 'year': ''}
+401 agreg-maths.fr__livres.csv 401 {'title': 'Convexité dans les espaces fonctionnels', 'author': 'DEMANGEL DEMANGEL', 'publisher': '', 'year': ''}
+1810 github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv 83 {'title': 'Handbook of applied cryptography', 'author': 'Menezes', 'publisher': '', 'year': '', 'edition': ''}
+1810 github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv 149 {'title': 'Handbook of applied cryptography', 'author': 'Menezes', 'publisher': '', 'year': '', 'edition': ''}
+1827 github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv 100 {'title': 'Apprendre à programmer avec OCaml - Algorithmes et structures de données', 'author': 'Conchon', 'publisher': '', 'year': '', 'edition': ''}
+1868 github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv 141 {'title': 'Le temps des algorithmes, par Serge Abiteboul et Gilles Dowek', 'author': 'Abiteboul; Dowek', 'publisher': '', 'year': '', 'edition': ''}
+1871 github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv 144 {'title': 'Introduction aux systèmes informatiques : architectures, composants, mise en œuvre', 'author': 'Longchamp', 'publisher': '', 'year': '', 'edition': ''}
+1905 imo.universite-paris-saclay.fr__damien.thomine__fr__archives__Enseignement2223__AgregationInterne__InformationsRentree.csv 23 {'title': 'Algèbre et géométrie pour la licence', 'author': 'Mazet', 'publisher': 'Ellipses', 'year': '', 'edition': ''}
+2323 sites.google.com__site__lauragaymath__agregation__bibliographie.csv 69 {'title': 'Problèmes classiques en théorie des équations aux dérivées partielles', 'author': 'Ababou-Boumaaz; Francheteau', 'publisher': '', 'year': '', 'edition': ''}
+2735 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 11 {'title': 'C++ Toolbox Basic Numerical Problems', 'author': 'HAMMER R., HOCK M., KULISH U. & RATZ D.', 'publisher': 'Springer'}
+3024 webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.csv 34 {'title': 'Analyse mathématique I', 'author': 'R. Godement', 'publisher': 'Springer', 'year': '1998', 'edition': ''}
