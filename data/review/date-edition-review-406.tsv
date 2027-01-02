@@ -1,0 +1,5 @@
+book_id	decision	evidence	reason
+555	HOLD	https://openlibrary.org/books/OL17636516M/Differential_calculus ; https://bibliotheque.ensma.fr/index.php?id=1156&lvl=author_see	Original gives 1971 in title but witness 1971 is English Differential calculus and 1977 French revised different edition. 1967 original no assumed manifestation.
+1820	HOLD	https://www.dunod.com/sciences-techniques/algorithmique-cours-avec-931-exercices-et-162-problemes	Original 957 exercises 158 problems with existing label4e; publisher current fourth 931/162. Protected conflicting metadata; no change without later exact discriminator.
+2178	HOLD	https://cs-faculty.stanford.edu/~knuth/gkp.html ; https://www.chasse-aux-livres.fr/prix/2841809811/mathematiques-concretes-ronald-graham-9782841809813	Author explicit French translation1998 and Thomson later Vuibert distribution; different 1997 retail date and unspecified support. Preserve existing translation qualifier.
+1226	HOLD	https://www.gabay-editeur.com/GANTMACHER-Theorie-des-matrices-t-I-et-II-1966 ; https://ci.nii.ac.jp/ncid/BA1830541X	Original Lyon volume1 without imprint may be Dunod1966 or aggregate Gabay1990 reprint, no discriminant.

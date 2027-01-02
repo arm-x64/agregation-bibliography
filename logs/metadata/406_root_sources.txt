@@ -1,0 +1,8 @@
+761 agreg.org__data__uploads__rapports__rapport_2026.csv 272 {}
+843 agreg.org__data__uploads__rapports__rapport_2026.csv 338 {}
+2427 sites.google.com__view__newmegamaths__agregation.csv 49 {'title': 'Analyse numérique et équations différentielles', 'author': 'J.-P. Demailly', 'publisher': 'EDP Sciences', 'year': '1991', 'edition': ''}
+3015 agreg.org__data__uploads__rapports__rapport_2026.csv 162 {}
+3015 agreg.org__data__uploads__rapports__rapport_2026.csv 163 {}
+3015 agregmaths.free.fr__doc__divers__malle-lyon.csv 69 {'title': 'Fourier Series and Integrals', 'author': 'Dym; McKean', 'publisher': '', 'year': '', 'edition': ''}
+3015 agregmaths.free.fr__doc__divers__malle-lyon.csv 126 {'title': 'Fourier Series and Integrals', 'author': 'McKean; Dym', 'publisher': '', 'year': '', 'edition': ''}
+3015 webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.csv 25 {'title': 'Fourier Series and Integrals', 'author': 'H. Dym; H.P. McKean', 'publisher': 'Academic Press', 'year': '1972', 'edition': ''}

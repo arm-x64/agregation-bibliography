@@ -1,0 +1,6 @@
+- 2027-01-02 08:42:24 UTC — `bash scripts/bash/restore_406_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg406-metadata-review-final` started, base d861e8d38a09f4dfa09c4c498db3d38d3d78418a.
+- Success: 3 publication years and 5 edition labels, zero ISBN changes; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 6 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-02 08:42:45 UTC — validation exit 0. Reports retained in isolated scratch.
+- 2027-01-02 08:42:52 UTC — `bash scripts/bash/restore_406_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg406-metadata-review-corrected` started, base d861e8d38a09f4dfa09c4c498db3d38d3d78418a.
+- Success: 3 publication years and 5 edition labels, zero ISBN changes; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 6 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-02 08:43:10 UTC — validation exit 0. Reports retained in isolated scratch.

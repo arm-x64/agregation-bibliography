@@ -1,0 +1,26 @@
+agregation-enriched-2320-405.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/406_metadata.inc:46: ERROR:  406 metadata: identity or provenance mismatch
+psql:sql/data/406_metadata.inc:46: ERROR:  406 metadata: identity or provenance mismatch
+psql:sql/data/406_metadata.inc:86: ERROR:  406 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/406_metadata.inc:86: ERROR:  406 metadata: unexpected old values, entire batch cancelled
+427||2021|Nouvelle édition
+481|||Traduction de l’édition anglaise de 1957
+761|9780471556046|2002|1st edition
+843|9780262161978|2000|1st edition
+1139||1999|
+1199||2009|
+2427|9782706104213|1991|1re édition
+3015|9780122264504|1972|1st edition
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/406_metadata.inc:86: ERROR:  406 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/406_metadata.inc:86: ERROR:  406 metadata: unexpected old values, entire batch cancelled
+406 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped

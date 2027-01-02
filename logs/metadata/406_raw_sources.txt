@@ -1,0 +1,16 @@
+427 agreg-maths.fr__livres.csv 427 {'title': 'Oraux X-ENS 2 (Nouvelle édition)', 'author': 'Francinou, Gianella, Nicolas', 'publisher': '', 'year': ''}
+481 agreg.org__data__uploads__rapports__rapport_2026.csv 23 {}
+555 agreg.org__data__uploads__rapports__rapport_2026.csv 90 {}
+761 agreg.org__data__uploads__rapports__rapport_2026.csv 272 {}
+843 agreg.org__data__uploads__rapports__rapport_2026.csv 338 {}
+1139 agregmaths.free.fr__doc__divers__malle-lyon.csv 2 {'title': 'Thèmes de géométrie. Groupes en situation géométrique', 'author': 'Alessandri', 'publisher': '', 'year': '', 'edition': ''}
+1139 benjamin.dadoun.free.fr__couplages.csv 2 {'title': 'Thèmes de géométrie : groupes en situation géométrique', 'author': 'ALESSANDRI, Michel', 'publisher': ''}
+1199 agregmaths.free.fr__doc__divers__malle-lyon.csv 62 {'title': 'Analyse numérique des EDP', 'author': 'Di Menza', 'publisher': '', 'year': '', 'edition': ''}
+1820 github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv 93 {'title': 'Algorithmique : cours avec 957 exercices et 158 problèmes', 'author': 'Cormen', 'publisher': '', 'year': '', 'edition': '4e édition'}
+2178 nthiery.github.io__agregation.csv 8 {'title': 'Mathématiques Concrètes, Fondations pour l’informatique', 'author': 'Ronald Graham; Donald E. Knuth; Oren Patashnik', 'publisher': '', 'year': '', 'edition': 'Traduction d’Alain Denise'}
+2427 sites.google.com__view__newmegamaths__agregation.csv 49 {'title': 'Analyse numérique et équations différentielles', 'author': 'J.-P. Demailly', 'publisher': 'EDP Sciences', 'year': '1991', 'edition': ''}
+3015 agreg.org__data__uploads__rapports__rapport_2026.csv 162 {}
+3015 agreg.org__data__uploads__rapports__rapport_2026.csv 163 {}
+3015 agregmaths.free.fr__doc__divers__malle-lyon.csv 69 {'title': 'Fourier Series and Integrals', 'author': 'Dym; McKean', 'publisher': '', 'year': '', 'edition': ''}
+3015 agregmaths.free.fr__doc__divers__malle-lyon.csv 126 {'title': 'Fourier Series and Integrals', 'author': 'McKean; Dym', 'publisher': '', 'year': '', 'edition': ''}
+3015 webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.csv 25 {'title': 'Fourier Series and Integrals', 'author': 'H. Dym; H.P. McKean', 'publisher': 'Academic Press', 'year': '1972', 'edition': ''}

@@ -1,0 +1,49 @@
+761 9780471556046
+PPN ['070341362']
+https://www.sudoc.fr/070341362.xml
+010 a=978-0-471-55604-6 b=rel.
+010 a=0-471-55604-1 b=rel.
+101 a=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Functional analysis f=Peter D. Lax,...
+214 a=New York c=Wiley-Interscience
+214 d=C 2002
+300 a=L'ouvrage ne traite pas de l'analyse fonctionnelle non-linéaire
+700 3=031618642 a=Lax b=Peter D. f=1926-2025 c=mathématicien 4=070
+---
+843 9780262161978
+PPN ['055702228']
+https://www.sudoc.fr/055702228.xml
+010 a=0-262-16197-4 b=rel.
+101 a=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Computational molecular biology e=an algorithmic approach f=Pavel A. Pevzner
+214 a=Cambridge (Mass.) c=MIT Press
+214 d=C 2000
+700 3=084102292 a=Pevzner b=Pavel f=1956-.... 4=070
+---
+3015 9780122264504
+PPN ['013079751']
+https://www.sudoc.fr/013079751.xml
+010 a=0-12-226451-7 b=br.
+010 a=0-12-226450-9 b=rel.
+101 a=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Fourier series and integrals f=H. Dym, H.P. McKean
+214 a=New York a=London a=San Diego (Calif.) c=Academic Press
+214 d=C 1972
+305 a=Retirage : 2005
+700 3=031944000 a=Dym b=Harry f=1938-.... 4=070
+701 3=085843598 a=McKean b=Henry P. f=1930-.... 4=070
+---
+2427 9782706104213
+PPN ['00240589X']
+https://www.sudoc.fr/00240589X.xml
+010 a=978-2-7061-0421-3 b=br.
+010 a=2-7061-0421-X b=br. d=190 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse numérique et équations différentielles f=Jean-Pierre Demailly
+214 a=Grenoble c=Presses universitaires de Grenoble d=1991
+700 3=028750691 a=Demailly b=Jean-Pierre f=1957-2022 c=mathématicien 4=070
+---
