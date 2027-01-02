@@ -1,0 +1,5 @@
+- Isolated checkout c3d2aa4f96a48309bc29ab97bcc5bdf5732988d5; `python scripts/review/prepare_396_builders.py` succeeded. Prior templates adapted only to exact 396 baseline and never overwritten.
+- Generation via `python scripts/review/build_metadata_396.py ../catalogue395-root.json; python scripts/review/build_396_sql_tests.py` succeeded, 22 years only, final frozen batch; prior decisions and keys preserved.
+- 2027-01-02 06:43:00 UTC — `bash scripts/bash/restore_396_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg396-metadata-review-final` started, base c3d2aa4f96a48309bc29ab97bcc5bdf5732988d5.
+- Success: 22 publication years and 0 edition labels, zero ISBN changes; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 6 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-02 06:43:20 UTC — validation exit 0. Reports retained in isolated scratch.

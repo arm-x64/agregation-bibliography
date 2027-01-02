@@ -1,0 +1,11 @@
+book_id	status	evidence	reason
+2684;2685;2686;2687	UNCHANGED	https://catalogue.univ-mosta.dz/fst/index.php?id=4788&lvl=author_see ; https://bu.univ-chlef.dz/index.php?id=3913&lvl=indexint_see	Georges Flory Vuibert differing 2e edition and publication or printing dates 1976/1979/1980; actual Rennes no edition. No new assignment.
+1264;1772	UNCHANGED	https://www.editions-ellipses.fr/fr/accueil/6723-lecons-d-analyse-preparation-a-l-oral-de-l-agregation-de-mathematiques-9782729857073.html ; https://catalogue1.biblio.enp.edu.dz/index.php?id=4004&lvl=notice_display ; https://www.fnac.com/a8549/Karine-Madere-Lecons-d-analyse-Preparation-a-l-oral-de-l-Agregation-de-Mathematiques	Publisher and ENP 1997 vs commercial 1998; source no exact date or print designation, retain uncertainty.
+1809	UNCHANGED	https://www.editions-ellipses.fr/fr/accueil/7086-17415-algebre-avec-applications-a-l-algorithmique-et-a-la-cryptographie-9782729852184.html ; https://bib.univ-bba.dz/opac_css/index.php?id=527&lvl=publisher_see	Same ISBN institutional impr.2009 vs publisher distribution2010; no original date discrimination.
+2537;2542;2543	UNCHANGED	https://www.sudoc.fr/000370495.xml ; logs/metadata/393_prior_years.txt	National original dates and later ordinary print, no exact Rennes date.
+2538;2540;2541	UNCHANGED	logs/metadata/393_prior_years.txt	Competing dates or later printing not resolved.
+2583	UNCHANGED	https://pmb.univ-batna2.dz/opac_css/index.php?id=103&lvl=serie_see ; https://bmi.math.u-bordeaux.fr/cgi-bin/ouvrages?collection=CEDIC	Bordeaux 1977 vs Batna possible 1979 exact volume V; no source year.
+2617;2618	UNCHANGED	https://fermigier.com/writing/ ; https://catalogue.bnf.fr/ark:/12148/cb361611244	Author second editions1997 same ISBN and BnF volume3 1996; no original edition/date.
+2864	UNCHANGED	docs/396_historical_volumes_review.md	Rio 1999 publisher release vs 2000 Springer French edition and institutional witnesses differing dates.
+3152	UNCHANGED	docs/396_historical_volumes_review.md	Perrin-Riou publisher 2000 vs distributor 2001 and no support proof.
+2908	UNCHANGED	docs/396_historical_volumes_review.md	Truffault unresolved title and 1994 course vs 1996 revised; IREM evidence.
