@@ -1,0 +1,10 @@
+- 2027-01-02 11:01:42 UTC: `python3 -B scripts/review/screen_420_known_isbn.py` exit0; known ISBNs with edition still missing.
+- 2027-01-02 11:02:24 UTC: `python3 -B scripts/review/check_420_known_isbn.py` exit 0; exact Ellipses ISBN national edition data in 420_known_isbn_sources.txt.
+- 2027-01-02 11:03:20 UTC: `python3 -B scripts/review/check_420_academic_date.py` exit 0; exact pre-existing document fingerprints.
+- 2027-01-02 11:03:57 UTC: `python3 -B scripts/review/inspect_420_sources.py 1103 2101 2122 2125 2155 2166` exit0; original raw bibliographic sources.
+- 2027-01-02 11:03:57 UTC: exact ISBN and academic source corroborations documented in docs/420_known_isbn_edition_review.md; no root additions.
+- 2027-01-02 11:04:10 UTC: `python3 -B scripts/review/check_date_edition_420_queue_root.py ../catalogue419-root.json` exit 0.
+- 2027-01-02 11:04:10 UTC: `python3 -B scripts/review/update_420_documentation.py` exit 0.
+- 2027-01-02 11:04:46 UTC — `bash scripts/bash/restore_420_publish_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/test420-root` started, base 01d575385bdeaf0484607dd4c79a763f65106e58.
+- Success: 21 protected fingerprints including dependency; exact preview/apply, rollback and replay, unaffected fields unchanged, independent restore and undo to 419, all 23 baseline fingerprints matched. SHA-256: acd5cc70ce9ec49f33e344f97be8481deaa1e3de365e7bbb9008a5faf56b890d  agregation-enriched-2320-420.dump.
+- 2027-01-02 11:05:03 UTC — publication validation exit 0. Reports retained in isolated scratch.

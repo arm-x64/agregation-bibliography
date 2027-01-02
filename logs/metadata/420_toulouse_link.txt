@@ -1,0 +1,1 @@
+HTTP 200 URL https://www.math.ens.psl.eu/~debarre/ReducEndo.pdf sha256 a446419e52edc24a11bdb9e51f801898631f5041a00d7d12bfdb424bd62d5bb3 length 407292

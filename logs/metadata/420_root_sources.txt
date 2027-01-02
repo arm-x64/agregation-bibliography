@@ -1,0 +1,6 @@
+1103 agreg.math.univ-toulouse.fr__conseils-bibliographiques.csv 8 {'title': 'Notes sur la réduction des endomorphismes', 'author': 'Olivier Debarre', 'publisher': 'Notes de cours (ENS)', 'year': '', 'edition': ''}
+2101 nicolas.patrois.free.fr__maths__agregation__index.csv 10 {'title': 'Les bases de Schauder', 'author': 'Jean-Pierre Conze', 'publisher': '', 'year': '', 'edition': ''}
+2122 nicolas.patrois.free.fr__maths__agregation__index.csv 31 {'title': 'Des équations différentielles', 'author': 'Olivier Debarre', 'publisher': '', 'year': '', 'edition': ''}
+2125 nicolas.patrois.free.fr__maths__agregation__index.csv 34 {'title': 'Les exercices proposés aux oraux', 'author': 'Olivier Debarre et Yves Laszlo', 'publisher': '', 'year': '', 'edition': ''}
+2155 nicolas.patrois.free.fr__maths__agregation__index.csv 64 {'title': 'La réduction des endomorphismes', 'author': 'Olivier Debarre', 'publisher': '', 'year': '', 'edition': ''}
+2166 nicolas.patrois.free.fr__maths__agregation__index.csv 75 {'title': 'Sur les triangles semblables', 'author': 'Daniel Perrin', 'publisher': '', 'year': '', 'edition': ''}
