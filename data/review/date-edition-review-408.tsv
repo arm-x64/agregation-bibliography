@@ -1,0 +1,5 @@
+book_id	decision	evidence	reason
+2020	EDITION_HOLD	https://laboutique.edpsciences.fr/produit/166/9782759801800/geometrie ; https://www.bm-auxerre.fr/index.php/notices/geometrie	EDP listing says first edition but earlier French version Belin1998. No ordinal assignment; date and imprint supported separately.
+2574	HOLD	https://www.mollat.com/livres/1415319/benedicte-basili-algebre ; https://www.chasse-aux-livres.fr/prix/2841340007/algebre-benedicte-basili-9782841340002	Basili Peskine exact code but 1995/1997 publisher distributed dates conflict; existing ISBN490 held, no new dates.
+2182	HOLD	https://books.google.com/books/about/Linear_Programming.html?id=05QZvgAACAAJ	1983 original and 2016 Freeman re-edition both plausible; publisher record for latter no ordinal, no invariant proven.
+1300;1215;1528	HOLD	Independent root authority check	No exact ordinal evidence, no inferred edition.

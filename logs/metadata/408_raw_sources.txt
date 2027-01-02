@@ -1,0 +1,9 @@
+2020 maths.ac-noumea.nc__IMG__pdf__bibliographie-agreg-int-maths.csv 19 {'title': 'Géométrie (L3M1)', 'author': 'Michèle Audin', 'publisher': 'EDP Sciences', 'year': '', 'edition': ''}
+2021 maths.ac-noumea.nc__IMG__pdf__bibliographie-agreg-int-maths.csv 20 {'title': 'Système D Analyse', 'author': 'Éric Sorosina', 'publisher': 'EdiSciences', 'year': '', 'edition': ''}
+2022 maths.ac-noumea.nc__IMG__pdf__bibliographie-agreg-int-maths.csv 21 {'title': 'Système D Algèbre et géométrie', 'author': 'Éric Sorosina', 'publisher': 'EdiSciences', 'year': '', 'edition': ''}
+2182 nthiery.github.io__agregation.csv 12 {'title': 'Linear Programming', 'author': 'Chvátal', 'publisher': '', 'year': '', 'edition': ''}
+2182 nthiery.github.io__agregation.csv 21 {'title': 'Linear Programming', 'author': 'Chvátal', 'publisher': '', 'year': '', 'edition': ''}
+2293 agreg-maths.fr__livres.csv 139 {'title': 'Algèbre pour la licence 3', 'author': 'Risler', 'publisher': '', 'year': ''}
+2293 sites.google.com__site__lauragaymath__agregation__bibliographie.csv 39 {'title': 'Algèbre pour la Licence 3', 'author': 'Risler; Boyer', 'publisher': '', 'year': '', 'edition': ''}
+2574 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv 44 {'title': 'Algèbre', 'author': 'BASILI B. & PESKINE C.', 'publisher': 'Diderot, éditeur Arts et Sciences'}
+2778 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 54 {'title': 'Mathématiques supérieures et spéciales : 4 : Analyse en dimension finie', 'author': 'LEHNING H.', 'publisher': 'Masson'}
