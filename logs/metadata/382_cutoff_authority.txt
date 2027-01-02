@@ -1,0 +1,20 @@
+9782711722327 PPN ['140465561']
+https://www.sudoc.fr/140465561.xml
+010 a=978-2-7117-2232-7 b=br. d=40 EUR
+073 a=9782711722327
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Statistique en action e=cours & problèmes corrigés e=master & agrégation de mathématiques f=Vincent Rivoirard & Gilles Stoltz
+214 a=Paris c=Vuibert d=DL 2009
+700 3=074219685 a=Rivoirard b=Vincent f=1975-.... 4=070
+701 3=091575419 a=Stoltz b=Gilles f=1979-.... 4=070
+9782100530502 PPN ['142394122']
+https://www.sudoc.fr/142394122.xml
+010 a=978-2-10-053050-2 b=br. d=29 EUR
+073 a=9782100530502
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Calcul différentiel et équations différentielles e=cours et exercices corrigés f=Sylvie Benzoni-Gavage,...
+214 a=Paris c=Dunod c=SMAI d=DL 2010
+305 a=Réimpression : 2012
+452 0=155283693 t=Calcul différentiel et équations différentielles o=cours et exercices corrigés f=Sylvie Benzoni-Gavage c=Paris n=Dunod d=2010 y=978-2-10-054826-2
+452 0=161441599 t=Calcul différentiel et équations différentielles o=cours et exercices corrigés f=Sylvie Benzoni-Gavage c=Paris n=Dunod d=2010 s=Sciences sup
+700 3=078813522 a=Benzoni-Gavage b=Sylvie f=1967-.... c=mathématicienne 4=070

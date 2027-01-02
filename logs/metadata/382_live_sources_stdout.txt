@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/scratch/f5694eebb020/bib-382-root-audit/scripts/review/audit_382_live_sources.py", line 129, in <module>
+    assert len(all_names)==42
+           ^^^^^^^^^^^^^^^^^^
+AssertionError
