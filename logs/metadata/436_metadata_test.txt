@@ -1,0 +1,27 @@
+agregation-enriched-2320-435.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/436_metadata.inc:46: ERROR:  436 metadata: identity or provenance mismatch
+psql:sql/data/436_metadata.inc:46: ERROR:  436 metadata: identity or provenance mismatch
+psql:sql/data/436_metadata.inc:86: ERROR:  436 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/436_metadata.inc:86: ERROR:  436 metadata: unexpected old values, entire batch cancelled
+170|||Version française du texte original
+512||1972|Version française du texte original
+687||1966|Version française du texte original
+914||2001|Version française du texte original
+921|||Version française du texte original
+1177|||Version française du texte original
+1241|||Traduction française de la 5e édition anglaise
+1254|||Version française du texte original
+2765|||Version française du texte original
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/436_metadata.inc:86: ERROR:  436 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/436_metadata.inc:86: ERROR:  436 metadata: unexpected old values, entire batch cancelled
+436 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped
