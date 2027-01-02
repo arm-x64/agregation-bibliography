@@ -1,0 +1,24 @@
+agregation-enriched-2320-429.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/430_metadata.inc:46: ERROR:  430 metadata: identity or provenance mismatch
+psql:sql/data/430_metadata.inc:46: ERROR:  430 metadata: identity or provenance mismatch
+psql:sql/data/430_metadata.inc:86: ERROR:  430 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/430_metadata.inc:86: ERROR:  430 metadata: unexpected old values, entire batch cancelled
+183|||1st edition
+398|||1st English edition; translated from German
+1267||2007|1re édition
+1448||1996|Nouvelle édition (1996)
+1496||2009|2e édition mise à jour et refondue
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/430_metadata.inc:86: ERROR:  430 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/430_metadata.inc:86: ERROR:  430 metadata: unexpected old values, entire batch cancelled
+430 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped
+exit 0
