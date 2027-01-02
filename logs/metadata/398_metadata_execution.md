@@ -1,0 +1,6 @@
+- 2027-01-02 07:12:49 UTC — `bash scripts/bash/restore_398_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg398-metadata-review-final` started, base fc92da466119f5ea59941c03498083dceb838619.
+- Success: 3 publication years and 12 edition labels, one ISBN addition; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 6 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-02 07:13:10 UTC — validation exit 0. Reports retained in isolated scratch.
+- 2027-01-02 07:13:26 UTC — `bash scripts/bash/restore_398_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg398-metadata-review-final-v2` started, base fc92da466119f5ea59941c03498083dceb838619.
+- Success: 3 publication years and 11 edition labels, one ISBN addition; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 6 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-02 07:13:46 UTC — validation exit 0. Reports retained in isolated scratch.

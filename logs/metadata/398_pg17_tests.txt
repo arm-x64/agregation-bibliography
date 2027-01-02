@@ -1,0 +1,31 @@
+agregation-enriched-2320-397.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/398_metadata.inc:46: ERROR:  398 metadata: identity or provenance mismatch
+psql:sql/data/398_metadata.inc:46: ERROR:  398 metadata: identity or provenance mismatch
+psql:sql/data/398_metadata.inc:62: ERROR:  398 metadata: ISBN collision
+psql:sql/data/398_metadata.inc:86: ERROR:  398 metadata: unexpected old values, entire batch cancelled
+119|||1st edition
+230|||1st edition
+243|||1st edition
+246|||1st edition
+301|||1st edition
+302|||1st edition
+360|||1st edition
+441|||1st edition
+1583||2010|
+2184|||1st edition
+2710|||1re édition
+2723||1986|1st edition
+2899|9782903594121|1990|
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/398_metadata.inc:86: ERROR:  398 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/398_metadata.inc:86: ERROR:  398 metadata: unexpected old values, entire batch cancelled
+398 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped

@@ -1,0 +1,15 @@
+119 agreg-maths.fr__livres.csv 119 {'title': 'Elementary methods in number theory', 'author': 'Nathanson', 'publisher': '', 'year': ''}
+119 web.archive.org__web__20221024215927__https__minerve.bretagne.ens-cachan.fr__images__Biblioagreg.csv 25 {'title': 'Elementary methods in number theory', 'author': 'Nathanson', 'publisher': '', 'year': '', 'edition': ''}
+213 agreg-maths.fr__livres.csv 213 {'title': 'Discrete and combinatorial mathmatics', 'author': 'Rosen', 'publisher': '', 'year': ''}
+230 agreg-maths.fr__livres.csv 230 {'title': 'The Design and Analysis of Algorithms', 'author': 'Kozen', 'publisher': '', 'year': ''}
+243 agreg-maths.fr__livres.csv 243 {'title': 'Quadratic and Hermitian Forms', 'author': 'Scharlau', 'publisher': '', 'year': ''}
+246 agreg-maths.fr__livres.csv 246 {'title': 'Composition operators and classical function theory', 'author': 'Shapiro', 'publisher': '', 'year': ''}
+301 agreg-maths.fr__livres.csv 301 {'title': 'Lectures on the Curry-Howard Isomorphism', 'author': 'M. H. Sørensen, P. Urzyczyn', 'publisher': '', 'year': ''}
+302 agreg-maths.fr__livres.csv 302 {'title': 'A Guide to Algorithm Design: Paradigms, Methods, and Complexity Analysis', 'author': 'Anne Benoît, Yves Robert, Frédéric Vivien', 'publisher': '', 'year': ''}
+360 agreg-maths.fr__livres.csv 360 {'title': 'Introduction to Lie Algebras and Representation Theory', 'author': 'Humphreys', 'publisher': '', 'year': ''}
+441 agreg-maths.fr__livres.csv 441 {'title': 'A Short Course on Spectral Theory', 'author': 'William Arveson', 'publisher': '', 'year': ''}
+1583 benjamin.dadoun.free.fr__couplages.csv 48 {'title': 'R502. Une étude qualitative d’équation différentielle. Revue de la Filière Mathématiques, 120–4', 'author': 'TISSIER, Alain', 'publisher': ''}
+2184 nthiery.github.io__agregation.csv 14 {'title': 'Advanced Topics in Computational Number Theory', 'author': 'Henri Cohen', 'publisher': '', 'year': '', 'edition': ''}
+2710 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv 72 {'title': 'Analyse Mathématique, tome 3', 'author': 'GODEMENT R.', 'publisher': 'Springer'}
+2723 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv 85 {'title': 'Probability : an introduction', 'author': 'GRIMETT, WELSH.', 'publisher': 'Oxford Science Publications'}
+2899 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv 66 {'title': 'Introduction à la théorie analytique et probabiliste des nombres', 'author': 'TENENBAUM G.', 'publisher': 'Institut Elie Cartan'}
