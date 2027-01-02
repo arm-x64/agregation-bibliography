@@ -1,0 +1,2 @@
+records 6 fields {'publication_year': 3, 'edition_label': 3} ISBN changes 0 queue {'A_REVOIR': 2835, 'AJOUT_397': 18, 'AJOUT_394': 13, 'AJOUT_398': 14, 'HOLD_DATE': 58, 'AJOUT_390': 18, 'HOLD_EDITION': 45, 'AJOUT_386': 115, 'AJOUT_399': 12, 'AJOUT_388': 38, 'AJOUT_393': 27, 'AJOUT_395': 17, 'AJOUT_391': 13, 'AJOUT_400': 6, 'AJOUT_389': 10, 'AJOUT_387': 15, 'AJOUT_396': 22, 'AJOUT_392': 12}
+Decision SHA 0adafb8ee0327ca28f8f1f19fe52c8fd79a4c7c7fa521f6e7fd8957ac6a7ef35 Queue SHA 0347e55b567b9106785cf0bdfca724c6340ece2b63b77ad016ebbc6458239183

@@ -1,0 +1,9 @@
+341 agreg-maths.fr__livres.csv 341 {'title': '131 Développements pour l’oral', 'author': 'D. Lesesvre, P. Montagnon, P. Le Barbenchon, T. Pierron', 'publisher': '', 'year': ''}
+371 agreg-maths.fr__livres.csv 371 {'title': 'Carnet de voyage en Analystan', 'author': 'Caldero', 'publisher': '', 'year': ''}
+547 agreg.org__data__uploads__rapports__rapport_2026.csv 82 {}
+1136 agregmaster.fr__blog__bibliographie-ideale-agregation.csv 26 {'title': 'Un max de math', 'author': 'Zavidovique', 'publisher': '', 'year': '', 'edition': ''}
+1136 web.archive.org__web__20221024215927__https__minerve.bretagne.ens-cachan.fr__images__Biblioagreg.csv 4 {'title': 'Un max de math', 'author': 'Zavidovique', 'publisher': '', 'year': '', 'edition': ''}
+1718 cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv 72 {'title': 'Analyse pour la licence', 'author': '', 'publisher': '', 'year': '', 'edition': ''}
+2948 web.archive.org__web__20221024215927__https__minerve.bretagne.ens-cachan.fr__images__Biblioagreg.csv 19 {'title': 'Algèbre linéaire', 'author': 'Goblot', 'publisher': 'Ellipses', 'year': '', 'edition': ''}
+3054 agregmaths.free.fr__doc__divers__malle-lyon.csv 174 {'title': 'Analyse fonctionnelle', 'author': 'Rudin', 'publisher': '', 'year': '', 'edition': ''}
+3054 webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.csv 64 {'title': 'Analyse fonctionnelle', 'author': 'W. Rudin', 'publisher': 'Ediscience', 'year': '1995', 'edition': ''}

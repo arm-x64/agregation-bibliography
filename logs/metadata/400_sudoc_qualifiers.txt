@@ -1,0 +1,162 @@
+392_sudoc_authority.txt 2503 2503 | 9782705614195 | La géométrie du triangle | Yvonne SORTAIS; René SORTAIS | Hermann | 1987
+https://www.sudoc.fr/00433907X.xml
+010 a=2-7056-1429-X b=corrigé
+010 a=2-7056-1419-2 b=br. d=98 FRF z=2-7056-1429-4
+200 a=La géométrie du triangle e=exercices résolus f=Yvonne et René Sortais
+214 a=Paris c=Hermann d=DL 1987
+305 a=Autres tirages : 1994, 1997, 2002
+---
+392_sudoc_authority.txt 2504 2504 | 9782705614249 | Géométrie de l'espace et du plan | Yvonne SORTAIS; René SORTAIS | Hermann | 1988
+https://www.sudoc.fr/001427830.xml
+010 a=2-7056-1424-9 b=broché d=120 FRF : 28 EUR
+200 a=Géométrie de l'espace et du plan e=synthèse de cours, exercices résolus f=Yvonne et René Sortais
+214 a=Paris c=Hermann
+214 d=C 1988
+305 a=Autres tirages : 1995, 2000, 2009 (avec illustrations en noir et blanc), 2018
+---
+392_sudoc_authority.txt 2505 2505 | 9782225827334 | Mathématiques générales pour l'agrégation | Patrice TAUVEL | Masson | 1995
+https://www.sudoc.fr/002596555.xml
+010 a=2-225-82733-8 b=br. d=240 FRF
+200 a=Mathématiques générales pour l'agrégation f=Patrice Tauvel,...
+214 a=Paris a=Milan a=Barcelone [etc.] c=Masson d=DL 1992
+305 a=Autres tirages : 1993, 1995 (3e tirage corrigé)
+---
+392_sudoc_authority.txt 2508 2508 | 9782705614089 | Géométries affine, projective et euclidienne | Claude TISSERON | Hermann | 1983
+https://www.sudoc.fr/000867470.xml
+010 a=2-7056-1408-7 b=broché
+200 a=Géométries affine, projective et euclidienne f=Claude Tisseron
+214 a=Paris c=Hermann d=DL 1983
+305 a=Autres tirages : 1988, 1994
+https://www.sudoc.fr/007543840.xml
+010 a=2-7056-1408-7 b=1988
+200 a=Géométries affine, projective et euclidienne f=Claude Tisseron
+214 a=Paris c=Hermann
+214 d=C 1988
+305 a=Autre tirage : 1994
+---
+392_sudoc_authority.txt 2648 2648 | 9782100044467 | Mathématiques de l'informatique | Patrick DEHORNOY | Dunod | 2000
+https://www.sudoc.fr/048352799.xml
+010 a=978-2-10-004446-7 b=br.
+010 a=2-10-004446-X b=br. d=180 FRF
+200 a=Mathématiques de l'informatique e=cours et exercices corrigés f=Patrick Dehornoy,...
+214 a=Paris c=Dunod d=DL 2000
+305 a=Autre tirage : 2001
+---
+392_sudoc_authority.txt 2666 2666 | 9782711752669 | Les Mathématiques, plaisir et nécessité. Un parcours guidé dans l’univers des mathématiques | Albert DUCROCQ; André WARUSFEL | Vuibert |
+https://www.sudoc.fr/053627555.xml
+010 a=2-7117-5266-6 b=br. d=34 EUR
+200 a=Les mathématiques e=plaisir et nécessité e=un parcours guidé dans l'univers des mathématiques f=Albert Ducrocq & André Warusfel
+214 a=Paris c=Vuibert d=DL 2000
+305 a=Autres tirages : 2001, 2003
+---
+392_sudoc_authority.txt 2696 2696 | 9782705614379 | Méthodes modernes en géométrie | Jean FRESNEL | Hermann | 1996
+https://www.sudoc.fr/003946258.xml
+010 a=2-7056-1437-0 b=br. d=160 F z=2-7056-6290-1
+010 a=2-7056-6290-1 b=br
+200 a=Méthodes modernes en géométrie f=Jean Fresnel
+214 a=Paris c=Hermann d=DL 1996
+305 a=Autre tirage : 1998
+---
+392_sudoc_authority.txt 2732 2732 | 9782842250126 | Problèmes pour mathématiciens petits et grands | Paul HALMOS | Cassini | 2000
+https://www.sudoc.fr/051683636.xml
+010 a=2-84225-012-5 b=br. d=15 EUR
+200 a=Problèmes pour mathématiciens, petits et grands f=Paul Halmos g=traduction Catherine Bellaïche
+214 a=Paris c=Cassini d=DL 2000
+305 a=Autres tirages : 2001
+---
+392_sudoc_authority.txt 2805 2805 | 9782729801489 | Problèmes corrigés des ENSI | Sylvie MARCÉ; Évelyne DEVAL-GUILLY | Ellipses |
+https://www.sudoc.fr/000674443.xml
+010 a=2-7298-0148-0 b=Br.
+200 a=Problèmes corrigés de mathématiques h=[7] i=Posés au concours des ENSI e=options M, P f=solutions proposées par Sylvie Marce,... Évelyne Deval-Guilly,...
+214 a=Paris c=Marketing d=[1981]
+https://www.sudoc.fr/005127602.xml
+010 a=2-7298-0148-0 b=br.
+200 a=Problèmes corrigés de mathématiques posés au concours des ENSI e=(options M, P) e=[posés de 1976 à 1980] f=solutions proposées par Sylvie Marce,... Evelyne Deval-Guilly,...
+214 a=Paris c=Marketing-Ellipses
+214 d=C 1980
+305 a=Autres tirages : 1983, 1987
+https://www.sudoc.fr/008313741.xml
+010 a=2-7298-0148-0 b=br. z=2-7298-148-0
+200 a=Problèmes corrigés de mathématiques (options M, P) posés au concours des ENSI f=solutions proposées par Sylvie Marce,... Evelyne Deval-Guilly,...
+210 a=Paris c=Marketing-Ellipses d=impr. 1987, cop. 1987
+---
+392_sudoc_authority.txt 2817 2817 | 9780521780988 | Concepts in programming languages | John C. MITCHELL | Cambridge | 2002
+https://www.sudoc.fr/075997932.xml
+010 a=0-521-78098-5 b=rel.
+010 a=978-0-521-78098-8 b=rel.
+200 a=Concepts in programming languages f=John C. Mitchell,...
+214 a=Cambridge a=New York (N. Y.) c=Cambridge University Press
+214 d=C 2002
+305 a=Réimpression : 2007
+---
+392_sudoc_authority.txt 2889 2889 | 9782729895679 | Analyse 3 | Claude SERVIEN | Ellipses | 1995
+https://www.sudoc.fr/003611477.xml
+010 a=2-7298-9567-1 b=br. d=75 FRF
+200 a=Analyse h=3 i=Séries numériques, suites et séries de fonctions, intégrales e=cours et exercices corrigés e=classes de seconde année MP ET MP* f=Claude Servien,...
+214 a=Paris c=Ellipses d=DL 1995
+305 a=Autre tirage : 1998
+---
+392_sudoc_authority.txt 2992 2992 | 9782040165253 | Cours de mathématiques, tome 3 : Compléments d’analyse | Jean-Marie ARNAUDIÈS; Henri FRAYSSE | Dunod | 1989
+https://www.sudoc.fr/001415360.xml
+010 a=2-04-016525-8 b=relié
+010 a=2-10-003337-9 b=rel.
+200 a=Cours de mathématiques h=3 i=Compléments d'analyse f=par Jean-Marie Arnaudiès,... Henri Fraysse,...
+214 a=Paris c=Dunod d=DL 1989
+305 a=Autres tirages : 1990, 1995
+https://www.sudoc.fr/020971648.xml
+010 a=2-04-016450-2 b=vol. 1
+010 a=2-04-016501-0 b=vol. 2
+010 a=2-04-016525-8 b=vol. 3
+010 a=2-04-016550-9 b=vol. 4
+200 a=Cours de mathématiques f=Jean-Marie Arnaudiès, Henri Fraysse
+210 a=Paris c=Dunod d=c1987-
+---
+392_sudoc_authority.txt 2994 2994 | 9782842250522 | Analyse complexe | Éric AMAR; Étienne MATHERON | Cassini | 2004
+https://www.sudoc.fr/076743446.xml
+010 a=978-2-8422-5267-0 b=br. d=42 EUR
+010 a=2-8422-5052-4 b=br. d=38 EUR
+200 a=Analyse complexe f=Éric Amar, Étienne Matheron
+214 a=Paris c=Cassini d=DL 2004
+305 a=Il est mentionné (par erreur) "2è édition 2020 avec l'ISBN
+305 a=Autres tirages : 2020, 2024
+---
+392_sudoc_authority.txt 3035 3035 | 9782100510429 | Mesures, intégration, convolution et transformée de Fourier des fonctions | El Haj LAAMRI | Dunod | 2007
+https://www.sudoc.fr/115330003.xml
+010 a=978-2-10-051042-9 b=br.
+200 a=Mesures, intégration, convolution et transformée de Fourier des fonctions e=rappels de cours et exercices corrigés f=El Haj Laamri...
+214 a=Paris c=Dunod d=DL 2007
+305 a=Nouvelle présentation de l'ouvrage paru en 2001
+305 a=Autres tirages : 2009, 2015
+---
+392_sudoc_authority.txt 3038 3038 | 9782100044474 | Analyse fonctionnelle : Exercices corrigés | Gilles LACOMBE; Pascal MASSAT | Dunod | 1999
+https://www.sudoc.fr/045312753.xml
+010 a=2-10-004447-8 b=br. d=31 EUR
+200 a=Analyse fonctionnelle e=exercices corrigés f=Gilles Lacombe,... Pascal Massat,... g=conseiller scientifique, Sinnou David
+214 a=Paris c=Dunod d=DL 1999
+214 a=Paris c=Impr. STEDI
+305 a=Autre tirage : 2003
+---
+392_sudoc_authority.txt 3043 3043 | 9782705660406 | Théorie des groupes de Lie classiques | Rached MNEIMNÉ; Frédéric TESTARD | Hermann | 1986
+3043 | 9782705660406 | Théorie des groupes de Lie classiques | Rached MNEIMNÉ; Frédéric TESTARD | Hermann | 1986
+https://www.sudoc.fr/001149644.xml
+010 a=978-2-7056-6040-6 d=45 EUR
+010 a=2-7056-6040-2 b=br. d=168 FRF : 30 EUR
+200 a=Introduction à la théorie des groupes de Lie classiques f=Rached Mneimné, Frédéric Testard
+214 a=Paris c=Hermann d=DL 1986
+---
+392_sudoc_authority.txt 3054 3054 | 9782840741138 | Analyse fonctionnelle | Walter RUDIN | Ediscience | 1995
+3054 | 9782840741138 | Analyse fonctionnelle | Walter RUDIN | Ediscience | 1995
+https://www.sudoc.fr/003842339.xml
+010 a=2-84074-113-X b=br
+010 a=2-8407-4113-X b=br.
+200 a=Analyse fonctionnelle f=Walter Rudin,... g=traduit par Abdellatif Abouhazim
+214 a=Paris c=Ediscience international d=1995
+---
+392_sudoc_authority.txt 3182 3182 | 9782710803515 | Théories et méthodes de la statistique | Gilbert SAPORTA | Technip | 1978
+https://www.sudoc.fr/007166303.xml
+010 a=2-7108-0351-8 b=br. d=120 FRF
+200 a=Théories et méthodes de la statistique f=par G. Saporta,... g=[publié par l'] École nationale supérieure du pétrole et des moteurs ; Centre d'études supérieures d'économie pétrolière
+214 a=Paris c=Éditions Technip d=DL 1978
+305 a=Cours de l'Ecole nationale supérieure du pétrole et des moteurs
+305 a=Autre tirage : 1982
+---

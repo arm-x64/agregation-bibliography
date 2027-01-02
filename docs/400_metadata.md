@@ -1,0 +1,20 @@
+# Checkpoint 400 — années et mentions d’édition
+
+Base 399 : 2 320 notices, 3 221 citations, 107 dépendances, 796 ISBN, 1 235 années et 461 mentions d’édition. Le filtrage reproductible `scripts/review/screen_400_remaining.py` retrouve 131 entrées de la présélection 395 sous l’ID 2500 non présentes dans les décisions et journaux TSV 395–399. La revue ciblée privilégie les preuves nouvelles sur des titres distinctifs et les mentions explicites d’édition, sans prétendre avoir nouvellement interrogé chacune des 131 entrées. Deux notices ISBN connues, étudiées indépendamment, sont incluses. La source CSV originale a été contrôlée avant gel (voir `logs/metadata/400_raw_sources.txt`).
+
+## Décisions
+
+- 371 Caldero, *Carnet de voyage en Analystan* : 2023, même titre exact de la notice de dépôt légal BnF, IREM et BU Strasbourg. La commercialisation 2024 avait été distinguée du dépôt légal au 395. Aucun transfert ISBN de 545, aucune inférence de support.
+- 547 Caldero/Germoni, *Histoires hédonistes*, tome 2 : 2015, Catalogue Calvage & Mounet et Bibliothèque universitaire de Strasbourg. La ligne originale de l’inventaire énumère individuellement les tomes 1 et 2; la nouvelle édition *Nouvelles histoires* est distincte. La double déclaration d’exemplaires du tome 2, l’ISBN de 548 et la réserve de stock ne sont pas modifiés; l’année bibliographique n’est pas une année de tirage de l’exemplaire.
+- 1136 Zavidovique, *Un max de math* : 2013, annonce de parution mars 2013 dans le dossier presse éditeur (le nom du fichier contient 2012), bibliographie d’HDR de l’auteur et catalogue Mollat convergents. Les deux citations originales correspondent au titre et à l’auteur; aucun ISBN copié de 957.
+- 1718 Darracq/Rombaldi, *Analyse pour la licence* : première édition. La couverture sauvegardée du lien numérique EBSCO AN3119744 porte le code imprimé 9782807330771 et permet de reconnaître le texte; l’éditeur donne explicitement la première édition de ce titre exact et le témoin bibliographique numérique Cairn identifie le même titre et le code imprimé. Ni année de publication du support EBSCO ni ISBN électronique établis; ces champs restent NULL.
+- 2948 Goblot, *Algèbre linéaire* : « Éd. entièrement refondue », mention explicite de la notice institutionnelle exacte, corroboration éditeur et BnF, original Cachan distinguant Ellipses de Masson. Pas d’ordinal présumé; année et ISBN existants protégés.
+- 3054 Rudin, *Analyse fonctionnelle* : « Traduction de la 2e éd. américaine », exactement identifiée dans la notice BnF par ISBN et imputée à la version française Ediscience 1995 citée. Il ne s’agit pas d’un ordinal de la traduction française. Année, crédits et ISBN préservés.
+
+Les 12 autres cas réexaminés demeurent inchangés et sont consignés individuellement dans `data/review/date-edition-review-400.tsv`. En particulier le PDF de *131 développements* a un EAN lié par l’éditeur mais le distributeur l’étiquette sous un autre titre; aucune date/édition n’est propagée. Meier comporte une publication Cambridge numérique 2012 et des imprimés 2008. L’édition web de Bostan existe en versions 1.0 (2017) et 1.1 (2018), sans version de lien précise. Ces réserves s’ajoutent aux décisions précédentes, sans modifier la file ISBN 398.
+
+## Contrôles
+
+Six notices, trois années, trois mentions d’édition, aucun changement ISBN. Totaux 1 238 années (+246 depuis 384), 464 éditions (+104), 796 ISBN. File immuable de 3 288 clés : 2 835 A_REVOIR, 58 HOLD_DATE, 45 HOLD_EDITION et 350 champs ajoutés cumulés. SHA-256 canonique `4248336a2b7a49c909b5fd5c6f01a708550d6668555780ec9baaff0d9ebfbbef`, CSV `0adafb8ee0327ca28f8f1f19fe52c8fd79a4c7c7fa521f6e7fd8957ac6a7ef35`, file `0347e55b567b9106785cf0bdfca724c6340ece2b63b77ad016ebbc6458239183`.
+
+Le SQL réversible protège les anciennes valeurs exactes, l’identité et les champs hors cible, la provenance, tous les ISBN, les 64 domaines NULL et les relations. Voir `logs/metadata/400_metadata_test.txt` et `scripts/bash/restore_400_metadata_test.sh`. Aucun push, export ni déploiement par cet agent.
