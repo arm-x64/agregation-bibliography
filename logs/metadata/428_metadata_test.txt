@@ -1,0 +1,28 @@
+Command: scripts/bash/restore_428_metadata_test.sh ../pg331-review/root/usr/lib/postgresql/17/bin /tmp/pg428-metadata-review-final
+Sat Jan  2 12:42:23 UTC 2027
+agregation-enriched-2320-427.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/428_metadata.inc:46: ERROR:  428 metadata: identity or provenance mismatch
+psql:sql/data/428_metadata.inc:46: ERROR:  428 metadata: identity or provenance mismatch
+psql:sql/data/428_metadata.inc:86: ERROR:  428 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/428_metadata.inc:86: ERROR:  428 metadata: unexpected old values, entire batch cancelled
+311||2003|Traduction de la 2e édition anglaise
+2425|9782100047239|2000|Nouveau tirage corrigé
+2631|9782100054534|2003|Réédition de l’édition Masson de 1993
+3035|9782100510429|2007|Nouvelle présentation de l’ouvrage paru en 2001
+3096||1969|1st edition
+3107||1998|Édition originale française (1998)
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/428_metadata.inc:86: ERROR:  428 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/428_metadata.inc:86: ERROR:  428 metadata: unexpected old values, entire batch cancelled
+428 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped
+exit 0
+Sat Jan  2 12:42:43 UTC 2027

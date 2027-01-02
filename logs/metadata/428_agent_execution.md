@@ -1,0 +1,3 @@
+- 2027-01-02 12:42:51 UTC — screen_428_dated.py produced 291 candidate fields. Original references 311/3096/3107/2425/2631/3035 confirmed and targeted national/publisher/author evidence recorded. Independent parent 32 national searches, one exact new 205 and two 305 qualifiers.
+- Final six-field freeze canonical 9bca85f5332537622057ed77b689f3107a58def32eb9abe9b74b56f184dc1034; CSVda42167765dc73b330b1f80b9261a975ab57bfcb2d9b40ee0b39f4d712d408dc; queuec6c73f7432372debc5cb2175b17926e178cfc3d4134ab0aa4b410e4c14f8d31d. Builder and queue verification exit0.
+- Standalone PostgreSQL17.12 validation exit0, see 428_metadata_execution.md and 428_metadata_test.txt.
