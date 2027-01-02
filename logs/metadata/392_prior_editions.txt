@@ -1,0 +1,169 @@
+PRIOR | 465 | Groupes, Algèbres et Géométrie
+389_sudoc_authority.txt
+465 | 9782729843083 | Groupes, Algèbres et Géométrie | Jean-Marie ARNAUDIÈS; José BERTIN | Ellipses | 1993
+PPN ['003203980', '013423878']
+https://www.sudoc.fr/003203980.xml
+010 a=2-7298-4308-6 b=br. d=290 FRF
+073 a=9782729843083
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Groupes, algèbres et géométrie h=Tome 1 f=Jean-Marie Arnaudiès,... José Bertin,...
+214 a=Paris c=Ellipses d=DL 1993
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=033223955 a=Bertin b=José f=1950-.... c=mathématicien 4=070
+https://www.sudoc.fr/013423878.xml
+010 a=2-7298-4308-6 b=t. 1
+010 a=2-7298-4594-1 b=t. 2
+200 a=Groupes, algèbres et géométrie f=Jean-Marie Arnaudiès,... José Bertin,...
+210 a=Paris c=Ellipses-Marketing d=1993-1995
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=033223955 a=Bertin b=José f=1950-.... c=mathématicien 4=070
+PRIOR | 466 | Groupes, Algèbres et Géométrie
+389_sudoc_authority.txt
+466 | 9782729845940 | Groupes, Algèbres et Géométrie | Jean-Marie ARNAUDIÈS; José BERTIN | Ellipses | 1995
+PPN ['004035003', '013423878']
+https://www.sudoc.fr/004035003.xml
+010 a=2-7298-4594-1 b=br. d=395 FRF
+073 a=9782729845940
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Groupes, algèbres et géométrie h=Tome 2 f=Jean-Marie Arnaudiès,... José Bertin,...
+214 a=Paris c=Ellipses
+214 d=C 1995
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=033223955 a=Bertin b=José f=1950-.... c=mathématicien 4=070
+https://www.sudoc.fr/013423878.xml
+010 a=2-7298-4308-6 b=t. 1
+010 a=2-7298-4594-1 b=t. 2
+200 a=Groupes, algèbres et géométrie f=Jean-Marie Arnaudiès,... José Bertin,...
+210 a=Paris c=Ellipses-Marketing d=1993-1995
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=033223955 a=Bertin b=José f=1950-.... c=mathématicien 4=070
+PRIOR | 467 | Exercices résolus d’analyse
+389_sudoc_authority.txt
+467 | 9782100014712 | Exercices résolus d’analyse | Jean-Marie ARNAUDIÈS; Pierre DELEZOIDE; Henri FRAYSSE | Dunod | 1993
+PPN ['003032310']
+https://www.sudoc.fr/003032310.xml
+010 a=978-2-100-01471-2 b=br. d=41 EUR
+010 a=2-10-001471-4 b=br. d=160 FRF
+073 a=9782100014712
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices résolus d'analyse du cours de mathématiques h=2 f=Jean-Marie Arnaudiès,... Pierre Delezoide,... Henri Fraysse,...
+214 a=Paris c=Dunod d=DL 1993
+305 a=Autres tirages : 1994, 1996
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=03121942X a=Delezoide b=Pierre f=19..-.... 4=070
+701 3=029114519 a=Fraysse b=Henri f=19..-.... 4=070
+PRIOR | 468 | Exercices résolus d’algèbre bilinéaire et géométrie du cours de Mathématiques tome 4
+389_sudoc_authority.txt
+468 | 9782100031023 | Exercices résolus d’algèbre bilinéaire et géométrie du cours de Mathématiques tome 4 | Jean-Marie ARNAUDIÈS; Pierre DELEZOIDE; Henri FRAYSSE | Dunod | 1996
+PPN ['003959031']
+https://www.sudoc.fr/003959031.xml
+010 a=2-10-003102-3 b=br. d=180 FRF
+073 a=9782100031023
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices résolus d'algèbre bilinéaire et géométrie du cours de mathématiques h=4 f=J. M. Arnaudiès,... P. Delezoide,... H. Fraysse,...
+214 a=Paris c=Dunod d=DL 1996
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=03121942X a=Delezoide b=Pierre f=19..-.... 4=070
+701 3=029114519 a=Fraysse b=Henri f=19..-.... 4=070
+PRIOR | 671 | Matrices, géométrie, algèbre linéaire
+387_sudoc_authority.txt
+671 | 9782842250188 | 2001 | Cassini | Matrices, géométrie, algèbre linéaire
+PPN ['058467599']
+https://www.sudoc.fr/058467599.xml
+010 a=2-84225-018-4 b=rel. d=341 FRF
+073 a=9782842250188
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Matrices, géométrie, algèbre linéaire f=Pierre Gabriel g=traduit de l'allemand par Gabrielle et Jean-Marie Arnaudiès, Jean-Denis Eiden
+214 a=Paris c=Cassini d=DL 2001
+700 3=030173728 a=Gabriel b=Pierre f=1933-2015 c=mathématicien 4=070
+701 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=730
+701 3=059868287 a=Arnaudiès b=Gabrielle 4=730
+701 3=059868341 a=Eiden b=Jean-Denis f=19..-.... 4=730
+PRIOR | 713 | Exercices de probabilités
+389_sudoc_authority.txt
+713 | 9782254850709 | Exercices de probabilités | Pierre HAMMAD; Armand TARANCO | Cujas | 1985
+PPN ['000816078', '000845272', '000990744']
+https://www.sudoc.fr/000816078.xml
+010 a=2-254-85070-9 b=br. d=72 FRF z=2-254-85070-2
+073 a=9782254840700
+200 a=Les mécanismes de l'économie h=1 e=Initiation f=Jacques Lecaillon,...
+205 a=3e édition
+210 a=Paris c=Cujas d=1984 e=41-Vendôme g=Impr. PUF
+700 3=02697634X a=Lecaillon b=Jacques f=1925-2014 c=économiste 4=070
+https://www.sudoc.fr/000845272.xml
+010 a=2-254-85070-9 d=140 FF
+073 a=9782254850709
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de probabilités e=à l'usage des étudiants des premiers cycles universitaires et des élèves des grandes écoles f=Pierre Hammad,... Armand Taranco,...
+214 a=Paris c=Cujas d=1985
+700 3=028310306 a=Hammad b=Pierre 4=070
+701 3=085705306 a=Taranco b=Armand f=19..-.... c=économiste 4=070
+https://www.sudoc.fr/000990744.xml
+010 a=2-254-85070-9 b=br.
+010 z=2-254-84070-6
+073 a=9782254850709
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours de probabilités e=à l'usage des étudiants de premiers cycles universitaires et de leurs préparations aux grandes écoles f=Pierre Hammad
+214 a=Paris c=Cujas d=1984
+700 3=028310306 a=Hammad b=Pierre 4=070
+PRIOR | 1476 | Cours de mathématiques, tome 2 : Analyse
+391_sudoc_authority.txt
+1476 | 9782040165017 | Cours de mathématiques, tome 2 : Analyse | Jean-Marie ARNAUDIÈS; Henri FRAYSSE | Dunod | 1991
+PPN ['002451018', '020971648']
+https://www.sudoc.fr/002451018.xml
+010 a=2-04-016501-0 b=br. d=290 FRF
+010 a=2-10-003144-9 b=rel.
+073 a=9782040165017
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours de mathématiques h=2 i=Analyse f=J.-M. Arnaudiès,... H. Fraysse,...
+214 a=Paris c=Dunod d=DL 1988
+305 a=Autres tirages : 1989, 1991, 1994
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=029114519 a=Fraysse b=Henri f=19..-.... 4=070
+https://www.sudoc.fr/020971648.xml
+010 a=2-04-016450-2 b=vol. 1
+010 a=2-04-016501-0 b=vol. 2
+010 a=2-04-016525-8 b=vol. 3
+010 a=2-04-016550-9 b=vol. 4
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours de mathématiques f=Jean-Marie Arnaudiès, Henri Fraysse
+210 a=Paris c=Dunod d=c1987-
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=029114519 a=Fraysse b=Henri f=19..-.... 4=070
+PRIOR | 1617 | Éléments d’analyse fonctionnelle
+391_sudoc_authority.txt
+1617 | 9782100045716 | Éléments d’analyse fonctionnelle | Francis HIRSCH; Gilles LACOMBE | Dunod | 1999
+PPN ['054274834']
+https://www.sudoc.fr/054274834.xml
+010 a=2-10-004571-7 b=br. d=35 EUR
+073 a=9782100045716
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Eléments d'analyse fonctionnelle e=cours et exercices avec réponses f=Francis Hirsch,... Gilles Lacombe,...
+205 a=Nouvelle présentation
+214 a=Paris c=Dunod d=DL 1999
+305 a=Autres tirages : 2000, 2003, 2006
+700 3=031661920 a=Hirsch b=Francis f=19..-.... c=mathématicien 4=070
+701 3=035053070 a=Lacombe b=Gilles f=19..-.... 4=070
+PRIOR | 1935 | Mathématiques : 14 problèmes corrigés posés à l’agrégation interne avec une théorie de la réduction des endomorphismes
+391_sudoc_authority.txt
+1935 | 9782711789054 | Mathématiques : 14 problèmes corrigés posés à l’agrégation interne avec une théorie de la réduction des endomorphismes | Jean-Marie ARNAUDIÈS | Vuibert | 1998
+PPN ['004424824']
+https://www.sudoc.fr/004424824.xml
+010 a=2-7117-8905-5 b=br. d=269 FRF
+073 a=9782711789054
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Mathématiques e=14 problèmes corrigés posés à l'agrégation interne e=avec une théorie de la réduction des endomorphismes f=Jean-Marie Arnaudiès,...
+214 a=Paris c=Vuibert d=DL 1998
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+PRIOR | 1950 | 70 développements possibles pour l’agrégation de mathématiques
+391_sudoc_authority.txt
+1950 | 9782340024205 | 70 développements possibles pour l’agrégation de mathématiques | Florian LAVIGNE | Ellipses | 2018
+PPN ['227594282']
+https://www.sudoc.fr/227594282.xml
+010 a=978-2-3400-2420-5 b=br.
+073 a=9782340024205
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=70 développements possibles pour l'agrégation de mathématiques f=Florian Lavigne
+214 a=Paris c=Ellipses d=DL 2018
+700 3=227594363 a=Lavigne b=Florian f=19..-.... 4=070
+cohort 479 Counter({True: 370, False: 109})
