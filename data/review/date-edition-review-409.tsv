@@ -1,0 +1,6 @@
+book_id	decision	evidence	reason
+1272	YEAR_HOLD	https://catalogue.univ-mosta.dz/bc/index.php?id=1373&lvl=coll_see ; https://www.editions-ellipses.fr/fr/accueil/7032-17361-algebre-9782729895556.html	1995 vs 1997 same ISBN and subsequent retail dates; original explicitly nouvelle édition only, no publication year chosen.
+2725	HOLD	data/review/metadata/101_remaining_jury_print.md ; https://maktabati.univ-usto.dz/pmb_centrale/index.php?id=1534&lvl=coll_see	Exact 1986 USTO witness but previous publisher 1992 date same ISBN remains contradictory. No date assigned to Rennes archive.
+1313	HOLD	Original Lyon2010 archive + undated agreg-maths citation	2007 first and 2026 later edition; merged source can refer later version, historical cutoff insufficient.
+1406	HOLD	https://www.bnf.fr/sites/default/files/2018-11/biblio_levy.pdf#page=2 ; https://www.eyrolles.com/Sciences/Livre/mesure-et-probabilite-9782916352138/ ; https://www.leslibraires.ca/livres/theorie-des-probabilites-bernard-candelpergher-9782916352138.html	BnF and Ziguinchor 2013 but retail alternative title same ISBN and one date divergent; no new manifestation discriminator in source.
+1617	HOLD	Independent root exact title and university bibliography review	1999 mention of new presentation not strong enough to distinguish ordinal or qualifier with certainty.

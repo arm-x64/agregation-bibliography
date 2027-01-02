@@ -1,0 +1,10 @@
+1272 agregmaths.free.fr__doc__divers__malle-lyon.csv 135 {'title': 'Method X : Algèbre. 250 méthodes, 250 exercices corrigés', 'author': 'Merlin', 'publisher': '', 'year': '', 'edition': ''}
+1313 agreg-maths.fr__livres.csv 152 {'title': 'Topologie, calcul différentiel et variable complexe', 'author': 'Saint Raymond', 'publisher': '', 'year': ''}
+1313 agregmaths.free.fr__doc__divers__malle-lyon.csv 176 {'title': 'Topologie, calcul différentiel et variable complexe', 'author': 'Saint Raymond', 'publisher': '', 'year': '', 'edition': ''}
+1406 animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv 33 {'title': 'Théorie des probabilités : une introduction élémentaire', 'author': 'Bernard Candelpergher', 'publisher': '', 'year': '', 'edition': ''}
+1902 imo.universite-paris-saclay.fr__damien.thomine__fr__archives__Enseignement2223__AgregationInterne__InformationsRentree.csv 20 {'title': 'Géométrie : exercices corrigés pour le CAPES de mathématiques', 'author': 'Yves Ladegaillerie', 'publisher': 'Ellipses', 'year': '', 'edition': ''}
+1902 maths.ac-noumea.nc__IMG__pdf__bibliographie-agreg-int-maths.csv 18 {'title': 'Géométrie : exercices corrigés pour le CAPES de mathématiques', 'author': 'Yves Ladegaillerie', 'publisher': 'Ellipses', 'year': '', 'edition': ''}
+1902 megamathsblog.blogspot.com__2018__05__ils-ont-reussi-lagregation-interne-2018.csv 36 {'title': 'Géométrie : exercices corrigés pour le CAPES de mathématiques', 'author': 'Yves Ladegaillerie', 'publisher': 'Ellipses', 'year': '', 'edition': ''}
+2725 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 1 {'title': 'Exercices corrigés de mathématiques : Analyse 1, tome 1', 'author': 'HABSIEGER L., MARTEL V.', 'publisher': 'Ellipses'}
+2280 agreg-maths.fr__livres.csv 112 {'title': "Leçons d'algèbre", 'author': 'Madere', 'publisher': '', 'year': ''}
+2280 sites.google.com__site__lauragaymath__agregation__bibliographie.csv 26 {'title': "Leçons d'algèbre", 'author': 'Madère; K.', 'publisher': '', 'year': '', 'edition': ''}

@@ -1,0 +1,113 @@
+1078 9780691113869
+PPN ['092618294']
+https://www.sudoc.fr/092618294.xml
+010 a=978-0-691-11386-9 b=relié
+010 a=0-691-11386-6 b=relié
+101 a=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Real analysis e=measure theory, integration, and Hilbert spaces f=Elias M. Stein & Rami Shakarchi
+214 a=Princeton (N.J.) a=Oxford c=Princeton University press
+214 d=C 2005
+700 3=032914644 a=Stein b=Elias M. f=1931-2018 c=mathématicien 4=070
+701 3=05037186X a=Shakarchi b=Rami f=1975-.... 4=070
+---
+1077 9780691113845
+PPN ['075879700']
+https://www.sudoc.fr/075879700.xml
+010 a=978-0-691-11384-5 b=relié
+010 a=0-691-11384-X b=relié
+101 a=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Fourier analysis e=an introduction f=Elias M. Stein & Rami Shakarchi
+214 a=Princeton (N.J.) a=Oxford c=Princeton university press
+214 d=C 2003
+700 3=032914644 a=Stein b=Elias M. f=1931-2018 c=mathématicien 4=070
+701 3=05037186X a=Shakarchi b=Rami f=1975-.... 4=070
+---
+1075 9780691113876
+PPN ['156035782']
+https://www.sudoc.fr/156035782.xml
+010 a=978-0-691-11387-6 b=relié
+101 a=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Functional analysis e=introduction to further topics in analysis f=Elias M. Stein & Rami Shakarchi
+214 a=Princeton (N.J.) a=Oxford c=Princeton university press
+214 d=C 2011
+700 3=032914644 a=Stein b=Elias M. f=1931-2018 c=mathématicien 4=070
+701 3=05037186X a=Shakarchi b=Rami f=1975-.... 4=070
+---
+452 9780521823326
+PPN ['075057069']
+https://www.sudoc.fr/075057069.xml
+010 a=978-0-521-82332-6 b=rel.
+010 a=0-521-82332-3 b=rel.
+101 a=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Automatic sequences e=theory, applications, generalizations f=Jean-Paul Allouche,... Jeffrey Shallit,...
+214 a=Cambridge a=New-York a=Melbourne [etc.] c=Cambridge University press
+214 d=C 2003
+700 3=076397971 a=Allouche b=Jean-Paul f=1953-.... c=chercheur en mathématique 4=070
+701 3=060607793 a=Shallit b=Jeffrey Outlaw f=1957-.... 4=070
+---
+209 9780805380088
+PPN ['021630828']
+https://www.sudoc.fr/021630828.xml
+010 a=0-8053-8008-6 b=rel.
+101 a=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algorithms from P to NP h=vol. 1 i=Design & efficiency f=B.M.E. Moret, H.D. Shapiro
+210 a=Redwood City, CA c=Benjamin/Cummings d=cop. 1991
+700 3=086043323 a=Moret b=Bernard f=1953-.... 4=070
+701 a=Shapiro b=Henry D. f=1947-.... 4=070
+---
+932 9780198533757
+PPN ['075949474']
+https://www.sudoc.fr/075949474.xml
+010 a=0-19-853375-6 b=Rel.
+101 a=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Foundations of mathematical analysis f=J.K. Truss,...
+210 a=Oxford c=Clarendon Press c=Oxford University Press d=1997
+700 3=072478659 a=Truss b=J. K f=1947-.... 4=070
+---
+484 9782130392651
+PPN ['001171674', '02203191X']
+https://www.sudoc.fr/001171674.xml
+010 a=2-13-039264-4 b=br. b=vol. 1
+010 a=2-13-039265-2 b=br. b=vol. 2
+010 b=Br. d=380 FRF
+101 a=fre c=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse fonctionnelle appliquée f=Jean-Pierre Aubin, ... g=[exercices rédigés par Bernard Cornet et Jean-Michel Lasry]
+214 a=Paris c=Presses universitaires de France d=DL 1987
+300 a=Exercices et problèmes dans le t. 2
+304 a=Traduit de l'anglais : "Applied functional analysis", J. Wiley and sons, 1979
+454 t=Applied functional analysis d=cop. 1979
+700 3=03176374X a=Aubin b=Jean-Pierre f=1939-.... c=mathématicien 4=070
+701 3=028815904 a=Cornet b=Bernard f=1949?-.... c=mathématicien 4=205
+701 3=028815890 a=Lasry b=Jean-Michel f=1947-.... 4=205
+https://www.sudoc.fr/02203191X.xml
+010 a=2-13-039265-2 b=br.
+101 a=fre c=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse fonctionnelle appliquée h=Tome 2 f=Jean-Pierre Aubin,... g=exercices rédigés par Bernard Cornet et Jean-Michel Lasry
+214 a=Paris c=Presses Universitaires de France d=DL 1987
+300 a=La partie "cours" de ce tome 2 constitue aussi la traduction française de "Applied functional analysis"
+454 t=Applied functional analysis c=New York n=John Wiley and Sons d=cop. 1979
+700 3=03176374X a=Aubin b=Jean-Pierre f=1939-.... c=mathématicien 4=070
+701 3=028815904 a=Cornet b=Bernard f=1949?-.... c=mathématicien 4=710
+701 3=028815890 a=Lasry b=Jean-Michel f=1947-.... 4=710
+---
+557 9782705667177
+PPN ['122883632']
+https://www.sudoc.fr/122883632.xml
+010 a=978-27056-6717-7 b=br. d=33 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Formes différentielles e=éléments de calcul des variations e=applications de la méthode du repère mobile à la théorie des courbes et surfaces f=Henri Cartan g=[préface de Joseph Kouneiher]
+214 a=Paris c=Hermann
+214 d=2007
+305 a=Autre tirage : 2020
+700 3=031853943 a=Cartan b=Henri f=1904-2008 c=mathématicien 4=070
+702 3=080017649 a=Kouneiher b=Joseph f=1962-.... 4=080
+---

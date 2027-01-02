@@ -1,0 +1,9 @@
+209 agreg-maths.fr__livres.csv 209 {'title': 'Algorithms from P to NP', 'author': 'Moret', 'publisher': '', 'year': ''}
+452 agreg.org__data__uploads__rapports__rapport_2026.csv 8 {}
+452 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv 5 {'title': 'Automatic sequences theory, applications, generalizations', 'author': 'ALLOUCHE J. P., SHALLIT J.', 'publisher': 'Cambridge'}
+484 agreg.org__data__uploads__rapports__rapport_2026.csv 26 {}
+557 agreg.org__data__uploads__rapports__rapport_2026.csv 92 {}
+932 agreg.org__data__uploads__rapports__rapport_2026.csv 423 {}
+1075 agreg.org__data__uploads__rapports__rapport_2026.csv 406 {}
+1077 agreg.org__data__uploads__rapports__rapport_2026.csv 406 {}
+1078 agreg.org__data__uploads__rapports__rapport_2026.csv 406 {}

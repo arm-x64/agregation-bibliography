@@ -1,0 +1,26 @@
+agregation-enriched-2320-408.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/409_metadata.inc:46: ERROR:  409 metadata: identity or provenance mismatch
+psql:sql/data/409_metadata.inc:46: ERROR:  409 metadata: identity or provenance mismatch
+psql:sql/data/409_metadata.inc:86: ERROR:  409 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/409_metadata.inc:86: ERROR:  409 metadata: unexpected old values, entire batch cancelled
+484|9782130392651|1987|Traduction de la 1re édition anglaise (1979) pour le cours
+722|9782225855733|1997|1re édition
+1078|9780691113869|2005|1st edition
+1272|||Nouvelle édition
+1455|9782100535941|2009|Nouvelle présentation de l’édition de 1997
+1902||2004|
+2280||1998|
+2561|9782130392644|1987|Traduction de la 1re édition anglaise (1979)
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/409_metadata.inc:86: ERROR:  409 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/409_metadata.inc:86: ERROR:  409 metadata: unexpected old values, entire batch cancelled
+409 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped
