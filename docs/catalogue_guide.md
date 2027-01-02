@@ -68,9 +68,18 @@
 | [Step 383](../dump/agregation-enriched-2320-383.dump) · [SHA-256](../dump/agregation-enriched-2320-383.dump.sha256) | 2,320 | [Step 383 ISBNs](383_metadata.md): 1 verified ISBN only; graph unchanged. |
 | [Step 384](../dump/agregation-enriched-2320-384.dump) · [SHA-256](../dump/agregation-enriched-2320-384.dump.sha256) | 2,320 | [Step 384 ISBNs](384_metadata.md): 1 verified ISBN only; graph unchanged. |
 | [Step 386](../dump/agregation-enriched-2320-386.dump) · [SHA-256](../dump/agregation-enriched-2320-386.dump.sha256) | 2,320 | [Step 386 metadata](386_metadata.md): 90 publication years and 25 edition labels; ISBNs and graph unchanged. |
-| [Current catalogue](../dump/agregation-enriched-2320-387.dump) · [SHA-256](../dump/agregation-enriched-2320-387.dump.sha256) | 2,320 | [Step 387 metadata](387_metadata.md): 1 publication years and 14 edition labels; graph unchanged. |
+| [Step 387](../dump/agregation-enriched-2320-387.dump) · [SHA-256](../dump/agregation-enriched-2320-387.dump.sha256) | 2,320 | [Step 387 metadata](387_metadata.md): 1 publication years and 14 edition labels; graph unchanged. |
+| [Current catalogue](../dump/agregation-enriched-2320-388.dump) · [SHA-256](../dump/agregation-enriched-2320-388.dump.sha256) | 2,320 | [Step 388 metadata](388_metadata.md): 35 publication years and 3 edition labels; graph unchanged. |
 
-Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 387. Expect 2,320 records, 3,092 import rows, 3,221 citations, 564 inventory rows, 1,236 copies, 1,222 authors and 3,884 credits. The [graph test](../scripts/tests/338_dependency_cycles.sql) checks all 107 dependencies, the study order and cycle protection.
+Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 388. Expect 2,320 records, 3,092 import rows, 3,221 citations, 564 inventory rows, 1,236 copies, 1,222 authors and 3,884 credits. The [graph test](../scripts/tests/338_dependency_cycles.sql) checks all 107 dependencies, the study order and cycle protection.
+
+## Rebuild step 388 from step 387
+
+Run the [publication test and export driver](../scripts/bash/restore_388_publish_test.sh) from the root with PostgreSQL 17, Bash, GNU tools, locale C.utf8, port 55506 free and a new directory. It restores 387, checks all 23 baseline fingerprints, previews and applies the date and edition lot, checks 21 protected fingerprints including every dependency and all unaffected catalogue fields, reverses and replays the lot, and restores the new archive independently. See the [publication log](../logs/metadata/388_execution.md) and [metadata log](../logs/metadata/388_metadata_execution.md).
+
+```sh
+bash scripts/bash/restore_388_publish_test.sh /usr/lib/postgresql/17/bin ../test388
+```
 
 ## Rebuild step 387 from step 386
 

@@ -1,0 +1,9 @@
+- 2027-01-02 04:00:44 UTC — python scripts/review/screen_388_known_years.py ../catalogue387-root.json; success.
+- 2027-01-02 04:02:12 UTC — python scripts/review/check_388_publishers.py; exit0 with HTTP errors retained.
+- 2027-01-02 04:03:23 UTC — python scripts/review/check_388_authority.py; exit0 with HTTP errors retained.
+- 2027-01-02 04:04:36 UTC — sanitized publisher logs from raw local copy; unrelated frontend and contact lines removed. Generator exited0 (36 records; 35 years,3 edition labels).
+- 2027-01-02 04:04:36 UTC — python scripts/review/build_388_sql_tests.py; exit0.
+- 2027-01-02 04:04:36 UTC — `bash scripts/bash/restore_388_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg388-metadata-review-final` started, base 6c45c5b0b23168602d409047877fdb54cac40f54.
+- Success: 35 publication years and 3 edition labels, zero ISBN changes; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 6 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-02 04:04:58 UTC — validation exit 0. Reports retained in isolated scratch.
+- 2027-01-02 04:05:03 UTC — python scripts/review/check_388_publishers_extra.py; exit0 with HTTP errors retained.

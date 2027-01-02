@@ -1,0 +1,1 @@
+36 6a2737d580f8d9ac1f787af70f21c442d7cfe96ae503b552434d1b13039a3148 Counter({'publication_year': 35, 'edition_label': 3}) Counter({'A_REVOIR': 3068, 'AJOUT_386': 115, 'HOLD_DATE': 39, 'AJOUT_388': 38, 'AJOUT_387': 15, 'HOLD_EDITION': 13})
