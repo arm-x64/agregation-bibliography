@@ -1,0 +1,12 @@
+- Préservation locale explicite des 25 artefacts 430, commit et branche local-preserved-430; fetch et checkout exact 7a132550c770b108aad18d741bed6ea24cce7ffb réussis.
+- SHA du catalogue et de la file de base vérifiés; écran daté 257 entrées. Recherche ciblée : Rouvière, Stewart/Tall, Pearson L3, FGN, Chafaï/Malrieu, Williams, Häggström, Flajolet/Sedgewick, Boualem/Brouzet. Autorité et original comparés.
+- `python scripts/review/screen_431_dated.py`, `python scripts/review/prepare_431.py` : exit 0.
+- 2027-01-02 13:12:49 UTC — `bash scripts/bash/restore_431_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /tmp/pg431-metadata-review-final` started, base 7a132550c770b108aad18d741bed6ea24cce7ffb.
+- Cohorte indépendante Stoer/Bulirsch : traduction de l'allemand confirmée sur trois éditions anglaises, deux sources originales exactes.
+- `python scripts/review/decisions_431.py`, génération et contrôle de file : exit 0.
+- `python scripts/review/build_431_sql_tests.py` : exit 0. Fixture réelle 1318, ISBN NULL muté vers valeur non NULL, et éditeur effectivement muté; six refus attendus.
+- Test isolé `bash scripts/bash/restore_431_metadata_test.sh ../pg331-review/root/usr/lib/postgresql/17/bin /tmp/pg431-metadata-review-final` : journal 431_metadata_test.txt.
+- Success: 0 publication years and 4 edition labels, zero ISBN changes; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 6 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-02 13:13:09 UTC — validation exit 0. Reports retained in isolated scratch.
+
+- PostgreSQL 17.12 : six refus attendus, 21+23 empreintes et rejeu inverse conformes, exit 0.
