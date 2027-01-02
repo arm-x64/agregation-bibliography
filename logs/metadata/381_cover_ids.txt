@@ -1,0 +1,16 @@
+images 213 OCR failure 3 candidate occurrences 77 distinct 73 unoccupied codes 12
+data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681_files/9782340056992.jpg | filename | 9782340056992 |  |
+data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681_files/9782807328518-g.jpg | filename | 9782807328518 |  |
+data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681_files/9782100855254-001-X.jpeg | filename | 9782100855254 |  |
+data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681_files/9782807332904-g.jpg | filename | 9782807332904 |  |
+data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681_files/9782100819119-001-X.jpeg | filename | 9782100819119 |  |
+data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681_files/9782807332249-g.jpg | filename | 9782807332249 |  |
+data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681_files/9782100811304-475x500-1.webp | filename | 9782100811304 |  |
+data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681_files/9782807332232-g.jpg | filename | 9782807332232 |  |
+data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681_files/9782807332225-g.jpg | filename | 9782807332225 |  |
+data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681_files/9782807330771-475x500-1.webp | filename | 9782807330771 |  |
+data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681_files/9782100847983-001-X.jpeg | filename | 9782100847983 |  |
+data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681_files/9782340083264.jpg | filename | 9782340083264 |  |
+OCR unavailable ('data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681_files/9782100881895.jpg', 1)
+OCR unavailable ('data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681_files/9782100897162.jpg', 1)
+OCR unavailable ('data/original/html/cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681_files/9782100884742.jpg', 1)

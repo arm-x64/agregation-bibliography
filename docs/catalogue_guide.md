@@ -62,9 +62,18 @@
 | [Step 377](../dump/agregation-enriched-2320-377.dump) · [SHA-256](../dump/agregation-enriched-2320-377.dump.sha256) | 2,320 | [Step 377 ISBNs](377_metadata.md): 2 verified ISBNs only; graph unchanged. |
 | [Step 378](../dump/agregation-enriched-2320-378.dump) · [SHA-256](../dump/agregation-enriched-2320-378.dump.sha256) | 2,320 | [Step 378 ISBNs](378_metadata.md): 1 verified ISBN only; graph unchanged. |
 | [Step 379](../dump/agregation-enriched-2320-379.dump) · [SHA-256](../dump/agregation-enriched-2320-379.dump.sha256) | 2,320 | [Step 379 ISBNs](379_metadata.md): 2 verified ISBNs only; graph unchanged. |
-| [Current catalogue](../dump/agregation-enriched-2320-380.dump) · [SHA-256](../dump/agregation-enriched-2320-380.dump.sha256) | 2,320 | [Step 380 ISBNs](380_metadata.md): 4 verified ISBNs only; graph unchanged. |
+| [Step 380](../dump/agregation-enriched-2320-380.dump) · [SHA-256](../dump/agregation-enriched-2320-380.dump.sha256) | 2,320 | [Step 380 ISBNs](380_metadata.md): 4 verified ISBNs only; graph unchanged. |
+| [Current catalogue](../dump/agregation-enriched-2320-381.dump) · [SHA-256](../dump/agregation-enriched-2320-381.dump.sha256) | 2,320 | [Step 381 ISBNs](381_metadata.md): 1 verified ISBN only; graph unchanged. |
 
-Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 380. Expect 2,320 records, 3,092 import rows, 3,221 citations, 564 inventory rows, 1,236 copies, 1,222 authors and 3,884 credits. The [graph test](../scripts/tests/338_dependency_cycles.sql) checks all 107 dependencies, the study order and cycle protection.
+Use the [README restore procedure](../README.md#restore-the-enriched-catalogue) for step 381. Expect 2,320 records, 3,092 import rows, 3,221 citations, 564 inventory rows, 1,236 copies, 1,222 authors and 3,884 credits. The [graph test](../scripts/tests/338_dependency_cycles.sql) checks all 107 dependencies, the study order and cycle protection.
+
+## Rebuild step 381 from step 380
+
+Run the [publication test and export driver](../scripts/bash/restore_381_publish_test.sh) from the root with PostgreSQL 17, Bash, GNU tools, locale C.utf8, port 55499 free and a new directory. It restores 380, checks all 23 baseline fingerprints, previews and applies the ISBN lot, checks 21 protected fingerprints including every dependency and all unaffected catalogue fields, reverses and replays the lot, and restores the new archive independently. See the [publication log](../logs/metadata/381_execution.md) and [metadata log](../logs/metadata/381_metadata_execution.md).
+
+```sh
+bash scripts/bash/restore_381_publish_test.sh /usr/lib/postgresql/17/bin ../test381
+```
 
 ## Rebuild step 380 from step 379
 

@@ -1,0 +1,32 @@
+# Revue 381 — dates, éditions et tirages documentés
+
+Base publique 380 vérifiée, commit final `760d55414bc8f8508da5930cedac5fcf9a29866a`, projection SHA-256 `89cd8680bd4fd3e6d5b00ed639446af9db9297e79a3b5c98881785d88ee096a9`, file SHA-256 `3130efaf0ae64721d56105873c30a9999f3bcfbc2018670c70267ebf3f690b64`. 2 320 notices, 791 ISBN renseignés et 1 529 réserves.
+
+## A11 — réimpressions, éditions et dates incompatibles
+
+`audit_381_reprints.py` vérifie les empreintes des entrées puis examine le motif, les preuves, dates, mentions de réimpression et candidats ISBN-13 valides pour les **1 529 HOLD**. Il sépare les identifiants déjà occupés (équivalence ISBN10/13 dans la projection), les risques de doublons et les motifs de date/tirage. La table `logs/metadata/381_reprint_screen.tsv` conserve toutes les lignes et leurs sources exactes, pas seulement les réussites. 1 137 non datées ; 392 datées : 266 sans indice précis de réimpression dans la raison, 87 avec indice mais sans nouveau candidat ISBN-13 valide, 20 candidats tous occupés, 11 candidats avec doublons, 5 conflits de dates avec candidat libre, 2 autres candidats, 1 indice de tirage déjà évoqué. Les règles sont des filtres de tri, non des conclusions bibliographiques ; pas de recherche répétitive arbitraire sur les notices sans nouvel indice. Les 18 candidats de la cohorte prioritaire ont été relus et quatre codes ont été vérifiés via le service national (`check_381_reprint_authority.py`). Les 19 candidats valides du groupe daté sans indice sont principalement médias concurrents, cotes/doublons, reliures ou série, pas un nouveau problème de tirage.
+
+### Ajout 2224
+
+L'archive originale Zindy `data/original/html/perso.lpsm.paris__~ozindy__Agregation_optionA_2017.html`, ligne 186, mentionne expressément Paolo Baldi, Laurent Mazliak, Pierre Priouret, *Martingales et Chaînes de Markov*, Hermann, « 3ème tirage », 2008 (CSV ligne 8). Les commerçants attribuent 2008 aux deux ISBN imprimés, source de l'ancienne réserve 032. Les nouvelles notices nationales discriminent précisément les deux éditions :
+
+- [Sudoc 055932150](https://www.sudoc.fr/055932150.xml) : nouvelle édition revue et augmentée, imprimé broché, Hermann DL2001, ISBN 9782705664251. Zone 305 : autres tirages **2007, 2008**. L'original de 2001 et ces deux tirages corroborent la citation 2008 ; la mention ordinale « 3e » appartient à la source originale, non à la zone 305. Une réimpression ne change pas nécessairement d'ISBN.
+- [Sudoc 045157154](https://www.sudoc.fr/045157154.xml) : première édition imprimée Hermann DL1998, ISBN 9782705663827 ; aucun tirage 2008 indiqué. La [bibliothèque de Batna](https://pmb.univ-batna2.dz/opac_css/index.php?dcote=&id=24&lcote=3&location=7&lvl=section_see&main=&nb_per_page_custom=25&nbr_lignes=1479&nc=0&page=30&plettreaut=) distingue également les deux éditions. La zone 452 de la notice 2001 associe une édition électronique 2014 avec eISBN 9782705685676, corroborée par le [distributeur numérique](https://e.lavoisier.fr/produit/133600/9782705685676/martingales-et-chaines-de-markov). Aucun code du tirage imprimé n'est affecté à la manifestation numérique. Pas de page officielle Hermann actuelle retrouvée pour cet ancien imprimé.
+
+L'ISBN 9782705664251 est absent du catalogue (y compris ISBN-10 équivalent) et aucune autre notice de ce titre ne subsiste. Les sources et la date 2008, la mention « 3e tirage », le titre et les autres données restent inchangés.
+
+### Réserves maintenues
+
+- 579 Choquet, *L’enseignement de la géométrie* : nouvelle preuve [Sudoc 005990432](https://www.sudoc.fr/005990432.xml), DL1964, ISBN rétrospectif 9782705652388, tirages 1966/1971, et [PPN271257989](https://www.sudoc.fr/271257989.xml) 1971 même code. Mais sources jury 2026 et Rennes ne donnent pas de date ; la date 1964 est normalisée, antérieure à l'ISBN. La fiche éditeur 1997 et la notice agrégée ne prouvent pas que les exemplaires originaux cités sont un tirage portant cet ISBN. Aucune attribution.
+- 2442 Guinin, [Sudoc 003441059](https://www.sudoc.fr/003441059.xml), 3e édition DL1994, sans mention 1993 dans 305. La source collective 1993 n'est pas résolue.
+- 28/121/1444/2207/2214/2620/3052 datations multiples, formats concurrents ; 1399/1448/1465/1593/3018 doublons ou coéditions sans discriminant original ; 1632 titre de cours ambigu ; 3008 ancien pré-ISBN avec imprimé occupé ; 3033 agrégat de volumes. Les autres cas restent documentés individuellement dans le registre existant. Pas de transfert ISBN ni d'inférence de tirage ou de correction de dates.
+
+## B11 — passe indépendante liens et images
+
+Le second audit a examiné 1 529 notices, 1 831 références, 42 CSV dont six réparés, 20 HTML + un XHTML et 39 annotations PDF, 182 rapprochements (30 URL de base, 151 ID), puis 213 images OCR dont trois illisibles. 77 occurrences de codes valides, 73 codes distincts, douze libres seulement dans les noms de fichier, déjà examinés dans les passes A1/B2. Aucun nouveau discriminant sûr. La référence 2485 liée à un code déjà occupé demeure en réserve. Les détails et scripts de B11 sont conservés dans [381_complementary_links_audit.md](381_complementary_links_audit.md).
+
+## Migration
+
+Canonical SHA-256 `aa89fa10d9f8cada63a58603184017f6e34a54db6d835137790d88bee3168928`. `data/review/editions-381.csv` ne contient que 2224. File 1 717 lignes, une transition HOLD→AJOUT, 1 716 lignes identiques. 792 ISBN, 1 528 HOLD, tous les autres champs préservés (1 328 dates, 1 960 éditions et 64 sujets absents). Aucun changement du graphe, du stock, des citations ni des autorités. 2 320 notices / 3 221 citations, 107 arêtes, 267 couples accessibles, aucun cycle.
+
+`metadata_381.py`, `build_metadata_381.py`, `isbn_queue_381.py` et `check_isbn_381_queue.py` reproduisent les données, les SQL de prévisualisation/application/annulation et les contrôles. `restore_381_metadata_test.sh` vérifie en PostgreSQL 17.12 isolé la restauration 380, les erreurs attendues, la prévisualisation, l'application, l'annulation, la réapplication et les empreintes. Exécution finale exit 0 : six refus attendus, 21 empreintes protégées, 23 empreintes après annulation, réapplication et résultats vérifiés. Les résultats exacts sont conservés dans `logs/metadata/381_metadata_test.txt`. Aucun push ni écriture de base distante par cet audit. A11 ayant un résultat positif, B11 sans ajout ne clôt pas la boucle après le dernier changement.

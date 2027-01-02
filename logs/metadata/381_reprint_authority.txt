@@ -1,0 +1,49 @@
+9782705663827 PPN ['045157154']
+https://www.sudoc.fr/045157154.xml
+010 a=2-7056-6382-7 b=br. d=180 FRF
+073 a=9782705663827
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Martingales et chaînes de Markov f=Laurent Mazliak, Pierre Priouret, Paolo Baldi
+214 a=Paris c=Hermann d=DL 1998
+700 3=034082638 a=Mazliak b=Laurent f=1964-.... c=mathématicien 4=070
+701 3=050129201 a=Priouret b=Pierre f=1939-2026 c=mathématicien 4=070
+701 3=050233505 a=Baldi b=Paolo f=1948-.... c=mathématicien 4=070
+9782705664251 PPN ['055932150']
+https://www.sudoc.fr/055932150.xml
+010 a=978-2-7056-6425-1 b=br.
+010 a=2-7056-6425-4 b=br. d=180 FRF / 27,44 EUR
+073 a=9782705664251
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Martingales et chaînes de Markov e=théorie élémentaire et exercices corrigés f=Paolo Baldi, Laurent Mazliak, Pierre Priouret
+205 a=Nouvelle édition revue et augmentée
+214 a=Paris c=Hermann d=DL 2001
+305 a=Autres tirages :  2007, 2008
+452 0=178535184 t=Martingales et chaînes de Markov o=théorie élémentaire et exercices corrigés f=Paolo Baldi, Laurent Mazliak, Pierre Priouret d=2014 c=Paris n=Hermann y=978-2-7056-8567-6
+700 3=050233505 a=Baldi b=Paolo f=1948-.... c=mathématicien 4=070
+701 3=034082638 a=Mazliak b=Laurent f=1964-.... c=mathématicien 4=070
+701 3=050129201 a=Priouret b=Pierre f=1939-2026 c=mathématicien 4=070
+9782705652388 PPN ['005990432', '271257989']
+https://www.sudoc.fr/005990432.xml
+010 a=2-7056-5238-8
+073 a=9782705652388
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=L'enseignement de la géométrie f=Gustave Choquet,...
+214 a=Paris c=Hermann d=DL 1964
+305 a=Autres tirages : 1966, 1971
+700 3=031661955 a=Choquet b=Gustave f=1915-2006 c=mathématicien 4=070
+https://www.sudoc.fr/271257989.xml
+010 a=2-7056-5238-8
+200 a=L'enseignement de la géométrie f=Gustave Choquet
+214 a=Paris c=Hermann d=1971
+700 3=031661955 a=Choquet b=Gustave f=1915-2006 c=mathématicien 4=070
+9782853947251 PPN ['003441059']
+https://www.sudoc.fr/003441059.xml
+010 a=2-85394-725-4 b=br. d=125 F
+073 a=9782853947251
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Précis de mathématiques h=Tome 2 i=Algèbre 2 e=classes préparatoires, premier cycle universitaire f=par Daniel Guinin,... François Aubonnet,... Bernard Joppin,...
+205 a=3e édition
+214 a=Rosny c=Bréal d=DL 1994
+700 3=028601971 a=Guinin b=Daniel f=19..-.... 4=070
+701 3=028743318 a=Aubonnet b=François f=19..-.... 4=070
+701 3=028741943 a=Joppin b=Bernard 4=070

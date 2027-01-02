@@ -1,0 +1,25 @@
+{'book_id': 2224, 'title': 'Martingales et chaînes de Markov', 'subtitle': None, 'authors': 'Paolo BALDI; Laurent MAZLIAK; Pierre PRIOURET', 'publisher': 'Hermann', 'edition_label': '3e tirage', 'volume': None, 'publication_year': 2008, 'language': None, 'isbn': None, 'subject': 'Martingales; Markov chains; stochastic processes', 'notes': 'Third printing, not necessarily third edition.\nMerged duplicate book(s): 18, 3179.'}
+9782705664251 ['055932150']
+010 a=978-2-7056-6425-1 | b=br.
+010 a=2-7056-6425-4 | b=br. | d=180 FRF / 27,44 EUR
+073 a=9782705664251
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Martingales et chaînes de Markov | e=théorie élémentaire et exercices corrigés | f=Paolo Baldi, Laurent Mazliak, Pierre Priouret
+205 a=Nouvelle édition revue et augmentée
+214 a=Paris | c=Hermann | d=DL 2001
+215 a=1 vol. (VI-222 p.) | d=22 cm
+305 a=Autres tirages :  2007, 2008
+452 0=178535184 | t=Martingales et chaînes de Markov | o=théorie élémentaire et exercices corrigés | f=Paolo Baldi, Laurent Mazliak, Pierre Priouret | d=2014 | c=Paris | n=Hermann | y=978-2-7056-8567-6
+700 3=050233505 | a=Baldi | b=Paolo | f=1948-.... | c=mathématicien | 4=070
+701 3=034082638 | a=Mazliak | b=Laurent | f=1964-.... | c=mathématicien | 4=070
+701 3=050129201 | a=Priouret | b=Pierre | f=1939-2026 | c=mathématicien | 4=070
+9782705663827 ['045157154']
+010 a=2-7056-6382-7 | b=br. | d=180 FRF
+073 a=9782705663827
+183 6=z01 | a=nga | 2=RDAfrCarrier
+200 a=Martingales et chaînes de Markov | f=Laurent Mazliak, Pierre Priouret, Paolo Baldi
+214 a=Paris | c=Hermann | d=DL 1998
+215 a=1 volume (VIII-215 pages) | c=illustrations | d=22 cm
+700 3=034082638 | a=Mazliak | b=Laurent | f=1964-.... | c=mathématicien | 4=070
+701 3=050129201 | a=Priouret | b=Pierre | f=1939-2026 | c=mathématicien | 4=070
+701 3=050233505 | a=Baldi | b=Paolo | f=1948-.... | c=mathématicien | 4=070
