@@ -1,0 +1,3 @@
+- 2027-01-02 12:33:04 UTC — screen_427_french.py produced 430 candidate fields. Original Scribd row38, Lamboley p536 Nou06, Rennes A26 and NewMegaMaths row128 exact title and edition/printing corroborated. Independent parent 31 national searches, one exact new 305 qualifier.
+- Final four-field freeze canonical 19de41b7948951eda1c7277353d5f18557cabe99da2466148ed336d0386d5e78; CSV5e72a69df5d51ef8f07aab8c1ff88a7c95cb11a955277789e9c176904be2f04a; queue9e91af0c213f636ecece8b05799c04ff71ec44d30b0fd86c3ea77163f8e12c48. Builder and queue verification exit0.
+- Standalone PostgreSQL17.12 validation exit0, see 427_metadata_execution.md and 427_metadata_test.txt.

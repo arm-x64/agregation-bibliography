@@ -1,0 +1,349 @@
+1500 9782225831096
+PPN ['008268231']
+https://www.sudoc.fr/008268231.xml
+010 a=2-225-83109-2 b=br. d=25,90 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de mathématiques pour l'agrégation i=Algèbre 1 f=Serge Francinou,... Hervé Gianella,... g=préface de Daniel Perrin,...
+214 a=Paris c=Masson d=DL 1997
+700 3=035300345 a=Francinou b=Serge f=19..-.... 4=070
+701 3=035300353 a=Gianella b=Hervé f=19..-.... 4=070
+702 3=027066657 a=Perrin b=Daniel f=1946-.... c=mathématicien 4=080
+---
+1841 9782225810879
+PPN ['001325213']
+https://www.sudoc.fr/001325213.xml
+010 a=2-225-81087-7 b=br. d=120 FRF
+010 a=978-2-225-81087-9 b=br.
+101 a=fre e=fre e=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Langages algébriques f=J.-M. Autebert,...
+214 a=Paris [etc.] c=Masson d=1987
+700 3=026697246 a=Autebert b=Jean-Michel 4=070
+---
+1857 9782225820915
+PPN ['001662465']
+https://www.sudoc.fr/001662465.xml
+010 a=2-225-82091-0 b=rel. d=198 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Lambda-calcul e=types et modèles f=Jean-Louis Krivine,...
+214 a=Paris a=Milan a=Barcelone [etc.] c=Masson d=1990
+700 3=030156149 a=Krivine b=Jean-Louis f=1939-.... 4=070
+---
+1936 9782225852312
+PPN ['003883744']
+https://www.sudoc.fr/003883744.xml
+010 a=2-225-85231-6 b=br. d=160 F
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Problèmes d'analyse pour l'agrégation e=corrigés des sujets de 1986 à 1995 f=Jacques Vauthier,... Jean-Jacques Prat,...
+214 a=Paris a=Milan a=Barcelone c=Masson d=DL 1996
+700 3=027178706 a=Vauthier b=Jacques f=19..-.... 4=070
+701 3=027081974 a=Prat b=Jean-Jacques f=194.-2026 4=070
+---
+2396 9782225813146
+PPN ['001244612']
+https://www.sudoc.fr/001244612.xml
+010 a=2-225-81314-0 b=br. d=95 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre e=exercices avec solutions f=E. Ramis,... Cl. Deschamps,... J. Odoux,...
+214 a=Paris a=Milan a=Barcelone c=Masson d=1988
+305 a=Autre tirage : 1992
+700 3=02861903X a=Ramis b=Edmond f=1918-1996 4=070
+701 3=026826623 a=Deschamps b=Claude f=1941-2022 4=070
+701 3=028619005 a=Odoux b=Jacques 4=070
+---
+2406 9782225829512
+PPN ['004405072']
+https://www.sudoc.fr/004405072.xml
+010 a=2-225-82951-9 b=br. d=195 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse pour l'agrégation interne f=André Avez,...
+214 a=Paris c=Masson d=DL 1998
+700 3=028274229 a=Avez b=André f=1930-2017 c=mathématicien 4=070
+---
+2452 9782225806681
+PPN ['00096154X']
+https://www.sudoc.fr/00096154X.xml
+010 a=2-225-80668-3 b=br. d=55 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Topologie e=avec exercices f=Hervé Lehning,...
+214 a=Paris a=New York a=Barcelone c=Masson d=1985
+700 3=028278224 a=Lehning b=Hervé f=1948-2022 4=070
+---
+2453 9782225808760
+PPN ['001146041']
+https://www.sudoc.fr/001146041.xml
+010 a=2-225-80876-7 b=br. d=69 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Dérivation e=avec exercices f=Hervé Lehning,... Daniel Jakubowicz,...
+214 a=Paris a=New York a=Barcelone c=Masson d=DL 1986
+700 3=028278224 a=Lehning b=Hervé f=1948-2022 4=070
+701 3=095184570 a=Jakubowicz b=Daniel 4=070
+---
+2454 9782225806797
+PPN ['000961558']
+https://www.sudoc.fr/000961558.xml
+010 a=2-225-80679-9 b=br.  d=55 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Intégration et sommation e=avec exercices f=Hervé Lehning,...
+214 a=Paris a=New York a=Barcelone c=Masson d=1985
+700 3=028278224 a=Lehning b=Hervé f=1948-2022 4=070
+---
+2455 9782225808784
+PPN ['001106279']
+https://www.sudoc.fr/001106279.xml
+010 a=2-225-80878-3 b=br. d=69 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse en dimension finie e=avec exercices f=Hervé Lehning,...
+214 a=Paris a=New York a=Barcelone c=Masson d=1986
+700 3=028278224 a=Lehning b=Hervé f=1948-2022 4=070
+---
+2456 9782225812262
+PPN ['001261916']
+https://www.sudoc.fr/001261916.xml
+010 a=2-225-81226-8 b=br. d=99 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse fonctionnelle e=avec exercices f=Hervé Lehning,...
+214 a=Paris a=Milan a=Barcelone c=Masson d=DL 1988
+700 3=028278224 a=Lehning b=Hervé f=1948-2022 4=070
+---
+2475 9782225441875
+PPN ['000573108']
+https://www.sudoc.fr/000573108.xml
+010 a=2-225-44187-1 b=rel. d=75 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours d'algèbre e=avec énoncés, 40 exercices, 300 problèmes f=par J. Querré,...
+214 a=Paris a=New York a=Barcelone c=Masson d=1976
+700 3=083443991 a=Querré b=Julien 4=070
+---
+2487 9782225843846
+PPN ['00341793X']
+https://www.sudoc.fr/00341793X.xml
+010 a=2-225-84384-8 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algorithmique numérique et Ada f=Jean-Etienne Rombaldi,...
+214 a=Paris a=Milan a=Barcelone c=Masson d=1994
+300 a=Avec programme Ada sur disquette
+700 3=031770290 a=Rombaldi b=Jean-Étienne f=19..-.... c=mathématicien 4=070
+---
+2488 9782225852213
+PPN ['003884686']
+https://www.sudoc.fr/003884686.xml
+010 a=2-225-85221-9 b=br. d=135 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Problèmes corrigés d'analyse numérique f=Jean-Étienne Rombaldi,...
+214 a=Paris a=Milan a=Barcelone c=Masson d=DL 1996
+700 3=031770290 a=Rombaldi b=Jean-Étienne f=19..-.... c=mathématicien 4=070
+---
+2505 9782225827334
+PPN ['002596555']
+https://www.sudoc.fr/002596555.xml
+010 a=2-225-82733-8 b=br. d=240 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Mathématiques générales pour l'agrégation f=Patrice Tauvel,...
+214 a=Paris a=Milan a=Barcelone [etc.] c=Masson d=DL 1992
+305 a=Autres tirages : 1993, 1995 (3e tirage corrigé)
+700 3=029307074 a=Tauvel b=Patrice f=1950-2023 c=mathématicien 4=070
+---
+2506 9782225831140
+PPN ['004373235']
+https://www.sudoc.fr/004373235.xml
+010 a=2-225-83114-9 b=broché d=245 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie pour l'agrégation interne f=Patrice Tauvel,...
+214 a=Paris a=Milan a=Barcelone c=Masson d=DL 1997
+700 3=029307074 a=Tauvel b=Patrice f=1950-2023 c=mathématicien 4=070
+---
+2515 9782225848841
+PPN ['003749517']
+https://www.sudoc.fr/003749517.xml
+010 a=978-2-225-84884-1 b=br. d=250 FRF
+010 a=2-225-84884-X b=br. d=250 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Éléments d'analyse pour l'agrégation f=Claude Zuily,... Hervé Queffélec,...
+214 a=Paris a=Milan a=Barcelone c=Masson d=DL 1995
+305 a=Autre tirage : 1996
+700 3=031769101 a=Zuily b=Claude f=1945-.... c=mathématicien 4=070
+701 3=034295100 a=Queffélec b=Hervé f=19..-.... c=mathématicien 4=070
+---
+2564 9782225826320
+PPN ['002676494']
+https://www.sudoc.fr/002676494.xml
+010 a=2-225-82632-3 b=br. d=120 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Calculabilité et décidabilité e=une introduction f=J.-M. Autebert,...
+214 a=Paris a=Milan a=Barcelone [etc.] c=Masson d=1992
+700 3=026697246 a=Autebert b=Jean-Michel 4=070
+---
+2565 9782225840012
+PPN ['003326217']
+https://www.sudoc.fr/003326217.xml
+010 a=2-225-84001-6 b=br. d=165 FRF
+101 a=fre e=fre e=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Théorie des langages et des automates f=Jean-Michel Autebert,...
+214 a=Paris c=Milan c=Barcelone c=Masson d=1994
+700 3=026697246 a=Autebert b=Jean-Michel 4=070
+---
+2766 9782225821042
+PPN ['00168633X']
+https://www.sudoc.fr/00168633X.xml
+010 a=2-225-82104-6 b=rel. d=200 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Logique, réduction, résolution f=René Lalement,... g=préface de Michel Demazure
+214 a=Paris a=Milan a=Barcelone [etc.] c=Masson d=1990
+700 3=03021033X a=Lalement b=René f=19..-.... c=mathématicien 4=070
+702 3=026823209 a=Demazure b=Michel f=1937-.... 4=080
+---
+2870 9782225847561
+PPN ['003521028']
+https://www.sudoc.fr/003521028.xml
+010 a=2-225-84756-8 b=br. d=150 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de mathématiques pour l'agrégation i=Algèbre 3 f=Jean-François Ruaud, André Warusfel,...
+214 a=Paris a=Milan a=Barcelone c=Masson d=1995
+700 3=057239584 a=Ruaud b=Jean-François 4=070
+701 3=027193187 a=Warusfel b=André f=1936-2016 c=mathématicien 4=070
+---
+959 9782100057351
+PPN ['068742800']
+https://www.sudoc.fr/068742800.xml
+010 a=978-2-1008-2182-2 b=br.
+010 a=978-2-1000-5735-1 b=br. d=25 EUR
+010 a=2-1000-5735-9
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Éléments de distributions et d'équations aux dérivées partielles e=cours et problèmes résolus f=Claude Zuily,...
+214 a=Paris c=Dunod d=DL 2002
+214 a=Liège (Belgique) c=SNEL S.A.
+305 a=Autres tirages : 2006, 2010, 2013, 2015, 2018, 2021
+700 3=031769101 a=Zuily b=Claude f=1945-.... c=mathématicien 4=070
+---
+1064 9782100494989
+PPN ['098811878']
+https://www.sudoc.fr/098811878.xml
+010 a=2-10-049498-8 b=br. d=23 EUR
+010 a=978-2-10-049498-9 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre pour la licence 3 e=groupes, anneaux, corps f=Jean-Jacques Risler,... Pascal Boyer,...
+214 a=Paris c=Dunod
+214 d=C 2006
+700 3=030709792 a=Risler b=Jean-Jacques f=1940-2016 c=mathématicien 4=070
+701 3=098849875 a=Boyer b=Pascal f=1970-.... c=mathématicien 4=070
+---
+1071 9782100045310
+PPN ['055763235']
+https://www.sudoc.fr/055763235.xml
+010 a=2-10-004531-8 b=br. d=185 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Mathématiques pour la licence h=[3] i=Topologie et analyse e=cours et exercices avec solutions f=Georges Skandalis,... g=ouvrage dirigé par Michel Zisman,...
+214 a=Paris c=Dunod d=DL 2001
+700 3=031721486 a=Skandalis b=Georges f=1955-.... c=mathématicien 4=070
+701 3=027204138 a=Zisman b=Michel f=1928-2023 c=mathématicien 4=651
+---
+1073 9782100049110
+PPN ['054396611']
+https://www.sudoc.fr/054396611.xml
+010 a=2-10-004911-9 b=br. d=178 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre générale e=350 méthodes, 400 exercices corrigés e=1re et 2e années toutes filières f=Eric Sorosina,... Paul Métier,... g=préface par Jean-Marie Monier
+214 a=Paris c=Dunod d=DL 2001
+700 3=048655333 a=Sorosina b=Éric f=19..-.... 4=070
+701 3=055382967 a=Métier b=Paul f=19..-.... 4=070
+702 3=028738810 a=Monier b=Jean-Marie f=19..-.... 4=080
+---
+1082 9782100045921
+PPN ['048342300']
+https://www.sudoc.fr/048342300.xml
+010 a=2-10-004592-X b=Br. d=235 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours de géométrie e=agrégation de mathématiques f=Patrice Tauvel
+214 a=Paris c=Dunod
+214 d=C 2000
+700 3=029307074 a=Tauvel b=Patrice f=1950-2023 c=mathématicien 4=070
+---
+1083 9782100045907
+PPN ['046649166']
+https://www.sudoc.fr/046649166.xml
+010 a=2-10-004590-3 b=br. d=215 F
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours d'algèbre e=agrégation de mathématiques f=Patrice Tauvel
+214 a=Paris c=Dunod d=DL 1999
+700 3=029307074 a=Tauvel b=Patrice f=1950-2023 c=mathématicien 4=070
+---
+1158 9782100059409
+PPN ['066983622']
+https://www.sudoc.fr/066983622.xml
+010 a=2-10-005940-8 b=br. d=23,90 EUR
+101 a=fre f=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=La planète R e=voyage au pays des nombres réels f=Hassan Boualem, Robert Brouzet
+214 a=Paris c=Dunod d=DL 2002
+700 3=067206816 a=Boualem b=Hassan f=19..-.... 4=070
+701 3=055316271 a=Brouzet b=Robert f=1960-.... c=enseignant-chercheur en mathématiques 4=070
+---
+1460 9782100500741
+PPN ['108866017', '123281342']
+https://www.sudoc.fr/108866017.xml
+010 a=978-2-1005-0074-1 b=br.
+010 a=2-10-050074-0 b=br. d=27 EUR
+010 a=978-2-10-081085-7 b=br. b=2020
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse complexe pour la licence 3 e=cours et exercices corrigés f=Patrice Tauvel,...
+214 a=Paris c=Dunod d=DL 2006
+305 a=Autres tirages : 2009, 2011, 2018, 2020, 2021, 2023
+700 3=029307074 a=Tauvel b=Patrice f=1950-2023 c=mathématicien 4=070
+https://www.sudoc.fr/123281342.xml
+010 a=2-100-50074-0
+010 a=978-2-10-052778-6
+101 a=fre 2=639-2
+183 6=z01 a=ceb 2=RDAfrCarrier
+200 a=Analyse complexe pour la licence 3 e=cours et exercices corrigés f=Patrice Tauvel,...
+214 a=Paris c=Dunod d=2011
+700 3=029307074 a=Tauvel b=Patrice f=1950-2023 c=mathématicien 4=070
+---
+1479 9782100045563
+PPN ['047869399']
+https://www.sudoc.fr/047869399.xml
+010 a=2-10-004556-3 b=br d=31,50 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Thèmes de géométrie e=groupes en situation géométrique f=Michel Alessandri,...
+214 a=Paris c=Dunod d=DL 1999
+700 3=050757717 a=Alessandri b=Michel f=1962-2023 4=070
+---
+1846 9782100515882
+PPN ['121334961']
+https://www.sudoc.fr/121334961.xml
+010 a=978-2-10-051588-2 b=br. d=25 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Calculateurs, calculs, calculabilité f=Olivier Ridoux,... Gilles Lesventes,...
+214 a=Paris c=Dunod d=DL 2008
+700 3=031550231 a=Ridoux b=Olivier f=1959-.... 4=070
+701 3=121442314 a=Lesventes b=Gilles 4=070
+---
