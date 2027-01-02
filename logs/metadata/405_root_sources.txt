@@ -1,0 +1,7 @@
+228 agreg-maths.fr__livres.csv 228 {'title': "Introduction à l'informatique théorique: calculabilité & complexité", 'author': 'Arto Salomaa', 'publisher': '', 'year': ''}
+681 agreg.org__data__uploads__rapports__rapport_2026.csv 206 {}
+789 agreg.org__data__uploads__rapports__rapport_2026.csv 292 {}
+849 agreg.org__data__uploads__rapports__rapport_2026.csv 343 {}
+1381 animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv 8 {'title': 'Algèbre et géométrie linéaires', 'author': 'Alexei Kostrikin; Youri Manin', 'publisher': '', 'year': '', 'edition': ''}
+2032 mdupuy.pages.math.cnrs.fr__agreg-option-B-website.csv 3 {'title': 'Introduction à Scilab', 'author': 'Jean-Philippe Chancelier; François Delebecque; Christian Gomez; Michel Goursat; Ramine Nikoukhah; Serge Steer', 'publisher': 'Springer', 'year': '2001', 'edition': ''}
+2732 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 8 {'title': 'Problèmes pour mathématiciens petits et grands', 'author': 'HALMOS P.', 'publisher': 'Cassini'}

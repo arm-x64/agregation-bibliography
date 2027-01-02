@@ -1,0 +1,26 @@
+agregation-enriched-2320-404.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/405_metadata.inc:46: ERROR:  405 metadata: identity or provenance mismatch
+psql:sql/data/405_metadata.inc:46: ERROR:  405 metadata: identity or provenance mismatch
+psql:sql/data/405_metadata.inc:86: ERROR:  405 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/405_metadata.inc:86: ERROR:  405 metadata: unexpected old values, entire batch cancelled
+161|||1st edition
+228|9782200210632|1989|Traduction de l’édition anglaise de 1985
+284||2007|1st edition
+681|9782842250232|2000|Traduction de la 2e édition russe corrigée (1985)
+849|9782842250676|2007|Traduction de l’édition anglaise de 1994
+2192|||1st edition
+2647||1993|
+2732|9782842250126|2000|Traduction de l’édition anglaise de 1991
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/405_metadata.inc:86: ERROR:  405 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/405_metadata.inc:86: ERROR:  405 metadata: unexpected old values, entire batch cancelled
+405 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped

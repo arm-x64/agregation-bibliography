@@ -1,0 +1,11 @@
+161 agreg-maths.fr__livres.csv 161 {'title': 'Recursively enumerabl sets and degrees', 'author': 'Soar', 'publisher': '', 'year': ''}
+284 agreg-maths.fr__livres.csv 284 {'title': 'Semantics with Applications: An Appetizer', 'author': 'H. R. Nielson, F. Nielson', 'publisher': '', 'year': ''}
+2213 perso.ens-rennes.fr__pierre.le-barbenchon__ref.csv 24 {'title': 'Sémantique', 'author': 'Nielson et Nielson', 'publisher': ''}
+2192 nthiery.github.io__agregation.csv 22 {'title': 'Theory of Linear and Integer Programming', 'author': 'Schrijver', 'publisher': '', 'year': '', 'edition': ''}
+2545 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv 15 {'title': 'Modern compiler implementation in C', 'author': 'APPLE A.W.', 'publisher': 'Cambridge'}
+2546 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv 16 {'title': 'Modern compiler implementation in Java', 'author': 'APPLE A.W.', 'publisher': 'Cambridge'}
+2547 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv 17 {'title': 'Modern compiler implementation in ML', 'author': 'APPLE A.W.', 'publisher': 'Cambridge'}
+2647 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv 9 {'title': 'Complexité et décidabilité', 'author': 'DEHORNOY P.', 'publisher': 'Springer'}
+2740 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 16 {'title': 'Applied and computational analysis, tome 1', 'author': 'HENRICI P.', 'publisher': 'Wiley'}
+2741 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 17 {'title': 'Applied and computational analysis, tome 2', 'author': 'HENRICI P.', 'publisher': 'Wiley'}
+2742 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 18 {'title': 'Applied and computational analysis, tome 3', 'author': 'HENRICI P.', 'publisher': 'Wiley'}

@@ -1,0 +1,105 @@
+2732 9782842250126
+PPN ['051683636']
+https://www.sudoc.fr/051683636.xml
+010 a=2-84225-012-5 b=br. d=15 EUR
+101 a=fre c=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Problèmes pour mathématiciens, petits et grands f=Paul Halmos g=traduction Catherine Bellaïche
+214 a=Paris c=Cassini d=DL 2000
+305 a=Autres tirages : 2001
+454 t=Problems for mathematicians, young and old
+700 3=031607969 a=Halmos b=Paul Richard f=1916-2006 c=mathématicien 4=070
+701 3=069687986 a=Bellaïche b=Catherine f=19..-.... 4=730
+702 1=35 a=Halmos b=Paul Richard
+---
+849 9782842250676
+PPN ['122088964']
+https://www.sudoc.fr/122088964.xml
+010 a=978-2-84225-067-6 b=br. d=28 EUR
+101 a=fre b=eng c=rus 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Problèmes et théorèmes d'algèbre linéaire f=Victor Prasolov g=traduit de l'anglais par Éric Kouris
+214 a=Paris c=Cassini d=DL 2007
+304 a=Traduit de : "Problems and theorems in linear algebra"
+454 t=Problems and theorems in linear algebra
+700 3=07133517X a=Prasolov b=Viktor Vasil'evich f=1956-.... 4=070
+701 3=122091752 a=Kouris b=Éric f=1967-.... 4=730
+---
+789 9782842251246
+PPN ['150888198']
+https://www.sudoc.fr/150888198.xml
+010 a=978-2-84225-124-6 b=br. d=38 EUR
+101 a=fre c=rus 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Problèmes d'analyse réelle f=Boris M. Makarov, Maria G. Goluzina, Andreï A. Lodkin... [et autres] g=traduit du russe par Éric Kouris
+214 a=Paris c=Cassini d=DL 2010
+304 a=Traduit de : "Izbrannye zadachi po veshchestvennomu analizu"
+454 t=Izbrannye zadachi po veshchestvennomu analizu
+700 3=159302358 a=Makarov b=Boris M. f=1932-2020 c=mathématicien 4=070
+701 3=159302579 a=Goluzina b=Maria G. f=19..-.... 4=070
+701 3=159302773 a=Lodkin b=Andreï A. f=1945-.... 4=070
+701 3=122091752 a=Kouris b=Éric f=1967-.... 4=730
+---
+681 9782842250232
+PPN ['051190249']
+https://www.sudoc.fr/051190249.xml
+010 a=2-84225-023-0 b=br. d=10 EUR
+101 a=fre c=rus 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Histoires de mathématiciens et de physiciens f=Simon Gindikin g=traduit du russe par Jean-Michel Kantor
+214 a=Paris c=Cassini d=DL 2000
+305 a=La 1re éd. française est parue chez Diderot éditeur, Arts et Sciences sous le titre "Horloges, pendules et mécanique céleste"
+454 0=029733375 t=Rasskazy o fizikakh i matematikakh f=S.G. Gindikin e=Izd. 2-e, ispr. c=Moskva n=Nauka d=1985 p=1 vol. (189 p.) s=Bibliotechka "Kvant
+700 3=031609007 a=Gindikin b=Semen Grigorʹevič f=1937-.... 4=070
+701 3=026945126 a=Kantor b=Jean-Michel f=19..-.... c=mathématicien 4=730
+---
+1381 9782842252540
+PPN ['254299725']
+https://www.sudoc.fr/254299725.xml
+010 a=978-2-84225-254-0 b=br. d=28 EUR
+101 a=fre c=rus 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre et géométrie linéaires f=A. I. Kostrikin, Y. I. Manin g=traduit du russe par Marc-Henri Dehon
+214 a=Paris c=Cassini d=DL 2021
+454 t=Lineinaya algebra i geometriya
+700 3=05688432X a=Kostrikin b=Aleksei Ivanovich f=1929-2000 4=070
+701 3=058586407 a=Manin b=Ûrij Ivanovič f=1937-2023 4=070
+701 3=254619118 a=Dehon b=Marc-Henri 4=730
+---
+228 9782200210632
+PPN ['001509055']
+https://www.sudoc.fr/001509055.xml
+010 a=2-200-21063-9 b=br. d=320 F
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Introduction à l'informatique théorique e=Calculabilité et complexité f=Arto Salomaa,... g=trad. de l'anglais par Aline Deruyver...
+214 a=Paris c=Armand Colin d=DL 1989
+454 t=Computation and automata
+700 3=029860261 a=Salomaa b=Arto f=1934-2025 4=070
+701 3=077748700 a=Deruyver b=Aline f=19..-.... 4=730
+---
+2032 9782287597312
+PPN ['060275480', '257340653']
+https://www.sudoc.fr/060275480.xml
+010 a=2-287-59731-X b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Introduction à SCILAB f=J.-P. Chancelier, F. Delebecque, C. Gomez... [et al.]
+214 a=Paris a=Berlin a=Heidelberg [etc.] c=Springer d=DL 2001
+300 a=Le cédérom contient une version complète du logiciel Scilab pour les systèmes d'exploitation PC (Windows et Linux) et Unix" .
+305 a=Autre tirage : 2004
+700 3=060275596 a=Chancelier b=Jean-Philippe 4=070
+701 3=06027574X a=Delebecque b=François 4=070
+701 3=026896540 a=Gomez b=Claude 4=070
+https://www.sudoc.fr/257340653.xml
+010 a=2-287-59731-X d=250 F
+101 a=fre 2=639-2
+200 a=Introduction à SCILAB f=J.-P. Chancelier, F. Delebecque, C. Gomez...  [et al.], aut.
+214 a=[Paris] c=[Springer-Verlag]
+214 d=C 2002
+300 a=Configuration requise non précisée
+300 a=Cop. 2002
+702 R=FRBNF15099380 a=Chancelier b=Jean-Philippe f=1960-.... 4=070
+702 R=FRBNF11899305 a=Delebecque b=François f=1948-.... 4=070
+702 3=026896540 a=Gomez b=Claude 4=070
+---
