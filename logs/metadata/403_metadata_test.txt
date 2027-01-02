@@ -1,0 +1,25 @@
+agregation-enriched-2320-402.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/403_metadata.inc:46: ERROR:  403 metadata: identity or provenance mismatch
+psql:sql/data/403_metadata.inc:46: ERROR:  403 metadata: identity or provenance mismatch
+psql:sql/data/403_metadata.inc:86: ERROR:  403 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/403_metadata.inc:86: ERROR:  403 metadata: unexpected old values, entire batch cancelled
+546|9782916352312|2013|1re édition
+547||2015|1re édition
+548|9782916352435|2015|1re édition
+707|9780198532644|1986|1re édition
+729|9782711771691|2005|Traduction de la 1re édition originale anglaise
+851|9780521375160|1989|1re édition (version Pascal)
+1388|||1re édition
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/403_metadata.inc:86: ERROR:  403 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/403_metadata.inc:86: ERROR:  403 metadata: unexpected old values, entire batch cancelled
+403 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped

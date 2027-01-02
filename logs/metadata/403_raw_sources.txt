@@ -1,0 +1,28 @@
+280 agreg-maths.fr__livres.csv 280 {'title': 'Topologie générale et analyse fonctionnelle', 'author': 'Laurent Schwartz', 'publisher': '', 'year': ''}
+546 agreg-maths.fr__livres.csv 34 {'title': 'Histoires hédonistes de groupes et géométries, Tome 1', 'author': 'Caldero, Germoni', 'publisher': '', 'year': ''}
+546 agreg.org__data__uploads__rapports__rapport_2026.csv 82 {}
+546 agregmaster.fr__blog__bibliographie-ideale-agregation.csv 4 {'title': 'Histoire hédoniste de groupes et de géométries, tome 1', 'author': 'Caldero; Germoni', 'publisher': '', 'year': '', 'edition': ''}
+546 antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_devs.csv 21 {'title': 'Histoires hédonistes de groupes et de géométries : Tome 1', 'author': 'P. Caldero; J. Germoni', 'publisher': 'Calvage & Mounet', 'year': '2013', 'edition': ''}
+546 antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_lecons.csv 15 {'title': 'Histoires hédonistes de groupes et de géométries : Tome 1', 'author': 'P. Caldero; J. Germoni', 'publisher': 'Calvage & Mounet', 'year': '2013', 'edition': ''}
+546 coindesmaths.fr__files__agreg__livre.csv 11 {'title': 'Histoires hédonistes de groupes et de géométries 1', 'author': 'P. Caldero; J. Germoni', 'publisher': 'Calvage & Mounet', 'year': '2013', 'edition': ''}
+546 riche.perso.math.cnrs.fr__livres.csv 3 {'title': 'Histoires hédonistes de groupes et de géométries, tome 1', 'author': 'P. Caldero; J. Germoni', 'publisher': 'Calvage & Mounet', 'year': '', 'edition': ''}
+546 sites.google.com__site__lauragaymath__agregation__bibliographie.csv 54 {'title': 'Histoires hédonistes de groupes et de géométries : tome 1', 'author': 'Caldero; Germoni', 'publisher': '', 'year': '', 'edition': ''}
+547 agreg.org__data__uploads__rapports__rapport_2026.csv 82 {}
+548 agreg-maths.fr__livres.csv 35 {'title': 'Histoires hédonistes de groupes et géométries, Tome 2', 'author': 'Caldero, Germoni', 'publisher': '', 'year': ''}
+548 agreg.org__data__uploads__rapports__rapport_2026.csv 83 {}
+548 agregmaster.fr__blog__bibliographie-ideale-agregation.csv 5 {'title': 'Histoire hédoniste de groupes et de géométries, tome 2', 'author': 'Caldero; Germoni', 'publisher': '', 'year': '', 'edition': ''}
+548 coindesmaths.fr__files__agreg__livre.csv 12 {'title': 'Histoires hédonistes de groupes et de géométries 2', 'author': 'P. Caldero; J. Germoni', 'publisher': 'Calvage & Mounet', 'year': '2015', 'edition': ''}
+548 riche.perso.math.cnrs.fr__livres.csv 4 {'title': 'Histoires hédonistes de groupes et de géométries, tome 2', 'author': 'P. Caldero; J. Germoni', 'publisher': 'Calvage & Mounet', 'year': '', 'edition': ''}
+1331 agregmaths.free.fr__page=livres.csv 1 {'title': 'Histoires hédonistes de groupes et de géométries', 'author': 'Philippe Caldero; Jérôme Germoni', 'publisher': 'Calvage & Mounet', 'year': '', 'edition': ''}
+1331 github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv 66 {'title': 'Histoires hédonistes de groupes et de géométries', 'author': 'Caldero; Germoni', 'publisher': '', 'year': '', 'edition': ''}
+1388 animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv 15 {'title': 'Histoires hédonistes de groupes et de géométrie', 'author': 'Philippe Caldero; Jérôme Germoni', 'publisher': '', 'year': '', 'edition': ''}
+1388 jill-jenn.net___static__dog.csv 5 {'title': 'Histoires hédonistes de groupes et de géométrie', 'author': 'Caldero, Philippe et Jérôme Germoni', 'publisher': 'Calvage & Mounet'}
+1877 github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv 150 {'title': 'Term rewriting and all that', 'author': '', 'publisher': '', 'year': '', 'edition': ''}
+2028 maths.ac-noumea.nc__IMG__pdf__bibliographie-agreg-int-maths.csv 27 {'title': 'Exercices de mathématiques : Oraux X-ENS Analyse 3', 'author': 'S. Francinou; H. Gianella; S. Nicolas', 'publisher': '', 'year': '', 'edition': ''}
+2246 riche.perso.math.cnrs.fr__livres.csv 15 {'title': 'Exercices corrigés d’analyse fonctionnelle', 'author': 'G. Lacombe; D. Massat', 'publisher': 'Dunod', 'year': '', 'edition': ''}
+2316 agreg-maths.fr__livres.csv 116 {'title': 'Groupes de Lie classiques', 'author': 'Mneimné, Testard', 'publisher': '', 'year': ''}
+2316 sites.google.com__site__lauragaymath__agregation__bibliographie.csv 62 {'title': 'Groupes de Lie classiques', 'author': 'Mneimné; Testard', 'publisher': '', 'year': '', 'edition': ''}
+707 agreg.org__data__uploads__rapports__rapport_2026.csv 223 {}
+729 agreg.org__data__uploads__rapports__rapport_2026.csv 243 {}
+729 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 24 {'title': 'Une initiation aux probabilités (Trad. R. Mansuy)', 'author': 'ISAAC R.', 'publisher': 'Vuibert-Springer'}
+851 agreg.org__data__uploads__rapports__rapport_2026.csv 345 {}

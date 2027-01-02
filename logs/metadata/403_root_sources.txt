@@ -1,0 +1,19 @@
+452 agreg.org__data__uploads__rapports__rapport_2026.csv 8 {}
+452 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv 5 {'title': 'Automatic sequences theory, applications, generalizations', 'author': 'ALLOUCHE J. P., SHALLIT J.', 'publisher': 'Cambridge'}
+680 agreg.org__data__uploads__rapports__rapport_2026.csv 205 {}
+680 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv 66 {'title': "Petits problèmes d'analyse", 'author': 'GHIDAGLIA J.M.', 'publisher': 'Springer'}
+707 agreg.org__data__uploads__rapports__rapport_2026.csv 223 {}
+729 agreg.org__data__uploads__rapports__rapport_2026.csv 243 {}
+729 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 24 {'title': 'Une initiation aux probabilités (Trad. R. Mansuy)', 'author': 'ISAAC R.', 'publisher': 'Vuibert-Springer'}
+851 agreg.org__data__uploads__rapports__rapport_2026.csv 345 {}
+1075 agreg.org__data__uploads__rapports__rapport_2026.csv 406 {}
+1077 agreg.org__data__uploads__rapports__rapport_2026.csv 406 {}
+1078 agreg.org__data__uploads__rapports__rapport_2026.csv 406 {}
+1529 agreg-maths.fr__livres.csv 163 {'title': 'Complex analysis', 'author': 'Stein, Shakarchi', 'publisher': '', 'year': ''}
+1529 antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_lecons.csv 54 {'title': 'Complex Analysis', 'author': 'E. Stein; R. Shakarchi', 'publisher': 'Princeton University Press', 'year': '2003', 'edition': ''}
+2032 mdupuy.pages.math.cnrs.fr__agreg-option-B-website.csv 3 {'title': 'Introduction à Scilab', 'author': 'Jean-Philippe Chancelier; François Delebecque; Christian Gomez; Michel Goursat; Ramine Nikoukhah; Serge Steer', 'publisher': 'Springer', 'year': '2001', 'edition': ''}
+2179 nthiery.github.io__agregation.csv 9 {'title': 'Calcul formel avec MuPAD', 'author': 'François Maltey', 'publisher': '', 'year': '', 'edition': ''}
+2569 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv 39 {'title': 'Problèmes d’informatique fondamentale', 'author': 'BADOUEL E., BOUCHERON S., DICKY A., PETIT A., SANTHA M., WEIL P., ZEITOUN M.', 'publisher': 'Springer'}
+2588 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv 58 {'title': 'Petits problèmes de mathématiques appliquées et de modélisation', 'author': 'BIDEGARAY B., MOISAN L.', 'publisher': 'Springer'}
+2817 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 93 {'title': 'Concepts in programming languages', 'author': 'MITCHELL J. C.', 'publisher': 'Cambridge'}
+3153 www.scribd.com__document__916078441__Bibliographie-Pour-l-Agregation.csv 66 {'title': 'Fundamental Problems of Algorithmic Algebra', 'author': 'Yap, Chee-Keng', 'publisher': 'Oxford', 'year': '2000', 'edition': ''}
