@@ -1,0 +1,10 @@
+- 2027-01-02 10:51:10 UTC: `python3 -B scripts/review/screen_419_known_isbn.py` exit0; known ISBNs with edition still missing.
+- 2027-01-02 10:51:55 UTC: `python3 -B scripts/review/check_419_known_isbn.py` exit 0; exact Dunod/Vuibert ISBN national edition data in 419_known_isbn_sources.txt.
+- 2027-01-02 10:52:24 UTC: `python3 -B scripts/review/inspect_419_sources.py 783 81 2973 1433 677 101` exit0; original raw bibliographic sources.
+- 2027-01-02 10:52:24 UTC: exact ISBN and publisher corroborations documented in docs/419_known_isbn_edition_review.md; 783 only root positive.
+- 2027-01-02 10:52:49 UTC: `python3 -B scripts/review/inspect_419_jury_sources.py` exit0; explicit delimiter for jury raw source.
+- 2027-01-02 10:53:03 UTC: `python3 -B scripts/review/check_date_edition_419_queue_root.py ../catalogue418-root.json` exit 0.
+- 2027-01-02 10:53:03 UTC: `python3 -B scripts/review/update_419_documentation.py` exit 0.
+- 2027-01-02 10:53:35 UTC — `bash scripts/bash/restore_419_publish_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/test419-root` started, base 6f14f6ffb551da80e76eeba83bec51970df76825.
+- Success: 21 protected fingerprints including dependency; exact preview/apply, rollback and replay, unaffected fields unchanged, independent restore and undo to 418, all 23 baseline fingerprints matched. SHA-256: cb90615c042aaf196665d7ccf17bc906825182e94310d143ad8f6e0c2b90e436  agregation-enriched-2320-419.dump.
+- 2027-01-02 10:53:53 UTC — publication validation exit 0. Reports retained in isolated scratch.

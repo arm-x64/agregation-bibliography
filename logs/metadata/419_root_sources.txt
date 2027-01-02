@@ -1,0 +1,7 @@
+81 agreg-maths.fr__livres.csv 81 {'title': 'The theory of matrices', 'author': 'Gantmacher', 'publisher': '', 'year': ''}
+101 agreg-maths.fr__livres.csv 101 {'title': 'Complex Algebraic Curves', 'author': 'Kirwan', 'publisher': '', 'year': ''}
+677 agreg.org__data__uploads__rapports__rapport_2026.csv 201 {}
+783 agreg.org__data__uploads__rapports__rapport_2026.csv 287 {}
+1433 agreg-maths.fr__livres.csv 331 {'title': 'A combinatorial introduction to topology', 'author': 'Michael Henle', 'publisher': '', 'year': ''}
+1433 animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv 60 {'title': 'A Combinatorial Introduction to Topology', 'author': 'Michael Henle', 'publisher': '', 'year': '', 'edition': ''}
+2973 web.archive.org__web__20221024215927__https__minerve.bretagne.ens-cachan.fr__images__Biblioagreg.csv 44 {'title': 'The Gamma function', 'author': 'Artin', 'publisher': '', 'year': '', 'edition': ''}

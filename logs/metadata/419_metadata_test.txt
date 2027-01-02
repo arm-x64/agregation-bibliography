@@ -1,0 +1,23 @@
+agregation-enriched-2320-418.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/419_metadata.inc:46: ERROR:  419 metadata: identity or provenance mismatch
+psql:sql/data/419_metadata.inc:46: ERROR:  419 metadata: identity or provenance mismatch
+psql:sql/data/419_metadata.inc:86: ERROR:  419 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/419_metadata.inc:86: ERROR:  419 metadata: unexpected old values, entire batch cancelled
+81|||English translation from Russian
+677||2007|1st edition
+783|9782100496297|2006|1re édition
+1433|||1st edition
+2973|||English translation of the German edition (1931)
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/419_metadata.inc:86: ERROR:  419 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/419_metadata.inc:86: ERROR:  419 metadata: unexpected old values, entire batch cancelled
+419 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped

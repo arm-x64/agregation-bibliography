@@ -1,0 +1,443 @@
+189 9782711720699
+PPN ['128652705']
+https://www.sudoc.fr/128652705.xml
+010 a=978-2-7117-2069-9 b=br. d=25 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Logique pour l'informatique e=introduction à la déduction automatique e=cours et exercices, licence d'informatique f=Serenella Cerrito g=préface de Delia Kesner
+214 a=Paris c=Vuibert d=DL 2008
+700 3=070118361 a=Cerrito b=Serenella 4=070
+702 3=076665224 a=Kesner b=Delia f=19..-.... c=chercheuse en informatique 4=080
+---
+207 9782100065318
+PPN ['069337438']
+https://www.sudoc.fr/069337438.xml
+010 a=2-10-006531-9 b=br. d=29 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algorithmique parallèle e=cours et exercices corrigés f=Arnaud Legrand,... Yves Robert,..
+214 a=Paris c=Dunod d=DL 2003
+300 a=Contenu détaillé et informations complémentaires u=http://mescal.imag.fr/membres/arnaud.legrand/algopar/intro/
+700 3=069338191 a=Legrand b=Arnaud f=1977-.... c=informaticien 4=070
+701 3=029813611 a=Robert b=Yves f=1958-.... c=professeur en informatique 4=070
+---
+212 9782711748082
+PPN ['077619048']
+https://www.sudoc.fr/077619048.xml
+010 a=978-2-7117-4808-2 b=br. d=40 EUR
+010 a=2-7117-4808-1 b=br. z=2-7117-4808-0
+101 a=fre e=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Calculabilité, complexité et approximation f=Jean-François Rey g=[préface de Jean Berstel]
+214 a=Paris c=Vuibert Informatique d=DL 2004
+700 3=077618947 a=Rey b=Jean-François f=1946-.... 4=070
+702 3=028303857 a=Berstel b=Jean f=1941-.... 4=080
+---
+467 9782100014712
+PPN ['003032310']
+https://www.sudoc.fr/003032310.xml
+010 a=978-2-100-01471-2 b=br. d=41 EUR
+010 a=2-10-001471-4 b=br. d=160 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices résolus d'analyse du cours de mathématiques h=2 f=Jean-Marie Arnaudiès,... Pierre Delezoide,... Henri Fraysse,...
+214 a=Paris c=Dunod d=DL 1993
+305 a=Autres tirages : 1994, 1996
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=03121942X a=Delezoide b=Pierre f=19..-.... 4=070
+701 3=029114519 a=Fraysse b=Henri f=19..-.... 4=070
+---
+468 9782100031023
+PPN ['003959031']
+https://www.sudoc.fr/003959031.xml
+010 a=2-10-003102-3 b=br. d=180 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices résolus d'algèbre bilinéaire et géométrie du cours de mathématiques h=4 f=J. M. Arnaudiès,... P. Delezoide,... H. Fraysse,...
+214 a=Paris c=Dunod d=DL 1996
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=03121942X a=Delezoide b=Pierre f=19..-.... 4=070
+701 3=029114519 a=Fraysse b=Henri f=19..-.... 4=070
+---
+493 9782711753161
+PPN ['067256597']
+https://www.sudoc.fr/067256597.xml
+010 a=978-2-7117-5316-1 b=broché d=30 €
+010 a=2-7117-5316-6
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Nouvel abrégé d'histoire des mathématiques f=Jean Baudet g=postface de Jean Dhombres
+214 a=Paris c=Vuibert d=DL 2002
+305 a=Autres tirages : 2003, 2007, 2010
+700 3=06725778X a=Baudet b=Jean f=1944-2021 c=historien 4=070
+702 3=026830302 a=Dhombres b=Jean f=1942-.... c=professeur de mathématiques 4=075
+---
+498 9782100044320
+PPN ['047686332']
+https://www.sudoc.fr/047686332.xml
+010 a=2-10-004432-X b=rel. d=350 F
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Stabilité des filtres et des systèmes linéaires f=Messaoud Benidir,... Michel Barret,...
+214 a=Paris c=Dunod d=DL 1999
+700 3=032013493 a=Benidir b=Messaoud f=1949-.... 4=070
+701 3=097489158 a=Barret b=Michel f=1960-.... c=auteur en informatique et traitement du signal 4=070
+---
+500 9782100057412
+PPN ['058166688']
+https://www.sudoc.fr/058166688.xml
+010 a=978-2-10-005741-2 b=br.
+010 a=2-10-005741-3 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de calcul intégral e=avec rappels de cours f=Joël Benoist,... Alain Salinier,...
+214 a=Paris c=Dunod d=DL 2001
+305 a=Nouv. présentation de la première éd., Masson, 1997
+700 3=035054182 a=Benoist b=Joël f=1961-.... 4=070
+701 3=035054190 a=Salinier b=Alain f=1958-.... 4=070
+---
+502 9782100513796
+PPN ['117672947']
+https://www.sudoc.fr/117672947.xml
+010 a=978-2-10-051379-6 b=br. d=33 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Modélisation stochastique et simulation e=cours et applications f=Bernard Bercu,... Djalil Chafaï,...
+214 a=Paris c=Dunod d=DL 2007
+305 a=Autres tirages : 2012, 2014
+700 3=034840893 a=Bercu b=Bernard f=1965-.... c=mathématicien 4=070
+701 3=056181868 a=Chafaï b=Djalil f=19..-.... c=mathématicien 4=070
+---
+570 9782100545148
+PPN ['144584921', '161433332']
+https://www.sudoc.fr/144584921.xml
+010 a=978-2-1005-4514-8 b=br. d=29 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse fonctionnelle et théorie des opérateurs e=exercices corrigés f=Josette Charles,... Mostafa Mbekhta,... Hervé Queffélec,...
+214 a=Paris c=Dunod d=DL 2010
+700 3=144590743 a=Charles b=Josette f=19..-.... c=mathématicienne 4=070
+701 3=069418454 a=Mbekhta b=Mostafa 4=070
+701 3=034295100 a=Queffélec b=Hervé f=19..-.... c=mathématicien 4=070
+https://www.sudoc.fr/161433332.xml
+010 a=2-100-54514-0
+010 a=978-2-10-055453-9
+101 a=fre 2=639-2
+183 6=z01 a=ceb 2=RDAfrCarrier
+200 a=Analyse fonctionnelle et théorie des opérateurs e=exercices corrigés f=Josette Charles,... Mostafa Mbekhta,... Hervé Queffélec,...
+210 a=Paris c=Dunod d=cop. 2010
+304 a=Titre provenant de la page de titre du document numérisé
+305 a=Numérisation de l'édition de Dunod
+700 3=144590743 a=Charles b=Josette f=19..-.... c=mathématicienne 4=070
+701 3=069418454 a=Mbekhta b=Mostafa 4=070
+701 3=034295100 a=Queffélec b=Hervé f=19..-.... c=mathématicien 4=070
+---
+582 9782711753215
+PPN ['073388084', '120070421']
+https://www.sudoc.fr/073388084.xml
+010 a=2-7117-5321-2 b=br. d=30 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Théorie des graphes e=au-delà des ponts de Königsberg e=problèmes, théorèmes, algorithmes f=Olivier Cogis & Claudine Robert
+214 a=Paris c=Vuibert d=DL 2003
+700 3=073418161 a=Cogis b=Olivier f=19..-.... 4=070
+701 3=028606027 a=Schwartz b=Claudine f=19..-.... c=mathématicienne 4=070
+https://www.sudoc.fr/120070421.xml
+010 a=978-2-7117-5321-5 b=br. d=32 EUR
+010 a=2-7117-5321-2 b=br. d=32 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Théorie des graphes e=au-delà des ponts de Königsberg e=problèmes, théorèmes, algorithmes f=Olivier Cogis & Claudine Robert
+205 a=2e tirage revu et corrigé en octobre 2003
+214 a=Paris c=Vuibert d=DL 2003
+305 a=Autre tirage : 2005
+700 3=073418161 a=Cogis b=Olivier f=19..-.... 4=070
+701 3=028606027 a=Schwartz b=Claudine f=19..-.... c=mathématicienne 4=070
+---
+590 9782311002775
+PPN ['156218127']
+https://www.sudoc.fr/156218127.xml
+010 a=978-2-311-00277-5 b=br. d=25 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre e=théorie des groupes e=cours & exercices corrigés e=licence 3 & master, mathématiques f=Anne Cortella
+214 a=Paris c=Vuibert d=DL 2011
+700 3=156218704 a=Cortella b=Anne 4=070
+---
+597 9782711740260
+PPN ['116009845']
+https://www.sudoc.fr/116009845.xml
+010 a=978-2-7117-4026-0 b=br. d=30 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Mathématiques pour l'agrégation interne e=analyse & probabilités e=cours & exercices corrigés f=Jean-François Dantzer
+214 a=Paris c=Vuibert d=DL 2007
+305 a=Autres tirages : 2008, 2011, 2012
+700 3=061674826 a=Dantzer b=Jean-François f=1954-.... 4=070
+---
+610 9782100054121
+PPN ['058166491']
+https://www.sudoc.fr/058166491.xml
+010 a=2-10-005412-0 b=relié d=390 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Mathématiques 2e année e=cours et exercices corrigés e=2e année MP, PC, PSI f=Jean François Ruaud,... François Moulin,... Jean-Claude Sifre,... [et al.] f=sous la direction de Claude Deschamps et André Warusfel
+214 a=Paris c=Dunod d=DL 2001
+305 a=Autre tirage corrigé : 2002
+700 3=057239584 a=Ruaud b=Jean-François 4=070
+701 3=074246496 a=Moulin b=François f=1962-.... 4=070
+701 3=058588302 a=Sifre b=Jean-Claude f=19..-.... 4=070
+701 3=026826623 a=Deschamps b=Claude f=1941-2022 4=651
+701 3=027193187 a=Warusfel b=André f=1936-2016 c=mathématicien 4=651
+---
+679 9782711722044
+PPN ['000569100']
+https://www.sudoc.fr/000569100.xml
+010 a=2-7117-2204-X b=rel. d=110 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Mesure et intégration e=théorie élémentaire e=cours et exercices résolus e=maîtrises de mathématiques f=J. Genet
+214 a=Paris c=Vuibert d=1976
+700 3=028077385 a=Genet b=Jean f=1928-2017 c=mathématicien 4=070
+---
+725 9782711771486
+PPN ['109146875']
+https://www.sudoc.fr/109146875.xml
+010 a=978-2-7117-7148-6 b=br.
+010 a=2-7117-7148-2 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Calcul scientifique h=Premier volume i=Équations algébriques, traitement du signal et géométrie effective f=Florence Hubert & John Hubbard
+214 a=Paris c=Vuibert d=DL 2006
+305 a=Autre tirage : 2007
+700 3=109147448 a=Hubert b=Florence f=1969-.... c=mathématicienne 4=070
+701 3=032703910 a=Hubbard b=John Hamal f=1946-.... c=mathématicien 4=070
+---
+726 9782711771493
+PPN ['109196163']
+https://www.sudoc.fr/109196163.xml
+010 a=978-2-7117-7149-3 b=br.
+010 a=2-7117-7149-0 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Calcul scientifique h=Second volume i=Équations différentielles et équations aux dérivées partielles f=Florence Hubert & John Hubbard
+214 a=Paris c=Vuibert d=DL 2006
+305 a=Autre tirage : 2007
+700 3=109147448 a=Hubert b=Florence f=1969-.... c=mathématicienne 4=070
+701 3=032703910 a=Hubbard b=John Hamal f=1946-.... c=mathématicien 4=070
+---
+737 9782100750290
+PPN ['195249054']
+https://www.sudoc.fr/195249054.xml
+010 a=978-2-10-075029-0 b=br. d=29 EUR
+010 a=978-2-10-080104-6 b=br. d=29 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Épreuve orale d'exemples et d'exercices e=CAERPA, agrégation interne, mathématiques f=Hassina Ketrane, Laëtitia Elineau
+214 a=Malakoff c=Dunod d=DL 2016
+304 a=CAERPA = Concours d'accès à l'échelle de rémunération des professeurs agrégés
+305 a=Autre tirage : 2019
+700 3=195248996 a=Ketrane b=Hassina f=19..-.... 4=070
+701 3=19524902X a=Elineau b=Laëtitia f=19..-.... 4=070
+---
+751 9782100057009
+PPN ['059610662']
+https://www.sudoc.fr/059610662.xml
+010 a=2-10-005700-6 b=br. d=29 €
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Mesures, intégration, convolution et transformée de Fourier des fonctions e=rappels de cours et exercices corrigés f=El Haj Laamri,...
+214 a=Paris c=Dunod d=DL 2001
+700 3=033903506 a=Laamri b=El Haj f=1960-.... 4=070
+---
+778 9782040089955
+PPN ['000153451']
+https://www.sudoc.fr/000153451.xml
+010 a=2-04-008995-0 b=br. d=59 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices résolus d'analyse f=Jacqueline Lelong-Ferrand,...
+214 a=Paris c=Dunod d=DL 1977
+214 a=Paris c=impr. Jouve
+305 a=Autres tirages : 1982, 1984, 1986, 1989, 1992
+700 3=032659687 a=Lelong-Ferrand b=Jacqueline f=1918-2014 c=mathématicienne 4=070
+702 5=751142308:882374788 3=031405746 a=Mongin b=Philippe f=1950-2020 4=390
+---
+783 9782100496297
+PPN ['098680099']
+https://www.sudoc.fr/098680099.xml
+010 a=2-1004-9629-8 b=broché.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Maths en pratique e=à l'usage des étudiants e=cours et exercices f=François Liret,...
+214 a=Paris c=Dunod d=DL 2006
+305 a=Autre tirage : 2012
+700 3=026991322 a=Liret b=François f=19..-.... 4=070
+---
+819 9782100029747
+PPN ['003859002', '005392020']
+https://www.sudoc.fr/003859002.xml
+010 a=2-10-002975-4 b=vol. 2
+010 a=2-10-002974-6 b=vol. 1
+010 b=Br. d=170 F
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre e=[cours et exercices corrigés] f=Jean-Marie Monier,...
+214 a=Paris c=Dunod d=DL 1996
+300 a=La couverture porte : "Nouveau cours de mathématiques, Tome 5" et "Nouveau cours de mathématiques, Tome 6"
+700 3=028738810 a=Monier b=Jean-Marie f=19..-.... 4=070
+https://www.sudoc.fr/005392020.xml
+010 a=2-10-002974-6 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre h=1 e=cours et 600 exercices corrigés e=1re année MPSI. PCSI. PTSI f=Jean-Marie Monier,...
+214 a=Paris c=Dunod d=DL 1996
+305 a=Autres tirages : 1997, 1998
+700 3=028738810 a=Monier b=Jean-Marie f=19..-.... 4=070
+---
+824 9782711721412
+PPN ['00010454X', '004783573']
+https://www.sudoc.fr/00010454X.xml
+010 a=2-7117-2141-8 b=br. b=vol. 1 d=95 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Le défi algébrique e=premier cycle, deuxième cycle... et au-delà e=classes préparatoires aux grandes écoles et écoles d'ingénieurs h=Tome 1 f=Claude Mutafian,...
+214 a=Paris c=Librairie Vuibert d=DL 1975
+300 a=Contient des exercices
+700 3=027043460 a=Mutafian b=Claude f=1942-.... 4=070
+https://www.sudoc.fr/004783573.xml
+010 a=2-7117-2141-8 b=vol.1
+010 a=2-7117-2142-6 b=vol.2
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Le défi algébrique e=premier cycle, deuxième cycle... et au-delà, classes préparatoires aux grandes écoles et écoles d'ingénieurs f=Claude Mutafian,...
+210 a=Paris c=Vuibert d=DL 1975-1976, cop. 1975-1976
+700 3=027043460 a=Mutafian b=Claude f=1942-.... 4=070
+---
+825 9782711721429
+PPN ['000037788', '004783573']
+https://www.sudoc.fr/000037788.xml
+010 a=2-7117-2142-6 b=rel. d=88 F
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Le défi algébrique h=Tome 2 e=premier cycle, deuxième cycle... et au-delà e=classes préparatoires aux grandes écoles et écoles d'ingénieurs f=Claude Mutafian
+214 a=Paris c=Vuibert d=DL 1976
+700 3=027043460 a=Mutafian b=Claude f=1942-.... 4=070
+https://www.sudoc.fr/004783573.xml
+010 a=2-7117-2141-8 b=vol.1
+010 a=2-7117-2142-6 b=vol.2
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Le défi algébrique e=premier cycle, deuxième cycle... et au-delà, classes préparatoires aux grandes écoles et écoles d'ingénieurs f=Claude Mutafian,...
+210 a=Paris c=Vuibert d=DL 1975-1976, cop. 1975-1976
+700 3=027043460 a=Mutafian b=Claude f=1942-.... 4=070
+---
+904 9782711789849
+PPN ['074525166']
+https://www.sudoc.fr/074525166.xml
+010 a=2-7117-8984-5 b=br. d=30 EUR
+101 a=fre f=fre g=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre linéaire e=cours & exercices e=premiers cycles universitaires f=Jean-Charles Savioz,...
+214 a=Paris c=Vuibert d=DL 2003
+700 3=074525174 a=Savioz b=Jean-Charles f=19..-.... 4=070
+---
+929 9782100043088
+PPN ['045304904']
+https://www.sudoc.fr/045304904.xml
+010 a=2-10-004308-0 b=br. d=175 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Thèmes de probabilités et statistique f=Paul S. Toulouse,...
+214 a=Paris c=Dunod d=DL 1999
+214 a=impr. en Belgique
+700 3=04938158X a=Toulouse b=Paul S. f=19..-.... 4=070
+---
+930 9782711771240
+PPN ['077237625']
+https://www.sudoc.fr/077237625.xml
+010 a=2-7117-7124-5 b=br. d=25 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Constructions géométriques & courbes remarquables e=cours & exercices e=CAPES, CAPLP2 & agrégation interne f=Jean Trignan
+214 a=Paris c=Vuibert d=DL 2004
+700 3=099113538 a=Trignan b=Jean f=1936-2021 4=070
+---
+944 9782711789573
+PPN ['068534256']
+https://www.sudoc.fr/068534256.xml
+010 a=2-7117-8957-8 b=br.
+010 a=978-2-7117-8958-0 z=978-2-7117-8957-3
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse f=André Warusfel,... Paul Attali,... Michel Collet,... [et al.] g=préface de Jean-Christophe Yoccoz
+214 a=Paris c=Vuibert d=DL 2002
+305 a=Autres tirages : 2008, 2010
+700 3=027193187 a=Warusfel b=André f=1936-2016 c=mathématicien 4=070
+701 3=028811216 a=Attali b=Paul f=1935-2002 4=070
+701 3=055273874 a=Collet b=Michel f=1942-.... 4=070
+702 3=030514584 a=Yoccoz b=Jean-Christophe f=1957-2016 c=mathématicien 4=080
+---
+945 9782711789535
+PPN ['068532229']
+https://www.sudoc.fr/068532229.xml
+010 a=2-7117-8953-5 b=br. d=20 EUR
+010 a=978-2-7117-8953-5
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Arithmétique f=André Warusfel,... Paul Attali,... Michel Collet,... [et autres] g=préface de Jean-Christophe Yoccoz
+214 a=Paris c=Vuibert d=DL 2002
+305 a=Autres tirages : 2006, 2009
+700 3=027193187 a=Warusfel b=André f=1936-2016 c=mathématicien 4=070
+701 3=028811216 a=Attali b=Paul f=1935-2002 4=070
+701 3=059513977 a=Collet b=Michel f=1948-.... 4=070
+702 3=030514584 a=Yoccoz b=Jean-Christophe f=1957-2016 c=mathématicien 4=080
+---
+946 9782711789542
+PPN ['068449054']
+https://www.sudoc.fr/068449054.xml
+010 a=978-2-7117-8954-2 b=br.
+010 a=2-7117-8954-3 b=br. d=25 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie f=André Warusfel,... Paul Attali,... Michel Collet,... [et al.] g=préface de Jean-Christophe Yoccoz
+214 a=Paris c=Vuibert d=DL 2002
+305 a=Autres tirages : 2008, 2010, 2012
+700 3=027193187 a=Warusfel b=André f=1936-2016 c=mathématicien 4=070
+701 3=028811216 a=Attali b=Paul f=1935-2002 4=070
+701 3=055273874 a=Collet b=Michel f=1942-.... 4=070
+701 1=25 a=Warusfel b=André 4=070
+701 1=25 a=Attali b=Paul 4=070
+701 1=25 a=Collet b=Michel 4=070
+702 3=030514584 a=Yoccoz b=Jean-Christophe f=1957-2016 c=mathématicien 4=080
+702 5=751032301:705267156 3=17996903X a=Béra b=Michel f=19..-.... 4=320
+---
+947 9782711789580
+PPN ['068533543', '068534256']
+https://www.sudoc.fr/068533543.xml
+010 a=2-7117-8958-6 b=br. d=20 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Probabilités f=André Warusfel,... Paul Attali... Michel Collet,... [et autres] g=préface de Jean-Christophe Yoccoz
+214 a=Paris c=Vuibert d=DL 2002
+305 a=Autre tirage : 2009
+700 3=027193187 a=Warusfel b=André f=1936-2016 c=mathématicien 4=070
+701 3=028811216 a=Attali b=Paul f=1935-2002 4=070
+701 3=055273874 a=Collet b=Michel f=1942-.... 4=070
+701 1=25 a=Warusfel b=André 4=070
+701 1=25 a=Attali b=Paul 4=070
+701 1=25 a=Collet b=Michel 4=070
+702 3=030514584 a=Yoccoz b=Jean-Christophe f=1957-2016 c=mathématicien 4=080
+https://www.sudoc.fr/068534256.xml
+010 a=2-7117-8957-8 b=br.
+010 a=978-2-7117-8958-0 z=978-2-7117-8957-3
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse f=André Warusfel,... Paul Attali,... Michel Collet,... [et al.] g=préface de Jean-Christophe Yoccoz
+214 a=Paris c=Vuibert d=DL 2002
+305 a=Autres tirages : 2008, 2010
+700 3=027193187 a=Warusfel b=André f=1936-2016 c=mathématicien 4=070
+701 3=028811216 a=Attali b=Paul f=1935-2002 4=070
+701 3=055273874 a=Collet b=Michel f=1942-.... 4=070
+702 3=030514584 a=Yoccoz b=Jean-Christophe f=1957-2016 c=mathématicien 4=080
+---
