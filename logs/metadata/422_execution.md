@@ -1,0 +1,9 @@
+- 2027-01-02 11:30:59 UTC: `python3 -B scripts/review/screen_422_known_isbn.py` exit0; known ISBNs with edition still missing.
+- 2027-01-02 11:31:43 UTC: `python3 -B scripts/review/check_422_known_isbn.py` exit 0; exact Hermann and other ISBN national edition data in 422_known_isbn_sources.txt.
+- 2027-01-02 11:32:13 UTC: `python3 -B scripts/review/inspect_422_sources.py 2165 3016 3027 3047` exit0; original raw bibliographic sources.
+- 2027-01-02 11:32:13 UTC: exact ISBN known edition review documented in docs/422_known_isbn_edition_review.md. No root additions.
+- 2027-01-02 11:32:22 UTC: `python3 -B scripts/review/check_date_edition_422_queue_root.py ../catalogue421-root.json` exit 0.
+- 2027-01-02 11:32:22 UTC: `python3 -B scripts/review/update_422_documentation.py` exit 0.
+- 2027-01-02 11:32:29 UTC — `bash scripts/bash/restore_422_publish_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /tmp/test422-root` started, base 2eb1da47daa8f90778211fe1088e5c8d9f8eaf36.
+- Success: 21 protected fingerprints including dependency; exact preview/apply, rollback and replay, unaffected fields unchanged, independent restore and undo to 421, all 23 baseline fingerprints matched. SHA-256: f7f9ee304b4e8a4ad6abef5d16cc3bb798fc2c2d8448590e24b7e5de16ac252e  agregation-enriched-2320-422.dump.
+- 2027-01-02 11:32:47 UTC — publication validation exit 0. Reports retained in isolated scratch.

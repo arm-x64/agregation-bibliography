@@ -1,0 +1,42 @@
+2165
+HTTP
+200
+SHA256
+2a1f15f4e1d7297208d0ffd340875d8cdbaa360e575bf44445003e91a8d92daa
+bytes
+941155
+title leaf:
+Université Pierre et Marie Curie
+Licence de Mathématiques B
+Topologie, Espaces Normés,
+Calcul Différentiel
+et Variable Complexe
+par Jean SAINT RAYMOND
+3027
+HTTP
+200
+SHA256
+f82d8995989a7ba827f01ad1620824f15f3b4aaa86d31882c7cbda77cce98ac6
+bytes
+1870388
+title leaf:
+Méthodes Numériques : Optimisation
+Cours de L3, 2020-2021
+Université Paris-Dauphine
+David Gontier
+(version du 7 mai 2021).
+Méthodes Numériques : Optimisation de David Gontier est mis à disposition selon les termes de la licence
+Creative Commons Attribution - Pas dUtilisation Commerciale - Partage dans les Mêmes Conditions 4.0 International.
+3016
+HTTP
+200
+SHA256
+8db1a98db5aa48463c374127c6fce34eec7d670789447a5071cbc6d6c37134ea
+bytes
+5326064
+title leaf:
+chapitres
+d’intégration et de probabilités
+J. Féjoz
+Université Paris-Dauphine
+2014

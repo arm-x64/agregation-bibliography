@@ -1,0 +1,24 @@
+Command: scripts/bash/restore_422_metadata_test.sh ../pg331-review/root/usr/lib/postgresql/17/bin /tmp/pg422-metadata-review-final
+Sat Jan  2 11:32:00 UTC 2027
+agregation-enriched-2320-421.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/422_metadata.inc:46: ERROR:  422 metadata: identity or provenance mismatch
+psql:sql/data/422_metadata.inc:46: ERROR:  422 metadata: identity or provenance mismatch
+psql:sql/data/422_metadata.inc:86: ERROR:  422 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/422_metadata.inc:86: ERROR:  422 metadata: unexpected old values, entire batch cancelled
+2165||2003|Version mise à jour le 1 décembre 2003
+3016||2014|Ressource en ligne
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/422_metadata.inc:86: ERROR:  422 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/422_metadata.inc:86: ERROR:  422 metadata: unexpected old values, entire batch cancelled
+422 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped
+exit 0
+Sat Jan  2 11:32:20 UTC 2027

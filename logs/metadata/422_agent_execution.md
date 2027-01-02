@@ -1,0 +1,3 @@
+- 2027-01-02 11:32:30 UTC — original citation screening, exact academic PDF retrieval and SHA comparison, three HTTP200, title leaves and exact Saint-Raymond version date confirmed. One author contact line omitted from public log and filtered on replay.
+- Final two notice freeze: canonical c800b5b0f7ed214944630b2bff3d26494c041f00c33a15bc207774461baa177d, CSV 2454b87a2ee8df99d14433123ad415f27159ecc1ed8ee042d3d56a554d5811d1, queue c37a9fcff6175f6e79335456ceb82fa036cad6a0bc76021aa5bf62fb7e10f0ea. Builder and queue verification exit0.
+- Standalone PostgreSQL17.12 validation exit0, see 422_metadata_execution.md and 422_metadata_test.txt. Independent parent search of 35 Hermann/other exact ISBNs found no authoritative new 205; Fresnel 2697/2698 held.

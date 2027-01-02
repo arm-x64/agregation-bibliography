@@ -1,0 +1,10 @@
+# Checkpoint 422: exact ISBN edition review
+
+Thirty-five exact Hermann and other publisher ISBNs were queried in Sudoc (IDs 262, 503, 511, 524, 584, 668, 675, 680, 696, 736, 792, 803, 878, 913, 931, 942, 984, 985, 1222, 1225, 1249, 1349, 1371, 1449, 1463, 1493, 1510, 2503, 2504, 2508, 2696, 2697, 2698, 3043, 3064); see [national record log](../logs/metadata/422_known_isbn_sources.txt). No explicit UNIMARC 205 statements among responses. 985 HTTP404; 1493, 1510, 2503 and 2504 timed out on some reads; do not retry identically without a new discriminator.
+
+- 736 [CiNii](https://ci.nii.ac.jp/ncid/BA03051453), 792 [CiNii](https://ci.nii.ac.jp/ncid/BA13367817) and 3043 [CiNii](https://ci.nii.ac.jp/ncid/BA00787616) corroborate exact title/ISBN but no ordinal. 2504 and 2508 [CiNii collection](https://ci.nii.ac.jp/ncid/BA04388361) likewise lack explicit ordinals.
+- 1349 [Sudoc](https://www.sudoc.fr/001310542.xml) records the 1985 edition and a 1996 printing; the catalogue's existing 1997 date is protected, and no ordinal inferred.
+- 696/984 [ISTE](https://www.istegroup.com/fr/produit/mathematiques-pour-la-modelisation-et-le-calcul-scientifique/) distinctly lists 2017 print and digital identifiers, no ordinal. 803 [UGA Editions](https://www.uga-editions.com/menu-principal/thematiques/sciences-technologies-sante/evolution-des-idees-scientifiques/nombres-et-algebre-242439.kjsp?RH=1494579230827) and 942 [Hermann](https://www.editions-hermann.fr/livre/distributions-analyse-microlocale-equations-aux-derivees-partielles-claude-wagschal) confirm exact title and ISBN, no ordinal.
+- 2697 [Lavoisier distributor](https://e.lavoisier.fr/produit/77060/9782705684891/anneaux), 2698 [Lavoisier distributor](https://e.lavoisier.fr/produit/77079/9782705684907/groupes): distributor describes digital editions as first and identifies corresponding paper ISBN, but official/national witnesses do not explicitly corroborate the ordinal. Hold pending primary source.
+
+No root decisions from this cohort. Academic version discoveries are recorded separately in 422_metadata.md and the corresponding research logs.

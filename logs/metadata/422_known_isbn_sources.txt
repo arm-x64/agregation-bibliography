@@ -1,0 +1,424 @@
+262 9782854287400
+PPN ['126847657']
+https://www.sudoc.fr/126847657.xml
+010 a=978-2-85428-740-0 b=br. d=27 EUR z=978-2-85428-740-1
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Invitation à l'algèbre e=théorie des groupes, des anneaux, des corps et des modules f=Alain Jeanneret, Daniel Lines
+214 a=Toulouse c=Cépaduès d=DL 2008
+305 a=Autres tirages : 2011, 2012
+700 3=126847983 a=Jeanneret b=Alain f=19..-.... c=professeur de mathématiques 4=070
+701 3=057396930 a=Lines b=Daniel f=1952-.... 4=070
+---
+503 9782712407063
+PPN ['000261408', '000261424']
+https://www.sudoc.fr/000261408.xml
+010 a=2-7124-0701-6 b=vol. 1
+010 a=2-7124-0702-4 b=vol. 2
+010 a=2-7124-0703-2 b=vol. 3
+010 a=2-7124-0704-0 b=vol. 4
+010 a=2-7124-0705-9 b=vol. 5
+010 a=2-7124-0706-7 b=index
+010 a=2-7124-0700-8 b=édition complète
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie f=Marcel Berger
+210 a=Paris c=CEDIC c=F. Nathan d=1977-1979
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+https://www.sudoc.fr/000261424.xml
+010 a=2-7124-0700-8 b=éd. complète
+010 a=2-7124-0706-7 b=Br. d=12 F
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie i=Index général f=Marcel Berger
+214 a=Paris c=CEDIC c=F. Nathan d=cop. 1977
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+---
+511 9782712407209
+PPN ['001140442']
+https://www.sudoc.fr/001140442.xml
+010 a=2-7124-0700-8 b=éd. complète
+010 a=2-7124-0720-2 d=128 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Problèmes de géométrie commentés et rédigés f=Marcel Berger, Jean-Pic Berry, Pierre Pansu... [et al.]
+210 a=Paris c=CEDIC c=F. Nathan d=DL 1982, cop. 1982
+300 a=Vol. 6 de l'ouvrage "Géométrie" de Marcel Berger
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+701 3=028793064 a=Saint-Raymond b=Xavier 4=070
+701 3=028793072 a=Pansu b=Pierre f=1959-.... c=mathématicien 4=070
+---
+524 9782840741121
+PPN ['003719545']
+https://www.sudoc.fr/003719545.xml
+010 a=2-84074-112-1 b=br. d=275 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie algorithmique f=Jean-Daniel Boissonnat,... et Mariette Yvinec,...
+214 a=Paris c=Ediscience international d=1995
+700 3=029005655 a=Boissonnat b=Jean-Daniel f=1953-.... 4=070
+701 3=034254536 a=Yvinec b=Mariette f=1953-.... 4=070
+---
+584 9782091790886
+PPN ['069236275']
+https://www.sudoc.fr/069236275.xml
+010 a=978-2-09-179088-6 b=br. d=[29,60 EUR]
+010 a=2-09-179088-5
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Mathématiques e=spécialités du groupement A f=Hugues Collet,... Bernard Girard,... Claude Perrier,...
+214 a=Paris c=Nathan technique
+214 d=C 2002
+305 a=Autre tirage : 2010, 2013
+700 3=069853223 a=Collet b=Hugues 4=070
+701 3=06985324X a=Girard b=Bernard 4=070
+701 3=069853215 a=Perrier b=Claude 4=070
+---
+668 9782705680701
+PPN ['152447989']
+https://www.sudoc.fr/152447989.xml
+010 a=978-2-7056-8070-1 b=br. d=44 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre et géométrie e=recueil d'exercices corrigés f=Jean Fresnel & Michel Matignon
+214 a=Paris c=Hermann
+214 d=C 2011
+700 3=029064848 a=Fresnel b=Jean f=1939-2025 c=mathématicien 4=070
+701 3=032944489 a=Matignon b=Michel f=1954-.... c=mathématicien 4=070
+---
+675 9782955958308
+PPN ['199590559']
+https://www.sudoc.fr/199590559.xml
+010 a=978-2-9559583-0-8 d=23,95 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Probabilités et processus stochastiques e=cours et exercices corrigés f=Olivier Garet
+214 a=Heillecourt c=Olivier Garet d=DL 2017
+700 3=121439879 a=Garet b=Olivier f=1973-.... c=mathématicien 4=070
+---
+680 9783540640745
+PPN ['046015604']
+https://www.sudoc.fr/046015604.xml
+010 a=3-540-64074-6 b=br. d=179 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Petits problèmes d'analyse e=issus des concours d'entrée à l'Ecole normale supérieure de Cachan f=Jean-Michel Ghidaglia
+214 a=Berlin c=Springer
+214 d=C 1999
+700 3=029810000 a=Ghidaglia b=Jean-Michel f=1958-.... c=mathématicien 4=070
+---
+696 9781784052317
+PPN ['20046812X']
+https://www.sudoc.fr/20046812X.xml
+010 a=978-1-78405-231-7 b=br.
+101 a=fre e=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Mathématiques pour la modélisation et le calcul scientifique f=Thierry Goudon
+214 a=London c=ISTE Editions
+214 d=C 2017
+700 3=092074383 a=Goudon b=Thierry f=1969-.... 4=070
+---
+736 9782705658410
+PPN ['000557382']
+https://www.sudoc.fr/000557382.xml
+010 a=2-7056-5841-6 b=broché d=38 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie des courbes et des surfaces f=Jean-Marc Braemer, Yvan Kerbrat
+214 a=Paris c=Hermann d=DL 1976
+700 3=031847528 a=Braemer b=Jean-Marc f=1938-.... 4=070
+701 3=095282904 a=Kerbrat b=Yvan f=1942-.... 4=070
+---
+792 9782705656966
+PPN ['002224151']
+https://www.sudoc.fr/002224151.xml
+010 a=2-7056-5696-0 b=relié d=60 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie différentielle intrinsèque f=Paul Malliavin,...
+214 a=Paris c=Hermann d=DL 1972
+214 a=28-Luisant c=impr. Durant
+700 3=033031339 a=Malliavin b=Paul f=1925-2010 c=mathématicien 4=070
+---
+803 9782868838209
+PPN ['096246510']
+https://www.sudoc.fr/096246510.xml
+010 a=2-86883-820-0 b=br. d=64 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Nombres et algèbre f=Jean-Yves Mérindol
+214 a=Les Ulis c=EDP Sciences d=DL 2006
+214 a=53-Bonchamp-lès-Laval c=Impr. Barnéoud
+700 3=05405589X a=Mérindol b=Jean-Yves f=1955-.... 4=070
+---
+878 9782712407131
+PPN ['008641412', '022752382']
+https://www.sudoc.fr/008641412.xml
+010 a=2-7124-0711-3 b=édition complète
+010 a=2-7124-0712-1 b=vol. 1
+010 a=2-7124-0713-X b=vol. 2
+010 b=Br. d=88 F + 66 F
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Théorie des séries f=Y. Chevallard, R. Rolland
+210 a=Paris c=CEDIC c=F. Nathan d=DL 1979
+700 3=026785927 a=Chevallard b=Yves f=1946-2026 c=mathématicien 4=070
+701 3=029621100 a=Rolland b=Robert f=1945-.... c=mathématicien 4=070
+https://www.sudoc.fr/022752382.xml
+010 a=2-7124-0713-X b=br.
+010 a=2-7124-0711-3 b=édition complète
+101 a=fre e=fre f=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Théorie des séries h=2 i=Séries entières f=R. Rolland g=avec la collaboration de Y. Chevallard
+214 a=Paris c=CEDIC c=F. Nathan d=DL 1979
+700 3=029621100 a=Rolland b=Robert f=1945-.... c=mathématicien 4=070
+702 3=026785927 a=Chevallard b=Yves f=1946-2026 c=mathématicien 4=205
+---
+913 9782701117959
+PPN ['003890589']
+https://www.sudoc.fr/003890589.xml
+010 a=2-7011-1795-X b=br. d=140 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre e=rappels de cours, exercices corrigés e=programme 1995 f=M. Serfati,...
+214 a=Paris c=Belin
+214 d=1995
+700 3=027132668 a=Serfati b=Michel f=1938-2018 c=mathématicien 4=070
+---
+931 9782863000243
+PPN ['035875488']
+https://www.sudoc.fr/035875488.xml
+010 a=2-86300-024-1 b=rel. d=35 FF
+101 a=fre 2=639-2
+200 a=Exercices de géométrie élémentaire f=B. Truffault
+210 a=Nantes c=Université de Nantes d=impr. 1996
+300 a=Publ. à l'intention des étudiants au C.A.P.E.S
+700 3=057424314 a=Truffault b=Bernard f=19..-.... 4=070
+---
+942 9782705680817
+PPN ['149579039']
+https://www.sudoc.fr/149579039.xml
+010 a=978-2-7056-8081-7 b=rectifié z=978-2-7056-8082-4 b=br. d=46 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Distributions, analyse microlocale, équations aux dérivées partielles f=Claude Wagschal
+214 a=Paris c=Hermann
+214 d=C 2011
+700 3=058859381 a=Wagschal b=Claude f=19..-.... 4=070
+---
+984 9781784062316
+PPN ['20390124X', '251154084']
+https://www.sudoc.fr/20390124X.xml
+010 a=978-1-78406-231-6 b=PDF
+101 a=fre e=fre 2=639-2
+183 6=z01 a=ceb 2=RDAfrCarrier
+200 a=Mathématiques pour la modélisation et le calcul scientifique f=Thierry Goudon
+214 a=London c=Dawsonera d=2017
+304 a=Titre provenant de l'écran-titre
+305 a=Numérisation de l'édition de London, ISTE Editions, 2017
+700 3=092074383 a=Goudon b=Thierry f=1969-.... 4=070
+https://www.sudoc.fr/251154084.xml
+010 a=978-1-78406-231-6 b=édition électronique
+101 a=fre 2=639-2
+183 6=z01 a=ceb 2=RDAfrCarrier
+200 a=Mathématiques pour la modélisation et le calcul scientifique f=Thierry Goudon
+214 a=Londres c=ISTE Editions d=2017
+304 a=Titre provenant de la page de titre du document électronique
+700 3=092074383 a=Goudon b=Thierry f=1969-.... 4=070
+---
+985 9781784067014
+ERROR HTTP Error 404: Not Found
+---
+1222 9782705614393
+PPN ['008139296']
+https://www.sudoc.fr/008139296.xml
+010 a=2-7056-1439-7 b=br. d=140 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre des matrices f=Jean Fresnel,...
+214 a=Paris c=Hermann d=DL 1997
+700 3=029064848 a=Fresnel b=Jean f=1939-2025 c=mathématicien 4=070
+---
+1225 9782705614454
+PPN ['04657686X', '284595055']
+https://www.sudoc.fr/04657686X.xml
+010 a=2-7056-1445-1 b=br. d=148 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Espaces quadratiques, euclidiens, hermitiens f=Jean Fresnel
+214 a=Paris c=Hermann éditeurs des sciences et des arts
+214 d=C 1999
+700 3=029064848 a=Fresnel b=Jean f=1939-2025 c=mathématicien 4=070
+https://www.sudoc.fr/284595055.xml
+010 a=978-2-7056-1445-4
+101 a=fre 2=639-2
+183 6=z01 a=ceb 2=RDAfrCarrier
+200 a=Espaces quadratiques, euclidéens, hermitiens f=Jean Fresnel
+214 a=Paris b=6, rue de la Sorbonne 75005 c=Hermann
+214 a=Paris c=Cairn d=2024
+700 3=029064848 a=Fresnel b=Jean f=1939-2025 c=mathématicien 4=070
+---
+1249 9782738111388
+PPN ['060840714']
+https://www.sudoc.fr/060840714.xml
+010 a=2-240-008326 b=O. Jacob b=br.
+010 a=2-7381-1138-6 b=CNDP b=br. d=22 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=L'enseignement des sciences mathématiques e=rapport au Ministre de l'Éducation nationale f=Commission de réflexion sur l'enseignement des mathématiques g=sous la direction de Jean-Pierre Kahane
+214 a=Paris c=Centre national de documentation pédagogique c=Odile Jacob d=DL 2002
+701 3=029861306 a=Kahane b=Jean-Pierre f=1926-2017 c=mathématicien 4=340
+---
+1349 9782705660192
+PPN ['001310542']
+https://www.sudoc.fr/001310542.xml
+010 a=2-7056-6019-4 b=br. d=130 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Notions de topologie e=introduction aux espaces fonctionnels f=Claude Tisseron
+214 a=Paris c=Hermann d=DL 1985
+305 a=Autre tirage : 1996
+700 3=032499736 a=Tisseron b=Claude f=19..-.... c=mathématicien 4=070
+702 5=751142308:846826372 3=031405746 a=Mongin b=Philippe f=1950-2020 4=390
+---
+1371 9782868839121
+PPN ['110287371']
+https://www.sudoc.fr/110287371.xml
+010 a=2-86883-912-6 b=broché d=21 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Calcul intégral f=Jacques Faraut
+214 a=Les Ulis c=EDP sciences d=DL 2006
+305 a=2020
+700 3=030362709 a=Faraut b=Jacques f=1940-.... c=mathématicien 4=070
+---
+1449 9782701127736
+PPN ['054054982']
+https://www.sudoc.fr/054054982.xml
+010 a=2-907293-47-8 b=Éd. Espaces 34
+010 a=2-7011-2773-4 b=Belin b=broché d=129 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Calcul intégral f=Jacques Faraut,...
+214 a=Paris c=Belin a=Montpellier c=Espaces 34 d=DL 2000
+700 3=030362709 a=Faraut b=Jacques f=1940-.... c=mathématicien 4=070
+---
+1463 9782842916060
+PPN ['052447022']
+https://www.sudoc.fr/052447022.xml
+010 a=2-84291-606-9 b=br. d=235 FRF
+010 a=2-8429-1606-9 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre linéaire e=agrégation-capes, licence-maîtrise f=Michel Cognet,...
+214 a=Rosny c=Bréal éditions. d=DL 2000
+700 3=052447227 a=Cognet b=Michel f=19..-.... 4=070
+---
+1493 9782842912024
+PPN ['004475119']
+ERROR <urlopen error timed out>
+---
+1510 9782854288988
+PPN ['135533783']
+ERROR <urlopen error timed out>
+---
+2503 9782705614195
+PPN ['00433907X']
+ERROR <urlopen error timed out>
+---
+2504 9782705614249
+ERROR <urlopen error timed out>
+---
+2508 9782705614089
+PPN ['000867470', '007543840']
+https://www.sudoc.fr/000867470.xml
+010 a=2-7056-1408-7 b=broché
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométries affine, projective et euclidienne f=Claude Tisseron
+214 a=Paris c=Hermann d=DL 1983
+305 a=Autres tirages : 1988, 1994
+700 3=032499736 a=Tisseron b=Claude f=19..-.... c=mathématicien 4=070
+https://www.sudoc.fr/007543840.xml
+010 a=2-7056-1408-7 b=1988
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométries affine, projective et euclidienne f=Claude Tisseron
+214 a=Paris c=Hermann
+214 d=C 1988
+305 a=Autre tirage : 1994
+700 3=032499736 a=Tisseron b=Claude f=19..-.... c=mathématicien 4=070
+---
+2696 9782705614379
+PPN ['003946258']
+https://www.sudoc.fr/003946258.xml
+010 a=2-7056-1437-0 b=br. d=160 F z=2-7056-6290-1
+010 a=2-7056-6290-1 b=br
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Méthodes modernes en géométrie f=Jean Fresnel
+214 a=Paris c=Hermann d=DL 1996
+305 a=Autre tirage : 1998
+700 3=029064848 a=Fresnel b=Jean f=1939-2025 c=mathématicien 4=070
+---
+2697 9782705614478
+PPN ['058536981', '284594423']
+https://www.sudoc.fr/058536981.xml
+010 a=2-7056-1447-8 b=br. d=160 FRF : 24,39 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Anneaux f=Jean Fresnel,...
+214 a=Paris c=Hermann d=DL 2001
+700 3=029064848 a=Fresnel b=Jean f=1939-2025 c=mathématicien 4=070
+https://www.sudoc.fr/284594423.xml
+010 a=978-2-7056-1447-8
+101 a=fre 2=639-2
+183 6=z01 a=ceb 2=RDAfrCarrier
+200 a=Anneaux f=Jean Fresnel
+214 a=Paris b=6, rue de la Sorbonne 75005 c=Hermann
+214 a=Paris c=Cairn d=2025
+701 3=029064848 a=Fresnel b=Jean f=1939-2025 c=mathématicien 4=070
+---
+2698 9782705614485
+PPN ['058536973', '284595195']
+https://www.sudoc.fr/058536973.xml
+010 a=2-7056-1448-6 b=br. d=140 FRF : 21,34 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Groupes f=Jean Fresnel,...
+214 a=Paris c=Hermann d=DL 2001
+700 3=029064848 a=Fresnel b=Jean f=1939-2025 c=mathématicien 4=070
+https://www.sudoc.fr/284595195.xml
+010 a=978-2-7056-1448-5
+101 a=fre 2=639-2
+183 6=z01 a=ceb 2=RDAfrCarrier
+200 a=Groupes f=Jean Fresnel
+214 a=Paris b=6, rue de la Sorbonne 75005 c=Hermann
+214 a=Paris c=Cairn d=2024
+701 3=029064848 a=Fresnel b=Jean f=1939-2025 c=mathématicien 4=070
+---
+3043 9782705660406
+PPN ['001149644']
+https://www.sudoc.fr/001149644.xml
+010 a=978-2-7056-6040-6 d=45 EUR
+010 a=2-7056-6040-2 b=br. d=168 FRF : 30 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Introduction à la théorie des groupes de Lie classiques f=Rached Mneimné, Frédéric Testard
+214 a=Paris c=Hermann d=DL 1986
+304 a=Autres tirages : 1997, 2005, 2009
+700 3=028806026 a=Mneimné b=Rached f=1951-.... 4=070
+701 3=028806018 a=Testard b=Frédéric f=1961-2018 4=070
+702 5=751032301:708350739 3=17996903X a=Béra b=Michel f=19..-.... 4=320
+---
+3064 9782705662875
+PPN ['003763986']
+https://www.sudoc.fr/003763986.xml
+010 a=2-7056-6287-1 b=br. d=150 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse harmonique réelle f=Michel Willem
+214 a=Paris c=Hermann d=DL 1995
+214 a=14-Bayeux c=Impr. Bayeusaine graphique
+700 3=03254278X a=Willem b=Michel f=1953-.... 4=070
+---

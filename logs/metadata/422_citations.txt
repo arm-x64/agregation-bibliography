@@ -1,0 +1,5 @@
+2165 nicolas.patrois.free.fr__maths__agregation__index.csv 74 {'\ufefftitle': 'Sur la topologie, les espaces normés, le calcul différentiel et les complexes', 'author': 'Jean Saint Raymond', 'publisher': '', 'year': '', 'ISBN': '', 'edition': '', 'subject': 'Topology / Functional analysis'}
+3016 webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.csv 26 {'author': 'J. Fejoz', 'title': 'Intégration et probabilités', 'publisher': '', 'year': '', 'edition': 'Ressource en ligne'}
+3027 webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.csv 37 {'author': 'D. Gontier', 'title': 'Méthodes numériques, optimisation', 'publisher': '', 'year': '', 'edition': 'Ressource en ligne'}
+3047 webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.csv 57 {'author': 'D. Perrin', 'title': 'La suite logistique et le chaos', 'publisher': '', 'year': '', 'edition': 'Ressource en ligne'}
+3061 webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.csv 71 {'author': 'D. Tonon', 'title': 'Differential equations', 'publisher': '', 'year': '', 'edition': 'Ressource en ligne'}
