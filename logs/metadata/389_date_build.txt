@@ -1,0 +1,1 @@
+9 5d62db2825930636b166c14bc8eee18322e1402177e60f792d6aa3cfe6ad0c32 Counter({'edition_label': 9, 'publication_year': 1}) Counter({'A_REVOIR': 3045, 'AJOUT_386': 115, 'HOLD_DATE': 38, 'AJOUT_388': 38, 'HOLD_EDITION': 27, 'AJOUT_387': 15, 'AJOUT_389': 10})

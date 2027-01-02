@@ -1,0 +1,164 @@
+PRIOR | 459 | Exercices corrigés de Mathématiques
+387_sudoc_authority.txt
+459 | 9782729802042 | None | Ellipses | Exercices corrigés de Mathématiques
+PPN ['000370533', '245238077']
+https://www.sudoc.fr/000370533.xml
+010 a=2-7298-0204-5 b=br. d=65 FRF
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices corrigés de mathématiques h=5 i=Algèbre h=I i=Algèbre générale, polynômes f=M. Andler,... J. D. Bloch,... B. Mailliard,...
+214 a=Paris c=Éd. Marketing d=DL 1976
+305 a=Autre tirage : 1982
+700 3=026686015 a=Andler b=Martin f=1951-.... c=mathématicien 4=070
+701 3=093030940 a=Bloch b=Jean-Daniel f=1951-2012 c=professeur de mathématiques 4=070
+701 3=093031106 a=Mailliard b=Bénédict f=19..-.... 4=070
+https://www.sudoc.fr/245238077.xml
+010 a=2-7298-0204-5 b=1982
+200 a=Exercices corrigés de mathématiques e=concours grandes écoles, polytechnique, mines, ponts, centrale, Sup'elec, Deug mathématiques f=M. Andler, J.D. Bloch, B. Mailliard h=5 i=Algèbre I e=algèbre générale, polynômes
+205 a=[Nouv. tirage]
+210 a=Paris c=Ed. Marketing d=1982
+700 3=026686015 a=Andler b=Martin f=1951-.... 4=070
+701 3=093030940 a=Bloch b=Jean-Daniel f=1951?-2012 4=070
+701 a=Mailliard b=Bénédict 4=070
+PRIOR | 508 | Géométrie
+388_sudoc_authority.txt
+508 | 9782712407056 | Géométrie | Marcel BERGER | Cédic/Nathan |
+PPN ['000261408', '000276588', '076390292']
+https://www.sudoc.fr/000261408.xml
+010 a=2-7124-0701-6 b=vol. 1
+010 a=2-7124-0702-4 b=vol. 2
+010 a=2-7124-0703-2 b=vol. 3
+010 a=2-7124-0704-0 b=vol. 4
+010 a=2-7124-0705-9 b=vol. 5
+010 a=2-7124-0706-7 b=index
+010 a=2-7124-0700-8 b=édition complète
+073 a=9782712407001
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie f=Marcel Berger
+210 a=Paris c=CEDIC c=F. Nathan d=1977-1979
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+https://www.sudoc.fr/000276588.xml
+010 a=2-7124-0700-8 b=éd. complète
+010 a=2-7124-0705-9 b=vol. 5 b=br. d=84 FRF
+073 a=9782712407056
+200 a=Géométrie h=5 i=La sphère pour elle-même, géométrie hyperbolique, l'espace des sphères f=Marcel Berger
+205 a=2e édition, revue et corrigée
+210 a=Paris c=CEDIC c=F. Nathan d=DL 1979, cop. 1977 e=Paris g=impr. Jouve
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+https://www.sudoc.fr/076390292.xml
+010 a=2-7124-0700-8 b=éd. complète
+010 a=2-7124-0705-9 b=vol. 5 b=br.
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie h=5 i=La sphère pour elle-même, géométrie hyperbolique, l'espace des sphères f=Marcel Berger
+214 a=Paris c=CEDIC c=F. Nathan d=DL 1979
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+PRIOR | 532 | Éléments de Mathématique
+388_sudoc_authority.txt
+532 | 9782705657703 | Éléments de Mathématique | Nicolas BOURBAKI | Hermann |
+PPN ['000610593', '078421039']
+https://www.sudoc.fr/000610593.xml
+010 a=2-7056-5770-3 b=rel. d=180 FRF
+073 a=9782705657703
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Éléments de mathématique i=Fonctions d'une variable réelle e=théorie élémentaire f=N. Bourbaki
+205 a=[Nouvelle édition]
+210 a=Paris c=Hermann d=DL 1976, cop. 1976
+700 3=034831541 a=Bourbaki b=Nicolas 4=070
+https://www.sudoc.fr/078421039.xml
+010 a=2-7056-5770-3
+200 a=Eléments de mathématique e=Livre 5. Espaces vectoriels topologiques h=1.2 i=Espaces vectoriels topologiques sur un corps valué. Ensembles convexes f=Nicolas Bourkaki
+205 a=Nouv. éd
+210 a=Paris c=[Hermann] d=1973
+700 3=034831541 a=Bourbaki b=Nicolas 4=070
+PRIOR | 653 | Exercices de topologie et analyse avec solutions
+388_sudoc_authority.txt
+653 | 9782711721467 | Exercices de topologie et analyse avec solutions | Georges FLORY | Vuibert |
+PPN ['000117897', '001075950', '008494118', '02584511X']
+https://www.sudoc.fr/000117897.xml
+010 a=2-7117-2146-9 b=Br. d=39 F5
+073 a=9782711721467
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de topologie et d'analyse h=Tome 2 i=Fonctions d'une variable réelle e=à l'usage des étudiants des classes préparatoires aux grandes écoles scientifiques et du premier cycle des universités f=par G. Flory,..
+214 a=Paris c=Librairie Vuibert d=1976
+305 a=Autres tirages : 1979, 1983, 1989
+700 3=026867524 a=Flory b=Georges f=1921-2009 4=070
+https://www.sudoc.fr/001075950.xml
+010 a=2-7117-2146-9 b=br.
+073 a=9782711721467
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de topologie et d'analyse h=Tome 2 i=Fonctions d'une variable réelle e=à l'usage des étudiants des classes préparatoires aux grandes écoles scientifiques et du premier cycle des universités f=par G. Flory,...
+205 a=3e édition
+214 a=Paris c=Vuibert d=1983
+214 a=28-Luisant c=Impr. Durand
+305 a=Certains exemplaires identiques n'ont pas la mention 3e édition (p. de titre 1983 avec DL 1989)
+305 a=Autres tirages : 1987, 1989, 1993
+700 3=026867524 a=Flory b=Georges f=1921-2009 4=070
+https://www.sudoc.fr/008494118.xml
+010 a=2-7117-2146-9 b=broché
+073 a=9782711721467
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de topologie et d'analyse h=Tome 2 i=Fonctions d'une variable réelle e=à l'usage des étudiants des classes préparatoires aux grandes écoles scientifiques et du premier cycle des universités f=par G. Flory,...
+205 a=2e édition
+214 a=Paris c=Librairie Vuibert d=1979
+700 3=026867524 a=Flory b=Georges f=1921-2009 4=070
+https://www.sudoc.fr/02584511X.xml
+010 a=2-7117-2145-0 b=V.1
+010 a=2-7117-2146-9 b=V.2
+010 a=2-7117-2147-7 b=V.3
+010 a=2-7117-2148-5 b=V.4
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de topologie et d'analyse e=à l'usage des étudiants des classes préparatoires aux grandes écoles scientifiques et du premier cycle des universités f=par G. Flory
+214 a=Paris c=Librairie Vuibert d=1976
+700 3=026867524 a=Flory b=Georges f=1921-2009 4=070
+PRIOR | 671 | Matrices, géométrie, algèbre linéaire
+387_sudoc_authority.txt
+671 | 9782842250188 | 2001 | Cassini | Matrices, géométrie, algèbre linéaire
+PPN ['058467599']
+https://www.sudoc.fr/058467599.xml
+010 a=2-84225-018-4 b=rel. d=341 FRF
+073 a=9782842250188
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Matrices, géométrie, algèbre linéaire f=Pierre Gabriel g=traduit de l'allemand par Gabrielle et Jean-Marie Arnaudiès, Jean-Denis Eiden
+214 a=Paris c=Cassini d=DL 2001
+700 3=030173728 a=Gabriel b=Pierre f=1933-2015 c=mathématicien 4=070
+701 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=730
+701 3=059868287 a=Arnaudiès b=Gabrielle 4=730
+701 3=059868341 a=Eiden b=Jean-Denis f=19..-.... 4=730
+PRIOR | 2339 | Suites et séries
+388_sudoc_authority.txt
+2339 | 213037347X | Suites et séries | Jean COMBES | PUF |
+PPN ['000520314', '005115280']
+https://www.sudoc.fr/000520314.xml
+010 a=2-13-037347-X b=br. d=85 FRF
+073 a=9782130373476
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Suites et séries f=Jean Combes, ...
+214 a=Paris c=Presses universitaires de France d=DL 1982
+700 3=029201470 a=Combes b=Jean f=1923-2012 4=070
+https://www.sudoc.fr/005115280.xml
+010 a=2-13-037347-X b=br.
+073 a=9782130373476
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Suites et séries f=Jean Combes,...
+205 a=2e édition
+214 a=Paris c=Presses universitaires de France d=1995
+700 3=029201470 a=Combes b=Jean f=1923-2012 4=070
+PRIOR | 2886 | Algorithmes en langage C
+388_sudoc_authority.txt
+2886 | 9782100053315 | Algorithmes en langage C | Robert SEDGEWICK | Dunod |
+PPN ['054280621', '071496750']
+https://www.sudoc.fr/054280621.xml
+010 a=2-10-005331-0 b=br. d=335 FRF
+073 a=9782100053315
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algorithmes en langage C e=cours et exercices f=Robert Sedgewick,... g=traduit de l'américain par Jean-Michel Moreau,...
+205 a=Nouvelle présentation
+214 a=Paris c=Dunod c=Addison Wesley Europe d=DL 2000
+305 a=Autre tirage : 2001
+700 3=03086559X a=Sedgewick b=Robert f=1946-.... c=chercheur en informatique 4=070
+https://www.sudoc.fr/071496750.xml
+010 a=2-10-005331-0 b=br d=275 F
+073 a=9782729602543
+200 a=Algorithmes en langage C f=Robert Sedgewick,.. g=texte français de Jean-Michel Moreau,.. e=cours et exercices
+210 a=Paris c=Dunod d=2001 e=28-Meaucé g=Impr. Arts graphiques du Perche
+700 3=03086559X a=Sedgewick b=Robert f=1946-.... c=chercheur en informatique 4=070
+cohort 522 Counter({False: 416, True: 106})

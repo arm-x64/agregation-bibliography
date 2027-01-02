@@ -1,0 +1,8 @@
+- 2027-01-02 04:20:54 UTC — python scripts/review/screen_389_editions.py ../catalogue388-root.json; success.
+- 2027-01-02 04:22:58 UTC — python scripts/review/check_389_publishers.py; exit0 with errors and mismatched ISBN links retained. Sanitized metadata snippets via scripts/review/sanitize_389_logs.py. Raw local preserved.
+- 2027-01-02 04:24:04 UTC — python scripts/review/check_389_authority.py > logs/metadata/389_sudoc_authority.txt; exit0. HTTP errors retained; 100 selected records complete.
+- 2027-01-02 04:24:04 UTC — python scripts/review/build_metadata_389.py ../catalogue388-root.json; exit0.
+- 2027-01-02 04:24:04 UTC — python scripts/review/build_389_sql_tests.py; exit0.
+- 2027-01-02 04:24:04 UTC — `bash scripts/bash/restore_389_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg389-metadata-review-final` started, base 4bfbcf4bc47f8c60f51e48e70b3126d1f6177d70.
+- Success: 1 publication years and 9 edition labels, zero ISBN changes; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 6 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-02 04:24:26 UTC — validation exit 0. Reports retained in isolated scratch.

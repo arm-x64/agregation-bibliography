@@ -1,0 +1,1307 @@
+targeted 100
+133 | 9782287597015 | Methodes numériques pour le calcul scientifique | Alfio QUARTERONI; Riccardo SACCO; Fausto SALERI | Springer |
+PPN ['05896214X', '134728785']
+https://www.sudoc.fr/05896214X.xml
+010 a=978-2-287-59701-5 b=broché
+010 a=2-287-59701-8 b=broché d=39,95 EUR
+073 a=9782287597015
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Méthodes numériques pour le calcul scientifique e=programmes en MATLAB f=Alfio Quarteroni, [Riccardo Sacco, Fausto Saleri] g=[traduit de l'italien par Jean-Frédéric Gerbeau]
+214 a=Paris a=Berlin a=Heidelberg [etc.] c=Springer
+214 d=C 2000
+700 3=033567646 a=Quarteroni b=Alfio f=1952-.... c=mathématicien 4=070
+701 3=059869747 a=Sacco b=Riccardo f=1962-.... 4=070
+701 3=059869658 a=Saleri b=Fausto f=1965-2007 4=070
+701 3=052672581 a=Gerbeau b=Jean-Frédéric f=1970-.... 4=730
+https://www.sudoc.fr/134728785.xml
+010 a=2-287-59701-8 b=br.
+073 a=9782287597015
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Méthodes numériques pour le calcul scientifique e=programmes en MATLAB f=Alfio Quarteroni, Riccardo Sacco, Fausto Saleri g=[préface Alfio Quarteroni, Riccardo Sacco, Fausto Saleri] g=[traduction réalisée par Jean-Frédéric Gerbeau,...]
+205 a=[Édition augmentée]
+214 a=Paris a=Berlin a=Heidelberg [etc.] c=Springer d=DL 2001
+305 a=Autre tirage : 2005
+700 3=033567646 a=Quarteroni b=Alfio f=1952-.... c=mathématicien 4=070 4=080
+701 3=052672581 a=Gerbeau b=Jean-Frédéric f=1970-.... 4=730
+---
+189 | 9782711720699 | Logique pour l'informatique | Serenella CERRITO | Vuibert | 2008
+PPN ['128652705']
+https://www.sudoc.fr/128652705.xml
+010 a=978-2-7117-2069-9 b=br. d=25 EUR
+073 a=9782711720699
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Logique pour l'informatique e=introduction à la déduction automatique e=cours et exercices, licence d'informatique f=Serenella Cerrito g=préface de Delia Kesner
+214 a=Paris c=Vuibert d=DL 2008
+700 3=070118361 a=Cerrito b=Serenella 4=070
+---
+200 | 9782841800100 | Le Langage des machines | Robert W. FLOYD; Richard BEIGEL | International Thomson Publishing France | 1995
+PPN ['00362966X']
+https://www.sudoc.fr/00362966X.xml
+010 a=2-84180-010-5 b=broché d=285 FRF
+010 a=2-8418-0010-5 b=broché d=285 FRF
+073 a=9782841800100
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Le langage des machines e=introduction à la calculabilité et aux langages formels f=Robert Floyd, Richard Biegel[ie Beigel] g=traduction de Daniel Krob
+214 a=Paris c=International Thomson publishing France d=DL 1995
+700 3=033433860 a=Floyd b=Robert W. f=1936-2001 4=070
+701 3=033433895 a=Beigel b=Richard 4=070
+701 3=029734487 a=Krob b=Daniel f=1961-.... 4=730
+---
+207 | 9782100065318 | Algorithmique parallèle | Arnaud LEGRAND; Yves ROBERT | Dunod | 2003
+PPN ['069337438']
+https://www.sudoc.fr/069337438.xml
+010 a=2-10-006531-9 b=br. d=29 EUR
+073 a=9782100065318
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algorithmique parallèle e=cours et exercices corrigés f=Arnaud Legrand,... Yves Robert,..
+214 a=Paris c=Dunod d=DL 2003
+700 3=069338191 a=Legrand b=Arnaud f=1977-.... c=informaticien 4=070
+701 3=029813611 a=Robert b=Yves f=1958-.... c=professeur en informatique 4=070
+---
+209 | 9780805380088 | Algorithms from P to NP | Bernard M. E. MORET; Henry D. SHAPIRO | Benjamin/Cummings | 1991
+PPN ['021630828']
+https://www.sudoc.fr/021630828.xml
+010 a=0-8053-8008-6 b=rel.
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algorithms from P to NP h=vol. 1 i=Design & efficiency f=B.M.E. Moret, H.D. Shapiro
+210 a=Redwood City, CA c=Benjamin/Cummings d=cop. 1991
+700 3=086043323 a=Moret b=Bernard f=1953-.... 4=070
+701 a=Shapiro b=Henry D. f=1947-.... 4=070
+---
+212 | 9782711748082 | Calculabilité complexité et approximation | Jean-François REY | Vuibert | 2004
+PPN ['077619048']
+https://www.sudoc.fr/077619048.xml
+010 a=978-2-7117-4808-2 b=br. d=40 EUR
+010 a=2-7117-4808-1 b=br. z=2-7117-4808-0
+073 a=9782711748082
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Calculabilité, complexité et approximation f=Jean-François Rey g=[préface de Jean Berstel]
+214 a=Paris c=Vuibert Informatique d=DL 2004
+700 3=077618947 a=Rey b=Jean-François f=1946-.... 4=070
+---
+216 | 9782225846151 | Les compilateurs | Reinhard WILHELM; Dieter MAURER | Masson | 1994
+PPN ['003470466']
+https://www.sudoc.fr/003470466.xml
+010 a=2-225-84615-4 b=br. d=370 FRF
+010 a=978-2-225-84615-1 b=br. d=370 FRF
+073 a=9782225846151
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Les compilateurs e=théorie, construction, génération f=Reinhard Wilhelm,... Dieter Maurer,... g=traduction de François Thomasset,...
+214 a=Paris a=Milan a=Barcelone c=Masson d=DL 1994
+700 3=033800014 a=Wilhelm b=Reinhard f=1946-.... 4=070
+701 3=033800073 a=Maurer b=Dieter f=19..-.... 4=070
+701 3=027161862 a=Thomasset b=François f=19..-.... 4=730
+---
+228 | 9782200210632 | Introduction à l'informatique théorique: calculabilité & complexité | Arto SALOMAA | Armand Colin | 1989
+PPN ['001509055']
+https://www.sudoc.fr/001509055.xml
+010 a=2-200-21063-9 b=br. d=320 F
+073 a=9782200210632
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Introduction à l'informatique théorique e=Calculabilité et complexité f=Arto Salomaa,... g=trad. de l'anglais par Aline Deruyver...
+214 a=Paris c=Armand Colin d=DL 1989
+700 3=029860261 a=Salomaa b=Arto f=1934-2025 4=070
+701 3=077748700 a=Deruyver b=Aline f=19..-.... 4=730
+---
+253 | 9782729813277 | Cours d'algèbre | Renée ELKIK | Ellipses | 2002
+PPN ['069451699']
+https://www.sudoc.fr/069451699.xml
+010 a=2-7298-1327-6 b=br. d=17,50 EUR
+010 a=978-2-7298-1327-7
+073 a=9782729813277
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours d'algèbre f=Renée Elkik,...
+214 a=Paris c=Ellipses d=DL 2002
+700 3=030487986 a=Elkik-Latour b=Renée f=19..-.... 4=070
+---
+262 | 9782854287400 | Invitation à l'algèbre | Alain JEANNERET; Daniel LINES | Cépaduès | 2008
+PPN ['126847657']
+https://www.sudoc.fr/126847657.xml
+010 a=978-2-85428-740-0 b=br. d=27 EUR z=978-2-85428-740-1
+073 a=9782854287400
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Invitation à l'algèbre e=théorie des groupes, des anneaux, des corps et des modules f=Alain Jeanneret, Daniel Lines
+214 a=Toulouse c=Cépaduès d=DL 2008
+305 a=Autres tirages : 2011, 2012
+452 0=192390937 t=Invitation à l'algèbre o=théorie des groupes, des anneaux, des corps et des modules f=Alain Jeanneret, Daniel Lines d=2008 c=Toulouse n=Cépaduès y=978-2-3649-3265-4
+700 3=126847983 a=Jeanneret b=Alain f=19..-.... c=professeur de mathématiques 4=070
+701 3=057396930 a=Lines b=Daniel f=1952-.... 4=070
+---
+268 | 9782916352336 | Modules sur les anneaux commutatifs: Cours et exercices | Claude QUITTÉ; Gema-Maria DÍAZ-TOCA; Henri LOMBARDI | Calvage & Mounet | 2014
+PPN ['180983954']
+https://www.sudoc.fr/180983954.xml
+010 a=978-2-91-635233-6 b=br. d=42 EUR
+073 a=9782916352336
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Modules sur les anneaux commutatifs e=cours et exercices f=G.-M. Díaz-Toca, H. Lombardi, C. Quitté
+214 a=Paris c=Calvage & Mounet d=DL 2014
+700 3=181157225 a=Díaz-Toca b=Gema-Maria 4=070
+701 3=030747031 a=Lombardi b=Henri f=1945-.... c=mathématicien 4=070
+701 3=031263623 a=Quitté b=Claude f=19..-.... c=mathématicien 4=070
+---
+281 | 9782340017450 | Algèbre à l'agrégation | Lucie JACQUET-MALO | Ellipses | 2017
+PPN ['201607379']
+https://www.sudoc.fr/201607379.xml
+010 a=978-2-340-01745-0 b=br.
+073 a=9782340017450
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre à l'agrégation e=82 exercices incontournables, avec corrigés détaillés f=Lucie Jacquet-Malo
+214 a=Paris c=Ellipses d=DL 2017
+700 3=201607506 a=Jacquet-Malo b=Lucie f=1991-.... 4=070
+---
+327 | 9782340005242 | Calcul infinitésimal | Jean-Marc GARNIER | Ellipses | 2015
+PPN ['187055882']
+https://www.sudoc.fr/187055882.xml
+010 a=978-2-3400-0524-2 b=br. d=41 EUR
+073 a=9782340005242
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Calcul infinitésimal f=Jean-Marc Garnier
+214 a=Paris c=Ellipses d=DL 2015
+700 3=232913579 a=Garnier b=Jean-Marc f=1952-.... 4=070
+---
+338 | 9782729819569 | Algèbre fondamentale - Arithmétique | Georges GRAS; Marie-Nicole GRAS | Ellipses | 2004
+PPN ['080076254']
+https://www.sudoc.fr/080076254.xml
+010 a=2-7298-1956-8 b=broché d=33,50 EUR
+073 a=9782729819569
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre fondamentale, arithmétique f=Georges Gras,... Marie-Nicole Gras,...
+214 a=Paris c=Ellipses d=DL 2004
+700 3=08007670X a=Gras b=Georges f=1944-.... c=mathématicien 4=070
+701 3=080077412 a=Gras b=Marie-Nicole f=19..-.... c=auteure en mathématiques 4=070
+---
+369 | 9782842252922 | Algèbre, vol. 2. Groupes | Aviva SZPIRGLAS | Cassini | 2021
+PPN ['258607904']
+https://www.sudoc.fr/258607904.xml
+010 a=978-2-8422-5292-2 b=rel. d=25 EUR
+073 a=9782842252922
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre h=Tome 2 i=Groupes f=sous la direction d'Aviva Szpirglas
+214 a=Paris c=Cassini d=DL 2021
+305 a=Réédition revue et corrigée, en 4 tomes de "L3, Algèbre", publié en 2009 par les éditions Pearson Education
+700 3=058588116 a=Szpirglas b=Aviva f=1949-.... 4=651
+---
+394 | 9782916352848 | Espaces vectoriels euclidiens | Jean-Denis EIDEN | Calvage & Mounet | 2020
+PPN ['250018640']
+https://www.sudoc.fr/250018640.xml
+010 a=978-2-9163-5284-8 b=br. d=19 EUR
+073 a=9782916352848
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Espaces vectoriels euclidiens e=avec une ouverture vers les espaces préhilbertiens réels f=Jean-Denis Eiden
+214 a=Paris c=Calvage & Mounet d=DL 2020
+700 3=059868341 a=Eiden b=Jean-Denis f=19..-.... 4=070
+---
+408 | 9782340082700 | Probabilités : les 62 exercices incontournables pour intégrer - MP/MP* | Adrien SCHNEIDER | Ellipses | 2023
+PPN ['272631973']
+https://www.sudoc.fr/272631973.xml
+010 a=978-2-340-08270-0 b=br. d=21 EUR
+073 a=9782340082700
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Probabilités e=les 62 exercices incontournables pour intégrer e=MP, MP* f=Adrien Schneider
+214 a=Paris c=Ellipses d=DL 2023
+452 0=275131459 t=Probabilités o=les 62 exercices incontournables pour intégrer - MP MP* f=Adrien Schneider d=2023 c=Paris n=Ellipses y=978-23-4008-465-0
+700 3=27263249X a=Schneider b=Adrien f=19..-.... c=mathématicien 4=070
+---
+443 | 9782493230218 | De l'Analyse fonctionnelle à la Théorie spectrale | Athanasios BATAKIS; Michel ZINSMEISTER | Calvage & Mounet | 2024
+PPN ['280135858']
+https://www.sudoc.fr/280135858.xml
+010 a=978-2-4932-3021-8 b=br. d=39 EUR
+073 a=9782493230218
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=De l'analyse fonctionnelle à la théorie spectrale f=Athanasios Batakis et Michel Zinsmeister
+214 a=Paris c=Calvage & Mounet d=DL 2024
+700 3=180245546 a=Batakis b=Athanasios f=19..-.... c=mathématicien 4=070
+701 3=034255249 a=Zinsmeister b=Michel f=1956-.... c=mathématicien 4=070
+---
+444 | 9782340013049 | Équations différentielles ordianaires avec applications | Basem S. ATTILI; Rima CHEAYTOU | Ellipses | 2016
+PPN ['195389522']
+https://www.sudoc.fr/195389522.xml
+010 a=978-2-340-01304-9 b=broché d=46 EUR
+073 a=9782340013049
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Équations différentielles ordinaires avec applications e=cours et exercices corrigés f=Basem S. Attili, Rima Cheaytou
+214 a=Paris c=Ellipses d=DL 2016
+700 3=195389034 a=Attili b=Basem S. 4=070
+701 3=184407478 a=Cheaytou b=Rima f=19..-.... 4=070
+---
+447 | 9782225817939 | Exercices de valeurs propres de matrices | Mario AHUÉS; Françoise CHATELIN | Masson | 1989
+PPN ['001545183']
+https://www.sudoc.fr/001545183.xml
+010 a=2-225-81793-6 b=br. d=130 FRF
+073 a=9782225817939
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de valeurs propres de matrices avec solutions f=Mario Ahuès,... Françoise Chatelin,...
+214 a=Paris c=Masson d=1989
+214 a=58-Clamecy c=Impr. Laballery
+700 3=033332126 a=Ahues Blanchait b=Mario Paul f=1952-.... c=mathématicien 4=070
+701 3=029039134 a=Chatelin b=Françoise f=1941-2020 c=mathématicienne 4=070
+---
+462 | 9780486682525 | Number Theory | George E. ANDREWS | Dover | 1994
+PPN ['111680964']
+https://www.sudoc.fr/111680964.xml
+010 a=978-0-4866-8252-5 b=br.
+010 a=0-486-68252-8 b=br.
+073 a=9780486682525
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Number theory f=George E. Andrews,...
+205 a=Unabridged and corrected republication
+214 a=New York c=Dover Publication d=1994
+305 a=Nouvelle publication non abrégée et corrigée de l'édition parue chez Saunders company, Philadelphie, en 1971.
+700 3=031925421 a=Andrews b=George E. f=1938-.... c=mathématicien 4=070
+---
+465 | 9782729843083 | Groupes, Algèbres et Géométrie | Jean-Marie ARNAUDIÈS; José BERTIN | Ellipses | 1993
+PPN ['003203980', '013423878']
+https://www.sudoc.fr/003203980.xml
+010 a=2-7298-4308-6 b=br. d=290 FRF
+073 a=9782729843083
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Groupes, algèbres et géométrie h=Tome 1 f=Jean-Marie Arnaudiès,... José Bertin,...
+214 a=Paris c=Ellipses d=DL 1993
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=033223955 a=Bertin b=José f=1950-.... c=mathématicien 4=070
+https://www.sudoc.fr/013423878.xml
+010 a=2-7298-4308-6 b=t. 1
+010 a=2-7298-4594-1 b=t. 2
+200 a=Groupes, algèbres et géométrie f=Jean-Marie Arnaudiès,... José Bertin,...
+210 a=Paris c=Ellipses-Marketing d=1993-1995
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=033223955 a=Bertin b=José f=1950-.... c=mathématicien 4=070
+---
+466 | 9782729845940 | Groupes, Algèbres et Géométrie | Jean-Marie ARNAUDIÈS; José BERTIN | Ellipses | 1995
+PPN ['004035003', '013423878']
+https://www.sudoc.fr/004035003.xml
+010 a=2-7298-4594-1 b=br. d=395 FRF
+073 a=9782729845940
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Groupes, algèbres et géométrie h=Tome 2 f=Jean-Marie Arnaudiès,... José Bertin,...
+214 a=Paris c=Ellipses
+214 d=C 1995
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=033223955 a=Bertin b=José f=1950-.... c=mathématicien 4=070
+https://www.sudoc.fr/013423878.xml
+010 a=2-7298-4308-6 b=t. 1
+010 a=2-7298-4594-1 b=t. 2
+200 a=Groupes, algèbres et géométrie f=Jean-Marie Arnaudiès,... José Bertin,...
+210 a=Paris c=Ellipses-Marketing d=1993-1995
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=033223955 a=Bertin b=José f=1950-.... c=mathématicien 4=070
+---
+467 | 9782100014712 | Exercices résolus d’analyse | Jean-Marie ARNAUDIÈS; Pierre DELEZOIDE; Henri FRAYSSE | Dunod | 1993
+PPN ['003032310']
+https://www.sudoc.fr/003032310.xml
+010 a=978-2-100-01471-2 b=br. d=41 EUR
+010 a=2-10-001471-4 b=br. d=160 FRF
+073 a=9782100014712
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices résolus d'analyse du cours de mathématiques h=2 f=Jean-Marie Arnaudiès,... Pierre Delezoide,... Henri Fraysse,...
+214 a=Paris c=Dunod d=DL 1993
+305 a=Autres tirages : 1994, 1996
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=03121942X a=Delezoide b=Pierre f=19..-.... 4=070
+701 3=029114519 a=Fraysse b=Henri f=19..-.... 4=070
+---
+468 | 9782100031023 | Exercices résolus d’algèbre bilinéaire et géométrie du cours de Mathématiques tome 4 | Jean-Marie ARNAUDIÈS; Pierre DELEZOIDE; Henri FRAYSSE | Dunod | 1996
+PPN ['003959031']
+https://www.sudoc.fr/003959031.xml
+010 a=2-10-003102-3 b=br. d=180 FRF
+073 a=9782100031023
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices résolus d'algèbre bilinéaire et géométrie du cours de mathématiques h=4 f=J. M. Arnaudiès,... P. Delezoide,... H. Fraysse,...
+214 a=Paris c=Dunod d=DL 1996
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=03121942X a=Delezoide b=Pierre f=19..-.... 4=070
+701 3=029114519 a=Fraysse b=Henri f=19..-.... 4=070
+---
+472 | 9782040165505 | Cours de Mathématiques | Jean-Marie ARNAUDIÈS; Henri FRAYSSE | Dunod | 1990
+PPN ['002474344', '020971648', '061449318']
+https://www.sudoc.fr/002474344.xml
+010 a=978-2-04-016550-5 b=rel.
+010 a=2-04-016550-9 b=br. d=280 FRF
+010 a=2-10-003138-4 b=rel.
+073 a=9782040165505
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours de mathématiques h=4 i=Algèbre bilinéaire et géométrie f=Jean-Marie Arnaudiès,... Henri Fraysse,...
+214 a=Paris c=Dunod d=DL 1990
+305 a=Autres tirages : 1992, 1996
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=029114519 a=Fraysse b=Henri f=19..-.... 4=070
+https://www.sudoc.fr/020971648.xml
+010 a=2-04-016450-2 b=vol. 1
+010 a=2-04-016501-0 b=vol. 2
+010 a=2-04-016525-8 b=vol. 3
+010 a=2-04-016550-9 b=vol. 4
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours de mathématiques f=Jean-Marie Arnaudiès, Henri Fraysse
+210 a=Paris c=Dunod d=c1987-
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=029114519 a=Fraysse b=Henri f=19..-.... 4=070
+https://www.sudoc.fr/061449318.xml
+010 a=2-04-016550-9 d=94 F
+200 a=Algèbre bilinéaire et géométrie f=Jean-Marie Arnaudiès..., Henri Fraysse
+205 a=3 éd
+210 a=Paris c=Dunod d=1990
+700 3=026691205 a=Arnaudiès b=Jean-Marie f=1941-.... 4=070
+701 3=029114519 a=Fraysse b=Henri f=19..-.... 4=070
+---
+482 | 9782876470897 | Algèbre géométrique | Emil ARTIN | Jacques Gabay |
+PPN ['004095766']
+https://www.sudoc.fr/004095766.xml
+010 a=2-87647-089-6 b=br. d=234 F
+073 a=9782876470897
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre géométrique f=Emil Artin,... g=trad. par M. Lazard,... g=avant propos de M. G. Julia,...
+205 a=[Ed. en fac-sim.]
+214 a=Sceaux c=Ed. J. Gabay d=DL 1996
+700 3=03185902X a=Artin b=Emil f=1898-1962 c=mathématicien 4=070
+701 3=026971208 a=Lazard b=Michel f=1924-1987 c=mathématicien 4=730
+---
+484 | 9782130392651 | Analyse fonctionnelle appliquée | Jean-Pierre AUBIN | PUF | 1987
+PPN ['001171674', '02203191X']
+https://www.sudoc.fr/001171674.xml
+010 a=2-13-039264-4 b=br. b=vol. 1
+010 a=2-13-039265-2 b=br. b=vol. 2
+010 b=Br. d=380 FRF
+073 a=9782130392644
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse fonctionnelle appliquée f=Jean-Pierre Aubin, ... g=[exercices rédigés par Bernard Cornet et Jean-Michel Lasry]
+214 a=Paris c=Presses universitaires de France d=DL 1987
+700 3=03176374X a=Aubin b=Jean-Pierre f=1939-.... c=mathématicien 4=070
+701 3=028815904 a=Cornet b=Bernard f=1949?-.... c=mathématicien 4=205
+701 3=028815890 a=Lasry b=Jean-Michel f=1947-.... 4=205
+https://www.sudoc.fr/02203191X.xml
+010 a=2-13-039265-2 b=br.
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse fonctionnelle appliquée h=Tome 2 f=Jean-Pierre Aubin,... g=exercices rédigés par Bernard Cornet et Jean-Michel Lasry
+214 a=Paris c=Presses Universitaires de France d=DL 1987
+700 3=03176374X a=Aubin b=Jean-Pierre f=1939-.... c=mathématicien 4=070
+701 3=028815904 a=Cornet b=Bernard f=1949?-.... c=mathématicien 4=710
+701 3=028815890 a=Lasry b=Jean-Michel f=1947-.... 4=710
+---
+486 | 9782729874889 | Arithmétique et cryptologie | Gilles BAILLY-MAÎTRE | Ellipses | 2012
+PPN ['165096683']
+https://www.sudoc.fr/165096683.xml
+010 a=978-2-7298-7488-9 b=br.
+073 a=9782729874889
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Arithmétique et cryptologie f=Gilles Bailly-Maitre
+214 a=Paris c=Ellipses d=DL 2012
+700 3=165097442 a=Bailly-Maitre b=Gilles f=1970-.... c=maitre de conférences en mathématiques 4=070
+---
+498 | 9782100044320 | Stabilité des filtres et des systèmes linéaires | Messaoud BENIDIR; Michel BARRET | Dunod | 1999
+PPN ['047686332']
+https://www.sudoc.fr/047686332.xml
+010 a=2-10-004432-X b=rel. d=350 F
+073 a=9782100044320
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Stabilité des filtres et des systèmes linéaires f=Messaoud Benidir,... Michel Barret,...
+214 a=Paris c=Dunod d=DL 1999
+700 3=032013493 a=Benidir b=Messaoud f=1949-.... 4=070
+701 3=097489158 a=Barret b=Michel f=1960-.... c=auteur en informatique et traitement du signal 4=070
+---
+502 | 9782100513796 | Modélisation stochastique et simulation | Bernard BERCU; Djalil CHAFAÏ | Dunod | 2007
+PPN ['117672947']
+https://www.sudoc.fr/117672947.xml
+010 a=978-2-10-051379-6 b=br. d=33 EUR
+073 a=9782100513796
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Modélisation stochastique et simulation e=cours et applications f=Bernard Bercu,... Djalil Chafaï,...
+214 a=Paris c=Dunod d=DL 2007
+305 a=Autres tirages : 2012, 2014
+700 3=034840893 a=Bercu b=Bernard f=1965-.... c=mathématicien 4=070
+701 3=056181868 a=Chafaï b=Djalil f=19..-.... c=mathématicien 4=070
+---
+506 | 9782712407032 | Géométrie | Marcel BERGER | Cédic/Nathan | 1978
+PPN ['000261408', '000276561', '008613001']
+https://www.sudoc.fr/000261408.xml
+010 a=2-7124-0701-6 b=vol. 1
+010 a=2-7124-0702-4 b=vol. 2
+010 a=2-7124-0703-2 b=vol. 3
+010 a=2-7124-0704-0 b=vol. 4
+010 a=2-7124-0705-9 b=vol. 5
+010 a=2-7124-0706-7 b=index
+010 a=2-7124-0700-8 b=édition complète
+073 a=9782712407001
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie f=Marcel Berger
+210 a=Paris c=CEDIC c=F. Nathan d=1977-1979
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+https://www.sudoc.fr/000276561.xml
+010 a=2-7124-0700-8 b=éd. complète
+010 a=2-7124-0703-2 b=br. d=84 FRF
+073 a=9782712407032
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie h=3 i=Convexes et polytopes, polyèdres réguliers, aires et volumes f=Marcel Berger
+214 a=[Paris] c=CEDIC c=F. Nathan d=DL 1978
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+https://www.sudoc.fr/008613001.xml
+010 a=2-7124-0703-2 b=Br. d=84 F
+010 a=2-7124-0700-8 b=éd. complète
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie h=3 i=Convexes et polytopes, polyèdres réguliers, aires et volumes f=Marcel Berger
+205 a=2e édition revue et corrigée
+210 a=Paris c=CEDIC c=F. Nathan d=DL 1979, cop. 1978 e=Paris g=impr. Jouve
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+---
+507 | 9782712407049 | Géométrie | Marcel BERGER | Cédic/Nathan | 1978
+PPN ['000261408', '00027657X', '00861301X']
+https://www.sudoc.fr/000261408.xml
+010 a=2-7124-0701-6 b=vol. 1
+010 a=2-7124-0702-4 b=vol. 2
+010 a=2-7124-0703-2 b=vol. 3
+010 a=2-7124-0704-0 b=vol. 4
+010 a=2-7124-0705-9 b=vol. 5
+010 a=2-7124-0706-7 b=index
+010 a=2-7124-0700-8 b=édition complète
+073 a=9782712407001
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie f=Marcel Berger
+210 a=Paris c=CEDIC c=F. Nathan d=1977-1979
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+https://www.sudoc.fr/00027657X.xml
+010 a=2-7124-0700-8 b=éd. complète
+010 a=2-7124-0704-0 b=vol. 4 b=br. d=89 FRF
+073 a=9782712407049
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie h=4 i=Formes quadratiques, quadriques et coniques f=Marcel Berger
+214 a=Paris c=CEDIC c=F. Nathan d=DL 1978
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+https://www.sudoc.fr/00861301X.xml
+010 a=2-7124-0700-8 b=éd. complète
+010 a=2-7124-0704-0 b=vol. 4 b=br. d=89 FRF
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie h=4 i=Formes quadratiques, quadriques et coniques f=Marcel Berger
+205 a=2e édition, revue et corrigée
+210 a=Paris c=CEDIC c=F. Nathan d=DL 1979, cop. 1978 e=Paris g=impr. Jouve
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+---
+511 | 9782712407209 | Problèmes de géométrie commentés et rédigés | Marcel BERGER; Jean-Pic BERRY; Pierre PANSU; Xavier SAINT-RAYMOND | Cédic/Nathan | 1982
+PPN ['001140442']
+https://www.sudoc.fr/001140442.xml
+010 a=2-7124-0700-8 b=éd. complète
+010 a=2-7124-0720-2 d=128 FRF
+073 a=9782712407209
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Problèmes de géométrie commentés et rédigés f=Marcel Berger, Jean-Pic Berry, Pierre Pansu... [et al.]
+210 a=Paris c=CEDIC c=F. Nathan d=DL 1982, cop. 1982
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+701 3=028793064 a=Saint-Raymond b=Xavier 4=070
+701 3=028793072 a=Pansu b=Pierre f=1959-.... c=mathématicien 4=070
+---
+523 | 9782729847791 | Distributions | Nino BOCCARA | Ellipses | 1997
+PPN ['004300068']
+https://www.sudoc.fr/004300068.xml
+010 a=2-7298-4779-0 b=br. d=95 FRF
+073 a=9782729847791
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Distributions f=Nino Boccara
+214 a=Paris c=Ellipses d=DL 1997
+700 3=032476442 a=Boccara b=Nino f=1931-2018 c=mathématicien 4=070
+---
+524 | 9782840741121 | Géométrie algorithmique | Jean-Daniel BOISSONNAT; Mariette YVINEC | Ediscience | 1995
+PPN ['003719545']
+https://www.sudoc.fr/003719545.xml
+010 a=2-84074-112-1 b=br. d=275 FRF
+073 a=9782840741121
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie algorithmique f=Jean-Daniel Boissonnat,... et Mariette Yvinec,...
+214 a=Paris c=Ediscience international d=1995
+700 3=029005655 a=Boissonnat b=Jean-Daniel f=1953-.... 4=070
+701 3=034254536 a=Yvinec b=Mariette f=1953-.... 4=070
+---
+525 | 9782225849923 | Fiabilité des systèmes | Jean-Louis BON | Masson | 1995
+PPN ['003773299']
+https://www.sudoc.fr/003773299.xml
+010 a=2-225-84992-7 b=br. d=200 FRF
+073 a=9782225849923
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Fiabilité des systèmes e=méthodes mathématiques f=Jean-Louis Bon,...
+214 a=Paris a=Milan a=Barcelone c=Masson d=DL 1995
+700 3=029676983 a=Bon b=Jean-Louis 4=070
+---
+528 | 9782730208413 | Méthodes mathématiques pour les sciences physiques | Jean-Michel BONY | Éditions de l’X | 2001
+PPN ['059095008']
+https://www.sudoc.fr/059095008.xml
+010 a=978-2-7302-0841-3 b=br.
+010 a=2-7302-0841-0 b=br.
+073 a=9782730208413
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Méthodes mathématiques pour les sciences physiques f=Jean-Michel Bony
+214 a=Palaiseau c=Éd. de l'École polytechnique d=DL 2001
+305 a=Autres tirages : 2004, 2005, 2008, 2011
+700 3=029807735 a=Bony b=Jean-Michel f=1942-.... c=mathématicien 4=070
+---
+529 | 9782340005402 | Graphes et combinatoire | Francette BORIES-LONGUET; Jorge Luis RAMÍREZ ALFONSÍN | Ellipses | 2015
+PPN ['187067333']
+ERROR HTTP Error 503: Service Unavailable
+---
+535 | 9782842250874 | Annales des Olympiades internationales de mathématiques 1976-2005 | Paul BOURGADE | Cassini | 2005
+PPN ['095207309']
+ERROR HTTP Error 503: Service Unavailable
+---
+542 | 9782729887049 | Algèbre linéaire | Robert CABANE; Christian LEBOEUF | Ellipses | 1987
+PPN ['001295152', '022859616', '070778124']
+https://www.sudoc.fr/001295152.xml
+010 a=2-7298-8704-0 b=br. d=120 FRF
+073 a=9782729887049
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre linéaire h=1 i=Espaces vectoriels, polynômes f=Robert Cabane,.. Christian Leboeuf,...
+214 a=Paris c=Ellipses d=DL 1987
+700 3=028738802 a=Cabane b=Robert f=19..-.... c=professeur de mathématiques 4=070
+701 3=026975963 a=Leboeuf b=Christian 4=070
+https://www.sudoc.fr/022859616.xml
+010 a=2-7298-8704-0 b=v.1.
+200 a=Algèbre linéaire e=cours de mathématiques f=Robert Cabane, ... Christian Leboeuf ...
+210 a=Paris c=Ellipses-Marketing d=1987
+700 3=028738802 a=Cabane b=Robert f=19..-.... c=professeur de mathématiques 4=070
+https://www.sudoc.fr/070778124.xml
+010 a=2-7298-8704-0
+200 a=Espaces vectoriels, polynomes f=Robert Cabane et Christian Leboeuf
+210 a=Paris c=Marketing d=1987
+700 3=028738802 a=Cabane b=Robert 4=070
+701 3=026975963 a=Leboeuf b=Christian 4=070
+---
+546 | 9782916352312 | Histoires hédonistes de groupes et de géométries | Philippe CALDERO; Jérôme GERMONI | Calvage & Mounet | 2013
+ERROR HTTP Error 503: Service Unavailable
+---
+548 | 9782916352435 | Histoires hédonistes de groupes et de géométries : Tome 2 | Philippe CALDERO; Jérôme GERMONI | Calvage & Mounet | 2015
+PPN ['184440068']
+https://www.sudoc.fr/184440068.xml
+010 a=978-2-91-635243-5 b=br. d=47 EUR
+073 a=9782916352435
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Histoires hédonistes de groupes et de géométries h=Tome second i=encores f=Philippe Caldero et Jérôme Germoni
+214 a=Paris c=Calvage & Mounet d=DL 2015
+700 3=109204999 a=Caldero b=Philippe f=19..-.... 4=070
+701 3=058549897 a=Germoni b=Jérôme f=19..-.... 4=070
+---
+552 | 9782916352138 | Théorie des probabilités | Bernard CANDELPERGHER | Calvage & Mounet | 2013
+PPN ['168091062', '241381495']
+https://www.sudoc.fr/168091062.xml
+010 a=978-2-916352-13-8 b=br. d=39 EUR
+073 a=9782916352138
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Théorie des probabilités e=une introduction élémentaire f=Bernard Candelpergher
+214 a=Paris c=Calvage & Mounet d=DL 2013
+700 3=03198441X a=Candelpergher b=Bernard f=1953-.... c=mathématicien 4=070
+https://www.sudoc.fr/241381495.xml
+010 a=978-2-9163-5213-8 b=br. d=43 EUR
+073 a=9782916352138
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Théorie des probabilités e=une introduction élémentaire f=Bernard Candelpergher
+205 a=Nouveau tirage corrigé et bonifié
+214 a=Paris c=Calvage & Mounet
+214 d=2019
+700 3=03198441X a=Candelpergher b=Bernard f=1953-.... c=mathématicien 4=070
+---
+559 | 9781481191043 | Calcul mathématique avec SAGE | Alexandre CASAMAYOU-BOUCAU; Nathann COHEN; Guillaume CONNAN; Thierry DUMONT; Laurent FOUSSE; François MALTEY; Matthias MEULIEN; Marc MEZZAROBBA; Clément PERNET; Nicolas M. THIÉRY; Paul ZIMMERMANN | CreateSpace | 2013
+PPN ['170208648', '203041798']
+https://www.sudoc.fr/170208648.xml
+010 a=978-1-48119104-3 b=br. d=9,58 EUR.
+073 a=9781481191043
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Calcul mathématique avec Sage f=Paul Zimmermann, Laurent Fousse, François Maltey... [et autres]
+214 a=[Lieu de publication inconnu] c=CreateSpace Independent Publishing Platform d=2013
+452 0=203041798 t=Calcul mathématique avec Sage f=Paul Zimmermann, Laurent Fousse, François Maltey... [et al.] d=2013 c=[Lieu de publication inconnu] n=CreateSpace Independent Publishing Platform y=978-1-4811-9104-3
+700 3=034200282 a=Zimmermann b=Paul f=1964-.... c=informaticien 4=070
+701 3=127837310 a=Casamayou-Boucau b=Alexandre f=19..-.... 4=070
+701 3=157216896 a=Cohen b=Nathann f=1986-.... c=informaticien 4=070
+701 3=069248664 a=Connan b=Guillaume f=19..-.... 4=070
+701 3=166996122 a=Dumont b=Thierry f=1985-.... c=docteur en mathématiques 4=070
+701 3=112960995 a=Fousse b=Laurent f=1981-.... 4=070
+701 3=06022973X a=Maltey b=François 4=070
+701 3=077224477 a=Meulien b=Matthias Emmanuel f=1974-.... 4=070
+701 3=163772088 a=Mezzarobba b=Marc f=1983-.... c=chercheur en informatique 4=070
+701 3=111757991 a=Pernet b=Clément f=1980-.... c=auteur en mathématiques appliquées 4=070
+701 3=153152400 a=Thiéry b=Nicolas f=1973-.... 4=070
+701 3=185441475 a=Cremona b=John f=19..-.... 4=070
+701 3=19058825X a=Forets Irurtia b=Marcelo Alejandro f=1988-.... c=auteur en mathématiques et informatique 4=070
+https://www.sudoc.fr/203041798.xml
+010 a=978-1-4811-9104-3
+183 6=z01 a=ceb 2=RDAfrCarrier
+200 a=Calcul mathématique avec Sage f=Paul Zimmermann, Laurent Fousse, François Maltey... [et al.]
+214 a=[Lieu de publication inconnu] c=CreateSpace Independent Publishing Platform d=2013
+452 0=170208648 t=Calcul mathématique avec Sage f=Paul Zimmermann, Laurent Fousse, François Maltey... [et al.] d=2013 c=[Lieu de publication inconnu] n=CreateSpace Independent Publishing Platform p=1 volume (xii-455 pages) y=978-1-48119104-3
+700 3=034200282 a=Zimmermann b=Paul f=1964-.... c=informaticien 4=070
+701 3=127837310 a=Casamayou-Boucau b=Alexandre f=19..-.... 4=070
+701 3=157216896 a=Cohen b=Nathann f=1986-.... c=informaticien 4=070
+701 3=069248664 a=Connan b=Guillaume f=19..-.... 4=070
+701 3=166996122 a=Dumont b=Thierry f=1985-.... c=docteur en mathématiques 4=070
+701 3=112960995 a=Fousse b=Laurent f=1981-.... 4=070
+701 3=06022973X a=Maltey b=François 4=070
+701 3=077224477 a=Meulien b=Matthias Emmanuel f=1974-.... 4=070
+701 3=163772088 a=Mezzarobba b=Marc f=1983-.... c=chercheur en informatique 4=070
+701 3=111757991 a=Pernet b=Clément f=1980-.... c=auteur en mathématiques appliquées 4=070
+701 3=153152400 a=Thiéry b=Nicolas f=1973-.... 4=070
+701 3=185441475 a=Cremona b=John f=19..-.... 4=070
+701 3=19058825X a=Forets Irurtia b=Marcelo Alejandro f=1988-.... c=auteur en mathématiques et informatique 4=070
+---
+564 | 9782340013063 | Probabilités et statistiques pour l’épreuve de modélisation à l’agrégation de mathématiques | Marie-Line CHABANOL; Jean-Jacques RUCH | Ellipses | 2016
+PPN ['195393244']
+https://www.sudoc.fr/195393244.xml
+010 a=978-2-340-01306-3 b=br.
+073 a=9782340013063
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Probabilités et statistiques pour l'épreuve de modélisation à l'agrégation de mathématiques f=Marie-Line Chabanol, Jean-Jacques Ruch
+214 a=Paris c=Ellipses d=DL 2016
+700 3=195393287 a=Chabanol b=Marie-Line f=1973-.... c=mathématicienne 4=070
+701 3=195393309 a=Ruch b=Jean-Jacques f=1969-.... c=mathématicien 4=070
+---
+566 | 9782730212175 | Algèbre corporelle | Antoine CHAMBERT-LOIR | Éditions de l’X | 2005
+PPN ['087985578']
+https://www.sudoc.fr/087985578.xml
+010 a=2-7302-1217-5 b=br. d=22,50 EUR
+073 a=9782730212175
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre corporelle f=Antoine Chambert-Loir
+214 a=Palaiseau c=Editions de l'École Polytechnique a=[Paris] c=diff. Ellipses d=DL 2005
+700 3=033880794 a=Chambert-Loir b=Antoine f=1971-.... c=mathématicien 4=070
+---
+567 | 9782225848858 | Exercices de mathématiques pour l’agrégation | Antoine CHAMBERT-LOIR; Stéfane FERMIGIER | Masson | 1995
+PPN ['003760812']
+https://www.sudoc.fr/003760812.xml
+010 a=2-225-84885-8 b=br. d=148 FRF
+073 a=9782225848858
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de mathématiques pour l'agrégation i=Analyse h=2 f=Antoine Chambert-Loir,... Stéfane Fermigier,...
+214 a=Paris a=Milan b=Barcelone c=Masson d=DL 1995
+700 3=033880794 a=Chambert-Loir b=Antoine f=1971-.... c=mathématicien 4=070
+701 3=03388076X a=Fermigier b=Stéfane f=1969-.... 4=070
+---
+568 | 9782225853852 | Exercices de mathématiques pour l’agrégation | Antoine CHAMBERT-LOIR; Stéfane FERMIGIER | Masson | 1996
+PPN ['004073754']
+https://www.sudoc.fr/004073754.xml
+010 a=2-225-85385-1 b=br. d=145 FRF
+073 a=9782225853852
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de mathématiques pour l'agrégation i=Analyse h=3 f=Antoine Chambert-Loir,... Stéfane Fermigier,...
+214 a=Paris c=Masson d=DL 1996
+700 3=033880794 a=Chambert-Loir b=Antoine f=1971-.... c=mathématicien 4=070
+701 3=03388076X a=Fermigier b=Stéfane f=1969-.... 4=070
+---
+572 | 9782842250584 | Leçons de mathématiques d’aujourd’hui | Éric CHARPENTIER; Laurent HABSIEGER; Nicolas NIKOLSKI | Cassini | 2003
+PPN ['073025933']
+https://www.sudoc.fr/073025933.xml
+010 a=2-8422-5058-3 b=broché d=15 EUR z=2-8422-5058-3
+073 a=9782842250584
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Leçons de mathématiques d'aujourd'hui h=Volume 2 f=Gilles Godefroy, Jean-Yves Girard, Gérald Tenenbaum... [et al.] g=présentées par Éric Charpentier, Laurent Habsieger et Nicolaï Nikolski g=[organisées par École doctorale de mathématiques et informatique de Bordeaux]
+214 a=Paris c=Cassini d=DL 2003
+700 3=035315687 a=Godefroy b=Gilles f=1953-.... c=mathématicien 4=070
+701 3=026892669 a=Girard b=Jean-Yves f=1947-.... c=mathématicien-logicien 4=070
+701 3=030247799 a=Tenenbaum b=Gérald f=1952-.... c=mathématicien, scénariste 4=070
+701 3=034479651 a=Morain b=François f=1963-.... c=chercheur en informatique 4=070
+701 3=031661564 a=Waldschmidt b=Michel f=1946-.... c=mathématicien 4=070
+701 3=072229802 a=David b=Guy f=1957-.... c=mathématicien 4=070
+701 3=083182616 a=Bardos b=Claude f=1940-2026 c=mathématicien 4=070
+701 3=032009208 a=Karoubi b=Max f=1938-.... c=mathématicien 4=070
+701 3=061645559 a=Fontaine b=Jean-Marc f=1944-2019 c=mathématicien 4=070
+701 3=032617909 a=Hindry b=Marc f=1957-.... c=mathématicien 4=070
+701 3=060236914 a=Raynaud b=Michel f=1938-2018 c=mathématicien 4=070
+701 3=031670415 a=Keane b=Michael S. f=1940-.... c=mathématicien 4=070
+701 3=073379123 a=Charpentier b=Éric f=1963-.... c=mathématicien 4=651
+701 3=029262615 a=Habsieger b=Laurent f=1963-.... c=mathématicien 4=651
+701 3=073752231 a=Nikolʹskij b=Nikolaj Kapitonovič f=1940-.... c=mathématicien 4=651
+---
+573 | 9782842250829 | Leçons de mathématiques d’aujourd’hui | Éric CHARPENTIER; Nicolas NIKOLSKI | Cassini | 2007
+PPN ['113015917']
+https://www.sudoc.fr/113015917.xml
+010 a=978-2-8422-5082-9 b=broché d=15 EUR
+073 a=9782842250829
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Leçons de mathématiques d'aujourd'hui h=Volume 3 f=Benoît Perthame, Jeffrey Rauch, Nicole El Karoui... [et al.] g=présentées par Éric Charpentier et Nikolaï Nikolski g=[organisées par École doctorale de mathématiques et informatique de Bordeaux]
+214 a=Paris c=Cassini d=DL 2007
+700 3=033111596 a=Perthame b=Benoît f=1959-.... c=mathématicien 4=070
+701 3=031761925 a=Rauch b=Jeffrey f=1945-.... c=mathématicien 4=070
+701 3=031664393 a=El Karoui b=Nicole f=1944-.... c=mathématicienne 4=070
+701 3=073379123 a=Charpentier b=Éric f=1963-.... c=mathématicien 4=651
+701 3=073752231 a=Nikolʹskij b=Nikolaj Kapitonovič f=1940-.... c=mathématicien 4=651
+---
+576 | 9782916352886 | chemins d’analyse Tome 1 | David CHIRON | Calvage & Mounet | 2020
+PPN ['255710240']
+https://www.sudoc.fr/255710240.xml
+010 a=978-2-9163-5288-6 b=br. d=43 EUR
+073 a=9782916352886
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Chemins d'analyse h=Tome 1 i=Espace de Schwartz, distributions tempérées et transformation de Fourier f=David Chiron
+214 a=Paris c=Calvage & Mounet d=2021
+700 3=089448006 a=Chiron b=David f=19..-.... c=mathématicien 4=070
+---
+580 | 9782225358937 | Distributions. Théories et problèmes | Yvonne CHOQUET-BRUHAT | Masson | 1973
+PPN ['002236729']
+https://www.sudoc.fr/002236729.xml
+010 a=2-225-35893-1 b=br. z=2-225-35893-X
+073 a=9782225358937
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Distributions e=théorie et problèmes f=par Y. Choquet-Bruhat,...
+214 a=Paris c=Masson et Cie d=1973
+700 3=029265886 a=Choquet-Bruhat b=Yvonne f=1923-2025 c=mathématicienne, physicienne 4=070
+---
+582 | 9782711753215 | Au-delà des ponts de Königsberg. Théorie des graphes. Problèmes, théorie, algorithmes | Olivier COGIS; Claudine ROBERT | Vuibert | 2003
+PPN ['073388084', '120070421']
+ERROR HTTP Error 503: Service Unavailable
+---
+584 | 9782091790886 | Mathématique BTS industriel | Hugues COLLET; Bernard GIRARD; Claude PERRIER | Nathan | 2002
+PPN ['069236275']
+https://www.sudoc.fr/069236275.xml
+010 a=978-2-09-179088-6 b=br. d=[29,60 EUR]
+010 a=2-09-179088-5
+073 a=9782091790886
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Mathématiques e=spécialités du groupement A f=Hugues Collet,... Bernard Girard,... Claude Perrier,...
+214 a=Paris c=Nathan technique
+214 d=C 2002
+305 a=Autre tirage : 2010, 2013
+700 3=069853223 a=Collet b=Hugues 4=070
+701 3=06985324X a=Girard b=Bernard 4=070
+701 3=069853215 a=Perrier b=Claude 4=070
+---
+597 | 9782711740260 | Mathématiques pour l’agrégation interne | Jean-François DANTZER | Vuibert | 2007
+PPN ['116009845']
+https://www.sudoc.fr/116009845.xml
+010 a=978-2-7117-4026-0 b=br. d=30 EUR
+073 a=9782711740260
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Mathématiques pour l'agrégation interne e=analyse & probabilités e=cours & exercices corrigés f=Jean-François Dantzer
+214 a=Paris c=Vuibert d=DL 2007
+305 a=Autres tirages : 2008, 2011, 2012
+700 3=061674826 a=Dantzer b=Jean-François f=1954-.... 4=070
+---
+600 | 9782729832186 | Face au jury du CAPES : Préparer les leçons d’Analyse, l’oral du CAPES de mathématiques | Stephan DE BIÈVRE | Ellipses | 2007
+PPN ['112857450']
+https://www.sudoc.fr/112857450.xml
+010 a=978-2-7298-3218-6 b=broché d=16 EUR
+073 a=9782729832186
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Face au jury du CAPES e=préparer les leçons d'analyse e=l'oral du CAPES de mathématiques f=Stephan De Bièvre,...
+214 a=Paris c=Ellipses d=DL 2007
+700 3=070389098 a=Bièvre b=Stephan De f=1959-.... 4=070
+---
+601 | 9782130366485 | L’intégrale | Paul DEHEUVELS | PUF | 1980
+PPN ['000485462']
+https://www.sudoc.fr/000485462.xml
+010 a=2-13-036648-1 b=br. d=44.49 FRF
+073 a=9782130366485
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=L'intégrale f=Paul Deheuvels,...
+214 a=Paris c=Presses universitaires de France
+214 d=C 1980
+700 3=026817861 a=Deheuvels b=Paul f=1948-2026 c=statisticien 4=070
+---
+604 | 2876470500 | Géométrie et compléments | Robert DELTHEIL; Daniel CAIRE | Jacques Gabay | 1989
+PPN ['001465015']
+https://www.sudoc.fr/001465015.xml
+010 a=2-87647-050-0 b=br. d=594 F
+073 a=9782876470507
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie et compléments f=R. Deltheil & D. Caire
+205 a=[Reproduction en fac-sim.]
+214 a=Sceaux c=Éditions Jacques Gabay d=DL 1989
+700 3=029605113 a=Deltheil b=Robert f=1890-1972 4=070
+701 3=029605121 a=Caire b=Daniel f=1902-1983 4=070
+---
+606 | 9782729889463 | Catastrophes et bifurcations | Michel DEMAZURE | Ellipses | 1989
+PPN ['00833238X']
+https://www.sudoc.fr/00833238X.xml
+010 a=2-7298-8946-9 b=rectifié z=2-7298-8646-9 b=broché d=180 FRF
+073 a=9782729889463
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Catastrophes et bifurcations f=Michel Demazure,...
+214 a=Paris c=Ellipses d=DL 1989
+700 3=026823209 a=Demazure b=Michel f=1937-.... 4=070
+---
+610 | 9782100054121 | Dunod Mathématiques, cours et exercices corrigés | Claude DESCHAMPS; André WARUSFEL et al. | Dunod | 2001
+PPN ['058166491']
+https://www.sudoc.fr/058166491.xml
+010 a=2-10-005412-0 b=relié d=390 FRF
+073 a=9782100054121
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Mathématiques 2e année e=cours et exercices corrigés e=2e année MP, PC, PSI f=Jean François Ruaud,... François Moulin,... Jean-Claude Sifre,... [et al.] f=sous la direction de Claude Deschamps et André Warusfel
+214 a=Paris c=Dunod d=DL 2001
+305 a=Autre tirage corrigé : 2002
+700 3=057239584 a=Ruaud b=Jean-François 4=070
+701 3=074246496 a=Moulin b=François f=1962-.... 4=070
+701 3=058588302 a=Sifre b=Jean-Claude f=19..-.... 4=070
+701 3=026826623 a=Deschamps b=Claude f=1941-2022 4=651
+701 3=027193187 a=Warusfel b=André f=1936-2016 c=mathématicien 4=651
+---
+613 | 9782729888398 | Exercices corrigés de Mathématiques posés à l’oral des Ensi, Tome 2 | Christian DEVANZ; M'Hamed ELHODAÏBI | Ellipses | 1988
+PPN ['002010445']
+https://www.sudoc.fr/002010445.xml
+010 a=2-7298-8839-X b=br.
+073 a=9782729888398
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices corrigés de mathématiques (options M, P) posés à l'oral des concours ENSI h=Tome 2 i=Algèbre, géométrie f=solutions proposées par Christian Devanz,... M'Hamed Elhodaïbi,...
+214 a=Paris c=Ellipses
+214 d=C 1988
+---
+628 | 9782130316688 | Géométrie plane | Serge DUBUC | PUF | 1971
+ERROR HTTP Error 404: Not Found
+---
+631 | 9782711789016 | Les Nombres | Heinz-Dieter EBBINGHAUS; Hans HERMES; Friedrich HIRZEBRUCH; Max KOECHER; Klaus LAMOTKE; Klaus MAINZER; Jürgen NEUKIRCH; Alexander PRESTEL; Reinhold REMMERT | Vuibert | 1998
+PPN ['011271655', '242217338']
+https://www.sudoc.fr/011271655.xml
+010 a=2-7117-8901-2 b=rel. d=380 FRF
+073 a=9782711789016
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Les nombres e=leur histoire, leur place et leur rôle de l'Antiquité aux recherches actuelles f=H. D. Ebbinghaus, H. Hermes, F. Hirzebruch... [et al.] g=traduction française et adaptation François Guénard
+214 a=Paris c=Vuibert d=1998
+700 3=032002009 a=Ebbinghaus b=Heinz-Dieter f=1939-.... 4=070
+701 3=032337094 a=Hermes b=Hans f=1912-2003 4=070
+701 3=03167142X a=Hirzebruch b=Friedrich f=1927-2012 c=mathématicien 4=070
+701 3=031764967 a=Koecher b=Max f=1924-1990 4=070
+701 3=056884419 a=Lamotke b=Klaus f=1936-.... c=mathématicien 4=070
+701 3=033097771 a=Mainzer b=Klaus f=1947-.... 4=070
+701 3=032693273 a=Neukirch b=Jürgen f=1937-1997 4=070
+701 3=031754562 a=Prestel b=Alexander f=1941-.... c=mathématicien 4=070
+701 3=031762557 a=Remmert b=Reinhold f=1930-2016 4=070
+701 3=028829867 a=Guénard b=François f=1953-.... 4=730
+https://www.sudoc.fr/242217338.xml
+010 a=2-7117-8901-2 b=rel.
+073 a=9782711789016
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Les nombres e=leur histoire, leur place et leur rôle de l'Antiquité aux recherches actuelles f=H. D. Ebbinghaus, H. Hermes, F. Hirzebruch... [et al.] g=traduction française et adaptation François Guénard
+205 a=[2e tirage revu et corrigé]
+214 a=Paris c=Vuibert d=DL 1999
+305 a=Autres tirages : 2002, 2003
+700 3=032002009 a=Ebbinghaus b=Heinz-Dieter f=1939-.... 4=070
+701 3=032337094 a=Hermes b=Hans f=1912-2003 4=070
+701 3=03167142X a=Hirzebruch b=Friedrich f=1927-2012 c=mathématicien 4=070
+701 3=031764967 a=Koecher b=Max f=1924-1990 4=070
+701 3=056884419 a=Lamotke b=Klaus f=1936-.... c=mathématicien 4=070
+701 3=033097771 a=Mainzer b=Klaus f=1947-.... 4=070
+701 3=032693273 a=Neukirch b=Jürgen f=1937-1997 4=070
+701 3=031754562 a=Prestel b=Alexander f=1941-.... c=mathématicien 4=070
+701 3=031762557 a=Remmert b=Reinhold f=1930-2016 4=070
+701 3=028829867 a=Guénard b=François f=1953-.... 4=730
+---
+632 | 9782916352084 | Géométrie analytique classique | Jean-Denis EIDEN | Calvage & Mounet | 2009
+PPN ['134184912']
+https://www.sudoc.fr/134184912.xml
+010 a=978-2-91-635208-4 b=rel. d=37 EUR
+073 a=9782916352084
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie analytique classique f=Jean-Denis Eiden
+214 a=Paris c=Calvage & Mounet d=DL 2009
+700 3=059868341 a=Eiden b=Jean-Denis f=19..-.... 4=070
+---
+633 | 9782916352275 | Le jardin d’Eiden | Jean-Denis EIDEN | Calvage & Mounet | 2012
+PPN ['162454813']
+https://www.sudoc.fr/162454813.xml
+010 a=978-2-91-635227-5 b=br. d=47 EUR z=978-2-91-635224-4
+073 a=9782916352275 z=9782916352244
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Le jardin d'Eiden e=[une année de colles en Math Spé MP*] f=Jean-Denis Eiden g=avec une préface de Jean-Louis Tu
+214 a=Paris c=Calvage & Mounet d=DL 2012
+700 3=059868341 a=Eiden b=Jean-Denis f=19..-.... 4=070
+---
+635 | 9782842250515 | Solutions d’expert | Arthur ENGEL | Cassini | 2007
+PPN ['117194379']
+https://www.sudoc.fr/117194379.xml
+010 a=978-2-84225-051-5 b=vol. 1 b=br. d=25 EUR
+010 a=978-2-84225-056-0 b=édition complète
+073 a=9782842250515
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Solutions d'expert h=Volume 1 f=Arthur Engel g=traduit de l'anglais par Jean-Christophe Novelli
+214 a=Paris c=Cassini c=Pôle d=DL 2007
+700 3=07145618X a=Engel b=Arthur f=1928-2022 4=070
+701 3=050202596 a=Novelli b=Jean-Christophe 4=730
+---
+636 | 9782842250553 | Solutions d’expert | Arthur ENGEL | Cassini | 2010
+PPN ['146681118']
+https://www.sudoc.fr/146681118.xml
+010 a=978-2-84225-055-3 b=vol. 2 b=br. d=25 EUR z=978-84225-055-3
+010 a=978-2-84225-056-0 b=édition complète
+073 a=9782842250553
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Solutions d'expert h=Volume 2 f=Arthur Engel g=traduit de l'anglais par Jean-Christophe Novelli
+214 a=Paris c=Cassini c=Pôle d=DL 2010
+700 3=07145618X a=Engel b=Arthur f=1928-2022 4=070
+701 3=050202596 a=Novelli b=Jean-Christophe 4=730
+---
+640 | 9780821852842 | Lectures on linear partial differential equations | Gregory ESKIN | AMS | 2011
+PPN ['154993077']
+https://www.sudoc.fr/154993077.xml
+010 a=978-0-8218-5284-2 b=rel.
+010 a=0-8218-5284-1 b=rel.
+073 a=9780821852842
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Lectures on linear partial differential equations f=Gregory Eskin
+214 a=Providence (R.I.) c=American Mathematical Society
+214 d=C 2011
+452 0=193503204 t=Lectures on linear partial differential equations f=Gregory Eskin d=2012 c=Providence (R.I.) n=American Mathematical Society s=Graduate Studies in Mathematics y=978-1-4704-1184-8
+700 3=110881753 a=Eskin b=Grigoriĭ Ilʹich f=1936-.... 4=070
+---
+645 | 9782729888039 | POX- Exercices posés au petit oral de l’X | Xavier FAIRBANK; C. BEEF | Ellipses | 1992
+PPN ['002447223']
+https://www.sudoc.fr/002447223.xml
+010 a=2-7298-8803-9 b=br. d=90 FRF
+073 a=9782729888039
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=POX e=mathématiques au petit oral de l'École polytechnique f=X. Fairbank,... C. Beef,...
+214 a=Paris c=Ellipses d=DL 1988
+305 a=Autre tirage : 1992
+700 3=029057000 a=Fairbank b=Xavier 4=070
+701 3=029056969 a=Beef b=C 4=070
+---
+647 | 9782729890124 | Arithmétique Cours, Exercices et Travaux Pratiques sur Micro-Ordinateur | Jacques FARAUT; Elisabeth KHALILI | Ellipses | 1990
+PPN ['002118270']
+https://www.sudoc.fr/002118270.xml
+010 a=2-7298-9012-2 b=br. d=70 FRF
+073 a=9782729890124
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Arithmétique e=cours, exercices et travaux pratiques sur micro-ordinateur f=Jacques Faraut,... Elisabeth Khalili,...
+214 a=Paris c=Ellipses d=DL 1990
+700 3=030362709 a=Faraut b=Jacques f=1940-.... c=mathématicien 4=070
+701 3=030621348 a=Khalili b=Elisabeth 4=070
+---
+657 | 9782916352176 | Les clefs pour les Mines | Françoise FONTANEZ; Bernard RANDÉ | Calvage & Mounet | 2009
+PPN ['136386822']
+https://www.sudoc.fr/136386822.xml
+010 a=978-2-91-635217-6 b=br. d=25 EUR
+073 a=978291635176
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Les clefs pour les Mines f=Françoise Fontanez & Bernard Randé
+214 a=Paris c=Calvage & Mounet d=DL 2009
+700 3=136387292 a=Fontanez b=Françoise f=19..-.... 4=070
+701 3=029383269 a=Randé b=Bernard f=19..-.... 4=070
+---
+666 | 9782225843662 | Exercices de Mathématiques Algèbre 1 | Serge FRANCINOU; Hervé GIANELLA | Masson | 1994
+PPN ['003326012']
+https://www.sudoc.fr/003326012.xml
+010 a=2-225-84366-X b=br. d=145 F
+073 a=9782225843662
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de mathématiques pour l'agrégation i=Algèbre 1 f=Serge Francinou,... Hervé Gianella,... g=préface de Daniel Perrin,...
+214 a=Paris a=Milan a=Barcelone c=Masson d=1994
+305 a=Autre tirage : 1995
+700 3=035300345 a=Francinou b=Serge f=19..-.... 4=070
+701 3=035300353 a=Gianella b=Hervé f=19..-.... 4=070
+---
+675 | 9782955958308 | Probabilités et processus stochastiques | Olivier GARET | Olivier Garet | 2017
+PPN ['199590559']
+https://www.sudoc.fr/199590559.xml
+010 a=978-2-9559583-0-8 d=23,95 EUR
+073 a=9782955958308
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Probabilités et processus stochastiques e=cours et exercices corrigés f=Olivier Garet
+214 a=Heillecourt c=Olivier Garet d=DL 2017
+700 3=121439879 a=Garet b=Olivier f=1973-.... c=mathématicien 4=070
+---
+679 | 9782711722044 | Mesure et intégration. Théorie élémentaire. Cours et exercices résolus | Jean GENET | Vuibert | 1976
+PPN ['000569100']
+https://www.sudoc.fr/000569100.xml
+010 a=2-7117-2204-X b=rel. d=110 FRF
+073 a=9782711722044
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Mesure et intégration e=théorie élémentaire e=cours et exercices résolus e=maîtrises de mathématiques f=J. Genet
+214 a=Paris c=Vuibert d=1976
+700 3=028077385 a=Genet b=Jean f=1928-2017 c=mathématicien 4=070
+---
+681 | 9782842250232 | Histoires de mathématiciens et de physiciens | Simon GINDIKIN | Cassini | 2000
+PPN ['051190249']
+https://www.sudoc.fr/051190249.xml
+010 a=2-84225-023-0 b=br. d=10 EUR
+073 a=9782842250232
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Histoires de mathématiciens et de physiciens f=Simon Gindikin g=traduit du russe par Jean-Michel Kantor
+214 a=Paris c=Cassini d=DL 2000
+305 a=La 1re éd. française est parue chez Diderot éditeur, Arts et Sciences sous le titre "Horloges, pendules et mécanique céleste"
+700 3=031609007 a=Gindikin b=Semen Grigorʹevič f=1937-.... 4=070
+701 3=026945126 a=Kantor b=Jean-Michel f=19..-.... c=mathématicien 4=730
+---
+683 | 9782225831492 | Thèmes de géométrie | Rémi GOBLOT | Masson | 1998
+PPN ['011072474']
+https://www.sudoc.fr/011072474.xml
+010 a=2-225-83149-1 b=br. d=215 FRF
+073 a=9782225831492
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Thèmes de géométrie e=géométrie affine et euclidienne f=Rémi Goblot,... g=[préface de R. Gergondey]
+214 a=Paris [etc.] c=Masson d=DL 1998
+700 3=030489385 a=Goblot b=Rémy f=19..-.... 4=070
+---
+689 | 9782729896942 | Thèmes d’Analyse pour l’agrégation | Stéphane GONNORD; Nicolas TOSEL | Ellipses | 1996
+PPN ['003927377']
+https://www.sudoc.fr/003927377.xml
+010 a=2-7298-9694-5 b=br. d=95 FRF z=2-7108-9694-5
+073 a=9782729896942
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Thèmes d'analyse pour l'agrégation h=[Tome 1] i=Topologie et analyse fonctionnelle f=Stéphane Gonnord,... Nicolas Tosel,...
+214 a=Paris c=Ellipses d=DL 1996
+700 3=034599169 a=Gonnord b=Stéphane f=19..-.... 4=070
+701 3=030476216 a=Tosel b=Nicolas f=1967-.... 4=070
+---
+694 | 9782130470274 | Cours de mathématiques spéciales | Bernard GOSTIAUX | PUF | 1995
+PPN ['003698661']
+https://www.sudoc.fr/003698661.xml
+010 a=2-13-047027-0 b=br. d=198 FRF z=2-1304-7027-0
+010 a=978-2-13-047027-4 b=br
+073 a=9782130470274
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours de mathématiques spéciales h=Tome 4 i=Géométrie affine et métrique f=Bernard Gostiaux
+214 a=Paris c=Presses universitaires de France d=DL 1995
+700 3=034772162 a=Gostiaux b=Bernard f=19..-.... 4=070
+---
+695 | 9782130471318 | Cours de mathématiques spéciales | Bernard GOSTIAUX | PUF | 1995
+PPN ['003735745', '061458546']
+https://www.sudoc.fr/003735745.xml
+010 a=978-2-13-047131-8 b=br
+010 a=2-13-047131-5 b=br. d=248 FRF
+073 a=9782130471318
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours de mathématiques spéciales h=Tome 5 i=Géométrie, arcs et nappes f=Bernard Gostiaux
+214 a=Paris c=Presses universitaires de France d=DL 1995
+305 a=Autre tirage : 2019
+700 3=034772162 a=Gostiaux b=Bernard f=19..-.... 4=070
+https://www.sudoc.fr/061458546.xml
+010 a=2-13-047131-5
+200 a=Cours de mathématiques spéciales f=Bernard Gostiaux h=5 i=Géométrie :arc et nappes
+210 a=Paris c=Presses universitaires de France d=1995
+700 3=034772162 a=Gostiaux b=Bernard f=19..-.... 4=070
+---
+696 | 9781784052317 | Mathématiques pour la modélisation et le calcul scientifique | Thierry GOUDON | ISTE | 2017
+PPN ['20046812X']
+https://www.sudoc.fr/20046812X.xml
+010 a=978-1-78405-231-7 b=br.
+073 a=9781784052317
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Mathématiques pour la modélisation et le calcul scientifique f=Thierry Goudon
+214 a=London c=ISTE Editions
+214 d=C 2017
+452 0=20390124X t=Mathématiques pour la modélisation et le calcul scientifique f=Thierry Goudon d=2017 c=London n=Dawsonera y=978-1-78406-231-6
+452 0=251154084 t=Mathématiques pour la modélisation et le calcul scientifique f=Thierry Goudon d=2017 c=Londres n=ISTE Editions s=Mathématiques et statistiques y=978-1-78406-231-6
+700 3=092074383 a=Goudon b=Thierry f=1969-.... 4=070
+---
+704 | 9782729831387 | Débuter en algorithmique avec Matlab et Scilab | Jean-Pierre GRENIER | Ellipses | 2007
+PPN ['113167202']
+https://www.sudoc.fr/113167202.xml
+010 a=978-2-7298-3138-7 b=br. d=[19 EUR]
+073 a=9782729831387
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Débuter en algorithmique avec Matlab et Scilab f=Jean-Pierre Grenier,...
+214 a=Paris c=Ellipses d=DL 2007
+700 3=076994120 a=Grenier b=Jean-Pierre 4=070
+---
+708 | 9782916352480 | Les clés pour l’oral MP Mathématiques | Quentin GUIGNARD; Bernard RANDÉ | Calvage & Mounet | 2016
+PPN ['193385627']
+https://www.sudoc.fr/193385627.xml
+010 a=978-2-9163-5248-0 b=br. d=29 EUR
+073 a=9782916352480
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Clefs pour l'oral de mathématiques des concours 2015 e=filière MP, ENS-X f=Quentin Guignard, Bernard Randé
+214 a=Paris c=Calvage & Mounet d=DL 2016
+700 3=191853526 a=Guignard b=Quentin f=1992-.... 4=070
+701 3=029383269 a=Randé b=Bernard f=19..-.... 4=070
+---
+713 | 9782254850709 | Exercices de probabilités | Pierre HAMMAD; Armand TARANCO | Cujas | 1985
+PPN ['000816078', '000845272', '000990744']
+https://www.sudoc.fr/000816078.xml
+010 a=2-254-85070-9 b=br. d=72 FRF z=2-254-85070-2
+073 a=9782254840700
+200 a=Les mécanismes de l'économie h=1 e=Initiation f=Jacques Lecaillon,...
+205 a=3e édition
+210 a=Paris c=Cujas d=1984 e=41-Vendôme g=Impr. PUF
+700 3=02697634X a=Lecaillon b=Jacques f=1925-2014 c=économiste 4=070
+https://www.sudoc.fr/000845272.xml
+010 a=2-254-85070-9 d=140 FF
+073 a=9782254850709
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de probabilités e=à l'usage des étudiants des premiers cycles universitaires et des élèves des grandes écoles f=Pierre Hammad,... Armand Taranco,...
+214 a=Paris c=Cujas d=1985
+700 3=028310306 a=Hammad b=Pierre 4=070
+701 3=085705306 a=Taranco b=Armand f=19..-.... c=économiste 4=070
+https://www.sudoc.fr/000990744.xml
+010 a=2-254-85070-9 b=br.
+010 z=2-254-84070-6
+073 a=9782254850709
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours de probabilités e=à l'usage des étudiants de premiers cycles universitaires et de leurs préparations aux grandes écoles f=Pierre Hammad
+214 a=Paris c=Cujas d=1984
+700 3=028310306 a=Hammad b=Pierre 4=070
+---
+721 | 9782916352046 | Arithmétique | Marc HINDRY | Calvage & Mounet | 2008
+PPN ['122535499']
+https://www.sudoc.fr/122535499.xml
+010 a=978-2-91-635204-6 b=rel. d=40 EUR
+073 a=9782916352046
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Arithmétique e=primalité et codes, théorie analytique des nombres, équations diophantiennes, courbes elliptiques f=Marc Hindry
+214 a=Paris c=Calvage & Mounet d=DL 2008
+700 3=032617909 a=Hindry b=Marc f=1957-.... c=mathématicien 4=070
+---
+725 | 9782711771486 | Calcul scientifique T1 | John HUBBARD; Florence HUBERT | Vuibert | 2006
+PPN ['109146875']
+https://www.sudoc.fr/109146875.xml
+010 a=978-2-7117-7148-6 b=br.
+010 a=2-7117-7148-2 b=br.
+073 a=9782711771486
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Calcul scientifique h=Premier volume i=Équations algébriques, traitement du signal et géométrie effective f=Florence Hubert & John Hubbard
+214 a=Paris c=Vuibert d=DL 2006
+305 a=Autre tirage : 2007
+700 3=109147448 a=Hubert b=Florence f=1969-.... c=mathématicienne 4=070
+701 3=032703910 a=Hubbard b=John Hamal f=1946-.... c=mathématicien 4=070
+---
+726 | 9782711771493 | Calcul scientifique T2 | John HUBBARD; Florence HUBERT | Vuibert | 2006
+PPN ['109196163']
+https://www.sudoc.fr/109196163.xml
+010 a=978-2-7117-7149-3 b=br.
+010 a=2-7117-7149-0 b=br.
+073 a=9782711771493
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Calcul scientifique h=Second volume i=Équations différentielles et équations aux dérivées partielles f=Florence Hubert & John Hubbard
+214 a=Paris c=Vuibert d=DL 2006
+305 a=Autre tirage : 2007
+700 3=109147448 a=Hubert b=Florence f=1969-.... c=mathématicienne 4=070
+701 3=032703910 a=Hubbard b=John Hamal f=1946-.... c=mathématicien 4=070
+---
+727 | 9782916352121 | Coniques projectives, affines et métriques | Bruno INGRAO | Calvage & Mounet | 2011
+PPN ['152017143']
+https://www.sudoc.fr/152017143.xml
+010 a=978-2-91-635212-1 b=br. d=31 EUR
+073 a=9782916352121
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Coniques projectives, affines et métriques e=cours et exercices f=Bruno Ingrao
+214 a=Paris c=Calvage & Mounet d=DL 2011
+700 3=061428329 a=Ingrao b=Bruno f=1943-2023 4=070
+---
+734 | 9782340014800 | Éléments de mathématiques discrètes | Mathieu JAUME | Ellipses | 2016
+PPN ['19764564X']
+https://www.sudoc.fr/19764564X.xml
+010 a=978-2-340-01480-0 b=br. d=49 EUR
+073 a=9782340014800
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Éléments de mathématiques discrètes e=cours, exercices résolus, implémentations avec les langages Python et OCaml f=Mathieu Jaume g=préface de Gilles Dowek et Thérèse Hardin
+214 a=Paris c=Ellipses d=DL 2016
+700 3=177111712 a=Jaume b=Mathieu f=1968-2023 4=070
+---
+737 | 9782100750290 | Épreuve orale d’exemples et d’exercices : Agrégation interne/CAERPA mathématiques | Hassina KETRANE; Laëtitia ELINEAU | Dunod | 2016
+PPN ['195249054']
+https://www.sudoc.fr/195249054.xml
+010 a=978-2-10-075029-0 b=br. d=29 EUR
+010 a=978-2-10-080104-6 b=br. d=29 EUR
+073 a=9782100750290
+073 a=9782100801046
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Épreuve orale d'exemples et d'exercices e=CAERPA, agrégation interne, mathématiques f=Hassina Ketrane, Laëtitia Elineau
+214 a=Malakoff c=Dunod d=DL 2016
+305 a=Autre tirage : 2019
+700 3=195248996 a=Ketrane b=Hassina f=19..-.... 4=070
+701 3=19524902X a=Elineau b=Laëtitia f=19..-.... 4=070
+---
+738 | 9782916352206 | Un bref aperçu de la géométrie projective | Benoît KLOECKNER | Calvage & Mounet | 2012
+PPN ['165775971']
+https://www.sudoc.fr/165775971.xml
+010 a=978-2-91-635220-6 b=broché d=14 EUR
+073 a=9782916352206
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Un bref aperçu de la géométrie projective f=Benoit Kloeckner
+214 a=[Paris] c=Calvage & Mounet d=DL 2012
+700 3=11136597X a=Kloeckner b=Benoit f=1980-.... 4=070
+---
+742 | 9780387942933 | A course in number theory and cryptography | Neal KOBLITZ | Springer | 1994
+PPN ['018972020']
+https://www.sudoc.fr/018972020.xml
+010 a=978-0-387-94293-3 b=rel.
+010 a=0-387-94293-9 b=New York b=rel.
+010 a=3-540-94293-9 b=Berlin b=rel.
+010 a=978-1-4612-6442-2 b=br.
+010 a=0-387-96576-9 b=New York
+010 a=3-540-96576-9 b=Berlin
+073 a=9780387942933 b=rel.
+073 a=9781461264422 b=br.
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=A course in number theory and cryptography f=Neal Koblitz
+205 a=2nd edition
+214 a=New York a=Berlin a=Heidelberg c=Springer
+214 d=C 1994
+305 a=1ère édition parue chez Springer en 1987
+305 a=Autre tirage : 1998, 2006. La réimpression broché de 1994 mesure 24 cm.
+700 3=031652506 a=Koblitz b=Neal f=1948-.... 4=070
+---
+743 | 9782729894641 | Éléments de la théorie des fonctions et de l’analyse fonctionnelle | Andreï KOLMOGOROV; Sergueï FOMINE | Ellipses | 1994
+PPN ['003364321']
+https://www.sudoc.fr/003364321.xml
+010 a=2-7298-9464-0 b=br. d=190 FRF
+073 a=9782729894641
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Éléments de la théorie des fonctions et de l'analyse fonctionnelle f=A. Kolmogorov, S. Fomine
+205 a=3e édition
+214 a=Moscou c=Éditions Mir a=Paris c=Ellipses d=DL 1994
+700 3=031679862 a=Kolmogorov b=Andrej Nikolaevič f=1903-1987 4=070
+701 3=050140043 a=Fomin b=Sergei Vasilevich f=1917-1975 c=mathématicien 4=070
+---
+748 | 9782842250379 | Exercices de Mathématiques pour physiciens | Hubert KRIVINE | Cassini | 2003
+PPN ['071001328']
+https://www.sudoc.fr/071001328.xml
+010 a=2-84225-037-0 b=br. d=25 EUR
+073 a=9782842250379
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de mathématiques pour physiciens e=corrigés et commentés f=Hubert Krivine g=[préface de Jean-Pierre Kahane]
+214 a=Paris c=Cassini d=DL 2003
+700 3=071001867 a=Krivine b=Hubert f=1941-.... c=physicien 4=070
+---
+754 | 9782729600020 | Algèbre linéaire | Serge LANG | InterEditions | 1976
+PPN ['022526552']
+https://www.sudoc.fr/022526552.xml
+010 a=2-7296-0002-7 b=br.
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre linéaire h=2 i=[Théorèmes de structure] f=Serge Lang,... g=texte français de Jean-Marc Braemer,... Denis Richard,...
+214 a=Paris c=Inter Editions
+214 d=C 1976
+305 a=Autre tirage : 1989
+700 3=086224840 a=Lang b=Serge f=1927-2005 c=mathématicien 4=070
+701 3=031847560 a=Richard b=Denis f=1942-.... 4=730
+701 3=031847528 a=Braemer b=Jean-Marc f=1938-.... 4=730
+---
+757 | 9782729860097 | Escapades arithmétiques | Frédéric LAROCHE | Ellipses | 2010
+PPN ['146609069']
+https://www.sudoc.fr/146609069.xml
+010 a=978-2-7298-6009-7 b=broch" d=29,50 EUR
+073 a=9782729860097
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Escapades arithmétiques f=Frédéric Laroche
+214 a=Paris c=Ellipses d=DL 2010
+700 3=06117856X a=Laroche b=Frédéric f=19..-.... 4=070
+---
+759 | 9782729818562 | Courbes et surfaces | Guy LAVILLE | Ellipses | 2004
+PPN ['077451325']
+https://www.sudoc.fr/077451325.xml
+010 a=2-7298-1856-1 b=br. d=18,50 EUR
+073 a=9782729818562
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Courbes et surfaces f=Guy Laville,...
+214 a=Paris c=Ellipses d=DL 2004
+700 3=05014586X a=Laville b=Guy f=19..-.... 4=070
+---
+766 | 9782130375609 | Géométrie et topologie des surfaces | Daniel LEHMANN; Carlos SACRÉ | PUF | 1982
+PPN ['000713031']
+https://www.sudoc.fr/000713031.xml
+010 a=2-13-037560-X b=br. d=135 FRF
+073 a=9782130375609
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie et topologie des surfaces f=Daniel Lehmann g=exercices et figures de Carlos Sacré
+214 a=Paris c=Presses universitaires de France d=DL 1982
+700 3=026980541 a=Lehmann b=Daniel f=19..-.... c=mathématicien 4=070
+---
+776 | 9782225539886 | Géométrie différentielle | Jacqueline LELONG-FERRAND | Masson | 1963
+PPN ['006149448']
+https://www.sudoc.fr/006149448.xml
+010 a=2-225-53988-X b=broché
+073 a=9782225539886
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie différentielle e=tenseurs - formes différentielles f=par Jacqueline Lelong-Ferrand,...
+214 a=Paris c=Masson et Cie, éditeurs d=1963
+700 3=032659687 a=Lelong-Ferrand b=Jacqueline f=1918-2014 c=mathématicienne 4=070
+---
+778 | 9782040089955 | exercices résolus d’analyse | Jacqueline LELONG-FERRAND | Dunod | 1977
+PPN ['000153451']
+https://www.sudoc.fr/000153451.xml
+010 a=2-04-008995-0 b=br. d=59 FRF
+073 a=9782040089955
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices résolus d'analyse f=Jacqueline Lelong-Ferrand,...
+214 a=Paris c=Dunod d=DL 1977
+214 a=Paris c=impr. Jouve
+305 a=Autres tirages : 1982, 1984, 1986, 1989, 1992
+700 3=032659687 a=Lelong-Ferrand b=Jacqueline f=1918-2014 c=mathématicienne 4=070
+---
