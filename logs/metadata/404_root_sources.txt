@@ -1,0 +1,7 @@
+200 agreg-maths.fr__livres.csv 200 {'title': 'Le Langage des machines', 'author': 'Floyd, Beigel', 'publisher': '', 'year': ''}
+216 agreg-maths.fr__livres.csv 216 {'title': 'Les compilateurs', 'author': 'Reinhard Wilhelm, Dieter Maurer', 'publisher': '', 'year': ''}
+952 agreg.org__data__uploads__rapports__rapport_2026.csv 440 {}
+1068 agreg.org__data__uploads__rapports__rapport_2026.csv 406 {}
+1377 animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv 4 {'title': "L'algèbre linéaire en problèmes", 'author': 'Paul Halmos', 'publisher': '', 'year': '', 'edition': ''}
+2032 mdupuy.pages.math.cnrs.fr__agreg-option-B-website.csv 3 {'title': 'Introduction à Scilab', 'author': 'Jean-Philippe Chancelier; François Delebecque; Christian Gomez; Michel Goursat; Ramine Nikoukhah; Serge Steer', 'publisher': 'Springer', 'year': '2001', 'edition': ''}
+2732 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 8 {'title': 'Problèmes pour mathématiciens petits et grands', 'author': 'HALMOS P.', 'publisher': 'Cassini'}

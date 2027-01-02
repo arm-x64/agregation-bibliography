@@ -1,0 +1,25 @@
+agregation-enriched-2320-403.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/404_metadata.inc:46: ERROR:  404 metadata: identity or provenance mismatch
+psql:sql/data/404_metadata.inc:46: ERROR:  404 metadata: identity or provenance mismatch
+psql:sql/data/404_metadata.inc:86: ERROR:  404 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/404_metadata.inc:86: ERROR:  404 metadata: unexpected old values, entire batch cancelled
+200|9782841800100|1995|Traduction de l’édition anglaise de 1994
+216|9782225846151|1994|Traduction de l’édition allemande de 1992
+891||1995|
+952|9780486657790|1988|Réimpression Dover de l’édition Holden-Day (1968)
+1068|9780486466699|2008|Réimpression Dover
+1377|9782842250898|2011|Traduction de la 1re édition originale anglaise
+1806||1995|
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/404_metadata.inc:86: ERROR:  404 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/404_metadata.inc:86: ERROR:  404 metadata: unexpected old values, entire batch cancelled
+404 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped
