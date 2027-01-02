@@ -1,0 +1,17 @@
+Baseline 341 603/2320; +190 verified; final 382 793/2320; missing 1527; initial queue 1717 = 190 additions + 1527 explicit hold; active initial queue 0
+Coverage before 25.99%, after 34.18%, +8.19 percentage points, gain relative 31.51%
+Priorities, exact mutually exclusive:
+1_PRINT_DATE 138
+2_PRINT_SANS_DATE 434
+3_NUMERIQUE_LIEN 33
+4_DATE 244
+5_IDENTITE 678
+Reason text indicators (overlap, heuristic not mutually exclusive):
+collision déjà attribué 135
+ambiguïté d'édition/tirage/support 816
+ancien/sans ISBN 127
+identité insuffisamment précise 390
+article/cours/non-monographie 41
+source/accès insuffisant 63
+Other fields: 992 360 2256
+All 190 recorded identifiers exactly match published books; all 1527 holds retain NULL.

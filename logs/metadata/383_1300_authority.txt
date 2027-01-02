@@ -1,0 +1,14 @@
+9782100496143 PPN ['10389831X']
+https://www.sudoc.fr/10389831X.xml
+010 a=978-2-10-049614-3 b=br.
+010 a=2-10-049614-X b=br. d=59 EUR
+073 a=9782100496143
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Mathématiques e=tout-en-un pour la licence e=niveau L1 e=cours complet et 270 exercices corrigés f=sous la direction de Jean-Pierre Ramis et André Warusfel g=Xavier Buff, Josselin Garnier, Emmanuel Halberstadt... [et al.] g=[préface d'Alain Connes]
+214 a=Paris c=Dunod d=DL 2006
+305 a=Autres tirages : 2008, 2010
+700 3=031656218 a=Ramis b=Jean-Pierre f=1943-.... 4=651
+701 3=027193187 a=Warusfel b=André f=1936-2016 c=mathématicien 4=651
+701 3=057786046 a=Buff b=Xavier f=1971-.... 4=070
+701 3=079488358 a=Garnier b=Josselin f=1971-.... c=auteur en mathématiques 4=070
+701 3=179287761 a=Halberstadt b=Emmanuel f=1944-2021 c=mathématicien 4=070

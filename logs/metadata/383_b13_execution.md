@@ -1,0 +1,3 @@
+- 2027-01-02T00:50:57Z UTC — python3 -B scripts/review/audit_383_precise_qualifiers.py ../bib-382 ../catalogue382-root.json ; test/read only, exit 0.
+- 2027-01-02T00:52:03Z UTC — python3 -B scripts/review/audit_383_pdf_qualifiers.py ../bib-382 ../catalogue382-root.json ; test/read only, exit 0.
+- 2027-01-02T00:52:04Z UTC — python3 -B scripts/review/summarize_isbn_completion_383.py ../bib-382 ../catalogue382-root.json ; test/read only, exit 0.
