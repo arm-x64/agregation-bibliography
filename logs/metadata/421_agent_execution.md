@@ -1,0 +1,3 @@
+- 2027-01-02 11:13:12 UTC — screen_421_french.py (510 fields), original Rennes and jury row checks, targeted authority queries, builders and queue verification exit0. Initial four-field provisional generation superseded before testing after parent confirmed eight independent fields.
+- Final 12 field freeze: canonical d9d19754ea9c31f0054e547eee44fd7d278d7d1b39adc937de013632b6cb35a4, CSV 98e1e92a75a80182dd9e1ecc4a401a6adb369d928b527250438d6001dab14524, queue 45bd81f171b331d4f208cadd403b75ccb46d553d274b8c23d9b27739afdd34d3.
+- Standalone PostgreSQL17.12 validation exit0, see 421_metadata_execution.md and 421_metadata_test.txt.

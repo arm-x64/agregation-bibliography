@@ -1,0 +1,11 @@
+2566 9782130474982
+PPN ['003908054']
+https://www.sudoc.fr/003908054.xml
+010 a=2-13-047498-5 b=br. d=248 FRF
+010 a=2-13-047488-8 b=Br. d=248 FRF
+101 a=fre e=fre f=fre g=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Initiation à l'analyse fonctionnelle f=Vazgain Avanissian,...
+214 a=Paris c=Presses universitaires de France d=DL 1996
+700 3=028591747 a=Avanissian b=Vazgain f=1927-2007 4=070
+---

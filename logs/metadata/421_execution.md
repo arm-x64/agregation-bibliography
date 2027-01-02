@@ -1,0 +1,11 @@
+- 2027-01-02 11:11:14 UTC: `python3 -B scripts/review/screen_421_known_isbn.py` exit0; known ISBNs with edition still missing.
+- 2027-01-02 11:12:01 UTC: `python3 -B scripts/review/check_421_known_isbn.py` exit 0; exact PUF/X/Calvage ISBN national edition data in 421_known_isbn_sources.txt.
+- 2027-01-02 11:12:37 UTC: `python3 -B scripts/review/check_421_additional_isbn.py` exit 0.
+- 2027-01-02 11:12:47 UTC: `python3 -B scripts/review/inspect_421_sources.py 611 2566 797 798 799 2806 2807 2808 2214 2669 2744 2562` exit0; original raw bibliographic sources.
+- 2027-01-02 11:13:25 UTC: `python3 -B scripts/review/inspect_421_jury_sources.py` exit0; explicit delimiter for jury raw source.
+- 2027-01-02 11:13:25 UTC: exact ISBN and independent CiNii, institutional and original source corroboration documented in docs/421_known_isbn_edition_review.md.
+- 2027-01-02 11:13:31 UTC: `python3 -B scripts/review/check_date_edition_421_queue_root.py ../catalogue420-root.json` exit 0.
+- 2027-01-02 11:13:31 UTC: `python3 -B scripts/review/update_421_documentation.py` exit 0.
+- 2027-01-02 11:13:31 UTC — `bash scripts/bash/restore_421_publish_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /tmp/test421-root` started, base aef5181312b7670edabeaaaaa8e30d8f33efd9ec.
+- Success: 21 protected fingerprints including dependency; exact preview/apply, rollback and replay, unaffected fields unchanged, independent restore and undo to 420, all 23 baseline fingerprints matched. SHA-256: 7e0b5b484e213269286a408a569d3198275ec1196c6869106a8058616b5cc503  agregation-enriched-2320-421.dump.
+- 2027-01-02 11:13:47 UTC — publication validation exit 0. Reports retained in isolated scratch.

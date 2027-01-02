@@ -1,0 +1,351 @@
+268 9782916352336
+PPN ['180983954']
+https://www.sudoc.fr/180983954.xml
+010 a=978-2-91-635233-6 b=br. d=42 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Modules sur les anneaux commutatifs e=cours et exercices f=G.-M. Díaz-Toca, H. Lombardi, C. Quitté
+214 a=Paris c=Calvage & Mounet d=DL 2014
+700 3=181157225 a=Díaz-Toca b=Gema-Maria 4=070
+701 3=030747031 a=Lombardi b=Henri f=1945-.... c=mathématicien 4=070
+701 3=031263623 a=Quitté b=Claude f=19..-.... c=mathématicien 4=070
+---
+349 9782916352756
+PPN ['237896990']
+https://www.sudoc.fr/237896990.xml
+010 a=978-2-916352-75-6 b=broché d=49 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Petit compagnon des nombres et de leurs applications f=Pascal Boyer
+214 a=Paris c=Calvage & Mounet d=DL 2019
+700 3=098849875 a=Boyer b=Pascal f=1970-.... c=mathématicien 4=070
+---
+394 9782916352848
+PPN ['250018640']
+https://www.sudoc.fr/250018640.xml
+010 a=978-2-9163-5284-8 b=br. d=19 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Espaces vectoriels euclidiens e=avec une ouverture vers les espaces préhilbertiens réels f=Jean-Denis Eiden
+214 a=Paris c=Calvage & Mounet d=DL 2020
+700 3=059868341 a=Eiden b=Jean-Denis f=19..-.... 4=070
+---
+443 9782493230218
+PPN ['280135858']
+https://www.sudoc.fr/280135858.xml
+010 a=978-2-4932-3021-8 b=br. d=39 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=De l'analyse fonctionnelle à la théorie spectrale f=Athanasios Batakis et Michel Zinsmeister
+214 a=Paris c=Calvage & Mounet d=DL 2024
+700 3=180245546 a=Batakis b=Athanasios f=19..-.... c=mathématicien 4=070
+701 3=034255249 a=Zinsmeister b=Michel f=1956-.... c=mathématicien 4=070
+---
+496 9782730211680
+PPN ['084547170']
+https://www.sudoc.fr/084547170.xml
+010 a=978-2-7302-1168-0 b=br.
+010 a=2-7302-1168-3 b=br. d=29 €
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Promenade aléatoire e=chaînes de Markov et simulations, martingales et stratégies f=Michel Benaïm et Nicole El Karoui
+214 a=Palaiseau c=Ed. de l'École polytechnique d=DL 2004
+305 a=Autres tirages : 2005, 2006, 2007
+700 3=034628665 a=Benaïm b=Michel f=1963-.... c=mathématicien 4=070
+701 3=031664393 a=El Karoui b=Nicole f=1944-.... c=mathématicienne 4=070
+---
+514 9782730207515
+PPN ['070368201']
+https://www.sudoc.fr/070368201.xml
+010 a=978-2-7302-0751-5 b=br.
+010 a=2-7302-0751-1 b=br. d=18 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Groupes finis e=Journées X-UPS 2000 f=[Nicole Berline et Claude Sabbah, comité éditorial]
+214 a=Palaiseau c=Éd. de l'École polytechnique
+214 d=C 2005
+300 a=Textes présentés lors du stage de formation "Journées mathématiques X-UPS 2000" organisé par le Centre de Mathématiques de l'École polytechnique
+701 3=033054282 a=Berline b=Nicole f=1944-.... c=mathématicienne 4=651
+701 3=032367732 a=Sabbah b=Claude f=1954-.... c=mathématicien 4=651
+---
+521 9782130322535
+ERROR HTTP Error 404: Not Found
+---
+527 9782730207751
+PPN ['059095180']
+https://www.sudoc.fr/059095180.xml
+010 a=978-2-7302-0775-1 b=br.
+010 a=2-7302-0775-9 b=br. d=24,90 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours d'analyse e=théorie des distributions et analyse de Fourier f=Jean-Michel Bony
+214 a=Palaiseau c=Les éditions de l'École polytechnique d=DL 2001
+305 a=Autres tirages : 2006, 2010, 2011, 2015, 2018
+700 3=029807735 a=Bony b=Jean-Michel f=1942-.... c=mathématicien 4=070
+---
+528 9782730208413
+PPN ['059095008']
+https://www.sudoc.fr/059095008.xml
+010 a=978-2-7302-0841-3 b=br.
+010 a=2-7302-0841-0 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Méthodes mathématiques pour les sciences physiques f=Jean-Michel Bony
+214 a=Palaiseau c=Éd. de l'École polytechnique d=DL 2001
+305 a=Autres tirages : 2004, 2005, 2008, 2011
+700 3=029807735 a=Bony b=Jean-Michel f=1942-.... c=mathématicien 4=070
+---
+545 9782493230119
+PPN ['276071999']
+https://www.sudoc.fr/276071999.xml
+010 a=978-2-4932-3011-9 b=br. d=38 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Carnet de voyage en Analystan e=agrégation, capes, master f=Philippe Caldero g=avec la collaboration de Quentin Chamussy
+214 a=Paris c=Calvage & Mounet d=DL 2023
+700 3=109204999 a=Caldero b=Philippe f=19..-.... 4=070
+701 3=272296627 a=Chamussy b=Quentin f=19..-.... c=professeur de mathématiques 4=070
+---
+566 9782730212175
+PPN ['087985578']
+https://www.sudoc.fr/087985578.xml
+010 a=2-7302-1217-5 b=br. d=22,50 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre corporelle f=Antoine Chambert-Loir
+214 a=Palaiseau c=Editions de l'École Polytechnique a=[Paris] c=diff. Ellipses d=DL 2005
+304 a=Traduit en anglais sous le titre : "A field guide to algebra", Springer, 2005 (Universitext)
+700 3=033880794 a=Chambert-Loir b=Antoine f=1971-.... c=mathématicien 4=070
+---
+576 9782916352886
+PPN ['255710240']
+https://www.sudoc.fr/255710240.xml
+010 a=978-2-9163-5288-6 b=br. d=43 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Chemins d'analyse h=Tome 1 i=Espace de Schwartz, distributions tempérées et transformation de Fourier f=David Chiron
+214 a=Paris c=Calvage & Mounet d=2021
+700 3=089448006 a=Chiron b=David f=19..-.... c=mathématicien 4=070
+---
+589 9782130460299
+PPN ['00301309X', '00338280X']
+https://www.sudoc.fr/00301309X.xml
+010 a=2-13-046029-1 b=br. d=298 F
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Probabilités et statistiques e=cours, exercices et corrigés f=par Alain Combrouze,...
+214 a=Paris c=Presses universitaires de France d=DL 1993
+700 3=031816673 a=Combrouze b=Alain 4=070
+https://www.sudoc.fr/00338280X.xml
+010 a=2-13-046029-1 b=br. d=40 FRF z=2-13-046029-X
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Les stratégies de croissance dans les entreprises f=Henry Baumert,...
+214 a=Paris c=Presses universitaires de France
+214 d=C 1994
+700 3=031242170 a=Baumert b=Henry 4=070
+---
+611 9782130392149
+PPN ['001080385']
+https://www.sudoc.fr/001080385.xml
+010 a=978-2-13-039214-9 b=br.
+010 a=2-13-039214-8 b=br. d=180 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Eléments de théorie des nombres f=Roger Descombes,...
+214 a=Paris c=Presses universitaires de France d=DL 1986
+700 3=073919381 a=Descombes b=Roger f=1925-2026 c=mathématicien 4=070
+---
+628 9782130316688
+ERROR HTTP Error 404: Not Found
+---
+632 9782916352084
+PPN ['134184912']
+https://www.sudoc.fr/134184912.xml
+010 a=978-2-91-635208-4 b=rel. d=37 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie analytique classique f=Jean-Denis Eiden
+214 a=Paris c=Calvage & Mounet d=DL 2009
+700 3=059868341 a=Eiden b=Jean-Denis f=19..-.... 4=070
+---
+633 9782916352275
+PPN ['162454813']
+https://www.sudoc.fr/162454813.xml
+010 a=978-2-91-635227-5 b=br. d=47 EUR z=978-2-91-635224-4
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Le jardin d'Eiden e=[une année de colles en Math Spé MP*] f=Jean-Denis Eiden g=avec une préface de Jean-Louis Tu
+214 a=Paris c=Calvage & Mounet d=DL 2012
+700 3=059868341 a=Eiden b=Jean-Denis f=19..-.... 4=070
+702 3=034335234 a=Tu b=Jean-Louis 4=080
+---
+657 9782916352176
+PPN ['136386822']
+https://www.sudoc.fr/136386822.xml
+010 a=978-2-91-635217-6 b=br. d=25 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Les clefs pour les Mines f=Françoise Fontanez & Bernard Randé
+214 a=Paris c=Calvage & Mounet d=DL 2009
+700 3=136387292 a=Fontanez b=Françoise f=19..-.... 4=070
+701 3=029383269 a=Randé b=Bernard f=19..-.... 4=070
+---
+708 9782916352480
+PPN ['193385627']
+https://www.sudoc.fr/193385627.xml
+010 a=978-2-9163-5248-0 b=br. d=29 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Clefs pour l'oral de mathématiques des concours 2015 e=filière MP, ENS-X f=Quentin Guignard, Bernard Randé
+214 a=Paris c=Calvage & Mounet d=DL 2016
+304 a=MP = Mathématique-physique. ENS = École normale supérieure
+700 3=191853526 a=Guignard b=Quentin f=1992-.... 4=070
+701 3=029383269 a=Randé b=Bernard f=19..-.... 4=070
+---
+720 9782130373483
+PPN ['000522023']
+https://www.sudoc.fr/000522023.xml
+010 a=2-13-037348-8 b=broché d=135 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Les fonctions analytiques f=Michel Hervé,...
+214 a=Paris c=Presses universitaires de France d=DL 1982
+700 3=030406358 a=Hervé b=Michel f=1921-2011 4=070
+---
+721 9782916352046
+PPN ['122535499']
+https://www.sudoc.fr/122535499.xml
+010 a=978-2-91-635204-6 b=rel. d=40 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Arithmétique e=primalité et codes, théorie analytique des nombres, équations diophantiennes, courbes elliptiques f=Marc Hindry
+214 a=Paris c=Calvage & Mounet d=DL 2008
+700 3=032617909 a=Hindry b=Marc f=1957-.... c=mathématicien 4=070
+---
+727 9782916352121
+PPN ['152017143']
+https://www.sudoc.fr/152017143.xml
+010 a=978-2-91-635212-1 b=br. d=31 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Coniques projectives, affines et métriques e=cours et exercices f=Bruno Ingrao
+214 a=Paris c=Calvage & Mounet d=DL 2011
+300 a=Cours de licence de mathématiques donnés à l'Université Blaise Pascal de Clermont-Ferrand à partir de 2000
+700 3=061428329 a=Ingrao b=Bruno f=1943-2023 4=070
+---
+738 9782916352206
+PPN ['165775971']
+https://www.sudoc.fr/165775971.xml
+010 a=978-2-91-635220-6 b=broché d=14 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Un bref aperçu de la géométrie projective f=Benoit Kloeckner
+214 a=[Paris] c=Calvage & Mounet d=DL 2012
+700 3=11136597X a=Kloeckner b=Benoit f=1980-.... 4=070
+---
+764 9782130374954
+PPN ['000720925']
+https://www.sudoc.fr/000720925.xml
+010 a=2-13-037495-6 b=br.  d=130 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Calcul différentiel et géométrie f=Daniel Leborgne,...
+214 a=Paris c=Presses universitaires de France d=DL 1982
+700 3=026976021 a=Leborgne b=Daniel f=1935-2012 4=070
+---
+766 9782130375609
+PPN ['000713031']
+https://www.sudoc.fr/000713031.xml
+010 a=2-13-037560-X b=br. d=135 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie et topologie des surfaces f=Daniel Lehmann g=exercices et figures de Carlos Sacré
+214 a=Paris c=Presses universitaires de France d=DL 1982
+700 3=026980541 a=Lehmann b=Daniel f=19..-.... c=mathématicien 4=070
+702 3=079409350 a=Sacré b=Carlos 4=205
+---
+777 9782130388517
+PPN ['001205102']
+https://www.sudoc.fr/001205102.xml
+010 a=2-13-038851-5 b=broché d=180 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Les fondements de la géométrie f=Jacqueline Lelong-Ferrand
+214 a=Paris c=Presses universitaires de France d=DL 1985
+700 3=032659687 a=Lelong-Ferrand b=Jacqueline f=1918-2014 c=mathématicienne 4=070
+702 5=751142308:845826638 3=031405746 a=Mongin b=Philippe f=1950-2020 4=390
+---
+806 9782130489801
+PPN ['004370538']
+https://www.sudoc.fr/004370538.xml
+010 a=2-13-048980-X b=br. d=238 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Agrégation interne de mathématiques e=exercices d'oral corrigés et commentés h=2 f=Pierre Meunier,...
+214 a=Paris c=Presses universitaires de France d=DL 1998
+700 3=033627371 a=Meunier b=Pierre f=1944-.... 4=070
+---
+807 9782130496366
+PPN ['004525396']
+https://www.sudoc.fr/004525396.xml
+010 a=2-13-049636-9 b=broché d=218 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Agrégation interne de mathématiques e=exercices d'oral corrigés et commentés h=3 f=Pierre Meunier,...
+214 a=Paris c=Presses universitaires de France d=DL 1998
+700 3=033627371 a=Meunier b=Pierre f=1944-.... 4=070
+---
+812 9782916352015
+PPN ['101508069']
+https://www.sudoc.fr/101508069.xml
+010 a=978-2-916352-01-5 b=rel.
+010 a=2-916352-01-5 b=rel. d=36 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Réduction des endomorphismes e=tableaux de Young, cône nilpotent, représentations des algèbres de Lie semi-simples f=Rached Mneimné
+214 a=Paris c=Calvage & Mounet d=DL 2006
+700 3=028806026 a=Mneimné b=Rached f=1951-.... 4=070
+---
+869 9782916352091
+PPN ['131188089']
+https://www.sudoc.fr/131188089.xml
+010 a=978-2-9163-5209-1 b=br. d=25 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Les clefs pour l'X f=Bernard Randé & Franck Taïeb
+214 a=Paris c=Calvage & Mounet d=DL 2009
+700 3=029383269 a=Randé b=Bernard f=19..-.... 4=070
+701 3=06305843X a=Taïeb b=Franck f=19..-.... 4=070
+---
+916 9782493230058
+PPN ['272130109']
+https://www.sudoc.fr/272130109.xml
+010 a=978-2-4932-3005-8 b=br. d=49 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre linéaire e=échappée décisive dans un territoire splendide f=Patrice Tauvel
+214 a=Paris c=Calvage & Mounet d=DL 2023
+700 3=029307074 a=Tauvel b=Patrice f=1950-2023 c=mathématicien 4=070
+---
+923 9782916352114
+PPN ['160952417']
+https://www.sudoc.fr/160952417.xml
+010 a=978-2-91-635211-4 b=br. d=49 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse mathématique e=la maîtrise de l'implicite f=Frédéric Testard
+214 a=Paris c=Calvage & Mounet d=DL 2012
+700 3=028806018 a=Testard b=Frédéric f=1961-2018 4=070
+---
+957 9782916352299
+PPN ['16872328X']
+https://www.sudoc.fr/16872328X.xml
+010 a=978-2-91-635229-9 b=br. d=29 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Un max de maths e=problèmes pour agrégatifs et mathématiciens, en herbe ou confirmés f=Maxime Zavidovique g=avec une préface de Bernard Randé
+214 a=Paris c=Calvage & Mounet d=DL 2013
+700 3=148110657 a=Zavidovique b=Maxime f=1985-.... c=mathématicien 4=070
+702 3=029383269 a=Randé b=Bernard f=19..-.... 4=080
+---

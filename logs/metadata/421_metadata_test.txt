@@ -1,0 +1,34 @@
+Command: scripts/bash/restore_421_metadata_test.sh ../pg331-review/root/usr/lib/postgresql/17/bin /tmp/pg421-metadata-review-final
+Sat Jan  2 11:12:41 UTC 2027
+agregation-enriched-2320-420.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/421_metadata.inc:46: ERROR:  421 metadata: identity or provenance mismatch
+psql:sql/data/421_metadata.inc:46: ERROR:  421 metadata: identity or provenance mismatch
+psql:sql/data/421_metadata.inc:86: ERROR:  421 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/421_metadata.inc:86: ERROR:  421 metadata: unexpected old values, entire batch cancelled
+611|9782130392149|1986|1re édition
+797||1986|1re édition (série)
+798||1987|1re édition (série)
+799|||1re édition (série)
+2214||2004|2e édition
+2562||1987|Traduction de la 1re édition anglaise (1979) pour le cours
+2566|9782130474982|1996|1re édition
+2669||1998|Traduction et adaptation de la 3e édition allemande (1992)
+2744||1997|1re édition
+2806|||1re édition (série)
+2807|||1re édition (série)
+2808|||1re édition (série)
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/421_metadata.inc:86: ERROR:  421 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/421_metadata.inc:86: ERROR:  421 metadata: unexpected old values, entire batch cancelled
+421 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped
+exit 0
+Sat Jan  2 11:13:01 UTC 2027

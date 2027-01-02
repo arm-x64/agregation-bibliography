@@ -1,0 +1,13 @@
+611 agreg.org__data__uploads__rapports__rapport_2026.csv 144 {}
+611 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv 16 {'title': 'Éléments de théorie des nombres', 'author': 'DESCOMBES R.', 'publisher': 'PUF'}
+797 agreg.org__data__uploads__rapports__rapport_2026.csv 300 {}
+798 agreg.org__data__uploads__rapports__rapport_2026.csv 300 {}
+799 agreg.org__data__uploads__rapports__rapport_2026.csv 300 {}
+2214 perso.ens-rennes.fr__pierre.le-barbenchon__ref.csv 25 {'title': 'Logique du premier ordre', 'author': 'David, Nour et Raffalli', 'publisher': ''}
+2562 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv 32 {'title': 'Analyse fonctionnelle appliquée, tome 2', 'author': 'AUBIN J-P.', 'publisher': 'PUF'}
+2566 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv 36 {'title': "Initiation à l'analyse fonctionnelle", 'author': 'AVANISSIAN V.', 'publisher': 'PUF'}
+2669 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv 31 {'title': 'Les nombres', 'author': 'Ebbinghaus, Hermes, Hirzebruch, Koecher, Lamotke, Mainzer, Neukirch, Prestel, Remmert', 'publisher': 'Vuibert'}
+2744 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 20 {'title': "Eléments d'analyse fonctionnelle", 'author': 'HIRSCH F. & LACOMBE G.', 'publisher': 'Masson'}
+2806 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 82 {'title': "Fonctions d'une variable réelle, Exercices et corrigés (Tome 2)", 'author': 'MASCART H. et STOKA M.', 'publisher': 'PUF'}
+2807 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 83 {'title': "Fonctions d'une variable réelle, Exercices et corrigés (Tome 3)", 'author': 'MASCART H. et STOKA M.', 'publisher': 'PUF'}
+2808 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 84 {'title': "Fonctions d'une variable réelle, Exercices et corrigés (Tome 4)", 'author': 'MASCART H. et STOKA M.', 'publisher': 'PUF'}
