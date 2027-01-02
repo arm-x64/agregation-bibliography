@@ -1,0 +1,14 @@
+- 2027-01-02 UTC: isolated clone from 393 f6656e19b95d6a5db0c18db3294d673095f01cf9. `python scripts/review/prepare_394_builders.py` succeeded, adapted prior reviewed builders without touching historical files.
+- `python scripts/review/screen_394_years.py` exit0; all 138 previous lexical candidates screened against 393 durable queue.
+- `python scripts/review/build_metadata_394.py ../catalogue393-root.json; python scripts/review/build_394_sql_tests.py` succeeded, 16 changed rows, 15 years and one edition, one year hold.
+- 2027-01-02 06:03:03 UTC — `bash scripts/bash/restore_394_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg394-metadata-review-final` started, base f6656e19b95d6a5db0c18db3294d673095f01cf9.
+- Success: 15 publication years and 1 edition labels, zero ISBN changes; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 6 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- Final parent review: 172 excluded (raw source only lead author). Peyré 1623 original 2008 retained separately; new publisher 2010 catalogue lists exact 2004 print ISBN without new-edition indicator, no corroborated 2008 separate release. Rebuilt canonical via both saved generators.
+- 2027-01-02 06:03:19 UTC — `bash scripts/bash/restore_394_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg394-metadata-review-final-v2` started, base f6656e19b95d6a5db0c18db3294d673095f01cf9.
+- 2027-01-02 06:03:20 UTC — validation exit 0. Reports retained in isolated scratch.
+- Final stricter review: 130 and 2290 changed to HOLD_DATE because 1623 explicit [Pey08] same title is a conflicting source despite sole corroborated 2004 authority. Rebuilt canonical.
+- 2027-01-02 06:03:34 UTC — `bash scripts/bash/restore_394_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg394-metadata-review-final-v3` started, base f6656e19b95d6a5db0c18db3294d673095f01cf9.
+- 2027-01-02 06:03:37 UTC — validation exit 1. Reports retained in isolated scratch.
+- Success: 12 publication years and 1 edition labels, zero ISBN changes; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 6 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-02 06:03:55 UTC — validation exit 0. Reports retained in isolated scratch.
+- Interpretation of overlapping runs: intermediate v1 passed; v2 was superseded while validation was running and failed after the next CSV regeneration; final-v3 completed all tests with final canonical 9074840e... and exited 0 at 06:03:55 UTC. Only final-v3 results apply.
