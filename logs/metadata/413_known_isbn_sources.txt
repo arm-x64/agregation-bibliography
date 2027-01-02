@@ -1,0 +1,137 @@
+563 9780132114677
+PPN ['023688262']
+https://www.sudoc.fr/023688262.xml
+010 a=0-13-211467-4 b=rel.
+101 a=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Digital image processing f=Kenneth R. Castleman, ...
+214 a=Englewood Cliffs (N.J.) c=Prentice Hall
+214 d=C 1996
+700 3=072323604 a=Castleman b=Kenneth R. 4=070
+---
+452 9780521823326
+PPN ['075057069']
+https://www.sudoc.fr/075057069.xml
+010 a=978-0-521-82332-6 b=rel.
+010 a=0-521-82332-3 b=rel.
+101 a=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Automatic sequences e=theory, applications, generalizations f=Jean-Paul Allouche,... Jeffrey Shallit,...
+214 a=Cambridge a=New-York a=Melbourne [etc.] c=Cambridge University press
+214 d=C 2003
+700 3=076397971 a=Allouche b=Jean-Paul f=1953-.... c=chercheur en mathématique 4=070
+701 3=060607793 a=Shallit b=Jeffrey Outlaw f=1957-.... 4=070
+---
+640 9780821852842
+PPN ['154993077']
+https://www.sudoc.fr/154993077.xml
+010 a=978-0-8218-5284-2 b=rel.
+010 a=0-8218-5284-1 b=rel.
+101 a=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Lectures on linear partial differential equations f=Gregory Eskin
+214 a=Providence (R.I.) c=American Mathematical Society
+214 d=C 2011
+300 a=Informations complémentaires sur la publication u=http://www.ams.org/bookpages/gsm-123
+700 3=110881753 a=Eskin b=Grigoriĭ Ilʹich f=1936-.... 4=070
+---
+209 9780805380088
+PPN ['021630828']
+https://www.sudoc.fr/021630828.xml
+010 a=0-8053-8008-6 b=rel.
+101 a=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algorithms from P to NP h=vol. 1 i=Design & efficiency f=B.M.E. Moret, H.D. Shapiro
+210 a=Redwood City, CA c=Benjamin/Cummings d=cop. 1991
+700 3=086043323 a=Moret b=Bernard f=1953-.... 4=070
+701 a=Shapiro b=Henry D. f=1947-.... 4=070
+---
+932 9780198533757
+PPN ['075949474']
+https://www.sudoc.fr/075949474.xml
+010 a=0-19-853375-6 b=Rel.
+101 a=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Foundations of mathematical analysis f=J.K. Truss,...
+210 a=Oxford c=Clarendon Press c=Oxford University Press d=1997
+700 3=072478659 a=Truss b=J. K f=1947-.... 4=070
+---
+2032 9782287597312
+PPN ['060275480', '257340653']
+https://www.sudoc.fr/060275480.xml
+010 a=2-287-59731-X b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Introduction à SCILAB f=J.-P. Chancelier, F. Delebecque, C. Gomez... [et al.]
+214 a=Paris a=Berlin a=Heidelberg [etc.] c=Springer d=DL 2001
+300 a=Le cédérom contient une version complète du logiciel Scilab pour les systèmes d'exploitation PC (Windows et Linux) et Unix" .
+305 a=Autre tirage : 2004
+700 3=060275596 a=Chancelier b=Jean-Philippe 4=070
+701 3=06027574X a=Delebecque b=François 4=070
+701 3=026896540 a=Gomez b=Claude 4=070
+https://www.sudoc.fr/257340653.xml
+010 a=2-287-59731-X d=250 F
+101 a=fre 2=639-2
+200 a=Introduction à SCILAB f=J.-P. Chancelier, F. Delebecque, C. Gomez...  [et al.], aut.
+214 a=[Paris] c=[Springer-Verlag]
+214 d=C 2002
+300 a=Configuration requise non précisée
+300 a=Cop. 2002
+702 R=FRBNF15099380 a=Chancelier b=Jean-Philippe f=1960-.... 4=070
+702 R=FRBNF11899305 a=Delebecque b=François f=1948-.... 4=070
+702 3=026896540 a=Gomez b=Claude 4=070
+---
+2569 9783540423416
+PPN ['058940979']
+https://www.sudoc.fr/058940979.xml
+010 a=3-540-42341-9 b=br. d=139 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Problèmes d'informatique fondamentale e=voyages au pays de l'informatique fondamentale au gré de problèmes de concours e=avec 20 figures f=E. Badouel, S. Boucheron, A. Dicky... [et al.]
+214 a=Berlin a=Heidelberg a=Paris [etc.] c=Springer
+214 d=C 2001
+700 3=059319658 a=Badouel b=Éric f=1959-.... 4=070
+701 3=03354381X a=Boucheron b=Stéphane f=1962-.... c=mathématicien 4=070
+701 3=256459622 a=Dicky b=Anne f=19..-.... 4=070
+701 3=095039562 a=Petit b=Antoine f=1960-.... c=mathématicien (CNRS) 4=070
+701 3=034159002 a=Santha b=Miklos f=1955-.... 4=070
+701 3=057750505 a=Weil b=Pascal f=1960-.... 4=070
+701 3=030912865 a=Zeitoun b=Marc 4=070
+---
+2588 9783540673033
+PPN ['053177541']
+https://www.sudoc.fr/053177541.xml
+010 a=978-3-540-67303-3 b=br. d=15 EUR
+010 a=3-540-67303-2 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Petits problèmes de mathématiques appliquées et de modélisation e=issus des concours d'entrée à l'Ecole normale supérieure de Cachan e=avec 8 figures f=B. Bidégaray, L. Moisan
+214 a=Berlin a=Paris c=Springer
+214 d=C 2000
+700 3=053300491 a=Bidégaray-Fesquet b=Brigitte f=19..-.... c=mathématicienne 4=070
+701 3=053300505 a=Moisan b=Lionel f=19..-.... c=mathématicien 4=070
+---
+2817 9780521780988
+PPN ['075997932']
+https://www.sudoc.fr/075997932.xml
+010 a=0-521-78098-5 b=rel.
+010 a=978-0-521-78098-8 b=rel.
+101 a=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Concepts in programming languages f=John C. Mitchell,...
+214 a=Cambridge a=New York (N. Y.) c=Cambridge University Press
+214 d=C 2002
+305 a=Réimpression : 2007
+700 3=067279244 a=Mitchell b=John C. 4=070
+---
+3153 9780195125160
+PPN ['096124490']
+https://www.sudoc.fr/096124490.xml
+010 a=0-19-512516-9 b=rel. d=105.42 €
+101 a=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Fundamental problems of algorithmic algebra f=Chee Keng Yap,...
+214 a=New York a=Oxford c=Oxford University Press
+214 d=C 2000
+700 3=096125551 a=Yap b=Chee-Keng 4=070
+---

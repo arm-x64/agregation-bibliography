@@ -1,0 +1,4 @@
+book_id	decision	evidence	reason
+1308	HOLD	https://maktabati.univ-usto.dz/pmb_centrale/index.php?id=1953&lvl=author_see ; https://www.epflpress.org/produit/338/9782889150915/initiation-aux-probabilites	Original sole Lyon citation Roos rather than Ross; different dates/ordinal and unresolved source identity. No date or edition assigned.
+565;1226;1367	YEAR_HOLD	See exact edition evidence in date-edition-decisions-413.csv	No source-specific volume/date or edition in generic citation; only translation language invariant across documented alternatives.
+563;452;640;209;932;2032;2569;2588;2817;3153	HOLD	Root independent national catalogue review	No explicit ordinal established in exact ISBN witnesses; 2032 and 2817 printing dates not edition dates. No changes.

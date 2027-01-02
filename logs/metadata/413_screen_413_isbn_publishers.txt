@@ -1,0 +1,9 @@
+452 9780521823326 2003 Automatic sequences theory, applications, generalizations Jean-Paul ALLOUCHE; Jeffrey SHALLIT Cambridge
+680 9783540640745 1999 Petits problèmes d’analyse Jean-Michel GHIDAGLIA Springer
+932 9780198533757 1997 Foundations of mathematical analysis John K. TRUSS Oxford
+2032 9782287597312 2001 Introduction à Scilab Jean-Philippe CHANCELIER; François DELEBECQUE; Claude GOMEZ; Maurice GOURSAT; Ramine NIKOUKHAH; Serge STEER Springer
+2179 9782287597084 None Calcul formel avec MuPAD François MALTEY Springer
+2569 9783540423416 2001 Problèmes d’informatique fondamentale Eric BADOUEL; Stéphane BOUCHERON; Anne DICKY; Antoine PETIT; Miklos SANTHA; Pascal WEIL; Marc ZEITOUN Springer
+2588 9783540673033 2000 Petits problèmes de mathématiques appliquées et de modélisation Brigitte BIDEGARAY; Lionel MOISAN Springer
+2817 9780521780988 2002 Concepts in programming languages John C. MITCHELL Cambridge
+3153 9780195125160 2000 Fundamental Problems of Algorithmic Algebra Chee-Keng YAP Oxford
