@@ -1,0 +1,3 @@
+- 2027-01-02 12:12:27 UTC — screen_425_french.py produced 450 remaining candidate fields, original Naereen PDF annotation checked; initial UnicodeDecodeError recorded and corrected, repeated extraction exit0. Targeted institutional and publisher evidence documented. Independent parent 30 exact ISBN cohort found no additional 205.
+- Final single-field freeze canonical 8267e00f2055f21bfe1d3080d61b628081f10828f70fc03ede5e6b9ef0de5030; CSV617c27ce382c473a0795facbcf67067eb88bd2666e7e24fcaf2c416d6e523f98; queue35340e33cda6c988431d8c55aaea6727a27c2c3ebfc50507891540f1d2e1e9bc. Builder and queue verification exit0.
+- Standalone PostgreSQL17.12 validation exit0, see 425_metadata_execution.md and 425_metadata_test.txt.

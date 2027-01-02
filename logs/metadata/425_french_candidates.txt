@@ -1,0 +1,450 @@
+23 | Modélisation stochastique et simulation | Bernard BERCU; Djalil CHAFAÏ | Dunod | 2007 | Bercu/Chafaï 2007 ISBN déjà 502, source générique ; aucun transfert.
+54 | Manuel de mathématiques VOL3 Analyse et géométrie différentiel | Gérard DEBEAUMARCHÉ | Ellipses | 2005 | Debeaumarché volume3 même notice 2310, pas discriminateur d’édition.
+58 | Convexité dans les espaces fonctionnels | Françoise DEMENGEL; Gilbert DEMENGEL | Ellipses | None | Demengel Ellipses 2004 9782729819477 mais doublon potentiel401 sans date/support.
+61 | Modélisation à l'oral de l'agrégation | Laurent DUMAS | Ellipses | 1999 | Dumas Ellipses 1999 9782729859312 déjà1045 et 2035 apparentée.
+79 | Algèbre et géométrie | Jean FRESNEL; Michel MATIGNON | Hermann | None | Fresnel/Matignon deux ouvrages proches de titre, Hermann 9782705680701 et Ellipses 9782340017443 ; source sans éditeur.
+85 | Thèmes de géométrie | Rémi GOBLOT | Masson | 1998 | Goblot Masson 9782225831492 déjà683 1998, 1792 générique.
+87 | Topologie et analyse fonctionnelle | Stéphane GONNORD; Nicolas TOSEL | Ellipses | 1996 | Gonnord/Tosel Topologie et analyse fonctionnelle papier 9782729896942, autres 689/1230/1975/2712, années 1996/98 et même ISBN, sans discriminant original.
+90 | Equation différentielle | Stéphane GOURMELEN | Hermann | None | Hermann 2009 papier 9782705669485 et livre PDF Numilog; citation originale Gourmelen sans support, catalogues nomment également Wadi ; pas de sélection.
+91 | Théorie de Galois | Ivan GOZARD | Ellipses | None | Gozard éditions multiples, seconde 2009 équivalent ISBN10 2729842772 déjà 1012; 701 et 1234 indéterminées.
+94 | Topologie générale et espaces normés | Nawfal EL HAGE HASSAN | Dunod | None | Hage Hassan première et deuxième éditions, PDF et papier distincts.
+96 | Analyse numérique | Bernard HÉRON; Françoise ISSARD-ROCH; Colette PICARD | Dunod | None | Héron Analyse numérique, BnF 1999 ISBN10 2100043722 vs ENP 2005 9782100491544, 379 même ouvrage indéterminé.
+103 | Géométrie | Yves LADEGAILLERIE | Ellipses | None | Ladegaillerie Géométrie titre court ; ouvrage affine/projective 9782729814168 déjà attribué à 1253, autre Géométrie pour le CAPES.
+111 | Developpements d'analyse | Karine MADÈRE | Ellipses | None | Madère Développements analyse 1997 9782729857080 déjà1691, nombreuses citations 381/1265/1771/1960 sans discriminant.
+130 | Algèbre discrète de la transformée de Fourier | Gabriel PEYRÉ | Ellipses | None | Peyré Fourier 2004 2729818677 déjà1018, distinctes 1472/1623/2290; aucune date source.
+154 | Algorithmes fondamentaux | Philippe SAUX PICART | Ellipses | None | Saux Picart Algorithmes fondamentaux, ISBN 9782729899752 déjà1373; source abrégée sans édition.
+172 | Les maths pour l'agreg | Olivier TEYTAUD; Christophe ANTONINI; Pierre BORGNAT; Annie CHÂTEAU; Édouard LEBEAU | Dunod | None | Teytaud source générique ; 924 daté 2007 et 2401 déjà identifié ; ne pas recopier entre notices.
+173 | Topologie. Espaces fonctionnels | Claude TISSERON | Hermann | None | Tisseron Topologie espaces fonctionnels, Hermann 1997 9782705660192 déjà1349, 2366 autre générique.
+184 | Calculabilité et décidabilité | Jean-Michel AUTEBERT | Masson | 1992 | Autebert Masson 1992 ISBN 9782225826320 déjà 2564 physique Rennes, citation recommandation distincte.
+192 | Introduction à l'algorithmique | Thomas H. CORMEN; Charles E. LEISERSON; Ronald L. RIVEST; Clifford STEIN | Dunod | None | Cormen quatre auteurs, plusieurs éditions et traduction ; 2632 autre citation, 1550 troisième édition identifiée.
+196 | Introduction à la logique | René DAVID; Karim NOUR; Christophe RAFFALLI | Dunod | None | David/Nour/Raffalli multiples éditions Dunod.
+197 | Mathématiques de l'informatique | Patrick DEHORNOY | Dunod | None | Dehornoy 9782100044467 déjà2648, source sans discriminant.
+224 | Logique, réduction, résolution | Michel DEMAZURE; René LALEMENT | Masson | 1990 | Lalement Masson 1990 ISBN 9782225821042 déjà 2766 physique ; Demazure préfacier/attribution distincte, pas de copie.
+235 | Algèbre MPSI: cours et 700 exercices corrigés | Jean-Marie MONIER | Dunod | None | Monier Algèbre MPSI 700 exercices ; versions de programmes et éditions non précisées, source sans date/support.
+239 | Topologie et analyse, 3ème année | Georges SKANDALIS | Dunod | None | Skandalis Dunod 2001 ISBN déjà1071 ; 3058 cite 2004 sans discriminant.
+241 | Analyse  complexe | Pierre DOLBEAULT | Masson | None | Dolbeault Analyse complexe Masson 1990 imprimé 9782225814259 attesté, mais source générique non datée et version auteur évoquée dans anciens liens; pas de preuve source du support.
+245 | Espaces de Hilbert et opérateurs | François BAYEN; Christian MARGARIA | Ellipses | None | Bayen/Margaria Espaces Hilbert sans tome ; tome2 ISBN déjà1151; ne pas choisir automatiquement.
+255 | Cours de calcul formel. Corps finis, systèmes polynomiaux, applications | Philippe SAUX PICART; Éric RANNOU | Ellipses | 2002 | Saux Picart/Rannou 2002 ISBN 9782729810252 déjà903, 2297 apparentée.
+257 | Statistique mathématique | Benoît CADRE; Céline VIAL | Ellipses | None | Cadre/Vial ISBN 9782729873233 déjà2231, 2985 apparentée.
+260 | Distributions, analyse de Fourier et transformation de Laplace | Ahmed LESFARI | Ellipses | None | Lesfari 2208 même titre et auteur, daté 2012, à distinguer avant attribution.
+264 | Extension de Corps - Théorie de Galois | Josette CALAIS | Ellipses | 2006 | Calais Ellipses 2006 ISBN papier 9782729827809 mais 2959 Extensions de corps autre référence plausible.
+274 | Cours d'analyse fonctionnelle | Daniel LI | Ellipses | None | Li Analyse fonctionnelle 2013 2729883053 déjà1016, 2024 seconde 1090 et 2068 non discriminées.
+289 | Calcul différentiel (ellipses) | Gilles CHRISTOL; Anne COT; Charles-Michel MARLE | Ellipses | None | Christol/Cot/Marle Ellipses imprimé 1997 9782729867515 et mention d’édition 2022 ISBN 9782340067899, source sans année, pas choix.
+293 | Arithmétique | François LIRET | Dunod | None | Liret Arithmétique Dunod 2011 9782100567263, 2019 9782100806317 et eISBN 9782100806560; source sans date.
+300 | Mathématiques pour le CAPES et l'Agrégation Interne | Jean DE BIASI | Ellipses | None | Biasi 1998 seconde ISBN déjà2410, 2004 troisième déjà1651, 1603/2261 autres; source générique.
+308 | Algèbre et calcul formel | Loïc FOISSY; Alain NINET | Ellipses | None | Foissy/Ninet 2017 ISBN9782340016682 déjà656, 2023 982/1006 distinctes.
+322 | Géométrie élémentaire | Bernard TRUFFAULT | Ellipses | None | Truffault papier 9782729808181 mais 2304 même ouvrage titre étendu, source sans discrimination.
+332 | Analyse (capes externe, agreg interne) | Ariel DUFETEL | Vuibert | 2011 | Dufetel 2011 ISBN9782311002799 déjà2426, 1202 distincte.
+333 | Probabilités et statistiques pour l'épreuvre de modélisation à l'agrégation de mathématiques | Marie-Line CHABANOL; Jean-Jacques RUCH | Ellipses | 2016 | Chabanol/Ruch imprimé 9782340013063 déjà 564, ne pas transférer.
+342 | Exercices de mathématiques | Thierry DUGARDIN; Marc REZZOUK | Dunod | None | Dugardin/Rezzouk 2014 imprimé 9782100721283, 2016 deuxième 9782100749058, source sans édition.
+343 | Manuel de Mathématiques volume 4 | Gérard DEBEAUMARCHÉ | Ellipses | 2006 | Debeaumarché tome4 imprimé 9782729828950 mais 2311 même tome titre étendu, ne pas choisir arbitrairement.
+347 | Topologie et analyse fonctionelle | Claude WAGSCHAL | Hermann | None | Wagschal Hermann 2012 nouveau 9782705683511 déjà941; source sans date.
+350 | Catastrophe et bifurcations | Michel DEMAZURE | Ellipses | None | Demazure pluriel exact Catastrophes et bifurcations 9782729889463 déjà 606, source générique sans date.
+352 | Anneaux, corps, résultants | Félix ULMER | Ellipses | None | Ulmer exact Anneaux corps résultants 9782340025752 (ISBN10 2340025753) déjà 1025 ; réserve historique 934.
+358 | Intégration et applications | Daniel LI | Ellipses | None | Li Intégration et applications Ellipses 9782340013087 mais notice abrégée 2069 Intégration du même auteur, non résolue.
+361 | Algèbre et probabilités | Xavier GOURDON | Ellipses | None | Gourdon Algèbre éditions concurrentes et 1011 ISBN déjà renseigné.
+363 | Calcul différentiel et calcul intégral | Marc CHAPERON | Dunod | None | Calcul différentiel et intégral deuxième édition 2008 et ancienne édition.
+368 | Analyse numérique matricielle | Luca AMODEI; Jean-Pierre DEDIEU | Dunod | None | Analyse numérique matricielle Dunod papier 9782100520855 et PDF distinct.
+374 | Cours de mathématiques spéciales. Tome 2 : topologie, analyse réelle | Bernard GOSTIAUX | PUF | 1993 | Gostiaux tome2 9782130458364 déjà 2436 ; impressions multiples.
+375 | Mathématiques Tout-en-un pour la Licence 2 | Jean-Pierre RAMIS; André WARUSFEL | Dunod | None | Dunod L2 éditions multiples, 413 et 2010 apparentées.
+378 | Analyse fonctionnelle | Gilles LACOMBE; Pascal MASSAT | Dunod | None | Lacombe/Massat Exercices corrigés ISBN 9782100044474 déjà3038; 1759 apparentée.
+379 | Analyse numérique: exercices et problèmes corrigés | Bernard HÉRON; Colette PICARD; Françoise ISSARD-ROCH | Dunod | None | Héron/Picard/Issard-Roch 1999 9782100043729 et 2005 9782100491544 distincts.
+381 | Préparation à l'agregation : développements d'analyse | Karine MADÈRE | Ellipses | None | Madère exact ISBN 9782729857080 déjà 1691.
+388 | Algorithmique algébrique | Patrice NAUDIN; Claude QUITTÉ | Masson | 1992 | Naudin/Quitté papier 1992 9782225827037 déjà 827, 1107 apparentée.
+392 | Introduction à l'analyse complexe | Noureddine EL JAOUHARI | Ellipses | 2023 | El Jaouhari papier 9782340083554 et numérique distinct éditeur.
+399 | Anneaux | Jean FRESNEL | Hermann | None | Fresnel Anneaux 9782705614478 déjà 2697.
+401 | Convexité dans les espaces fonctionnels | Françoise DEMENGEL; Gilbert DEMENGEL | Ellipses | None | Demengel imprimé 9782729819477 mais 58 même titre, pas de discriminant entre notices non datées.
+405 | Calcul différentiel - une approche progressive et pratique enrichie de 215 exercices corrigés | Mohammed EL AMRANI | Ellipses | 2019 | El Amrani titre long, diverses éditions et supports, ancienne réserve conserve ISBN vide.
+406 | Calcul scientifique : équations différentielles et équations aux dérivées partielles volume 2 | Florence HUBERT; John HUBBARD | Vuibert | 2006 | Hubert/Hubbard tome2 9782711771493 déjà726, 1248 autre générique.
+410 | Tout-en-un MPSI | Claude DESCHAMPS | Dunod | None | Deschamps Tout-en-un MPSI différentes éditions/programmes/rosters, pas d’ordinal.
+411 | Tout-en-un MP/MP* | Claude DESCHAMPS | Dunod | None | Deschamps Tout-en-un MP/MP* nombreuses éditions, source non datée.
+413 | Mathématiques, Tout-en-un pour la licence 2 | Jean-Pierre RAMIS; André WARUSFEL | Dunod | None | Ramis/Warusfel L2 plusieurs éditions et supports, nombreuses notices 375/867/1301/1700/2010 ; source sans édition.
+415 | Maths MPSI : Tout-en-un | Roger MANSUY | Vuibert | None | Mansuy MPSI première 2013/14 ISBN 9782311012972, seconde 2019 ISBN 9782311406757, auteur met la seconde à disposition en PDF ; source générique.
+422 | Intégration: intégrale de Lebesgue et introduction à l'analyse fonctionnelle | Thierry GOUDON | Ellipses | None | Goudon Intégration première et seconde édition distinctes 9782729870416 / 9782340057234 ; 697 titre abrégé.
+423 | Géométrie, licence 3 | Bruno AEBISCHER | Vuibert | None | Aebischer Géométrie Licence3 9782311002768 déjà 2399 ; ne pas transférer.
+436 | Calcul scientifique, équations algébriques, traitement du signal et géométrie effective | Florence HUBERT; John HUBBARD | Vuibert | 2006 | Hubert/Hubbard tome1 9782711771486 déjà725, 1247 distincte.
+445 | L2 Analyse fonctions de plusieurs variables et géométrie analytique | Bruno AEBISCHER | Vuibert | 2011 | Aebischer Analyse L2 Vuibert, ISBN 9782311002751 déjà 2398 ; 2020 bibliothèque commune même ISBN ; ne pas recopier.
+446 | L3 Géométrie | Bruno AEBISCHER | Vuibert | None | ISBN historique 9782311002768 exact Aebischer déjà 2399.
+469 | Cours de Mathématiques | Jean-Marie ARNAUDIÈS; Henri FRAYSSE | Dunod | None | Arnaudiès/Fraysse tome 1 Algèbre ISBN déjà attribué 1477, édition non précisée en 2026.
+470 | Cours de Mathématiques | Jean-Marie ARNAUDIÈS; Henri FRAYSSE | Dunod | None | ISBN exact déjà 1476 ; réserve 091.
+471 | Cours de Mathématiques | Jean-Marie ARNAUDIÈS; Henri FRAYSSE | Dunod | None | Arnaudiès/Fraysse tome 3 Compléments d'analyse ISBN déjà attribué 2992, édition non précisée.
+473 | Cours de Mathématiques | Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS | Dunod | None | Tome 1 M-M' 5 ex, 2019/2020 ISBN 9782040070748 de la 3e édition, autres éditions Dunod existent ; réserve 084, exemplaires non individualisés.
+474 | Cours de Mathématiques | Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS | Dunod | None | Tome 1 MP A-A' distingué par jury 2026 et 2020 mais aucun ISBN dans cette ligne 2020 ; ISBN 9782040070748 appartient à M-M' distinct, pas de transfert.
+475 | Cours de Mathématiques | Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS | Dunod | None | Tome 2 Analyse, ISBN historique 9782040071356 déjà sur 3037 4e éd. 1977, pas de duplication.
+476 | Cours de Mathématiques | Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS | Dunod | None | 2020 p59 pas d'ISBN, 1977 vs impression/série ultérieure, réserve 087.
+477 | Cours de Mathématiques | Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS | Dunod | None | Tome 4 4 ex, ISBN 9782040026066 historique jury 2019/2020 désigne 2e edition 1977/réimpression; aucune indication d'édition ni identité des quatre exemplaires, autre edition Dunod possible.
+488 | Analyse numérique | Jacques BARANGER | Hermann | None | ISBN équivalent déjà 2407 ; réserve 080.
+491 | Cours de Mathématiques | Jean BASS | Masson | None | Bass Masson tome 1 plusieurs éditions, 5e scindée fasc.1 et 2, ISBN distincts 9782225452543/9782225453755 ; pas d'ISBN de fascicule arbitraire.
+492 | Cours de Mathématiques | Jean BASS | Masson | None | Bass tome 2 Masson plusieurs éditions, 5e ISBN 9782225459801 ne désigne pas nécessairement stock jury non daté.
+520 | Traitement du signal | Guy BINET | Ellipses | None | Signal continu vs numérique, titres distincts ; réserve 091.
+531 | Éléments de Mathématique | Nicolas BOURBAKI | Hermann | None | Bourbaki différents tirages, inventaire commun 2020 aucun ISBN, restent réservés.
+533 | Éléments de Mathématique | Nicolas BOURBAKI | Hermann | None | Bourbaki chapitre I–III fascicule ancien Hermann, ne pas transférer ISBN de l'ensemble I–VII; aucun ISBN exact établi.
+534 | Éléments de Mathématique | Nicolas BOURBAKI | Hermann | None | Bourbaki différents tirages, inventaire commun 2020 aucun ISBN, restent réservés.
+556 | Calcul différentiel | Henri CARTAN | Hermann | 1971 | Édition ancienne sans ISBN démontré, ou tirage non établi; pas de substitution par une réédition.
+560 | Programmation en Python pour les mathématiques | Alexandre CASAMAYOU-BOUCAU; Pascal CHAUVIN; Guillaume CONNAN | Dunod | None | Papier distinct de numérique 971, édition non précisée.
+578 | Cours d’analyse Tome II : Topologie | Gustave CHOQUET | Masson | None | Choquet Masson tome II 1964/1969 pré-ISBN et 1984 seconde édition ISBN 9782225599729, source jury sans ordinal ni date.
+579 | L’enseignement de la géométrie | Gustave CHOQUET | Hermann | 1964 | BnF édition 1964 sans ISBN exact; ISBN 9782705652388 associé chez Hermann à publication 1997, exposition Lisbonne catalogue 1964 mentionne ISBN sans montrer code sur l'exemplaire, pas de transfert.
+609 | Dunod Mathématiques, cours et exercices corrigés | Claude DESCHAMPS; André WARUSFEL et al. | Dunod | None | Dunod première année plusieurs programmes et éditions ; ISBN 1999 candidat et crédits collectifs non discriminés, prior 022/026.
+627 | Initiation à la cryptographie | Gilles DUBERTRET | PUF | None | Dubertret PUF actuel vs Vuibert 2002 troisième édition historique 2020 9782711770878, imprints incompatibles.
+639 | Théorie de Galois : Cours et exercices corrigés | Jean-Pierre ESCOFIER | Dunod | None | Escofier Dunod Théorie de Galois plusieurs éditions, deux exemplaires actuels et autre citation 1208, réserve 094.
+658 | Mathématiques Spéciales | Jean FRANCHINI; Jean-Claude JACQUENS | Ellipses | None | Franchini/Jacquens plusieurs programmes MP/PSI/PC et éditions, source reste générique.
+672 | Mesure, Intégration, Probabilités | Thierry GALLOUËT; Raphaèle HERBIN | Ellipses | 2013 | Décision utilisateur 174 : conserver 672/3022 distinctes, 2013 seulement attribuée à 672, aucun ISBN/stock transféré.
+687 | Cours d’Algèbre | Roger GODEMENT | Hermann | 1966 | Titre 1966 pré-ISBN, édition 2e/3e contradictoire; BnF ISBN 2705652418 concerne réimpression 3e 1969, pas preuve 1966.
+690 | Thèmes d’Analyse pour l’agrégation | Stéphane GONNORD; Nicolas TOSEL | Ellipses | 1998 | ISBN du même Calcul différentiel Ellipses 1998 déjà sur 3031.
+691 | Cours de mathématiques spéciales | Bernard GOSTIAUX | PUF | 1993 | Même volume 1 Gostiaux PUF 1993, ISBN déjà sur 2435.
+692 | Cours de mathématiques spéciales | Bernard GOSTIAUX | PUF | 1993 | Même volume 2 PUF 1993, ISBN 9782130458364 déjà attribué à 2436.
+693 | Cours de mathématiques spéciales | Bernard GOSTIAUX | PUF | 1993 | Même volume 3 PUF 1993, ISBN 9782130458494 déjà attribué à 2437.
+697 | Intégration | Thierry GOUDON | Ellipses | None | Goudon Intégration 2011 vs nouvelle édition augmentée 2021, titre générique et 2 ex. non distingués.
+698 | Les maths en tête, mathématiques pour M’ | Xavier GOURDON | Ellipses | None | Gourdon Algèbre Probabilités, ISBN 3e édition 2021 déjà sur 1011, autres sources mixtes 1671 distinctes.
+699 | Les maths en tête, mathématiques pour M’ | Xavier GOURDON | Ellipses | None | Gourdon Algèbre historique 2020 ISBN mal transcrit 9782729894320 équivalent ISBN10 2729894322 déjà 2719 ; 2e édition ISBN 1100, ne pas dupliquer.
+700 | Les maths en tête, mathématiques pour M’ | Xavier GOURDON | Ellipses | None | Gourdon Analyse les maths en tête plusieurs éditions, anciennes ISBN attribuées à d'autres citations; réserve 094.
+701 | Théorie de Galois | Ivan GOZARD | Ellipses | None | Gozard Théorie de Galois 1997 et 2009 2e ISBN déjà 1012, 2026 2 exemplaires sans ordinal.
+716 | Théorie des probabilités et quelques applications | Paul-Louis HENNEQUIN; Albert TORTRAT | Masson | 1965 | Masson 1965, texte imprimé BnF sans ISBN; aucun ISBN de cette édition établi.
+723 | Algèbre Analyse Géométrie (MPSI/PCSI) | Max HOCHART; Gilles SCIUTO | Vuibert | None | Hochart/Sciuto Vuibert deux ISBN même 2005, titre abrégé et un exemplaire sans édition ; 096 maintenue.
+730 | Les nombres premiers | Jean ITARD | PUF (Que sais-je ?) | None | Itard Les nombres premiers première et deuxième (1976), titre ensuite réutilisé par Tenenbaum/Mendès France ; ISBN exact non discriminé.
+747 | Introduction aux Mathématiques et à leurs applications fondamentales M.P.2 | Paul KRÉE | Dunod | 1969 | Dunod 1969 confirmé, catalogue USTO et Mostaganem sans ISBN exact; ne pas en inventer.
+752 | Introduction aux variétés différentielles | Jacques LAFONTAINE | PUF | None | Lafontaine historique 9782706106545 PUG, normalisé PUF, éditions multiples.
+758 | Analyse matricielle appliquée à l’art de l’ingénieur, tomes 1 & 2 | Patrick LASCAUX; Raymond THÉODOR | Dunod | None | Agrégat deux volumes, un ISBN ne peut identifier les deux.
+767 | Mathématiques supérieures et spéciales | Hervé LEHNING | Masson | 1985 | Même Lehning Masson tome 1, ISBN déjà sur 2452.
+769 | Mathématiques supérieures et spéciales | Hervé LEHNING | Masson | 1985 | Même Masson tome 3 1985, ISBN 9782225806797 déjà sur 2454.
+771 | Mathématiques supérieures et spéciales | Hervé LEHNING | Masson | 1988 | Même Lehning Masson tome 5, ISBN déjà sur 2456.
+781 | Processus stochastiques | Sabin LESSARD | Ellipses | None | Lessard éditions 2014 et 2023 distinctes.
+784 | Algèbre 1 | François LIRET; Dominique MARTINAIS | Dunod | None | Liret/Martinais 2003 vs 2021, édition non précisée.
+794 | Algèbre linéaire réduction des endomorphismes | Roger MANSUY; Rached MNEIMNÉ | Vuibert | None | Deuxième et troisième éditions déjà 1470/417, original sans ordinal.
+821 | Cours de mathématiques | Jean-Marie MONIER | Dunod | None | Monier titres récents sans ordinal, ne pas transférer des notices numérotées 819/820.
+822 | Cours de mathématiques | Jean-Marie MONIER | Dunod | None | Monier titres récents sans ordinal, ne pas transférer des notices numérotées 819/820.
+834 | Exercice d’Algèbre | Pascal ORTIZ | Ellipses | 2004 | Même Ortiz Ellipses 2004, ISBN déjà sur 1284.
+835 | Éléments d’analyse complexe | Jean-François PABION | Ellipses | None | Pabion 1995/2013 éditions distinctes, 1287 ISBN 9782729895006 déjà assigné.
+854 | Topologie | Hervé QUEFFÉLEC | Masson | None | Queffélec Topologie édition exacte non établie, 1060 autre citation, éditions concurrentes.
+858 | Cours de Mathématiques spéciales | Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX | Masson | None | Ramis/Deschamps/Odoux Masson éditions concurrentes, 2020 sans ISBN ; réserve 099.
+860 | Cours de Mathématiques spéciales | Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX | Masson | None | ISBN 9782225771873 historique seconde édition ; 13 exemplaires et anciennes éditions pré-ISBN non distinguées.
+861 | Cours de Mathématiques spéciales | Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX | Masson | None | Historique ISBN invalide 9782225840679, correction apparente pourrait être volume III, volume IV plusieurs manifestations.
+862 | Cours de Mathématiques spéciales | Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX | Masson | None | Ramis/Deschamps/Odoux Masson éditions concurrentes, 2020 sans ISBN ; réserve 099.
+863 | Exercices avec solutions | Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX | Masson | None | Ramis exercices algèbre historique 2020 exact 9782225813146 déjà 2396, deux exemplaires actuels distincts, pas de transfert.
+866 | Mathématiques- Tout en un pour la licence Niveau 1 | Jean-Pierre RAMIS; André WARUSFEL | Dunod | None | Ramis/Warusfel L1 historique 2020 ISBN 9782100496143 avec crédits étendus, actuel deux exemplaires et édition inconnue.
+867 | Mathématiques- Tout en un pour la licence Niveau 2 | Jean-Pierre RAMIS; André WARUSFEL | Dunod | None | Ramis/Warusfel L2 plusieurs éditions dont 2014 deuxième 9782100710218.
+868 | Mathématiques- Tout en un pour la licence Niveau 3 | Jean-Pierre RAMIS; André WARUSFEL | Dunod | None | Ramis/Warusfel L3 plusieurs éditions et crédits, réserve 099.
+875 | Algèbre (Tome 2) | Jacques RIVAUD | Vuibert | None | Rivaud titre abrégé tome2, Exercices d'algèbre ISBN 9782711721443 vs Algèbre linéaire 9782711721511 Vuibert, pas de discrimination.
+876 | Statistique mathématique en action | Vincent RIVOIRARD; Gilles STOLTZ | Vuibert | None | Rivoirard/Stoltz 2009 et 2012, trois exemplaires actuels non distingués.
+881 | Interpolation et approximation Analyse pour l’agrégation- Cours et exercices résolus | Jean-Étienne ROMBALDI | Vuibert | 2005 | Même Rombaldi Vuibert 2005, ISBN déjà sur 2492.
+896 | Calcul scientifique | Lionel SAINSAULIEU | Dunod | None | Sainsaulieu Calcul scientifique Dunod première et deuxième (1999) éditions, source 2026 sans ordinal.
+907 | Analyse | Laurent SCHWARTZ | Hermann | None | Schwartz Analyse I et Cours d'analyse I, anciennes éditions et révisions avec numérotation différente, réserve 099.
+909 | Cours d’Analyse | Laurent SCHWARTZ | Hermann | None | Schwartz Analyse I et Cours d'analyse I, anciennes éditions et révisions avec numérotation différente, réserve 099.
+910 | Cours d’Analyse | Laurent SCHWARTZ | Hermann | None | Schwartz tome II 1981 plusieurs identifiants, ancienne édition 1967, trois copies indifférenciées.
+911 | Méthodes Mathématiques pour les sciences physiques | Laurent SCHWARTZ | Hermann | None | Schwartz Methods deuxième édition 1965 pré-ISBN et réimpression 1983 9782705652135.
+914 | Les matrices, théorie et pratique | Denis SERRE | Dunod | 2001 | Même Serre Dunod 2001, ISBN déjà sur 1528.
+919 | Analyse complexe pour la licence | Patrice TAUVEL | Dunod | None | Tauvel Analyse complexe pour licence 2006 ISBN déjà 1460, édition 2020 distincte.
+924 | Les maths pour l’agreg | Olivier TEYTAUD; Christophe ANTONINI; Pierre BORGNAT; Annie CHÂTEAU; Édouard LEBEAU | Dunod | 2007 | Même Teytaud et al. Dunod 2007, ISBN déjà sur 2401.
+928 | Calcul des probabilités et introduction aux processus aléatoires | Albert TORTRAT | Masson | 1971 | Édition/date ou identifiant historique concurrent, erroné ou non établi.
+934 | anneaux, corps, résultant | Félix ULMER | Ellipses | 2018 | Même Ulmer Ellipses 2018, ISBN équivalent ISBN10 déjà sur 1025.
+935 | Cours d’analyse mathématique | Georges VALIRON | Masson | None | Valiron anciennes éditions Masson pré-ISBN, réimpressions Masson et fac-similés Gabay distincts, deux copies par volume sans date.
+936 | Cours d’analyse mathématique | Georges VALIRON | Masson | None | Valiron anciennes éditions Masson pré-ISBN, réimpressions Masson et fac-similés Gabay distincts, deux copies par volume sans date.
+953 | Analyse complexe | Alain YGER | Ellipses | None | Yger Analyse complexe Ellipses titre abrégé, 2000 et 2014 ouvrages distincts.
+967 | Initiation à la statistique avec R | Frédéric BERTRAND; Myriam MAUMY-BERTRAND | Dunod | None | Jury numérique, source non datée; Dunod 3e 2018 9782100782826 et 4e 2023 9782100847945, édition/format non établi.
+973 | Probabilités et statistiques | Marie-Line CHABANOL; Jean-Jacques RUCH | Ellipses | None | Jury numérique, ISBN papier 9782340013063 déjà sur 564.
+993 | Complexité algorithmique | Sylvain PERIFEL | Ellipses | None | Perifel, PDF libre auteur distinct ISBN print 9782729886929, pas d'eISBN exact attesté.
+1043 | Théorie des groupes | Jean DELCOURT | Dunod | None | Delcourt deux copies et éditions distinctes 9782100054008/9782100506675/9782100807819.
+1046 | Probabilités et statistiques | Grégoire DUPONT | Dunod | None | Dupont 2015 et 2020 différents ISBN papier 9782100721924/9782100806904.
+1060 | Topologie | Hervé QUEFFÉLEC | Dunod | None | Queffélec éditions Dunod 2002/2007/2013 distinctes.
+1107 | Algorithmique algébrique | Patrice NAUDIN; Claude QUITTÉ | Masson | 1992 | Naudin/Quitté Masson ISBN 9782225827037 déjà 827, autre 388.
+1139 | Thèmes de géométrie. Groupes en situation géométrique | Michel ALESSANDRI | Dunod | 1999 | Alessandri Dunod 1999 exact print ISBN 9782100045563 déjà 1479, 3110 autre citation 1999 ; Lyon cote 510.79 ALE 2 copies.
+1145 | Groupes, algèbres et géométrie. Tome 1 | Jean-Marie ARNAUDIÈS; José BERTIN | Ellipses | 1993 | Même Arnaudiès–Bertin tome 1 Ellipses 1993, ISBN déjà sur 465.
+1159 | Processus stochastiques et applications. Problèmes et exercices | Nicolas BOULEAU | Hermann | None | Bouleau Hermann 1988 ISBN 9782705614201 et 2000 nouvelle édition ISBN 9782705664060; titre Lyon ne distingue pas les deux.
+1161 | Géométrie des courbes et des surfaces | Jean-Marc BRAEMER; Yvan KERBRAT | Hermann | 1976 | Braemer/Kerbrat Hermann ISBN 9782705658410 déjà 736.
+1164 | Théorie de l'intégration : cours et exercices | Marc BRIANE; Gilles PAGÈS | Vuibert | None | Briane–Pagès plusieurs éditions avant 2010, 3e 2004 ISBN déjà 540, autres éditions distinctes; Lyon sans ordinal.
+1167 | Anneaux-corps. Volume 1 : éléments de théorie des anneaux | Josette CALAIS | PUF | None | Calais PUF plusieurs tirages/éditions antérieurs à Lyon 2010; ISBN 2002 de 1034 déjà renseigné, pas de transfert ni sélection d'une édition antérieure sans indice.
+1170 | Théorie élémentaire des fonctions analytiques d'une ou plusieurs variables complexes | Henri CARTAN | Hermann | None | Cartan théorie fonctions analytiques Hermann 1961 et tirages, pas d'identifiant de manifestation exacte.
+1171 | Cours de calcul différentiel avec exercices. Mathématiques. Master I et II, Agrégation | Henri CARTAN | Hermann | None | Cartan cours calcul différentiel avec exercices, plusieurs tirages 1971/1977 et ISBN déjà attribué 2612 ; réserve 061.
+1187 | Analyse numérique des équations différentielles | Michel CROUZEIX; Alain-Louis MIGNOT | Masson | None | Crouzeix/Mignot Masson 1984 ISBN 9782225773419 et 1989 2e ISBN 9782225815348; archive sans ordinal.
+1190 | Théorie des groupes | Jean DELCOURT | Dunod | None | Delcourt Dunod plusieurs éditions avant 2010; 2e 2007 déjà ISBN sur 1649, titre générique Lyon, 1043 recommandation distincte.
+1191 | Géométrie affine et euclidienne. CAPES de mathématiques | Claude DELODE | Dunod | None | Delode 2000 ISBN 9782100046430 et 2006 ISBN 9782100505876, deux présentations physiques antérieures à archive, aucun ordinal.
+1194 | Mathématiques tout en un. 1ère année MPSI-PCSI. Cours et exercices corrigés | Claude DESCHAMPS; André WARUSFEL | Dunod | None | Deschamps/Warusfel tout-en-un MPSI-PCSI / MP, plusieurs versions antérieures 2010, anciennes notices séparées 609/610, 3086/3087. Aucun ordinal de Lyon.
+1195 | Mathématiques tout en un. 2ème année MP. Cours et exercices corrigés | Claude DESCHAMPS; André WARUSFEL | Dunod | None | Deschamps/Warusfel tout-en-un MPSI-PCSI / MP, plusieurs versions antérieures 2010, anciennes notices séparées 609/610, 3086/3087. Aucun ordinal de Lyon.
+1224 | Algèbre et géométrie. Un recueil d'exercices | Jean FRESNEL; Michel MATIGNON | Hermann | None | Archive Lyon 2010 titre Un recueil d'exercices ; version 2011 Hermann ISBN déjà 668 postérieure, BnF identifie ancien recueil Université Bordeaux 1, contradiction d'éditeur non corrigée ici.
+1229 | Thèmes d'analyse : Calcul différentiel | Stéphane GONNORD; Nicolas TOSEL | Ellipses | 1998 | Gonnord/Tosel Calcul différentiel ISBN 9782729858520 déjà 3031.
+1230 | Thèmes d'analyse : Topologie et analyse fonctionnelle | Stéphane GONNORD; Nicolas TOSEL | Ellipses | 1996 | Même Gonnord–Tosel Topologie et analyse fonctionnelle Ellipses 1996, ISBN déjà sur 689.
+1231 | Géométrie. Tome 5 : Arcs et nappes | Bernard GOSTIAUX | PUF | 1995 | Gostiaux arcs et nappes tome 5 1995 ISBN 9782130471318 déjà sur 695.
+1232 | Maths en tête : Algèbre | Xavier GOURDON | Ellipses | None | Gourdon Maths en tête Algèbre, 1994 ISBN sur 2719 et 2009 2e ISBN sur 1100, archive Lyon non spécifique.
+1233 | Maths en tête : Analyse | Xavier GOURDON | Ellipses | None | Gourdon Maths en tête Analyse, 1998 ISBN sur 2720 et 2008 2e ISBN sur 1101, archive Lyon non spécifique.
+1234 | Théorie de Galois | Ivan GOZARD | Ellipses | None | Gozard, Ellipses 1997 et 2009 2e ISBN déjà 1012; archive Lyon sans ordinal et autres références génériques.
+1235 | Intégration | André GRAMAIN | Hermann | None | Gramain Hermann 1988 et 1998 ISBN différents, source générique.
+1247 | Calcul scientifique. Tome 1 : Équations algébriques, traitement du signal et géométrie effective | Florence HUBERT; John HUBBARD | Vuibert | 2006 | Hubbard/Hubert Calcul scientifique tome 1 Vuibert, ISBN 9782711771486 déjà sur 725.
+1248 | Calcul scientifique. Tome 2 : Équations différentielles et équations aux dérivées partielles | Florence HUBERT; John HUBBARD | Vuibert | 2006 | Hubbard/Hubert Calcul scientifique tome 2 Vuibert, ISBN 9782711771493 déjà sur 726.
+1252 | Mesure, intégration, convolution et transformée de Fourier des fonctions | El Haj LAAMRI | Dunod | None | Laamri Mesure intégration convolution et transformée de Fourier, ISBN 9782100510429 exact déjà sur 3035 (édition 2007), autre 2001 ISBN sur 751.
+1258 | Géométrie pour le CAPES et l'agrégation | Guy LAVILLE | Ellipses | None | Laville 760/1258 titre identique, Ellipses 1999/BNF 1998 même titre et ancien ISBN possible 9782729878429; deux sources physiques distinctes et prior hold 085, pas de choix arbitraire.
+1259 | Statistique et probabilités | Jean-Pierre LECOUTRE | Dunod | None | Lecoutre Dunod Statistique et probabilités nombreuses éditions, source Lyon générique.
+1264 | Préparation à l'oral de l'agrégation : Leçons d'analyse | Karine MADÈRE | Ellipses | None | Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+1265 | Préparation à l'oral de l'agrégation : Développements d'analyse | Karine MADÈRE | Ellipses | None | Madère Développements d'analyse 1997 Ellipses ISBN 9782729857080 déjà sur 1691.
+1266 | Préparation à l'oral de l'agrégation : Leçons d'algèbre | Karine MADÈRE | Ellipses | 1998 | Madère leçons algèbre Ellipses ISBN 9782729868277 déjà 1663.
+1274 | Mathématiques pour le calcul formel | Maurice MIGNOTTE | PUF | 1989 | Mignotte calcul formel PUF ISBN 9782130422594 déjà 1055.
+1275 | Introduction à la théorie des groupes de Lie classiques | Rached MNEIMNÉ; Frédéric TESTARD | Hermann | None | Mneimné/Testard Hermann 1986/1997, autres sources 813/1571, manifestation exacte non discriminée.
+1288 | En passant par hasard… Les probabilités de tous les jours | Gilles PAGÈS; Claude BOUZITAT | Vuibert | None | Pagès/Bouzitat 1999 première édition 2711752585, troisième déjà attestée en 2010; source Lyon générique ne distingue pas.
+1289 | Introduction à la géométrie des variétés différentiables | Mau Quan PHAM | Dunod | None | Pham Dunod 1968/1969 pré-ISBN, aucun exact ISBN attesté, Lichnerowicz préfacier non auteur.
+1291 | Cours d'analyse | Alain POMMELLET | Ellipses | None | Pommellet Cours d'analyse, ISBN 9782729894160 déjà sur 1344.
+1293 | Topologie. Cours et exercices corrigés | Hervé QUEFFÉLEC | Dunod | None | Queffélec Topologie générique Lyon cote 514 QUE; 2e ISBN 9782100055982 et 3e 2007 9782100507740 antérieures à 2010.
+1301 | Mathématiques tout en un pour la licence. Niveau L2 | Jean-Pierre RAMIS; André WARUSFEL | Dunod | None | Dunod licence L2 plusieurs éditions/rosters.
+1305 | Algèbre pour la licence. Groupes, anneaux, corps | Jean-Jacques RISLER; Pascal BOYER | Dunod | 2006 | Risler/Boyer, ISBN 9782100494989 déjà 1064.
+1324 | Géométrie affine, projective, euclidienne | Claude TISSERON | Hermann | None | Tisseron Lyon générique 514 TIS ; 1983 ISBN déjà 2508, 2001 nouvelle présentation déjà 925.
+1325 | Thèmes de probabilités et statistique | Paul S. TOULOUSE | Dunod | 1999 | Toulouse ISBN 9782100043088 déjà 929.
+1327 | Constructions géométriques et courbes remarquables | Jean TRIGNAN | Vuibert | 2004 | Trignan 2004 9782711771240 déjà 930.
+1332 | Algèbre | Xavier GOURDON | Ellipses | 2009 | Gourdon 2009, couverture CY archivée et édition ancienne contradictoires.
+1347 | Analyse complexe pour la licence L3 | Patrice TAUVEL | Dunod | None | Tauvel L3 2006 9782100500741 déjà1460, 919/1411 génériques.
+1352 | Groupes de Lie | Rached MNEIMNÉ; Frédéric TESTARD | Hermann | None | Mneimné/Testard titre tronqué, 3043 ISBN 9782705660406, autres génériques 813/1275/1571/2316.
+1360 | Théorie des groupes | Alain BOUVIER; Denis RICHARD | Hermann | None | Bouvier/Richard Groupes, observation théorie pratique 1974/1979/1994 et 536 ISBN 2705613838 déjà renseigné.
+1366 | Statistiques en action | Vincent RIVOIRARD; Gilles STOLTZ | Vuibert | None | Rivoirard/Stoltz 2009/2012 seconde 9782311007206 déjà1459, 876/1306/2361 apparentées.
+1411 | Analyse complexe pour la licence | Patrice TAUVEL | Dunod | None | Tauvel Analyse complexe Licence3 9782100500741 déjà 1460, autres 919/1347 ; BU mentionnée mais aucun ISBN ni édition.
+1428 | Topologie des surfaces | André GRAMAIN | PUF | 1971 | Gramain 1971 PUF, ISBN potentiel 9782130314363 chez libraire (ISBN non précisé), bibliothèque institutionnelle sans ISBN, pas de source éditoriale exacte identifiant la manifestation.
+1439 | Abrégé d'histoire des mathématiques | Jean DIEUDONNÉ | Hermann | None | Dieudonné Hermann collectif plusieurs tomes ou version révisée un volume, source non discriminée.
+1454 | Thèmes d’analyse pour l’agrégation | Stéphane GONNORD; Nicolas TOSEL | Ellipses | 1998 | Gonnord/Tosel titre série générique non discriminant les volumes, 689/690/3031 apparentés.
+1472 | L’algèbre discrète de la transformée de Fourier | Gabriel PEYRÉ | Ellipses | 2004 | Identifiant équivalent présent sur autre notice ou décision de conserver manifestations distinctes.
+1522 | Cours de mathématiques 4 : Séries et équations différentielles | Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX | Dunod | 1998 | Ramis vol4 Dunod 1998, catalogue 2001 troisième édition, aucune preuve 1998 exacte.
+1543 | Algèbre pour la Licence 3 : Groupes, anneaux, corps | Pascal BOYER; Jean-Jacques RISLER | Dunod | 2006 | Risler/Boyer ISBN 9782100494989 déjà 1064, autres 1305/1981/2293 génériques.
+1551 | Introduction à la logique : théorie de la démonstration | René DAVID; Karim NOUR; Christophe RAFFALLI | Dunod | None | David/Nour/Raffalli 2001 9782100048922 vs 2004 9782100067961, plusieurs notices 196/1853/2214/2643 ; original sans date.
+1605 | Équations aux dérivées partielles | Claire DAVID; Pierre GOSSELET | Dunod | 2012 | David/Gosselet 2012 papier 9782100574278 vs digital 9782100574995.
+1606 | Analyse de Fourier dans les espaces fonctionnels | Mohammed EL AMRANI | Ellipses | 2008 | El Amrani exact 2008 ISBN 9782729839031 déjà 2995.
+1623 | L’algèbre discrète de la transformée de Fourier | Gabriel PEYRÉ | Ellipses | 2008 | Peyré 2008 source, ISBN 2004 2729818677 déjà 1018 ; 1472 HOLD.
+1624 | Cours d’analyse | Alain POMMELLET | Ellipses | 1997 | Pommellet 9782729894160 déjà 1344 (1994), source 1997.
+1632 | Cours de géométrie | Patrice TAUVEL | Dunod | 2005 | Tauvel Dunod Cours géométrie 2005 citation ; Cours de géométrie 2000 1082, 2001 ISBN différent 9782100058709 et Géométrie 2005 titre distinct 9782100494132 ; édition/date non discriminées.
+1641 | Analyse | Xavier GOURDON | Ellipses | 2008 | Gourdon citation 2008 mais couverture plus récente ; ISBN ancien déjà 1101, pas de transfert.
+1648 | Géométrie pour le CAPES de mathématiques | Yves LADEGAILLERIE | Ellipses | None | CY imprimé 2002 ISBN déjà 2450, autre édition 2018 ; source ne donne pas manifestation unique.
+1671 | Algèbre probabilités | Xavier GOURDON | Ellipses | None | Sources mixtes CY papier/numérique : exact support de cette notice non déterminé.
+1673 | Methodix analyse : 300 méthodes 250 exercices corrigés | Xavier MERLIN | Ellipses | None | CY recherche générique et OCR sans ordinal: 1994 ISBN déjà 2465, 1999 deuxième édition 9782729899011, aucun indice discriminant.
+1692 | Mathématiques pour l'agrégation interne : analyse et probabilités : cours et exercices corrigés | Jean-François DANTZER | Vuibert | 2007 | Couverture CY exacte 9782711740260, ISBN déjà sur 597.
+1719 | Mathématiques pour l'agrégation : analyse et probabilités : éléments de cours avec plus de 200 exercices corrigés | Jean-François DANTZER | Vuibert | None | CY ebook De Boeck 2021 2e, ISBN 9782807332904; notice normalisée Vuibert incompatible, correction d’éditeur hors migration ISBN seule.
+1728 | 131 développements | Pierre LE BARBENCHON; Didier LESESVRE; Théo PIERRON; Pierre MONTAGNON | Dunod | 2020 | Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+1730 | L’Oral à l’agrégation de mathématiques | Lucas ISENMANN; Timothée PECATTE | Ellipses | None | Original p2 lien éditeur ISBN 9782340035270 déjà 1946, 1015 plus récente, aucun transfert.
+1733 | Contre-exemples en mathématiques | Bertrand HAUCHECORNE | Ellipses | None | DjVu lié non discriminé, première/seconde éditions ISBN déjà 3149/1014.
+1757 | Calcul Différentiel | Stéphane GONNORD; Nicolas TOSEL | Ellipses | 1998 | Gonnord/Tosel ISBN9782729858520 déjà3031, 1229/3118 apparentées.
+1759 | Eléments d’analyse fonctionnelle (exercices corrigés) | Gilles LACOMBE; Pascal MASSAT | Dunod | None | Lacombe/Massat exercices 1999 ISBN déjà3038, 378 générique.
+1771 | Développements d’analyse : préparation à l’oral de l’Agrégation de Mathématiques | Karine MADÈRE | Ellipses | None | Madère développements ISBN déjà1691, autres sources génériques.
+1772 | Leçons d’analyse : préparation à l’oral de l’Agrégation de Mathématiques | Karine MADÈRE | Ellipses | None | Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+1792 | Thèmes de géométrie : géométrie affine et euclidienne | Rémi GOBLOT | Masson | 1998 | Goblot même Masson ISBN 9782225831492 déjà 683.
+1808 | Introduction à MATLAB | Jean-Thierry LAPRESTÉ | Ellipses | None | Lapresté plusieurs éditions MATLAB, non précisées.
+1814 | Mathématiques de l’informatique : cours et exercices corrigés | Patrick DEHORNOY | Dunod | 2000 | Dehornoy exact 9782100044467 déjà 2648.
+1829 | Algorithmique du texte | Maxime CROCHEMORE; Christophe HANCART; Thierry LECROQ | Vuibert | None | Vuibert 2001 ISBN10 2711786285 vs version libre révisée 2011 par auteurs, citation sans support ; pas de choix arbitraire.
+1834 | Graphes et combinatoire : cours avec 210 exercices corrigés | Francette BORIES-LONGUET; Jorge Luis RAMÍREZ ALFONSÍN | Ellipses | 2015 | Bories-Longuet/Ramirez 2015 ISBN 9782340005402 déjà 529.
+1840 | Théorie des langages et des automates | Jean-Michel AUTEBERT | Masson | 1994 | Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+1842 | Calculabilité et décidabilité : une introduction | Jean-Michel AUTEBERT | Masson | 1992 | Autebert Calculabilité ISBN 9782225826320 déjà 2564, Koha 10507 partagé mal étiqueté.
+1850 | Logique, réduction, résolution | René LALEMENT | Masson | 1990 | Lalement Masson 1990 ISBN 9782225821042 déjà 2766 physique.
+1853 | Introduction à la logique : théorie de la démonstration | René DAVID; Karim NOUR; Christophe RAFFALLI | Dunod | None | David/Nour/Raffalli multiples éditions 2001/2004, autres 1551/2214/2643.
+1873 | Architecture des machines et des systèmes informatiques | Alain CAZES; Joëlle DELACROIX | Dunod | None | Cazes/Delacroix plusieurs éditions, dont 3e et 6e, support non discriminé.
+1889 | Probabilités et statistiques pour l'enseignement | Grégoire DUPONT | Dunod | None | Dupont 2015/2020, notices 1046/2373 apparentées, support et édition non discriminés.
+1897 | La planète R : Voyage au pays des nombres réels | Hassan BOUALEM; Robert BROUZET | Dunod | 2002 | Boualem/Brouzet ISBN 9782100059409 déjà 1158 ; aucun transfert.
+1902 | Géométrie : exercices corrigés pour le CAPES de mathématiques | Yves LADEGAILLERIE | Ellipses | 2004 | Ladegaillerie 9782729821982 déjà 2451, autres citations 103/1648/2018.
+1911 | Système D : tome 1 | Éric SOROSINA | Dunod | None | Sorosina Système D séries multiples, numérotation non établie ; 2021/22 et 2074/75 apparentés.
+1912 | Système D : tome 2 | Éric SOROSINA | Dunod | None | Sorosina Système D séries multiples, numérotation non établie ; 2021/22 et 2074/75 apparentés.
+1913 | Analyse : exercices corrigés – Topologie et séries | Jacques MOISAN; André VERNOTTE; Nicolas TOSEL | Ellipses | 1991 | Moisan/Vernotte/Tosel ISBN 9782729891688 déjà 814 ; aucun transfert.
+1914 | Analyse : exercices corrigés – Suites et séries de fonctions | Jacques MOISAN; André VERNOTTE; Nicolas TOSEL | Ellipses | 1992 | Moisan/Vernotte/Tosel ISBN 9782729892937 déjà 815 ; aucun transfert.
+1915 | Exercices corrigés de mathématiques : oral de Polytechnique et des ENS (tome 1) | Éric LEICHTNAM; Xavier SCHAUER | Ellipses | None | Leichtnam/Schauer volume thématique établi, mais impressions 1982/1992 ISBN distincts ; aucune édition discriminante.
+1916 | Exercices corrigés de mathématiques : oral de Polytechnique et des ENS (tome 2) | Éric LEICHTNAM; Xavier SCHAUER | Ellipses | None | Leichtnam/Schauer volume thématique établi, mais impressions 1982/1992 ISBN distincts ; aucune édition discriminante.
+1917 | Méthodix : Analyse – Algèbre – Méthodes pour l'écrit | Xavier MERLIN | Ellipses | None | Merlin Methodix, recommandation globale analyse/algèbre pour écrit ; plusieurs métiers et volumes, aucun ISBN unique.
+1945 | Leçons pour l’agrégation de mathématiques : préparation à l’oral | Maximilien DREVETON; Joachim LHABOUZ | Ellipses | 2019 | ISBN équivalent déjà attribué à une autre notice ou volume; aucun transfert ni fusion.
+1958 | Leçons d’algèbre : préparation à l’oral de l’agrégation | Karine MADÈRE | Ellipses | 1998 | ISBN équivalent déjà attribué à une autre notice ou volume; aucun transfert ni fusion.
+1959 | Agrégation interne de mathématiques : exercices d’oral corrigés et commentés 2 | Pierre MEUNIER | PUF | 1998 | ISBN équivalent déjà attribué à une autre notice ou volume; aucun transfert ni fusion.
+1960 | Développements d’analyse : préparation à l’oral de l’agrégation | Karine MADÈRE | Ellipses | 1997 | ISBN équivalent déjà attribué à une autre notice ou volume; aucun transfert ni fusion.
+1975 | Topologie et analyse fonctionnelle : thèmes d’analyse pour l’agrégation | Stéphane GONNORD; Nicolas TOSEL | Ellipses | 1996 | Gonnord/Tosel 1996 titre exact, plusieurs références 87/689/1230/2712, même ISBN papier candidat sans discriminant.
+1981 | Algèbre pour la licence 3 : groupes, anneaux, corps | Jean-Jacques RISLER; Pascal BOYER | Dunod | 2006 | Sources mixtes CY papier/numérique : exact support de cette notice non déterminé.
+1989 | Agrégation de mathématiques : 10 ans d’annales avec corrigés détaillés de questions fondamentales | Valentin MASSICOT; Julien ROUYER | Ellipses | 2025 | Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+1990 | Réviser les bases pour l’agrégation de mathématiques : Concours externe, interne et spécial docteur | Julien ROUYER | Ellipses | 2022 | Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+1997 | Cours d'analyse : Agrégation de mathématiques | Alain POMMELLET | Ellipses | 1994 | Pommellet 1994 ISBN 9782729894160 déjà 1344, aussi daté 1997/98 ; aucune attribution.
+2001 | Les épreuves écrites de maths : Concours 2020-2025 Agrégation interne | Adrien FONTAINE; Alexandre GÉLIN; Axel ROGUE | Ellipses | 2025 | Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+2002 | Analyse MPSI | Jean-Marie MONIER | Dunod | None | Nouméa Monier Analyse MPSI, recommande des manuels physiques mais sans année/ordinal, nombreux tirages Dunod.
+2003 | Algèbre MPSI | Jean-Marie MONIER | Dunod | None | Nouméa Monier Algèbre MPSI, pas d’édition, plusieurs éditions et supports.
+2004 | Analyse MP | Jean-Marie MONIER | Dunod | None | Nouméa Monier Analyse MP, programme et édition non précisés, multiples manifestations.
+2005 | Algèbre et géométrie MP | Jean-Marie MONIER | Dunod | None | Nouméa Monier Algèbre/géométrie MP, éditions et variantes, pas de date ni ordinal.
+2009 | Mathématiques tout-en-un pour la licence 1 | Jean-Pierre RAMIS; André WARUSFEL | Dunod | None | Ramis/Warusfel L1 Dunod plusieurs éditions/équipes, source pas de date.
+2010 | Mathématiques tout-en-un pour la licence 2 | Jean-Pierre RAMIS; André WARUSFEL | Dunod | None | Ramis-Warusfel références CY papier et Nouméa antérieures, éditions mixtes; aucun ISBN unique.
+2011 | Mathématiques tout-en-un pour la licence 3 | Jean-Pierre RAMIS; André WARUSFEL | Dunod | None | Ramis/Warusfel L3 Dunod plusieurs éditions/équipes, source pas de date.
+2016 | Algèbre linéaire (cours et exercices CAPES et agrégation) | Henri ROUDIER | Vuibert | None | Roudier 2008 Vuibert 9782711724857 déjà887 ; source sans année, pas transfert.
+2018 | Géométrie pour le CAPES de mathématiques | Yves LADEGAILLERIE | Ellipses | 2002 | Ladegaillerie 2002 9782729811488 déjà2450, autre 1648, exercices corrigés distincts 2451.
+2030 | Algèbre linéaire numérique : cours et exercices | Grégoire ALLAIRE; Sidi Mahmoud KABER | Ellipses | 2002 | Allaire/Kaber ISBN 9782729810016 déjà 1442 ; aucun transfert.
+2031 | Analyse numérique matricielle appliquée à l'art de l'ingénieur | Patrick LASCAUX; Raymond THÉODOR | Dunod | None | Dupuy PDF recommande série Lascaux/Théodor sans volume ; 390/391/758 apparentés.
+2035 | Modélisation à l'oral de l'agrégation : calcul scientifique | Laurent DUMAS | Ellipses | 1999 | Dumas 1999 exact 9782729859312 déjà 1045.
+2051 | Agrégation interne de mathématiques : tome 3 : Exercices d'oral corrigés et commentés | Pierre MEUNIER | PUF | 1998 | Meunier tome3 9782130496366 déjà 807 ; aucun transfert.
+2052 | Mathématiques MPSI | Jean-Marie MONIER | Dunod | None | Blog 2018 Monier 5e édition globalement livres de prépa ; aucun titre/volume/filière individuel déterminable.
+2053 | Mathématiques MP-MP* | Jean-Marie MONIER | Dunod | None | Blog 2018 Monier 5e édition globalement livres de prépa ; aucun titre/volume/filière individuel déterminable.
+2068 | Analyse fonctionnelle | Daniel LI | Ellipses | None | Daniel Li première/seconde édition distinctes, source générique ; historique 069.
+2069 | Intégration | Daniel LI | Ellipses | None | Daniel Li Intégration titre abrégé, 358 apparenté ; historique 069/353.
+2072 | Exercices incontournables MP/MP* | Julien FRESLON | Dunod | None | Freslon MP/MP* article mai2018, éditions antérieures ou 2018 3e 9782100776634, pas d’ordinal; MPSI 1029 distincte.
+2074 | Système D : Analyse | Éric SOROSINA | Dunod | None | Blog dit seulement les deux Sorosina, autres 2021/22 et 1670/1687, aucun titre/édition/support déterminable.
+2075 | Système D : Algèbre et géométrie | Éric SOROSINA | Dunod | None | Blog dit seulement les deux Sorosina, autres 2021/22 et 1670/1687, aucun titre/édition/support déterminable.
+2209 | Analyse de Fourier dans les espaces fonctionnels - Niveau M1 | Mohammed EL AMRANI | Ellipses | 2008 | El Amrani 2008 ISBN 9782729839031 déjà 2995.
+2215 | Compilation : analyse lexicale et syntaxique : du texte à sa structure en informatique | Romain LEGENDRE; François SCHWARZENTRUBER | Ellipses | 2015 | Décision historique de support/édition incertaine; pas de choix arbitraire.
+2227 | Modélisation stochastique et simulation : cours et applications | Bernard BERCU; Djalil CHAFAÏ | Dunod | 2007 | Bercu/Chafaï ISBN déjà 502 ; 23 reste HOLD.
+2258 | Cours de mathématiques, tome 1 | Jean-Marie ARNAUDIÈS; Henri FRAYSSE | Dunod | None | Arnaudiès/Fraysse tome1 plusieurs tirages, distinct Lelong-Ferrand ; 1477, 330, 418 apparentés. Pas d’attribution.
+2261 | Mathématiques pour le CAPES et l'agrégation interne : Livre I : Algèbre | Jean DE BIASI | Ellipses | None | Biasi Livre I Algèbre, plusieurs éditions et titres, 1651/2410 déjà renseignés et source sans ordinal.
+2263 | Théorie des corps | Jean-Claude CARREGA | Hermann | None | Carrega Théorie des corps 1989 et 2001 ISBN déjà 2416/553, pas de transfert.
+2274 | Algèbre linéaire | Rémi GOBLOT | Masson | None | Goblot Masson ancien papier 9782225848483 vs autres éditions notamment Ellipses ; autre 1228 même cours/exercices, aucune attribution unique.
+2277 | Géométrie euclidienne affine projective et anallagmatique : cours et exercices | Yves LADEGAILLERIE | Ellipses | 2003 | Ladegaillerie 9782729814168 déjà 1253 ; aucun transfert.
+2278 | Cours de mathématiques, tome 1 | Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS | Dunod | None | Cours Lelong-Ferrand/Arnaudiès, éditions/tirages multiples, 1477/2787/2788 ; source non datée.
+2280 | Leçons d'algèbre | Karine MADÈRE | Ellipses | 1998 | Madère Leçons d’algèbre ISBN 9782729868277 déjà 1663 ; autres 1958/2457.
+2287 | Géométrie MPSI | Jean-Marie MONIER | Dunod | None | Monier Géométrie MPSI 3e 2003 9782100079391 vs 4e 2006 9782100498369 ; source générique, 3083 apparenté.
+2290 | L'algèbre discrète et la transformée de Fourier | Gabriel PEYRÉ | Ellipses | None | Peyré Fourier 2004 2729818677 déjà1018, 1472/1623 autres notices, aucune édition.
+2293 | Algèbre pour la Licence 3 | Jean-Jacques RISLER; Pascal BOYER | Dunod | 2006 | Risler/Boyer Dunod 2006 9782100494989 déjà1064, 1305/1543/1981 apparentées.
+2297 | Cours de calcul formel : corps finis, systèmes polynomiaux, applications | Philippe SAUX PICART; Éric RANNOU | Ellipses | 2002 | Saux Picart/Rannou ISBN 9782729810252 déjà 903, 255 autre citation.
+2302 | Géométrie affine projective et euclidienne | Claude TISSERON | Hermann | None | Tisseron 1983/2001 déjà 2508/925 ; aucune édition précisée.
+2310 | Manuel de mathématiques, volume 3 : Analyse et géométrie différentielle | Gérard DEBEAUMARCHÉ | Ellipses | 2005 | Debeaumarché volume3 Ellipses exact ISBN 9782729824747, mais 54 même volume sans discriminateur, ne pas arbitrer entre notices génériques.
+2311 | Manuel de mathématiques, volume 4 : Algèbre et géométrie | Gérard DEBEAUMARCHÉ | Ellipses | 2006 | Debeaumarché volume4 générique, même ouvrage 343, ne pas attribuer arbitrairement.
+2331 | Statistiques | Benoît CADRE; Céline VIAL | Ellipses | None | Cadre/Vial ISBN 9782729873233 déjà 2231.
+2336 | Exercices de mathématiques pour l’agrégation : Analyse 3 | Antoine CHAMBERT-LOIR; Stéfane FERMIGIER | Masson | None | Chambert-Loir Analyse3 Masson 9782225853852 déjà568, 2618/1740 génériques; aucune attribution nouvelle.
+2346 | Processus stochastiques | Dominique FOATA; Aimé FUCHS | Dunod | None | Foata/Fuchs Processus stochastiques 2002/2004 manifestations, sans date.
+2347 | Intégration et probabilités | Olivier GARET; Aline KURTZMANN | Ellipses | None | Garet/Kurtzmann multiples éditions/notices 2217/676/3204.
+2351 | Leçons d'analyse | Karine MADÈRE | Ellipses | None | Madère Leçons analyse 1997 ISBN déjà1961, 1264/1772 génériques, aucune édition précisée.
+2352 | Développements | Karine MADÈRE | Ellipses | None | Madère Développements source abrégée, 9782729857080 déjà1691, autres non discriminées.
+2358 | Analyse pour l'agrégation | Alain POMMELLET | Ellipses | None | Pommellet ISBN déjà 1344.
+2361 | Statistique en action | Vincent RIVOIRARD; Gilles STOLTZ | Vuibert | None | Rivoirard/Stoltz Vuibert 2009 vs 2012 seconde ISBN déjà1459, 876/1306/1366 génériques.
+2362 | Interpolation et approximation polynomiale | Jean-Étienne ROMBALDI | Vuibert | 2005 | Rombaldi interpolation ISBN 9782711771868 déjà 2492.
+2365 | Analyse complexe : cours et exercices | Patrice TAUVEL | Dunod | None | Tauvel Analyse complexe cours/exercices multiples éd., source abrégée, 1460 apparenté.
+2366 | Notions de topologie et introduction aux espaces fonctionnels : deuxième cycle | Claude TISSERON | Hermann | None | Tisseron topologie espaces fonctionnels Hermann 1997 ISBN9782705660192 déjà1349, 173 générique.
+2367 | Thèmes de probabilités et statistiques | Paul S. TOULOUSE | Dunod | 1999 | Toulouse ISBN déjà 929.
+2373 | Probabilité pour l'enseignement | Grégoire DUPONT | Dunod | None | Dupont 2015 9782100721924 vs 2020 9782100806904 et ebook 9782100809974.
+2374 | Probabilité de A à Z | François DRESS | Dunod | None | Dress 2004 9782100072637 vs 2007 9782100514038 + eISBN 9782100528431.
+2387 | 131 développements pour l'oral | Pierre LE BARBENCHON; Didier LESESVRE; Pierre MONTAGNON; Théo PIERRON | Dunod | 2020 | Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+2390 | Cours de mathématiques spéciales : Volume 2 : Algèbre et application à la géométrie | Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX | Masson | 1989 | Année/édition concurrente ou ISBN d’une autre manifestation; pas de nouvel identifiant.
+2391 | Cours de mathématiques spéciales : Volume 3 : Topologie et éléments d'analyse | Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX | Masson | 1989 | Année/édition concurrente ou ISBN d’une autre manifestation; pas de nouvel identifiant.
+2392 | Cours de mathématiques spéciales : Volume 4 : Séries et équations différentielles | Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX | Masson | 1989 | Année/édition concurrente ou ISBN d’une autre manifestation; pas de nouvel identifiant.
+2393 | Cours de mathématiques spéciales : Volume 5 : Applications de l'analyse à la géométrie | Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX | Masson | 1989 | Année/édition concurrente ou ISBN d’une autre manifestation; pas de nouvel identifiant.
+2394 | Exercices avec solutions : CPGE : tome 1 : Analyse | Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX | Masson | 1988 | Année/édition concurrente ou ISBN d’une autre manifestation; pas de nouvel identifiant.
+2395 | Exercices avec solutions : CPGE : tome 2 : Analyse | Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX | Masson | 1988 | Année/édition concurrente ou ISBN d’une autre manifestation; pas de nouvel identifiant.
+2400 | Analyse : Introduction à l'analyse : Cours complet, de nombreux exercices, tous les corrigés | Bruno AEBISCHER | Vuibert | 2011 | Aebischer titre identique sans lien original ISBN ; ne pas recopier 2397, aucune fusion.
+2417 | Cours de calcul différentiel | Henri CARTAN | Hermann | None | Cartan Cours calcul différentiel Hermann Méthodes sans date, 1967/1971/1977 2612 ISBN déjà, 555/556/1171/3009 apparentées.
+2423 | Mathématiques pour l'agrégation interne : Analyse et probabilités | Jean-François DANTZER | Vuibert | 2007 | Dantzer 2007 ISBN déjà 597, 3012 apparenté.
+2430 | Calcul des probabilités : Cours, exercices et problèmes corrigés : Licence, agrégation interne | Dominique FOATA; Aimé FUCHS | Dunod | None | Foata/Fuchs 9782100574247 déjà 3017, plusieurs éd.
+2431 | Géométrie pour l'élève-professeur | Jean FRENKEL | Hermann | 1973 | Année/édition concurrente ou ISBN d’une autre manifestation; pas de nouvel identifiant.
+2447 | Agrégation de mathématiques : Leçons d'analyse, probabilités, algèbre et géométrie | Ivan NOURDIN | Dunod | 2006 | Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+2457 | Leçons d'algèbre : Préparation à l'oral de l'agrégation de mathématiques | Karine MADÈRE | Ellipses | 1998 | Madère 1998 ISBN 9782729868277 déjà 1663.
+2466 | Methodix : Algèbre | Xavier MERLIN | Ellipses | 1994 | Année/édition concurrente ou ISBN d’une autre manifestation; pas de nouvel identifiant.
+2467 | Methodix : tome 3 | Xavier MERLIN | Ellipses | 1994 | Merlin tome3 imprécis, Analyse 1994 ISBN 9782729843366 déjà 2465 ; trois entrées source distinctes.
+2469 | Cours de mathématiques avec exercices corrigés : CPGE 1re et 2e année | Jean-Marie MONIER | Dunod | 2004 | Source plusieurs tomes, un ISBN ne peut identifier l'agrégat.
+2472 | Cours d'algèbre : Agrégation | Daniel PERRIN | Ellipses | 1996 | Perrin 1996 ISBN 9782729855529 déjà 839.
+2473 | Cours d'analyse : Agrégation de mathématiques | Alain POMMELLET | Ellipses | 1998 | 1998 ISBN 9782729894160 déjà 1344 (1994 distinct).
+2507 | Initiation à l'analyse numérique | Raymond THÉODOR | Masson | None | Théodor Masson Initiation analyse numérique 1982 9782903607579, 1989/92 9782903607722, 1994 9782225839245 ; source non datée.
+2514 | Géométrie | Johan YEBBOU | Vuibert | 1996 | Année/édition concurrente ou ISBN d’une autre manifestation; pas de nouvel identifiant.
+2519 | Géométrie et cinématique | Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS | Dunod | None | Lelong-Ferrand/Arnaudiès Géométrie et cinématique, multiples tirages/séries et 476 held ; titre sans édition.
+2528 | Exercices et cours de la collection CPGE « Tout-en-un » |  | Dunod | None | NewMegaMaths cite cours et exercices de nombreux CPGE Tout-en-un, pas une manifestation ISBN unique.
+2537 | Exercices corrigés de Mathématiques 1A Analyse : Topologie | Martin ANDLER; Jean-Daniel BLOCH; Bénédict MAILLIARD | Ellipses | None | Andler tome1A ISBN déjà 455.
+2538 | Exercices corrigés de Mathématiques 1B Analyse : Fonctions numériques | Martin ANDLER; Jean-Daniel BLOCH; Bénédict MAILLIARD | Ellipses | None | ABM 1B ISBN éditeur déjà 456.
+2539 | Exercices corrigés de Mathématiques 2 Analyse : Suites et Séries numériques | Martin ANDLER; Jean-Daniel BLOCH; Bénédict MAILLIARD | Ellipses | 1986 | ABM 2 ISBN éditeur déjà 457.
+2540 | Exercices corrigés de Mathématiques 3 Analyse : Analyse fonctionnelle | Martin ANDLER; Jean-Daniel BLOCH; Bénédict MAILLIARD | Ellipses | None | ABM 3 identifiant 9782729888473 déjà 458, ne pas copier.
+2541 | Exercices corrigés de Mathématiques 5 Algèbre générale, polynômes | Martin ANDLER; Jean-Daniel BLOCH; Bénédict MAILLIARD | Ellipses | None | ABM 5 ISBN éditeur déjà 459.
+2542 | Exercices corrigés de Mathématiques 6 Algèbre linéaire 1e partie | Martin ANDLER; Jean-Daniel BLOCH; Bénédict MAILLIARD | Ellipses | None | ABM 6 identifiant 9782729802059 déjà 460, ne pas copier.
+2543 | Exercices corrigés de Mathématiques 7 Algèbre linéaire 2e partie | Martin ANDLER; Jean-Daniel BLOCH; Bénédict MAILLIARD | Ellipses | None | Andler tome7 ISBN déjà 461.
+2549 | Groupes, algèbre et géométrie, tome 1 | Jean-Marie ARNAUDIÈS; José BERTIN | Ellipses | 1993 | Même Arnaudiès–Bertin tome 1 Ellipses 1993, ISBN déjà sur 465.
+2550 | Groupes, algèbre et géométrie, tome 2 | Jean-Marie ARNAUDIÈS; José BERTIN | Ellipses | 1995 | Même Arnaudiès–Bertin tome 2 Ellipses 1995, ISBN déjà sur 466.
+2553 | Cours de Mathématiques : Algèbre | Jean-Marie ARNAUDIÈS; Henri FRAYSSE | Dunod | None | Arnaudiès/Fraysse tome I ISBN déjà 1477, archive sans édition/dates.
+2554 | Cours de Mathématiques : Analyse | Jean-Marie ARNAUDIÈS; Henri FRAYSSE | Dunod | None | Arnaudiès/Fraysse tome II deux ISBN déjà 1476 et 3037, archive sans édition/dates.
+2555 | Cours de Mathématiques : Compléments d'analyse | Jean-Marie ARNAUDIÈS; Henri FRAYSSE | Dunod | None | Arnaudiès/Fraysse tome III ISBN déjà 2992, archive sans édition/dates.
+2556 | Cours de Mathématiques : Algèbre bilinéaire et géométrie | Jean-Marie ARNAUDIÈS; Henri FRAYSSE | Dunod | 1990 | Identifiant équivalent présent sur autre notice ou décision de conserver manifestations distinctes.
+2573 | Stabilité des filtres et des systèmes linéaires | Michel BARRET; Messaoud BENIDIR | Dunod | 1999 | ISBN 9782100044320 déjà sur 498, auteurs inversés mais même titre/année, pas de copie.
+2575 | Cours de Mathématiques, tome 1 | Jean BASS | Masson | None | Jean Bass Masson, plusieurs éditions et fascicules avant 2007 ; tome I subdivisé, tome II 1971 vs cinquième édition 1978.
+2576 | Cours de Mathématiques, tome 2 | Jean BASS | Masson | None | Jean Bass Masson, plusieurs éditions et fascicules avant 2007 ; tome I subdivisé, tome II 1971 vs cinquième édition 1978.
+2594 | Eléments de Mathématiques : Topologie générale, chapitres V à X | Nicolas BOURBAKI | Hermann | None | Bourbaki Topologie V–X Hermann, inventaires 2019/2020 sans identifiant ; éditions pré-ISBN et plus récentes non discriminées.
+2595 | Eléments de Mathématiques : Fonctions d'une variable réelle, chapitres I à VII | Nicolas BOURBAKI | Hermann | None | Bourbaki Fonctions I–VII Hermann ISBN confirmé déjà 532.
+2596 | Eléments de Mathématiques : Fonctions d'une variable réelle, chapitres I à III | Nicolas BOURBAKI | Hermann | None | Bourbaki Fonctions I–III Hermann, inventaires 2017/2019 sans identifiant ; ancien fascicule distinct de I–VII.
+2597 | Eléments de Mathématiques : Fascicule XIII Intégration, chapitres I à IV | Nicolas BOURBAKI | Hermann | None | Bourbaki fascicule XIII Intégration I–IV original 1952 pré-ISBN, historique 2019 sans ISBN, pas d'identifiant de réédition établi.
+2604 | Algèbre linéaire : Espaces vectoriels, Polynômes | Robert CABANE; Christian LEBOEUF | Ellipses | 1987 | Identifiant équivalent présent sur autre notice ou décision de conserver manifestations distinctes.
+2605 | Algèbre linéaire : Matrices et réduction | Robert CABANE; Christian LEBOEUF | Ellipses | 1990 | Identifiant équivalent présent sur autre notice ou décision de conserver manifestations distinctes.
+2610 | Formes différentielles | Henri CARTAN | Hermann | 1967 | Décision 152 : original 1967, pas ISBN exact; édition 2007 ISBN déjà sur 557.
+2617 | Exercices de mathématiques pour l'agrégation, Analyse 2 | Antoine CHAMBERT-LOIR; Stéfane FERMIGIER | Masson | None | Chambert-Loir/Fermigier Analyse 2 Masson ISBN 9782225848858 déjà 567 ; 2335 autre citation, ne pas copier.
+2618 | Exercices de mathématiques pour l'agrégation, Analyse 3 | Antoine CHAMBERT-LOIR; Stéfane FERMIGIER | Masson | None | Chambert-Loir/Fermigier Analyse 3 Masson ISBN 9782225853852 déjà 568 ; 2336 autre citation.
+2619 | Valeurs propres de matrices | Françoise CHATELIN | Masson | 1988 | Édition/date ou identifiant historique concurrent, erroné ou non établi.
+2622 | Cours d'Analyse, Tome 2 Topologie | Gustave CHOQUET | Masson | None | Choquet Cours d'analyse II Topologie Masson 1964/1969 pré-ISBN, réédition 1983 ISBN 9782225599729, archive ne distingue pas.
+2623 | Algèbre I | Gilles CHRISTOL; Philippe PILIBOSSIAN; Sleiman YAMMINE | Ellipses | None | Christol/Pilibossian/Yammine Algèbre I Ellipses ISBN exact déjà 1036.
+2624 | Algèbre II | Gilles CHRISTOL; Philippe PILIBOSSIAN; Sleiman YAMMINE | Ellipses | None | Christol/Pilibossian/Yammine Algèbre II Ellipses ISBN exact déjà 1037.
+2630 | Logique mathématique : Calcul propositionnel, algèbre de Boole, calcul des prédicats | René CORI; Daniel LASCAR | Dunod | None | Cori/Lascar tome I Dunod 2003 ISBN 9782100054527 déjà 1851 ; Masson 1993 distinct.
+2643 | Introduction à la logique. Théorie de la démonstration | René DAVID; Karim NOUR; Christophe RAFFALLI | Dunod | None | David/Nour/Raffalli 2001 et 2004 éditions distinctes pré-2007.
+2656 | Mathématiques, cours et exercices corrigés : 2ème année MP, PC, PSI | Claude DESCHAMPS; André WARUSFEL; François MOULIN; Jean-François RUAUD; Anne MIQUEL; Jean-Claude SIFRE | Dunod | 2001 | Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+2670 | Mesure, intégration et transformée de Fourier des fonctions | El Haj LAAMRI | Dunod | None | Laamri 2001 et 2007 ISBN distincts, tous deux compatibles archive 2007 sans date.
+2678 | Pox | Xavier FAIRBANK; C. BEEF | Ellipses | None | POX Fairbank/Beef exact ISBN éditeur 9782729888039 déjà 645, pas de réattribution.
+2684 | Exercices de topologie et analyse avec solutions : Tome 1 Topologie | Georges FLORY | Vuibert | None | Flory Topologie I ISBN 9782711721450 déjà 652.
+2685 | Exercices de topologie et analyse avec solutions : Tome 2 Fonction d'une variable réelle | Georges FLORY | Vuibert | None | Flory Fonctions II ISBN 9782711721467 déjà 653.
+2686 | Exercices de topologie et analyse avec solutions : Tome 3 Fonctions différentiables, intégrales multiples | Georges FLORY | Vuibert | None | Flory III ISBN 9782711721474 déjà 654 ; série Chlef et REBIUN distinguent volumes, ne pas réattribuer.
+2687 | Exercices de topologie et analyse avec solutions : Tome 4 Séries, équations différentielles | Georges FLORY | Vuibert | None | Flory IV ISBN 9782711721481 déjà 655.
+2688 | Mathématiques spéciales : Algèbre | Jean FRANCHINI; Jean-Claude JACQUENS | Ellipses | None | Franchini/Jacquens 1996 et 1999, plusieurs programmes MP/PSI/PC avec ISBN séparés, archive ne précise pas les classes. Ne pas déduire une édition à partir du volume seul.
+2689 | Mathématiques spéciales : Analyse tome 1 | Jean FRANCHINI; Jean-Claude JACQUENS | Ellipses | None | Franchini/Jacquens 1996 et 1999, plusieurs programmes MP/PSI/PC avec ISBN séparés, archive ne précise pas les classes. Ne pas déduire une édition à partir du volume seul.
+2690 | Mathématiques spéciales : Analyse tome 2 | Jean FRANCHINI; Jean-Claude JACQUENS | Ellipses | None | Franchini/Jacquens 1996 et 1999, plusieurs programmes MP/PSI/PC avec ISBN séparés, archive ne précise pas les classes. Ne pas déduire une édition à partir du volume seul.
+2693 | Géométrie pour l'élève et le professeur | Jean FRENKEL | Hermann | None | Frenkel Hermann 1973 (2431) vs deuxième 1977 ISBN 9782705613624 ; archive ne distingue pas.
+2712 | Thèmes d'Analyse pour l'agrégation : Topologie et Analyse fonctionnelle | Stéphane GONNORD; Nicolas TOSEL | Ellipses | 1996 | Même Gonnord–Tosel Topologie et analyse fonctionnelle Ellipses 1996, ISBN déjà sur 689.
+2714 | Cours de Mathématiques Spéciales : Algèbre | Bernard GOSTIAUX | PUF | 1993 | Gostiaux Algèbre ISBN 9782130458357 déjà 2435.
+2715 | Cours de Mathématiques Spéciales : Topologie et Analyse Réelle | Bernard GOSTIAUX | PUF | 1993 | Gostiaux Topologie/Analyse réelle ISBN 9782130458364 déjà 2436.
+2716 | Cours de Mathématiques Spéciales : Analyse fonctionnelle et calcul différentiel | Bernard GOSTIAUX | PUF | 1993 | Gostiaux Analyse fonctionnelle ISBN 9782130458494 déjà 2437.
+2717 | Cours de Mathématiques Spéciales : Géométrie affine et métrique | Bernard GOSTIAUX | PUF | 1995 | Gostiaux Géométrie affine ISBN 9782130470274 déjà 694.
+2718 | Cours de Mathématiques Spéciales : Géométrie : arcs et nappes | Bernard GOSTIAUX | PUF | 1995 | Gostiaux Arcs et nappes ISBN 9782130471318 déjà 695.
+2722 | Intégration | André GRAMAIN | Hermann | None | Gramain Intégration Hermann 1988 ISBN 9782705660826 et 1998 ISBN 9782705663759 distincts, tous deux compatibles archive 2007.
+2726 | Exercices corrigés de mathématiques : Analyse 1, tome 3 | Laurent HABSIEGER; Valérie MARTEL | Ellipses | None | Habsieger Analyse1 tome3 ; catalogue 1993 tome3 ne précise pas partie/ISBN.
+2727 | Exercices corrigés de mathématiques : Algèbre 1 | Laurent HABSIEGER; Valérie MARTEL | Ellipses | None | Habsieger/Martel pagination historique des sept volumes ne correspond pas à numérotation attestée ENSI tome1 Analyse, identifiant individuel non établi ; titre exact conservé dans registre.
+2728 | Exercices corrigés de mathématiques : Algèbre Géométrie 2, tome 1 | Laurent HABSIEGER; Valérie MARTEL | Ellipses | None | Habsieger/Martel pagination historique des sept volumes ne correspond pas à numérotation attestée ENSI tome1 Analyse, identifiant individuel non établi ; titre exact conservé dans registre.
+2729 | Exercices corrigés de mathématiques : Algèbre Géométrie 2, tome 2 | Laurent HABSIEGER; Valérie MARTEL | Ellipses | None | Habsieger/Martel pagination historique des sept volumes ne correspond pas à numérotation attestée ENSI tome1 Analyse, identifiant individuel non établi ; titre exact conservé dans registre.
+2730 | Exercices corrigés de mathématiques : Analyse 2, tome 4 | Laurent HABSIEGER; Valérie MARTEL | Ellipses | None | Habsieger/Martel pagination historique des sept volumes ne correspond pas à numérotation attestée ENSI tome1 Analyse, identifiant individuel non établi ; titre exact conservé dans registre.
+2731 | Exercices corrigés de mathématiques : Problèmes corrigés | Laurent HABSIEGER; Valérie MARTEL | Ellipses | None | Habsieger/Martel pagination historique des sept volumes ne correspond pas à numérotation attestée ENSI tome1 Analyse, identifiant individuel non établi ; titre exact conservé dans registre.
+2749 | Les nombres premiers | Jean ITARD | Que sais-je? PUF | None | Itard Les nombres premiers PUF première édition et seconde 1976 ; titre réutilisé par Tenenbaum/Mendès France 1997, ne pas transférer leur ISBN.
+2776 | Mathématiques supérieures et spéciales : 1 : Topologie | Hervé LEHNING | Masson | 1985 | Lehning tome1 ISBN déjà 2452.
+2777 | Mathématiques supérieures et spéciales : 3 : Intégration et sommation | Hervé LEHNING | Masson | 1985 | Lehning tome3 ISBN 9782225806797 déjà 2454.
+2778 | Mathématiques supérieures et spéciales : 4 : Analyse en dimension finie | Hervé LEHNING | Masson | 1986 | Lehning tome4 ISBN 9782225808784 déjà 2455, historique 2019 exact.
+2779 | Mathématiques supérieures et spéciales : 5 : Analyse fonctionnelle | Hervé LEHNING | Masson | 1988 | Lehning tome5 ISBN 9782225812262 déjà 2456.
+2787 | Cours de Mathématiques : Tome 1 pour M-M' : Algèbre | Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS | Dunod | None | Lelong-Ferrand/Arnaudiès M-M' 1970s plusieurs éditions, historique 2020 une édition ne discrimine pas archive.
+2788 | Cours de Mathématiques : Tome 1 pour A-A' : Algèbre | Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS | Dunod | None | Lelong-Ferrand/Arnaudiès A-A' distinct de M-M', pas d'ISBN exact indépendant associé à cette édition abrégée ; anciens tirages avant ISBN.
+2790 | Cours de Mathématiques : Tome 3 : Géométrie et cinématique | Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS | Dunod | None | Lelong-Ferrand/Arnaudiès Géométrie et cinématique tome3, deuxième 2001 ISBN 9782100057160 et anciennes éditions possibles ; source ne distingue pas.
+2791 | Cours de Mathématiques : Tome 4 : Equations différentielles, intégrales multiples | Jacqueline LELONG-FERRAND; Jean-Marie ARNAUDIÈS | Dunod | None | Lelong-Ferrand/Arnaudiès tome4, anciennes éditions et nouvelle collection quatres volumes Dunod ; pas d'ordinal/date discriminant.
+2800 | Les groupes finis & leurs représentations complexes | Marie-Paule MALLIAVIN | Masson | 1981 | Malliavin Les groupes finis ISBN 9782225699719 déjà 790.
+2810 | Algèbre et géométrie pour le CAPES et l'Agrégation | Pierre MAZET | Ellipses | 1996 | Mazet 9782729846725 déjà 1270.
+2812 | Notions fondamentales de la théorie des probabilités | Michel MÉTIVIER | Dunod | None | Métivier Notions fondamentales, première et deuxième (1979) éditions, ISBNs différents, archive ne précise pas.
+2814 | Agrégation interne de Mathématiques. Exercices d’oral corrigés et commentés : Tome 2 | Pierre MEUNIER | PUF | 1998 | Meunier tome2 ISBN 9782130489801 déjà 806.
+2823 | Cours de mathématiques : Analyse, tome 1 | Jean-Marie MONIER | Dunod | None | Monier Analyse I programme et édition non précisés, multiples manifestations.
+2824 | Cours de mathématiques : Analyse, tome 2 | Jean-Marie MONIER | Dunod | None | Monier Analyse tome2 ISBN 9782100030767 déjà 816.
+2825 | Cours de mathématiques : Analyse, tome 3 | Jean-Marie MONIER | Dunod | None | Monier Analyse tome3 ISBN 9782100033669 déjà 817.
+2826 | Cours de mathématiques : Analyse, tome 4 | Jean-Marie MONIER | Dunod | None | Monier Analyse tome4 ISBN 9782100034666 déjà 818.
+2827 | Cours de mathématiques : Algèbre, tome 1 | Jean-Marie MONIER | Dunod | None | Monier Algèbre tome1 ISBN 9782100029747 déjà 819.
+2828 | Cours de mathématiques : Algèbre, tome 2 | Jean-Marie MONIER | Dunod | None | Monier Algèbre tome2 ISBN 9782100033126 déjà 820.
+2829 | Exercices d'analyse, MPSI | Jean-Marie MONIER | Dunod | None | Monier exercices Analyse MPSI/MP, plusieurs éditions et recueils/cours distincts sous titres abrégés, archive ne donne année/ordinal.
+2830 | Exercices d'analyse, MP | Jean-Marie MONIER | Dunod | None | Monier exercices Analyse MPSI/MP, plusieurs éditions et recueils/cours distincts sous titres abrégés, archive ne donne année/ordinal.
+2831 | Exercices d'algèbre et géométrie, MP | Jean-Marie MONIER | Dunod | None | Monier exercices MP ISBN déjà 823.
+2832 | Le défi algébrique, tome 1 | Claude MUTAFIAN | Vuibert | 1975 | Mutafian Défi algébrique tome1 ISBN 9782711721412 déjà 824.
+2833 | Le défi algébrique, tome 2 | Claude MUTAFIAN | Vuibert | 1976 | Mutafian Défi algébrique tome2 ISBN 9782711721429 déjà 825.
+2841 | En passant par hasard. Les probabilités de tous les jours | Gilles PAGÈS; Claude BOUZITAT | Vuibert | None | Pagès/Bouzitat 1999 candidat et troisième édition citée 2010 ; 1288 même ambiguïté, aucune année/ordinal archive.
+2845 | Cours d'Algèbre | Daniel PERRIN | ENSJF + Ellipses | None | Perrin agrégat éditeurs ENSJF et Ellipses, ISBNs distincts déjà 839/840.
+2851 | Éléments d’analyse | Hervé QUEFFÉLEC; Claude ZUILY | Dunod | None | Queffélec/Zuily Éléments d'analyse Dunod, historique Masson ISBN déjà 2515, édition/éditeur non discriminés.
+2853 | Cours de Mathématiques spéciales : Algèbre | Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX | Masson | None | Ramis tome1 1974 ISBN10 2225399190 et seconde 2225815011 BnF, archive sans ordinal.
+2854 | Cours de Mathématiques spéciales : Algèbre et applications à la géométrie | Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX | Masson | None | Ramis tome2 ISBN 9782225634048 déjà 859.
+2855 | Cours de Mathématiques spéciales : Topologie et éléments d'analyse | Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX | Masson | None | Ramis III historique 2020 exact ISBN 9782225771873 mais éditions pré2007 distinctes, archive sans ordinal, réserve analogue 860.
+2856 | Cours de Mathématiques spéciales : Séries et équations différentielles | Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX | Masson | None | Ramis IV historique invalide 9782225840679, correction apparente peut désigner mauvais volume, réserve analogue 861.
+2857 | Cours de Mathématiques spéciales : Applications de l'analyse à la géométrie | Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX | Masson | None | Ramis V 1981 et deuxième édition 1992, archive ne précise pas.
+2859 | Exercices avec solutions : Analyse 1 | Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX | Masson | None | Ramis Masson exercices Analyse I ISBN déjà 864.
+2860 | Exercices avec solutions : Analyse 2 | Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX | Masson | None | Ramis Masson exercices Analyse II ISBN déjà 865.
+2869 | Interpolation, approximation. Analyse pour l’agrégation | Jean-Étienne ROMBALDI | Vuibert | 2005 | Rombaldi Vuibert 2005 ISBN 9782711771868 déjà 2492, autre citation 881.
+2881 | Cours d'Analyse | Laurent SCHWARTZ | Hermann | None | Schwartz Cours d'Analyse Hermann agrégat tome non précisé ; 909/910 distincts, pas de transfert.
+2882 | Analyse : Topologie générale et analyse fonctionnelle | Laurent SCHWARTZ | Hermann | None | Schwartz Analyse I Topologie générale, plusieurs anciennes éditions et réimpression récente ; archive ne distingue pas.
+2883 | Analyse : Calcul différentiel et équations différentielles | Laurent SCHWARTZ | Hermann | None | Schwartz Analyse II Calcul différentiel et équations différentielles ISBN 9782705661625 déjà 908.
+2902 | Les nombres premiers | Gérald TENENBAUM; Michel MENDÈS FRANCE | PUF | None | Tenenbaum/Mendès France PUF Les nombres premiers ISBN 9782130483991 déjà 922 ; nouvelle édition non discriminée, réserve 086 maintenue.
+2910 | Cours d'analyse mathématique : Théorie des fonctions | Georges VALIRON | Masson | None | Valiron anciennes Masson pré-ISBN et réimpressions Masson/Gabay distinctes, réserve 935/936 maintenue.
+2911 | Cours d'analyse mathématique : Equations fonctionnelles - Applications | Georges VALIRON | Masson | None | Valiron anciennes Masson pré-ISBN et réimpressions Masson/Gabay distinctes, réserve 935/936 maintenue.
+2912 | Outils Mathématiques. Probabilités | Bernard VAUQUOIS | Hermann | None | Vauquois Hermann Outils mathématiques probabilités, ancienne 1969 pré-ISBN et nouvelle corrigée 1978/1979 ISBN 9782705658946, archive sans édition.
+2914 | Fonctions holomorphes | Claude WAGSCHAL | Hermann | None | Wagschal titres séparés, ISBN 9782705664565 désigne ouvrage combiné déjà 940. Pas de transfert ou fusion.
+2915 | Equations différentielles | Claude WAGSCHAL | Hermann | None | Wagschal titres séparés, ISBN 9782705664565 désigne ouvrage combiné déjà 940. Pas de transfert ou fusion.
+2917 | Mathématiques : Analyse | André WARUSFEL; Paul ATTALI; Michel COLLET; Christian GAUTIER; Serge NICOLAS | Vuibert | 2002 | Warusfel et al. Vuibert 2002 Analyse/Probabilités, ISBN déjà sur 944/947 respectivement, pas de copie.
+2918 | Mathématiques : Arithmétique | André WARUSFEL; Paul ATTALI; Michel COLLET; Christian GAUTIER; Serge NICOLAS | Vuibert | 2002 | ISBN 9782711789535 déjà sur 945, même titre/volume Arithmétique, Vuibert 2002.
+2919 | Mathématiques : Géométrie | André WARUSFEL; Paul ATTALI; Michel COLLET; Christian GAUTIER; Serge NICOLAS | Vuibert | 2002 | ISBN 9782711789542 déjà sur 946, même volume Géométrie, Vuibert 2002.
+2920 | Mathématiques : Probabilités | André WARUSFEL; Paul ATTALI; Michel COLLET; Christian GAUTIER; Serge NICOLAS | Vuibert | 2002 | Warusfel et al. Vuibert 2002 Analyse/Probabilités, ISBN déjà sur 944/947 respectivement, pas de copie.
+2929 | Analyse pour l'agrégation | Claude ZUILY; Hervé QUEFFÉLEC | Masson | None | Zuily/Queffélec Masson titre générique, ancienne citation Éléments 2515 déjà ISBN et différentes éditions ultérieures Dunod ; aucune manifestation exacte.
+2959 | Extensions de corps | Josette CALAIS | Ellipses | None | Calais Extensions de corps titre abrégé, 264 théorème de Galois apparenté et 1167 PUF distinct ; manifestation non déterminée.
+2985 | Statistique mathématique | Benoît CADRE; Céline VIAL | Ellipses | None | Cadre/Vial ISBN9782729873233 déjà2231, 257 générique.
+2988 | Probabilités et statistiques pour l'épreuve de modélisation | Marie-Line CHABANOL; Jean-Jacques RUCH | Ellipses | 2016 | Chabanol/Ruch ISBN 9782340013063 déjà 564, 333/973 autres citations.
+2989 | Les mots et les maths | Bertrand HAUCHECORNE | Ellipses | None | Hauchecorne mots et maths 2003 original et 2014 poche 9782729884437, tous deux antérieurs archive 2022 ; 2025 2e ultérieure. Aucun format exact.
+2990 | Des mathématiciens de A à Z | Bertrand HAUCHECORNE; Daniel SURATTEAU | Ellipses | None | Hauchecorne/Suratteau plusieurs éditions 1996/2008/2019, tous plausibles archive 2022, identifiants distincts.
+2998 | Analyse pour l’agrégation, 40 développements | Julien BERNIS; Laurent BERNIS | Ellipses | 2018 | Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+3008 | Théorie élémentaire des fonctions analytiques | Henri CARTAN | Hermann | 1961 | Cartan 1961 original pré-ISBN, 1997 9782705652159 déjà 558, eISBN 9782705685010 distinct.
+3009 | Calcul différentiel | Henri CARTAN | Hermann | 1967 | Calcul différentiel 1967 distinct de 2612 1977 ; identifiant historique latter, ne pas transférer.
+3012 | Mathématiques pour l’agrégation interne : Analyse & probabilités | Jean-François DANTZER | Vuibert | 2007 | Dantzer 2007 9782711740260 déjà 597, 2423 hold.
+3022 | Mesure, intégration, probabilités | Thierry GALLOUËT; Raphaèle HERBIN | Ellipses | 2013 | Gallouët/Herbin décision explicite utilisateur préserver 174 distincte de 672 sans ISBN/stock.
+3044 | Agrégation de mathématiques, épreuve orale | Ivan NOURDIN | Dunod | 2006 | Notice distincte potentiellement proche d’une manifestation papier attribuée dans 342; ne pas dupliquer l’ISBN, sans preuve spécifique de support/édition distincts.
+3058 | Topologie et analyse, 3e année | Georges SKANDALIS | Dunod | 2004 | Skandalis 2004 cité vs 2001 ISBN 9782100045310, 1071 apparentée et autres 239 ; sans discrimination exacte.
+3083 | Géométrie MPSI : Cours, méthodes et exercices corrigés | Jean-Marie MONIER | Dunod | None | Monier Géométrie MPSI, 3e 2003 vs 4e 2006, 2287 autre citation ; aucun ordinal dans original.
+3084 | Algèbre et géométrie MP : Cours, méthodes et exercices corrigés | Jean-Marie MONIER | Dunod | None | Monier Algèbre et géométrie MP plusieurs éditions/titres et filières, 2005/2831 apparentés ; original sans ordinal.
+3086 | Mathématiques tout-en-un : 1ère année | Claude DESCHAMPS; André WARUSFEL | Dunod | None | Deschamps/Warusfel tout-en-un 1re année sans filière ou édition, nombreuses références MPSI-PCSI/L1 distinctes.
+3087 | Mathématiques tout-en-un : 2ème année MP | Claude DESCHAMPS; André WARUSFEL | Dunod | None | Deschamps/Warusfel 2e année MP sans édition, 1195/411 apparentées, 1698 7e 2025 ISBN renseigné ; ne pas transférer.
+3105 | Éléments de géométrie, actions de groupes | Rached MNEIMNÉ | Vuibert | None | Mneimné Vuibert source contraire Cassini, 811 ISBN déjà, 1276/2819 apparentées.
+3110 | Agrégation de mathématiques : Thèmes de géométrie, Groupes en situation géométrique | Michel ALESSANDRI | Dunod | 1999 | Alessandri Dunod 1999 ISBN déjà 1479, 1139 autre référence.
+3118 | Calcul différentiel : Thèmes d’analyse pour l’agrégation | Stéphane GONNORD; Nicolas TOSEL | Ellipses | 1998 | Gonnord/Tosel ISBN9782729858520 déjà3031, 1229/1757 apparentées.
+3125 | Petit guide de calcul différentiel, à l’usage de la licence et de l’agrégation | François ROUVIÈRE | Cassini-Vuibert | 2003 | Rouvière 2003 ISBN équivalent déjà 3053.
+3171 | Méthodes mathématiques pour les sciences physiques | Laurent SCHWARTZ | Hermann | None | Schwartz Hermann Méthodes mathématiques 1965 pré-ISBN vs 1983 reprint 9782705652135, 911 autre citation, source sans édition.
+3196 | Introduction au calcul stochastique appliqué à la finance | Damien LAMBERTON; Bernard LAPEYRE | Ellipses | None | Lamberton/Lapeyre Ellipses plusieurs éditions 9782729847821/9782729871987, source sans ordinal.

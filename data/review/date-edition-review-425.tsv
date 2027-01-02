@@ -1,0 +1,22 @@
+book_id	decision	evidence	reason
+1730	AJOUT_425	https://github.com/Naereen/Bibliographie-agregation-maths-option-info/blob/main/references.pdf#page=2 ; https://www.editions-ellipses.fr/fr/accueil/248-10521-l-oral-a-l-agregation-de-mathematiques-une-selection-de-developpements-9782340035270.html ; https://mathinfo.unistra.fr/irem/bibliotheque/nouvelles-acquisitions/acquisitions-anterieures	publication_year: Original sole Naereen PDF page2 exact annotation to publisher identifier 9782340035270; current corresponding publisher publication in 2019, independent Strasbourg IREM same title/authors/year/ISBN. Distinct from newer 2024 second edition. No ISBN transfer from1946, no merge, no unsupported ordinal.
+1730	HOLD	https://www.editions-ellipses.fr/fr/accueil/15218-loral-a-lagregation-de-mathematiques-une-selection-de-developpements-2e-edition-9782340086487.html	Publisher second edition 2024 explicit, exact 2019 date verified, but no direct authoritative first-ordinal statement for 2019.
+2472	HOLD	https://maktabati.univ-usto.dz/pmb_centrale/index.php?id=9&lvl=coll_see	Perrin1996 title known, publisher derives from photocopied ENSJF course but no ordinal.
+54	HOLD	https://bu.univ-chlef.dz/index.php?dcote=&id=53&lcote=3&location=18&lvl=section_see&main=0&nb_per_page_custom=25&nbr_lignes=2835&nc=1&page=4&plettreaut=&ssub=0	Debeaumarché tome3 2005 exact, no edition ordinal.
+343	HOLD	data/review/date-edition-queue-424.csv	Debeaumarché tome4 distinct volume, not ordinal.
+2310	HOLD	https://bu.univ-chlef.dz/index.php?dcote=&id=53&lcote=3&location=18&lvl=section_see&main=0&nb_per_page_custom=25&nbr_lignes=2835&nc=1&page=4&plettreaut=&ssub=0	Debeaumarché tome3 2005 institution confirms volume, not edition.
+2311	HOLD	data/review/date-edition-queue-424.csv	Debeaumarché tome4 2006 distinct volume, no ordinal.
+87	HOLD	https://bu.univ-chlef.dz/index.php?id=17&lvl=coll_see	Gonnord/Tosel 1996 title no ordinal, later 1998 dates.
+1230	HOLD	https://bib.univ-bba.dz/opac_css/index.php?id=289&lvl=indexint_see&main=0	Gonnord/Tosel 1996 title no ordinal.
+1975	HOLD	https://bu.univ-chlef.dz/index.php?id=17&lvl=coll_see	Gonnord/Tosel title no ordinal.
+2712	HOLD	https://bib.univ-bba.dz/opac_css/index.php?id=289&lvl=indexint_see&main=0	Gonnord/Tosel title no ordinal.
+1624	HOLD	data/review/date-edition-queue-424.csv	Pommellet 1997 vs 1994 and 1998, no precise printing or edition.
+2473	HOLD	data/review/date-edition-queue-424.csv	Pommellet 1998 vs 1994 and 1997, no precise printing or edition.
+264	HOLD	https://www.editions-ellipses.fr/fr/accueil/2247-extensions-de-corps-theorie-de-galois-niveau-m1-m2-9782729827809.html	Calais exact title 2006, no ordinal.
+1834	HOLD	https://www.editions-ellipses.fr/fr/15-mathematiques?page=55	Exact Bories-Longuet/Ramírez 2015 title, no ordinal.
+2030	HOLD	data/review/date-edition-queue-424.csv	Allaire/Kaber no explicit first ordinal.
+2431	HOLD	https://catalogue.univ-mosta.dz/fst/index.php?id=228&lvl=subcoll_see	Frenkel later 1977 second explicit, 1973 exact original no first ordinal proven.
+579	HOLD	https://www.apmep.fr/L-instructive-histoire-d-un-echec	Choquet 1964 original composition and publication, no ordinal.
+2989	HOLD	https://www.editions-ellipses.fr/fr/accueil/15698-les-mots-et-les-maths-dictionnaire-historique-et-etymologique-du-vocabulaire-mathematique-2e-edition-9782340099456.html	Hauchecorne 2025 second explicit, 2003 and 2014 pocket unclear exact ordinal.
+1472	HOLD	https://maktabati.univ-usto.dz/pmb_centrale/index.php?dcote=&id=10&lcote=3&location=2&lvl=section_see&main=&nbr_lignes=9475&nc=0&page=22&plettreaut=&ssub=0	Peyré 2004 ISBN dated, not explicit ordinal; competing dated 2008 citation.
+1623	HOLD	data/review/date-edition-queue-424.csv	Peyré 2008 citation disputed, no precise printing evidence.

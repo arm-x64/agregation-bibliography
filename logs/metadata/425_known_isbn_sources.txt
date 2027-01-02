@@ -1,0 +1,383 @@
+1240 9782729850548
+PPN ['137065183']
+https://www.sudoc.fr/137065183.xml
+010 a=978-2-7298-5054-8 b=br. d=18,50 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Suites, séries, intégrales e=cours et exercices corrigés e=niveau L2 f=Sylvie Guerre-Delabrière,...
+214 a=Paris c=Ellipses d=DL 2009
+700 3=03116434X a=Guerre-Delabrière b=Sylvie f=1953-.... 4=070
+---
+1253 9782729814168
+PPN ['075236567']
+https://www.sudoc.fr/075236567.xml
+010 a=2-7298-1416-7 b=br. d=36 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie affine, projective, euclidienne et anallagmatique e=licence, CAPES, agrégation f=Yves Ladegaillerie
+214 a=Paris c=Ellipses d=DL 2003
+305 a=Autre tirage : 2013
+700 3=067282253 a=Ladegaillerie b=Yves f=19..-.... 4=070
+---
+1262 9782729806798
+PPN ['05927459X']
+https://www.sudoc.fr/05927459X.xml
+010 a=2-7298-0679-2 b=br. d=60 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Pile ou face e=une introduction aux théorèmes limites du calcul des probabilités f=Emmanuel Lesigne
+214 a=Paris c=Ellipses d=DL 2001
+700 3=059321067 a=Lesigne b=Emmanuel f=1956-.... 4=070
+---
+1270 9782729846725
+PPN ['003938158']
+https://www.sudoc.fr/003938158.xml
+010 a=2-7298-4672-7 b=br. d=110 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre et géométrie pour le CAPES et l'agrégation f=Pierre Mazet,...
+214 a=Paris c=Ellipses d=DL 1996
+700 3=034764488 a=Mazet b=Pierre f=1944-.... 4=070
+---
+1284 9782729818579
+PPN ['07747872X']
+https://www.sudoc.fr/07747872X.xml
+010 a=2-7298-1857-X b=br. d=18 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices d'algèbre f=Pascal Ortiz
+214 a=Paris c=Ellipses d=DL 2004
+300 a=Cet ouvrage propose la correction des exercices des quatre premiers chapitres du Cours d'algèbre de Daniel Perrin
+305 a=Autre tirage : 2011
+700 3=077478843 a=Ortiz b=Pascal 4=070
+---
+1287 9782729895006
+PPN ['003561313']
+https://www.sudoc.fr/003561313.xml
+010 a=2-7298-9500-0 b=br. d=110 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Eléments d'analyse complexe e=licence de mathématiques f=Jean-François Pabion,...
+214 a=Paris c=Ellipses d=DL 1995
+305 a=Autre tirage : 2000
+700 3=027055027 a=Pabion b=Jean-François f=1942-.... 4=070
+---
+1307 9782729806071
+PPN ['055730922']
+https://www.sudoc.fr/055730922.xml
+010 a=2-7298-0607-5 b=br. d=170 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Carrefours entre analyse, algèbre, géométrie f=Marc Rogalski,... g=avec la collaboration de Aline Robert,... Nicolas Pouyanne,...
+214 a=Paris c=Ellipses
+214 d=C 2001
+700 3=057869200 a=Rogalski b=Marc f=19..-.... c=mathématicien 4=070
+701 3=029451477 a=Robert b=Aline f=1946-.... c=auteur en didactique des mathématiques 4=205
+701 3=057869219 a=Pouyanne b=Nicolas f=19..-.... c=auteur en mathématiques 4=205
+---
+1328 9782729808440
+PPN ['059569344']
+https://www.sudoc.fr/059569344.xml
+010 a=2-7298-0844-2 b=br. d=16,77 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Groupe circulaire, rotations et quaternions e=CAPES et agrégation de mathématiques f=Romain Vidonne,...
+214 a=Paris c=Ellipses
+214 d=C 2001
+700 3=059568925 a=Vidonne b=Romain 4=070
+---
+1344 9782729894160
+PPN ['003263754']
+https://www.sudoc.fr/003263754.xml
+010 a=2-7298-9416-0 b=br. d=240 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Agrégation de mathématiques e=cours d'analyse f=Alain Pommellet,...
+214 a=Paris c=Ellipses
+214 d=C 1994
+305 a=Autre tirage : 1997
+700 3=03342604X a=Pommellet b=Alain f=19..-.... 4=070
+---
+1373 9782729899752
+PPN ['045303622']
+https://www.sudoc.fr/045303622.xml
+010 a=2-7298-9975-8 b=br. d=140 FRF
+101 a=fre f=fre g=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours de calcul formel e=algorithmes fondamentaux f=Philippe Saux Picart,...
+214 a=Paris c=Ellipses d=DL1999
+700 3=050476556 a=Saux Picart b=Philippe f=19..-.... 4=070
+---
+1426 9782729803162
+PPN ['054265134']
+https://www.sudoc.fr/054265134.xml
+010 a=2-7298-0316-5 b=br. d=240 F : 36,59 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=La géométrie du caoutchouc e=topologie e=300 exercices corrigés pour le second cycle f=Elisabeth Burroni, Jacques Penon,...
+214 a=Paris c=Ellipses d=DL 2000
+700 3=055318770 a=Burroni b=Élisabeth f=19..-.... 4=070
+701 3=055766943 a=Penon b=Jacques f=19..-.... c=mathématicien 4=070
+---
+1442 9782729810016
+PPN ['060904267']
+https://www.sudoc.fr/060904267.xml
+010 a=2-7298-1001-3 b=broché d=22 EUR
+101 a=fre e=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre linéaire numérique f=Grégoire Allaire,... Sidi Mahmoud Kaber,...
+214 a=Paris c=Ellipses d=DL 2002
+700 3=050177028 a=Allaire b=Grégoire f=1963-.... c=mathématicien 4=070
+701 3=06089217X a=Kaber b=Sidi Mahmoud f=19..-.... c=mathématicien 4=070
+---
+1498 9782729870393
+PPN ['157146790']
+https://www.sudoc.fr/157146790.xml
+010 a=978-2-7298-7039-3 b=br. d=39 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Suites et séries numériques, suites et séries de fonctions f=Mohammed El Amrani
+214 a=Paris c=Ellipses d=DL 2011
+700 3=127833838 a=Amrani b=Mohammed el f=19..-.... c=mathématicien 4=070
+---
+1618 9782729886905
+PPN ['180840126']
+https://www.sudoc.fr/180840126.xml
+010 a=978-2-7298-8690-5 b=br. d=39 EUR
+101 a=fre d=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Variables complexes e=cours et exercices corrigés f=Ahmed Lesfari
+214 a=Paris c=Ellipses d=DL 2014
+700 3=165611871 a=Lesfari b=Ahmed f=19..-.... 4=070
+---
+1661 9782729895556
+PPN ['00359954X']
+https://www.sudoc.fr/00359954X.xml
+010 a=2-7298-9555-8 b=br. d=28,50 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Methodix algèbre e=250 méthodes, 250 exercices corrigés f=Xavier Merlin,...
+214 a=Paris c=Ellipses d=1995
+305 a=Autres tirages : 1997, 1999, 2002, 2007, 2012
+700 3=033805075 a=Merlin b=Xavier 4=070
+---
+1663 9782729868277
+PPN ['004515943']
+https://www.sudoc.fr/004515943.xml
+010 a=2-7298-6827-5 b=br. d=130 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Leçons d'algèbre e=préparation à l'oral de l'agrégation f=Karine Madère,...
+214 a=Paris c=Ellipses d=DL 1998
+700 3=035513535 a=Madère b=Karine f=19..-.... 4=070
+---
+1669 9782729881733
+PPN ['172331463']
+https://www.sudoc.fr/172331463.xml
+010 a=978-2-7298-8173-3 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=400 exercices corrigés d'algèbre pour Sup e=avec rappels de cours f=Mohammed Aassila
+214 a=Paris c=Ellipses d=DL 2013
+700 3=059533862 a=Aassila b=Mohammed f=1968-.... c=auteur en mathématiques 4=070
+---
+1677 9782729822644
+PPN ['087299216']
+https://www.sudoc.fr/087299216.xml
+010 a=2-7298-2264-X b=br. d=29,50 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices corrigés d'analyse pour le CAPES et l'agrégation interne f=Guy Auliac, Jean-Yves Caby
+214 a=Paris c=Ellipses d=DL 2005
+300 a=Ce livre d'exercices vient compléter "Analyse pour le CAPES et l'Agrégation Interne" paru en 2002 dans la présente collection
+305 a=Autre tirage : 2011
+700 3=052212610 a=Auliac b=Guy f=1946-2003 4=070
+701 3=059911352 a=Caby b=Jean-Yves f=19..-.... 4=070
+---
+1691 9782729857080
+PPN ['036014885']
+https://www.sudoc.fr/036014885.xml
+010 a=2-7298-5708-7 b=br. d=120 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Développements d'analyse e=préparation à l'oral de l'agrégation f=Karine Madère,...
+214 a=Paris c=Ellipses
+214 d=C 1997
+305 a=Autres tirages : 2012, 2020
+700 3=035513535 a=Madère b=Karine f=19..-.... 4=070
+---
+1707 9782340057012
+PPN ['255528086']
+https://www.sudoc.fr/255528086.xml
+010 a=978-23-4005-701-2
+101 a=fre 2=639-2
+183 6=z01 a=ceb 2=RDAfrCarrier
+200 a=Leçons pour l'agrégation de mathématiques e=préparation à l'oral f=Maximilien Dreveton, Joachim Lhabouz
+214 a=Paris c=Ellipses d=2019
+300 a=Couverture u=https://static.cyberlibris.com/books_upload/136pix/9782340057012.jpg
+304 a=Titre provenant de la page de titre du document numérique
+700 3=236282573 a=Dreveton b=Maximilien f=1992-.... c=mathématicien 4=070
+701 3=236282603 a=Lhabouz b=Joachim f=19..-.... c=enseignant en mathématiques 4=070
+---
+1709 9782340073654
+PPN ['267228449', '291348750']
+https://www.sudoc.fr/267228449.xml
+010 a=978-23-4007-365-4
+101 a=fre 2=639-2
+183 6=z01 a=ceb 2=RDAfrCarrier
+200 a=Réviser les bases pour l'agrégation de mathématiques e=rappels fondamentaux, exercices d'annales corrigés e=Concours externe et interne f=Julien Rouyer
+214 a=Paris c=Ellipses
+214 a=Paris c=Cyberlibris d=2022
+300 a=Couverture u=https://static2.cyberlibris.com/books_upload/136pix/9782340073654.jpg
+304 a=Titre provenant de la page de titre du document numérique
+700 3=264314883 a=Rouyer b=Julien f=1977-.... 4=070
+https://www.sudoc.fr/291348750.xml
+010 a=978-2-34007-365-4
+101 a=fre 2=639-2
+183 6=z01 a=ceb 2=RDAfrCarrier
+200 a=Réviser les bases pour l'agrégation de mathématiques e=Concours externe, interne et spécial docteur f=Julien Rouyer
+214 a=Paris b=32 rue Bargue 75015 c=Ellipses
+214 a=Paris c=Cairn d=2025
+700 3=264314883 a=Rouyer b=Julien f=1977-.... 4=070
+---
+1711 9782340044906
+PPN ['255529201', '276328647', '293713286']
+https://www.sudoc.fr/255529201.xml
+010 a=978-23-4004-490-6 b=PDF
+101 a=fre 2=639-2
+183 6=z01 a=ceb 2=RDAfrCarrier
+200 a=Cours particuliers de mathématiques pour l'agrégation interne f=Jean Franchini, Jean-Claude Jacquens
+214 a=Paris c=Ellipses d=2020
+300 a=Couverture u=https://static.cyberlibris.com/books_upload/136pix/9782340044906.jpg
+304 a=Titre provenant de la page de titre du document numérique
+700 3=033684766 a=Franchini b=Jean f=1953-.... 4=070
+701 3=033684774 a=Jacquens b=Jean-Claude f=19..-.... 4=070
+https://www.sudoc.fr/276328647.xml
+010 a=978-23-4004-490-6 b=PDF
+101 a=fre 2=639-2
+183 6=z01 a=ceb 2=RDAfrCarrier
+200 a=Cours particuliers de mathématiques pour l'agrégation interne f=Jean Franchini, Jean-Claude Jacquens
+214 a=Paris c=Ellipses d=2020
+214 c=Numilog d=2020
+304 a=Titre provenant de la page de titre du document numérique
+700 3=033684766 a=Franchini b=Jean f=1953-.... 4=070
+701 3=033684774 a=Jacquens b=Jean-Claude f=19..-.... 4=070
+https://www.sudoc.fr/293713286.xml
+010 a=978-2-34004-490-6
+101 a=fre 2=639-2
+183 6=z01 a=ceb 2=RDAfrCarrier
+200 a=Cours particuliers de mathématiques pour l'agrégation interne f=Jean Franchini
+214 a=Paris b=32 rue Bargue 75015 c=Ellipses
+214 a=Paris c=Cairn d=2025
+700 3=033684766 a=Franchini b=Jean f=1953-.... 4=070
+701 3=033684774 a=Jacquens b=Jean-Claude f=19..-.... 4=070
+---
+1712 9782340054127
+PPN ['255528752']
+https://www.sudoc.fr/255528752.xml
+010 a=978-23-4005-412-7
+101 a=fre 2=639-2
+183 6=z01 a=ceb 2=RDAfrCarrier
+200 a=44 problèmes olympiens de mathématiques e=problèmes corrigés de la MPSI à l'agrégation f=Erik Thomas
+214 a=Paris c=Ellipses d=2020
+300 a=Couverture u=https://static.cyberlibris.com/books_upload/136pix/9782340054127.jpg
+304 a=Titre provenant de la page de titre du document numérique
+700 3=220443416 a=Thomas b=Erik f=1989-.... 4=070
+---
+1783 9782729801809
+PPN ['052144755']
+https://www.sudoc.fr/052144755.xml
+010 a=2-7298-0180-4 b=br. d=90 FRF
+101 a=fre f=fre g=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Les groupes finis et leurs représentations f=Gérard Rauch,...
+214 a=Paris c=Ellipses d=DL 2000
+700 3=052206777 a=Rauch b=Gérard f=19..-.... 4=070
+---
+1826 9782340010055
+PPN ['192338552']
+https://www.sudoc.fr/192338552.xml
+010 a=978-2-340-01005-5 b=rectifié z=9782340-010055 b=broché d=26 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Programmation efficace e=les 128 algorithmes qu'il faut avoir compris et codés en Python au cours de sa vie e=préparation aux concours de programmation f=Christoph Dürr, Jill-Jênn Vie
+214 a=Paris c=Ellipses
+214 d=C 2016
+700 3=135934842 a=Dürr b=Christoph f=1969-.... c=informaticien 4=070
+701 3=192337890 a=Vie b=Jill-Jênn f=19..-.... 4=070
+---
+1833 9782340036703
+PPN ['245194827']
+https://www.sudoc.fr/245194827.xml
+010 a=978-2-3400-3670-3 b=br. d=25 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Graphes, ordres & programmation linéaire e=cours et exercices f=Bachir Sadi
+214 a=Paris c=Ellipses d=DL 2020
+700 3=245194916 a=Sadi b=Bachir f=19..-.... 4=070
+---
+1835 9782340028449
+PPN ['232679924']
+https://www.sudoc.fr/232679924.xml
+010 a=978-2-3400-2844-9 b=rectifié b=br. z=9782340-028449
+101 a=fre e=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Introduction à la théorie des graphes e=cours et exercices corrigés f=Irène Larramendy Valverde, Alain Marie-Jeanne
+214 a=Paris c=Ellipses
+214 d=C 2015
+305 a=Autre tirage : 2018
+700 3=087554968 a=Larramendy b=Irène f=1967-.... 4=070
+701 3=232690154 a=Marie-Jeanne b=Alain f=19..-.... 4=070
+---
+1849 9782340042612
+PPN ['25022643X', '284617709']
+https://www.sudoc.fr/25022643X.xml
+010 a=978-2-3400-4261-2 b=br. d=32 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Logique pour l'informatique f=Mathieu Jaume, Matthieu Journault, Marie-Jeanne Lesot... [et al.] g=[préface, Christophe Raffalli]
+214 a=Paris c=Ellipses d=DL 2020
+700 3=177111712 a=Jaume b=Mathieu f=1968-2023 4=070
+701 3=249277700 a=Journault b=Matthieu f=1991-.... 4=070
+701 3=085526282 a=Lesot b=Marie-Jeanne f=1978-.... c=enseignante-chercheuse en informatique 4=070
+701 3=061629618 a=Manoury b=Pascal 4=070
+701 3=10996599X a=Mounier b=Isabelle 4=070
+702 3=066971616 a=Raffalli b=Christophe f=19..-.... 4=080
+https://www.sudoc.fr/284617709.xml
+010 a=978-2-340-04261-2
+101 a=fre 2=639-2
+183 6=z01 a=ceb 2=RDAfrCarrier
+200 a=Logique pour l'informatique f=Mathieu Jaume, Matthieu Journault, Marie-Jeanne Lesot, Pascal Manoury, Isabelle Mounier
+214 a=Paris b=32 rue Bargue 75015 c=Ellipses
+214 a=Paris c=Cairn d=2023
+700 3=177111712 a=Jaume b=Mathieu f=1968-2023 4=070
+701 3=249277700 a=Journault b=Matthieu f=1991-.... 4=070
+701 3=085526282 a=Lesot b=Marie-Jeanne f=1978-.... c=enseignante-chercheuse en informatique 4=070
+701 3=061629618 a=Manoury b=Pascal 4=070
+701 3=10996599X a=Mounier b=Isabelle 4=070
+---
+1887 9782729809317
+PPN ['059911441']
+https://www.sudoc.fr/059911441.xml
+010 a=2-7298-0931-7 b=br. d=39 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse pour le CAPES et l'agrégation interne f=Guy Auliac,... Jean-Yves Caby,...
+214 a=Paris c=Ellipses d=DL 2002
+305 a=Autre tirage : 2017
+700 3=052212610 a=Auliac b=Guy f=1946-2003 4=070
+701 3=059911352 a=Caby b=Jean-Yves f=19..-.... 4=070
+---
+1892 9782729893576
+PPN ['003178714']
+https://www.sudoc.fr/003178714.xml
+010 a=2-7298-9357-1 b=br. d=140 F
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse e=mathématiques supérieures e=cours, travaux dirigés, exercices corrigés f=Jacques Moisan,... Françoise Chanet,... Frédérique Delmas,... Nicolas Tosel,...
+214 a=[Paris] c=Ellipses d=DL 1993
+700 3=029680050 a=Moisan b=Jacques f=19..-.... c=mathématicien 4=070
+701 3=178999539 a=Chanet b=Françoise 4=070
+701 3=178999679 a=Delmas b=Frédérique 4=070
+701 3=030476216 a=Tosel b=Nicolas f=1967-.... 4=070
+---

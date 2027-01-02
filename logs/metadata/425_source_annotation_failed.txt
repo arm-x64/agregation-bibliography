@@ -1,0 +1,1 @@
+Initial script exit 1: UnicodeDecodeError UTF-8 byte 0xe0 at position 1926 from pdfinfo output; source PDF unchanged.
