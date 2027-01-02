@@ -1,0 +1,6 @@
+- 2027-01-02 05:00:43 UTC — python scripts/review/screen_391_editions.py ../catalogue390-root.json exit0.
+- 2027-01-02 05:03:49 UTC — python scripts/review/check_391_authority.py exit0.
+- 2027-01-02 05:03:59 UTC — python scripts/review/build_metadata_391.py ../catalogue390-root.json; python scripts/review/build_391_sql_tests.py; exit0. 100 Sudoc attempts, five HTTP503.
+- 2027-01-02 05:03:59 UTC — `bash scripts/bash/restore_391_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg391-metadata-review-final` started, base c8165a63a611f89014cd540d0f2a88d5385acab7.
+- Success: 3 publication years and 10 edition labels, zero ISBN changes; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 6 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-02 05:04:16 UTC — validation exit 0. Reports retained in isolated scratch.
