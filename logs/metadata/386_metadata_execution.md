@@ -1,0 +1,7 @@
+- 2027-01-02 03:30:12 UTC — python scripts/review/screen_386_dates.py ../catalogue384-root.json > logs/metadata/386_date_screen.txt; success.
+- 2027-01-02 03:31:00 UTC — python scripts/review/build_metadata_386.py ../catalogue384-root.json; result recorded in generator output.
+- 2027-01-02 03:31:29 UTC — final generator executed, stdout 386_date_build.txt.
+- 2027-01-02 03:31:47 UTC — python scripts/review/build_386_sql_tests.py; success.
+- 2027-01-02 03:31:50 UTC — `bash scripts/bash/restore_386_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg386-metadata-review-final` started, base cf5cb67ec4f5254b49d644e46bdd61844f60a13d.
+- Success: 90 publication years and 25 edition labels, zero ISBN changes; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 6 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-02 03:32:09 UTC — validation exit 0. Reports retained in isolated scratch.
