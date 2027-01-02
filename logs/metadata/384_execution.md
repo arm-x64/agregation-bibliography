@@ -5,3 +5,7 @@
 - Success: 21 protected fingerprints including dependency; exact preview/apply, rollback and replay, unaffected fields unchanged, independent restore and undo to 383, all 23 baseline fingerprints matched. SHA-256: 8164e7bd6ecbfcb81f8134705edd6e43893bce36c9f9447d732a26ce92ca5d23  agregation-enriched-2320-384.dump.
 - 2027-01-02 01:13:27 UTC — publication validation exit 0. Reports retained in isolated scratch.
 - 2027-01-02 01:14:37 UTC — publication Markdown trailing whitespace normalized, no decision changes.
+- 2027-01-02 01:17:05 UTC — verify_384_live.py staging: exit 0.
+- 2027-01-02 01:18:35 UTC — verify_384_live.py on both public domains and staging: exit 0.
+- 2027-01-02 UTC — source 07cc6ce69f4625d14c8ca0675ea23639467db01f, manifest 83367ee6d9759bd696d964b01b8c3c53d646faf7; CI [53228111195](https://github.com/arm-x64/agregation-bibliography/actions/runs/53228111195) success, local regenerated manifest byte-identical. Historical work pin unchanged.
+- Synchronization [53228235763](https://github.com/arm-x64/agregation-bibliography-ie/actions/runs/53228235763) and promotion [53228393573](https://github.com/arm-x64/agregation-bibliography-ie/actions/runs/53228393573) succeeded first attempt. Explorer main ca21a783acf53abaacec0b3530f0db261dd60630. Independent live verification exit 0 on staging and both public hostnames; catalogue SHA-256 2cefadfee95d01d88e6e3fec47e58a13658bdde8a46aa8da1865df608cdac348, graph 834cb0b575247598d8e2a091e26d709eb25448c2b209102696f995eaf8701c25. Exact 795 ISBNs, unchanged 107 dependencies; no account or D1 changes.
