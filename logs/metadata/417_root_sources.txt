@@ -1,0 +1,46 @@
+80 agreg-maths.fr__livres.csv 80 {'title': 'Representation theory', 'author': 'Fulton Harris', 'publisher': '', 'year': ''}
+80 web.archive.org__web__20221024215927__https__minerve.bretagne.ens-cachan.fr__images__Biblioagreg.csv 21 {'title': 'Representation Theory', 'author': 'Fulton et Harris', 'publisher': '', 'year': '', 'edition': ''}
+97 agreg-maths.fr__livres.csv 97 {'title': 'Arithmetics', 'author': 'Hindry', 'publisher': '', 'year': ''}
+187 agreg-maths.fr__livres.csv 187 {'title': 'String rewriting systems', 'author': 'Book', 'publisher': '', 'year': ''}
+516 agreg.org__data__uploads__rapports__rapport_2026.csv 53 {}
+839 agreg-maths.fr__livres.csv 128 {'title': "Cours d'algèbre", 'author': 'Perrin', 'publisher': '', 'year': ''}
+839 agreg.org__data__uploads__rapports__rapport_2026.csv 333 {}
+839 agreg.skyhost.eu__bibliographie.csv 20 {'title': "Cours d'algèbre pour l'agrégation", 'author': 'Daniel Perrin', 'publisher': 'Éditions Ellipses', 'year': '1996', 'edition': ''}
+839 agregmaths.free.fr__doc__divers__malle-lyon.csv 153 {'title': "Cours d'algèbre", 'author': 'Perrin', 'publisher': '', 'year': '', 'edition': ''}
+839 agregmaths.free.fr__page=livres.csv 14 {'title': "Cours d'algèbre", 'author': 'Daniel Perrin', 'publisher': '', 'year': '', 'edition': ''}
+839 animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv 11 {'title': "Cours d'algèbre", 'author': 'Daniel Perrin', 'publisher': '', 'year': '', 'edition': ''}
+839 antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_devs.csv 30 {'title': 'Cours d’algèbre', 'author': 'D. Perrin', 'publisher': 'Ellipses', 'year': '1996', 'edition': ''}
+839 antoinebarrier.pages-perso.free.fr__fr__documents__agregation__agreg_lecons.csv 43 {'title': 'Cours d’algèbre', 'author': 'D. Perrin', 'publisher': 'Ellipses', 'year': '1996', 'edition': ''}
+839 benjamin.dadoun.free.fr__couplages.csv 38 {'title': 'Cours d’Algèbre', 'author': 'PERRIN, Daniel', 'publisher': ''}
+839 coindesmaths.fr__files__agreg__livre.csv 36 {'title': 'Cours d’algèbre', 'author': 'D. Perrin', 'publisher': 'Ellipses', 'year': '1996', 'edition': ''}
+839 cytech.cyu.fr__acteurs__departement-mathematiques__preparation-a-lagregation-externe-en-mathematiques.csv 2 {'title': "Cours d'Algèbre", 'author': 'D. Perrin', 'publisher': 'Ellipses', 'year': '1996', 'edition': ''}
+839 cyu.libguides.com__c.php-questionmark-g=673239-ampersand-p=5093681.csv 18 {'title': "Cours d'algèbre", 'author': 'Daniel Perrin', 'publisher': '', 'year': '', 'edition': ''}
+839 github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv 49 {'title': 'Cours d’algèbre', 'author': 'Perrin', 'publisher': '', 'year': '', 'edition': ''}
+839 jill-jenn.net___static__dog.csv 16 {'title': 'Cours d’algèbre', 'author': 'Perrin, Daniel', 'publisher': 'Ellipses'}
+839 maths.ac-noumea.nc__IMG__pdf__bibliographie-agreg-int-maths.csv 16 {'title': 'Cours d’algèbre', 'author': 'Daniel Perrin', 'publisher': '', 'year': '', 'edition': ''}
+839 perso.ens-rennes.fr__pierre.le-barbenchon__ref.csv 3 {'title': 'Cours d’Algèbre', 'author': 'Perrin, Daniel', 'publisher': ''}
+839 riche.perso.math.cnrs.fr__livres.csv 2 {'title': 'Cours d’algèbre', 'author': 'D. Perrin', 'publisher': 'Ellipses', 'year': '', 'edition': ''}
+839 sites.google.com__site__lauragaymath__agregation__bibliographie.csv 35 {'title': "Cours d'algèbre", 'author': 'Perrin', 'publisher': '', 'year': '', 'edition': ''}
+839 web.archive.org__web__20221024215927__https__minerve.bretagne.ens-cachan.fr__images__Biblioagreg.csv 6 {'title': "Cours d'Algèbre", 'author': 'Perrin', 'publisher': '', 'year': '', 'edition': ''}
+839 www.agregorio.net__biblio.php.csv 3 {'title': "Cours d'algèbre", 'author': 'Daniel Perrin', 'publisher': 'Ellipses', 'year': '', 'edition': ''}
+950 agreg.org__data__uploads__rapports__rapport_2026.csv 438 {}
+950 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv 91 {'title': 'Analyse fonctionnelle élémentaire', 'author': 'WILLEM M.', 'publisher': 'Cassini'}
+951 agreg.org__data__uploads__rapports__rapport_2026.csv 439 {}
+959 agreg-maths.fr__livres.csv 179 {'title': "Elements de distributions et d'équations aux dérivées partielles", 'author': 'Zuily', 'publisher': '', 'year': ''}
+959 agreg.org__data__uploads__rapports__rapport_2026.csv 447 {}
+959 sites.google.com__site__lauragaymath__agregation__bibliographie.csv 118 {'title': "Éléments de distributions et d'équations aux dérivées partielles", 'author': 'Zuily', 'publisher': '', 'year': '', 'edition': ''}
+959 webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.csv 76 {'title': 'Éléments de distributions et d’équations aux dérivées partielles', 'author': 'C. Zuily', 'publisher': 'Dunod', 'year': '2002', 'edition': ''}
+961 agreg.org__data__uploads__rapports__rapport_2026.csv 449 {}
+1059 agreg.org__data__uploads__rapports__rapport_2026.csv 335 {}
+1059 agreg.org__data__uploads__rapports__rapport_2026.csv 336 {}
+1059 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv 13 {'title': 'Algèbre, arithmétique et Maple', 'author': 'PERRIN-RIOU B.', 'publisher': 'Cassini'}
+1372 agreg-maths.fr__livres.csv 36 {'title': 'Calcul intégral', 'author': 'Candelpergher', 'publisher': '', 'year': ''}
+1372 agregmaths.free.fr__page=livres.csv 45 {'title': 'Calcul intégral', 'author': 'Bernard Candelpergher', 'publisher': 'Cassini', 'year': '2009', 'edition': ''}
+1372 coindesmaths.fr__files__agreg__livre.csv 10 {'title': 'Calcul intégral', 'author': 'B. Candelpergher', 'publisher': 'Cassini', 'year': '2009', 'edition': ''}
+1372 web.archive.org__web__20221024215927__https__minerve.bretagne.ens-cachan.fr__images__Biblioagreg.csv 39 {'title': 'Calcul intégral', 'author': 'Candelpergher', 'publisher': '', 'year': '', 'edition': ''}
+1429 animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv 56 {'title': 'A Topological Picturebook', 'author': 'George K. Francis', 'publisher': '', 'year': '', 'edition': ''}
+1430 animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv 57 {'title': 'Topology of Surfaces', 'author': 'L. Christine Kinsey', 'publisher': '', 'year': '', 'edition': ''}
+1434 animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv 61 {'title': 'Topology', 'author': 'Klaus Jänich', 'publisher': '', 'year': '', 'edition': ''}
+1561 benjamin.dadoun.free.fr__couplages.csv 26 {'title': 'Proof Theory and Automated Deduction', 'author': 'GOUBAULT-LARRECQ, Jean et Ian MACKIE', 'publisher': ''}
+1854 github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv 127 {'title': 'Proof Theory and Automated Deduction', 'author': 'Goubault', 'publisher': '', 'year': '', 'edition': ''}
+2679 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv 41 {'title': 'Analyse sur les groupes de Lie', 'author': 'FARAUT J.', 'publisher': 'Calvage et Mounet'}

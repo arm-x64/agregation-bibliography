@@ -1,0 +1,4 @@
+book_id	decision	evidence	reason
+80;187;516;1429;1430;1434;1561;1854	YEAR_HOLD	See edition decisions and national/official exact metadata	Title ordinal confirmed independently across manifestations but dates/bindings/printing variable. No date or ISBN selected.
+97	PRESERVE_YEAR	https://link.springer.com/book/10.1007/978-1-4471-2131-2	Publication 2011 already populated, preserved; paperback and ebook same release date, no ISBN selected.
+839;950;951;1372;1059;961;959;2679	HOLD_EDITION	Root independent publisher and institutional review	No exact ordinal or qualifier newly supported; prior values preserved.

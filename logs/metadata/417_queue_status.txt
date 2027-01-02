@@ -1,0 +1,5 @@
+A_REVOIR 2694 {'publication_year': 1001, 'edition_label': 1693} 1775
+HOLD_DATE 58 {'publication_year': 58} 58
+HOLD_EDITION 45 {'edition_label': 45} 45
+active distinct 1775
+all missing {'publication_year': 1059, 'edition_label': 1738, 'isbn': 1524}
