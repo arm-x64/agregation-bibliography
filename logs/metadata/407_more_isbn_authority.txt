@@ -1,0 +1,44 @@
+939 9780821834138
+PPN ['078522625']
+https://www.sudoc.fr/078522625.xml
+010 a=0-8218-3318-9
+010 a=0-8218-3413-4 b=br.
+101 a=eng c=rus 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=A course in algebra f=E. B. Vinberg g=[translated from the Russian by Alexander Retakh]
+214 a=Providence (R.I.) c=American Mathematical Society
+214 d=C 2003
+304 a=Trad. de : "Kurs algebry"
+454 t=Kurs algebry
+700 3=033143153 a=Vinberg b=Ernest Borisovitch f=1937-2020 4=070
+701 3=078536014 a=Retakh b=Alexander f=19..-.... 4=730
+---
+842 9781568810638
+PPN ['059880295']
+https://www.sudoc.fr/059880295.xml
+010 a=1-568-81063-6 b=rel.
+010 a=978-0-367-44871-4 b=broché
+010 a=978-1-56881-063-8 b=relié
+101 a=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=A=B f=Marko Petkovšek,... Herbert S. Wilf,... Doron Zeilberger,... g=[with foreword by Donald E. Knuth]
+214 a=Wellesley, Mass. c=A K Peters
+214 d=C 1996
+700 3=059880511 a=Petkovsek b=Marko 4=070
+701 3=029963842 a=Wilf b=Herbert S. f=1931-2012 c=mathématicien 4=070
+701 3=059880759 a=Zeilberger b=Doron f=1950-.... 4=070
+702 3=032581270 a=Knuth b=Donald Ervin f=1938-.... 4=080
+---
+640 9780821852842
+PPN ['154993077']
+https://www.sudoc.fr/154993077.xml
+010 a=978-0-8218-5284-2 b=rel.
+010 a=0-8218-5284-1 b=rel.
+101 a=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Lectures on linear partial differential equations f=Gregory Eskin
+214 a=Providence (R.I.) c=American Mathematical Society
+214 d=C 2011
+300 a=Informations complémentaires sur la publication u=http://www.ams.org/bookpages/gsm-123
+700 3=110881753 a=Eskin b=Grigoriĭ Ilʹich f=1936-.... 4=070
+---

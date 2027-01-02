@@ -1,0 +1,9 @@
+559 agreg.org__data__uploads__rapports__rapport_2026.csv 94 {}
+563 agreg.org__data__uploads__rapports__rapport_2026.csv 98 {}
+563 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv 85 {'title': 'Digital Image Processing', 'author': 'CASTELMAN K.R.', 'publisher': 'Prentice Hall'}
+640 agreg.org__data__uploads__rapports__rapport_2026.csv 171 {}
+733 agreg.org__data__uploads__rapports__rapport_2026.csv 246 {}
+754 agreg.org__data__uploads__rapports__rapport_2026.csv 265 {}
+842 agreg.org__data__uploads__rapports__rapport_2026.csv 336 {}
+842 agreg.org__data__uploads__rapports__rapport_2026.csv 337 {}
+939 agreg.org__data__uploads__rapports__rapport_2026.csv 429 {}

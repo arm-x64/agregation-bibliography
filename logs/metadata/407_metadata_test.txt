@@ -1,0 +1,27 @@
+agregation-enriched-2320-406.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/407_metadata.inc:46: ERROR:  407 metadata: identity or provenance mismatch
+psql:sql/data/407_metadata.inc:46: ERROR:  407 metadata: identity or provenance mismatch
+psql:sql/data/407_metadata.inc:86: ERROR:  407 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/407_metadata.inc:86: ERROR:  407 metadata: unexpected old values, entire batch cancelled
+559|9781481191043|2013|Version du 30 mai 2013 (468 p.)
+733|9782842250508|2003|Traduction de la 2e édition anglaise
+754|9782729600020|1976|Traduction de la 2e édition anglaise
+842|9781568810638|1996|1st edition
+939|9780821834138|2003|Traduction de la 2e édition russe (2001)
+2632|||2e édition
+2701||1966|
+2702||1966|
+2925||1993|
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/407_metadata.inc:86: ERROR:  407 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/407_metadata.inc:86: ERROR:  407 metadata: unexpected old values, entire batch cancelled
+407 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped

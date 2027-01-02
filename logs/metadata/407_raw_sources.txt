@@ -1,0 +1,12 @@
+641 agreg.org__data__uploads__rapports__rapport_2026.csv 172 {}
+642 agreg.org__data__uploads__rapports__rapport_2026.csv 172 {}
+643 agreg.org__data__uploads__rapports__rapport_2026.csv 172 {}
+2632 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--A.csv 102 {'title': 'Introduction à l’algorithmique', 'author': 'CORMEN T. H., LEISERSON C. E., RIVEST R. L., STEIN C.', 'publisher': 'Dunod'}
+2668 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv 30 {'title': 'Fourier series and integrals', 'author': 'DYM H. & KEAN Mac H.P.', 'publisher': 'Academics Press'}
+2674 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv 36 {'title': 'Notions modernes de mathématiques : Algèbre 1 : Notions fondamentales de la théorie des ensembles', 'author': 'EXBRAYAT J.M. & MAZET P.', 'publisher': 'Hatier'}
+2675 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv 37 {'title': "Notions modernes de mathématiques : Analyse 1 : Construction des espaces fondamentaux de l'analyse", 'author': 'EXBRAYAT J.M. & MAZET P.', 'publisher': 'Hatier'}
+2676 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv 38 {'title': 'Notions modernes de mathématiques : Analyse 2 : Éléments de topologie générale', 'author': 'EXBRAYAT J.M. & MAZET P.', 'publisher': 'Hatier'}
+2701 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv 63 {'title': 'Théorie des matrices, Tome 1', 'author': 'GANTMACHER F.R.', 'publisher': 'Dunod'}
+2702 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv 64 {'title': 'Théorie des matrices, Tome 2', 'author': 'GANTMACHER F.R.', 'publisher': 'Dunod'}
+2737 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 13 {'title': 'Computer LTD. What they really can’t do', 'author': 'HAREL D.', 'publisher': 'Oxford'}
+2925 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv 92 {'title': 'The formal semantics of programming languages', 'author': 'WINSKEL G.', 'publisher': 'MIT Press'}

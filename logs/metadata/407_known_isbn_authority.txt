@@ -1,0 +1,83 @@
+754 9782729600020
+PPN ['022526552']
+https://www.sudoc.fr/022526552.xml
+010 a=2-7296-0002-7 b=br.
+101 a=fre c=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre linéaire h=2 i=[Théorèmes de structure] f=Serge Lang,... g=texte français de Jean-Marc Braemer,... Denis Richard,...
+214 a=Paris c=Inter Editions
+214 d=C 1976
+305 a=Autre tirage : 1989
+454 t=Linear algebra f=Serge Lang e=second edition n=Addisson-Wesley Publishing compagny d=cop. 1971
+700 3=086224840 a=Lang b=Serge f=1927-2005 c=mathématicien 4=070
+701 3=031847560 a=Richard b=Denis f=1942-.... 4=730
+701 3=031847528 a=Braemer b=Jean-Marc f=1938-.... 4=730
+---
+733 9782842250508
+PPN ['071534415']
+https://www.sudoc.fr/071534415.xml
+010 a=978-2-8422-5050-8 b=br. d=25 EUR
+010 a=2-84225-050-8 b=br.
+101 a=fre c=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=L'essentiel en théorie des probabilités f=Jean Jacod, Philip Protter
+214 a=Paris c=Cassini d=DL 2003
+305 a=Autre tirage : 2011
+454 t=Probability essentials e=2nd edition d=cop. 2003
+700 3=031664938 a=Jacod b=Jean f=1944-.... c=mathématicien 4=070
+701 3=031651429 a=Protter b=Philip E. f=1949-.... c=mathématicien 4=070
+---
+559 9781481191043
+PPN ['170208648', '203041798']
+https://www.sudoc.fr/170208648.xml
+010 a=978-1-48119104-3 b=br. d=9,58 EUR.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Calcul mathématique avec Sage f=Paul Zimmermann, Laurent Fousse, François Maltey... [et autres]
+214 a=[Lieu de publication inconnu] c=CreateSpace Independent Publishing Platform d=2013
+700 3=034200282 a=Zimmermann b=Paul f=1964-.... c=informaticien 4=070
+701 3=127837310 a=Casamayou-Boucau b=Alexandre f=19..-.... 4=070
+701 3=157216896 a=Cohen b=Nathann f=1986-.... c=informaticien 4=070
+701 3=069248664 a=Connan b=Guillaume f=19..-.... 4=070
+701 3=166996122 a=Dumont b=Thierry f=1985-.... c=docteur en mathématiques 4=070
+701 3=112960995 a=Fousse b=Laurent f=1981-.... 4=070
+701 3=06022973X a=Maltey b=François 4=070
+701 3=077224477 a=Meulien b=Matthias Emmanuel f=1974-.... 4=070
+701 3=163772088 a=Mezzarobba b=Marc f=1983-.... c=chercheur en informatique 4=070
+701 3=111757991 a=Pernet b=Clément f=1980-.... c=auteur en mathématiques appliquées 4=070
+701 3=153152400 a=Thiéry b=Nicolas f=1973-.... 4=070
+701 3=185441475 a=Cremona b=John f=19..-.... 4=070
+701 3=19058825X a=Forets Irurtia b=Marcelo Alejandro f=1988-.... c=auteur en mathématiques et informatique 4=070
+https://www.sudoc.fr/203041798.xml
+010 a=978-1-4811-9104-3
+101 a=fre 2=639-2
+183 6=z01 a=ceb 2=RDAfrCarrier
+200 a=Calcul mathématique avec Sage f=Paul Zimmermann, Laurent Fousse, François Maltey... [et al.]
+214 a=[Lieu de publication inconnu] c=CreateSpace Independent Publishing Platform d=2013
+300 a=Livre diffusé sous licence libre Creative Commons. Il peut être téléchargé gratuitement depuis http://sagebook.gforge.inria.fr/
+304 a=Titre provenant de la page de titre du document numérisé
+700 3=034200282 a=Zimmermann b=Paul f=1964-.... c=informaticien 4=070
+701 3=127837310 a=Casamayou-Boucau b=Alexandre f=19..-.... 4=070
+701 3=157216896 a=Cohen b=Nathann f=1986-.... c=informaticien 4=070
+701 3=069248664 a=Connan b=Guillaume f=19..-.... 4=070
+701 3=166996122 a=Dumont b=Thierry f=1985-.... c=docteur en mathématiques 4=070
+701 3=112960995 a=Fousse b=Laurent f=1981-.... 4=070
+701 3=06022973X a=Maltey b=François 4=070
+701 3=077224477 a=Meulien b=Matthias Emmanuel f=1974-.... 4=070
+701 3=163772088 a=Mezzarobba b=Marc f=1983-.... c=chercheur en informatique 4=070
+701 3=111757991 a=Pernet b=Clément f=1980-.... c=auteur en mathématiques appliquées 4=070
+701 3=153152400 a=Thiéry b=Nicolas f=1973-.... 4=070
+701 3=185441475 a=Cremona b=John f=19..-.... 4=070
+701 3=19058825X a=Forets Irurtia b=Marcelo Alejandro f=1988-.... c=auteur en mathématiques et informatique 4=070
+---
+563 9780132114677
+PPN ['023688262']
+https://www.sudoc.fr/023688262.xml
+010 a=0-13-211467-4 b=rel.
+101 a=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Digital image processing f=Kenneth R. Castleman, ...
+214 a=Englewood Cliffs (N.J.) c=Prentice Hall
+214 d=C 1996
+700 3=072323604 a=Castleman b=Kenneth R. 4=070
+---

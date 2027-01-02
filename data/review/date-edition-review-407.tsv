@@ -1,0 +1,6 @@
+book_id	decision	evidence	reason
+2632	YEAR_HOLD	https://www.ummto.dz/fgei/opac-fgei/index.php?id=12165&lvl=notice_display	2002 second edition and explicitly complemented and updated 2004 then 2005/2007 tirages, all same print identifier. Source cannot choose version date; ordinal invariant.
+2668	HOLD	https://shop.elsevier.com/books/fourier-series-and-integrals/aldous/978-0-08-057066-2 ; https://digitalcommons.rockefeller.edu/ru-authors/135/	Exact 1972 original Academic Press and 1985 reissue paper/ebook, publisher series editors on current listing and not enough explicit relation to establish invariant ordinal. Hold year and ordinal.
+2674;2675;2676	HOLD	https://www.apmep.fr/IMG/pdf/BV_281_-_materiaux.pdf#page=2 ; https://catalogue-biblio.univ-setif.dz/opac/index.php?id=85&l_typdoc=a%2Cl&lvl=indexint_see&nbr_lignes=716&page=5	1971 contemporary APMEP notice exact volume titles but no distinct publication dates, institutional abbreviated series credit additionally E Riche not resolved. Do not equate review year with publication year.
+2737	HOLD	https://www.weizmann.ac.il/math/harel/books-overview-and-details	Author expressly identifies original2000 and revised paperback2003, both compatible original archive. No date or edition inference.
+563	HOLD	Sudoc exact existing 1996 record checked independently by parent	No explicit edition ordinal; retain uncertainty.
