@@ -1,0 +1,137 @@
+263	9781523266319	None	Corps Finis	Dany-Jack MERCIER	None
+272	9782748354102	2010	Fondamentaux d'Algèbre et d'Arithmétique	Dany-Jack MERCIER	None
+318	9781492940685	None	Dualité en algèbre linéaire	Dany-Jack MERCIER	None
+490	9782841340002	None	Algèbre	Bénédicte BASILI; Christian PESKINE	Diderot, éditeur Arts
+510	9782842250355	None	Géométrie vivante	Marcel BERGER	Cassini
+654	9782711721474	None	Exercices de topologie et analyse avec solutions	Georges FLORY	Vuibert
+655	9782711721481	None	Exercices de topologie et analyse avec solutions	Georges FLORY	Vuibert
+713	9782254850709	1985	Exercices de probabilités	Pierre HAMMAD; Armand TARANCO	Cujas
+959	9782100057351	2002	Éléments de distributions et d’ équations aux dérivées partielles	Claude ZUILY	Dunod
+1032	9791069909472	2017	Algorithmes efficaces en calcul formel	Alin BOSTAN; Frédéric CHYZAK; Marc GIUSTI; Romain LEBRETON; Grégoire LECERF; Bruno SALVY; Éric SCHOST	Frédéric Chyzak
+1040	9782916352190	2011	Invitation aux formes quadratiques	Clément DE SEGUINS PAZZIS	Calvage & Mounet
+1042	9782891135009	1994	Introduction à la théorie des nombres	Jean-Marie DE KONINCK; Armel MERCIER	Modulo
+1044	9782711753116	2003	Histoire de l’analyse. Autour de la notion de limite et de ses voisinages	Pierre DUGAC	Vuibert
+1051	9782254857012	1984	Cours de probabilités	Pierre HAMMAD	Cujas
+1055	9782130422594	1989	Mathématiques pour le calcul formel	Maurice MIGNOTTE	PUF
+1064	9782100494989	2006	Algèbre pour la licence 3	Jean-Jacques RISLER; Pascal BOYER	Dunod
+1066	9782130393672	1986	Géométrie projective	Pierre SAMUEL	PUF
+1071	9782100045310	2001	Topologie et analyse	Georges SKANDALIS	Dunod
+1073	9782100049110	2001	Système D - Algèbre générale	Éric SOROSINA; Paul MÉTIER	Dunod
+1082	9782100045921	2000	Cours de Géométrie	Patrice TAUVEL	Dunod
+1083	9782100045907	1999	Cours d’algèbre	Patrice TAUVEL	Dunod
+1158	9782100059409	2002	La planète R. Voyage au pays des nombres réels	Hassan BOUALEM; Robert BROUZET	Dunod
+1188	9782842450175	2000	Merveilleux nombres premiers. Voyage au cœur de l'arithmétique	Jean-Paul DELAHAYE	Belin / Pour la science
+1227	9782711770854	2001	Cours et exercices en vue des applications : Probabilités	Valérie GIRARDIN; Nikolaos LIMNIOS	Vuibert
+1385	9782916352855	2020	Le groupe symétrique S4 et ses métamorphoses	Rached MNEIMNÉ; Alain DEBREIL	Calvage & Mounet
+1420	9782916352305	None	Algèbre et géométries	Pascal BOYER	Calvage & Mounet
+1438	9782916352053	2008	Souvenirs sur Sofia Kovalevskaya	Michèle AUDIN	Calvage & Mounet
+1460	9782100500741	2006	Analyse complexe pour la Licence 3	Patrice TAUVEL	Dunod
+1479	9782100045563	1999	Thèmes de géométrie	Michel ALESSANDRI	Dunod
+1500	9782225831096	1997	Exercices de mathématiques pour l’agrégation : Algèbre 1	Serge FRANCINOU; Hervé GIANELLA	Masson
+1570	9782729879815	2000	Exercices corrigés de mathématiques posés à l’oral des concours de Polytechnique et des ENS. Analyse	Éric LEICHTNAM	None
+1619	9782356710291	2013	Fonction d’une variable complexe	Francis MAISONNEUVE	Presses des Mines
+1676	9782804188108	2014	Analyse : MP-MP* : 2e année : cours exercices corrigés : conforme au nouveau programme 2014	Olivier RODOT	De Boeck Supérieur
+1816	9782916352657	2017	Les clefs pour l’info	Ismaël BELGHITI; Roger MANSUY; Jill-Jênn VIE	Calvage & Mounet
+1823	9782311003505	None	L’épreuve écrite d’algorithmique X, ENS, ESPCI : cours abrégé annales corrigées	Gonzague DE MONICAULT	None
+1824	9782841801053	1997	Exercices d’algorithmique : oraux d’ENS	Jean-Claude BAJARD	International Thomson Publishing France
+1841	9782225810879	1987	Langages algébriques	Jean-Michel AUTEBERT	Masson
+1846	9782100515882	2008	Calculateurs, calculs, calculabilité	Olivier RIDOUX; Gilles LESVENTES	Dunod
+1857	9782225820915	1990	Lambda-calcul : types et modèles	Jean-Louis KRIVINE	Masson
+1866	9782866311889	2011	Introduction à la science informatique : pour les enseignants de la discipline en lycées	Gilles DOWEK	None
+1870	9782746516663	2019	Au coeur des réseaux : des sciences aux citoyens	Fabien TARISSAN	Le Pommier
+1878	9782351414224	2025	Annales 2025 – MP Mathématiques et Informatique	William AUFORT; Antoine BARRIER; Jason BRIDOUX; Sélim CORNET; Vincent DANJEAN; Christophe FISZKA; Sarah HOUDAIGOUI; Loïc JEAN; Pierrick LE VOURC'H; Titouan LECLERCQ; Thierry LIMOGES; Benjamin MONMEGE; Théotime MOUTTE; Mickaël PROFETA; Vincent PUYHAUBERT; Cyril RAVAT; Quentin VERMANDE	H&K
+1879	9782351414149	2024	Annales 2024 – MP Mathématiques et Informatique	William AUFORT; Antoine BARRIER; Céline CHEVALIER; Sélim CORNET; Pierre FAUGÈRE; Christophe FISZKA; Sarah HOUDAIGOUI; Pierrick LE VOURC'H; Victor LLORCA; Florian METZGER; Mickaël PROFETA; Vincent PUYHAUBERT; Cyril RAVAT; Guillaume SOENEN; Bertrand WIEL; Youssef YJJOU	H&K
+1880	9782351413951	2022	Annales 2022 – PC Mathématiques et Informatique	Virgile ANDREANI; William AUFORT; Antoine BARRIER; Pierre BOSCH; Céline CHEVALIER; Thierry LIMOGES; Florian METZGER; David MICHEL; Tristan POULLAOUEC; Mickaël PROFETA; Vincent PUYHAUBERT; Cyril RAVAT	H&K
+1881	9782351413937	2022	Annales 2022 – MP Mathématiques et Informatique	Virgile ANDREANI; Hicham ASSAKAF; William AUFORT; Antoine BARRIER; Jean-Paul BONNET; Christophe FISZKA; Julie GAUTHIER; Florian METZGER; Benjamin MONMEGE; Angèle NICLAS; Mickaël PROFETA; Vincent PUYHAUBERT; Cyril RAVAT; Jean STARYNKÉVITCH	H&K
+1882	9782351413821	2021	Annales 2021 – MP Mathématiques et Informatique	Virgile ANDREANI; William AUFORT; Antoine BARRIER; Jean-Paul BONNET; Sélim CORNET; Julien DUMONT; Christophe FISZKA; Titouan LECLERCQ; Pacôme LUTON; Florian METZGER; Angèle NICLAS; Tristan POULLAOUEC; Mickaël PROFETA; Vincent PUYHAUBERT; Cyril RAVAT; Jean STARYNKÉVITCH; Bertrand WIEL	H&K
+1925	9782340105539	2025	Les épreuves écrites de Maths : annales corrigées et commentées de l’agrégation interne, concours 2020-2025	Adrien FONTAINE; Alexandre GÉLIN; Axel ROGUE	Ellipses
+1926	9782340105683	2025	Agrégation de mathématiques : 10 ans d’annales avec corrigés détaillés de questions fondamentales, concours externe, interne et spécial docteur	Julien ROUYER; Valentin MASSICOT	Ellipses
+1927	9782340069756	2022	Réviser les bases pour l’agrégation de mathématiques : rappels fondamentaux, exercices d’annales corrigés	Julien ROUYER	Ellipses
+1934	9782711789641	2001	Agrégation de mathématiques : 16 sujets de l’agrégation externe intégralement corrigés	André WARUSFEL	Vuibert
+1935	9782711789054	1998	Mathématiques : 14 problèmes corrigés posés à l’agrégation interne avec une théorie de la réduction des endomorphismes	Jean-Marie ARNAUDIÈS	Vuibert
+1936	9782225852312	1996	Problèmes d’analyse pour l’agrégation : corrigés des sujets de 1986 à 1995	Jacques VAUTHIER; Jean-Jacques PRAT	Masson
+1937	9782340113725	2026	40 thèmes illustrés par le numérique pour l’agrégation interne de mathématiques : développements, exercices et figures avec Python, Geogebra et LibreOffice	Sébastien PERONNO	Ellipses
+1941	9782383952381	2025	33 leçons d’algèbre pour l’agrégation interne de mathématiques, oral 1	Guillaume PRUNEAU	Cépaduès
+1942	9782383952466	2025	33 leçons d’analyse pour l’agrégation interne de mathématiques, oral 1	Guillaume PRUNEAU	Cépaduès
+1949	9782340022904	2018	Analyse pour l’agrégation de mathématiques : 40 développements	Julien BERNIS; Laurent BERNIS	Ellipses
+1950	9782340024205	2018	70 développements possibles pour l’agrégation de mathématiques	Florian LAVIGNE	Ellipses
+1952	9782340025721	2018	Exercices de mathématiques pour l’agrégation interne : épreuve orale d’exemples et d’exercices	Marcin PULKOWSKI; Pierre MONTAGNON	Ellipses
+1954	9782340017870	2017	66 leçons pour l’agrégation de mathématiques : avec 10 fiches de synthèse	Mathieu KIEFFER	Ellipses
+1957	9782100056682	2001	Leçons d’analyse, probabilités, algèbre et géométrie : agrégation de mathématiques	Ivan NOURDIN	Dunod
+1961	9782729857073	1997	Leçons d’analyse : préparation à l’oral de l’agrégation	Karine MADÈRE	Ellipses
+1962	9782130486923	1997	Agrégation interne de mathématiques : exercices d’oral corrigés et commentés	Pierre MEUNIER	PUF
+1964	9782869110458	1991	Vade-mecum de l’oral d’analyse : agrégation de mathématiques, concours externe	François GUÉNARD	Eska
+1995	9782340120846	2026	Développements abordables et détaillés pour l'agrégation de mathématiques	Léon LÉVY	Ellipses
+2033	9782729818654	2004	Méthodes d'approximation : équations différentielles, applications Scilab	Sylvie GUERRE-DELABRIÈRE; Marie POSTEL	Ellipses
+2038	9782729818661	2004	Équations aux dérivées partielles et leurs approximations	Brigitte LUCQUIN	Ellipses
+2208	9782729876296	2012	Distributions, analyse de Fourier et transformation de Laplace	Ahmed LESFARI	Ellipses
+2210	9782340014817	2016	Fonctions d’une variable complexe - Théorie de Cauchy élémentaire et applications	Paul JOLISSAINT	Ellipses
+2217	9782729870409	2011	De l'intégration aux probabilités	Olivier GARET; Aline KURTZMANN	Ellipses
+2221	9782729830441	2006	Probabilités : variables aléatoires, convergences, conditionnement	Yves LACROIX; Laurent MAZLIAK	Ellipses
+2231	9782729873233	2012	Statistique mathématique : Master 1 et Agrégation	Benoît CADRE; Céline VIAL	Ellipses
+2257	9782100014705	1994	Exercices résolus d'algèbre du cours de mathématiques 1	Jean-Marie ARNAUDIÈS; Pierre DELEZOIDE; Henri FRAYSSE	Dunod
+2268	9782729819408	2004	1001 problèmes en théorie classique des nombres	Jean-Marie DE KONINCK; Armel MERCIER	Ellipses
+2279	9782729849672	1999	Oral Polytechnique : Algèbre-Géométrie	Éric LEICHTNAM	None
+2309	9782729818623	2004	Manuel de mathématiques, volume 1 : Analyse et géométrie différentielle	Gérard DEBEAUMARCHÉ	Ellipses
+2396	9782225813146	1988	Exercices avec solutions : CPGE : tome 3 : Algèbre	Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX	Masson
+2397	9782311002744	2011	Analyse L1	Bruno AEBISCHER	Vuibert
+2398	9782311002751	2011	Analyse : Licence 2 Mathématiques : Fonctions de plusieurs variables et géométrie analytique	Bruno AEBISCHER	Vuibert
+2399	9782311002768	2011	Géométrie : Licence 3 Mathématiques : Géométrie affine, géométrie euclidienne et introduction à la géométrie projective	Bruno AEBISCHER	Vuibert
+2401	9782100510320	2007	Les maths pour l'agreg : Cours complet et synthétique	Christophe ANTONINI; Pierre BORGNAT; Annie CHÂTEAU; Édouard LEBEAU; Olivier TEYTAUD	Dunod
+2406	9782225829512	1998	Analyse pour l'agrégation interne	André AVEZ	Masson
+2407	2705660933	1991	Analyse numérique	Jacques BARANGER	Hermann
+2409	9782712407018	1977	Géométrie : tome 1	Marcel BERGER	Nathan
+2411	9782100045013	2000	Best of mathématiques : Les meilleurs sujets de concours : deuxième année toutes filières	Jean-François BOUTILLON	Dunod
+2412	9782729827144	2006	Thèmes d'arithmétique : avec plus de 85 exercices corrigés	Olivier BORDELLÈS	Ellipses
+2415	9782729895402	1995	Géométrie	Michel CARRAL	Ellipses
+2422	9782804166274	2013	Analyse MPSI/PCSI : 1re année	Gilles COSTANTINI	De Boeck
+2425	9782100047239	2000	Calcul différentiel pour la licence : Cours, exercices et problèmes résolus	Paul DONATO	Dunod
+2426	9782311002799	2011	Analyse : Cours et exercices corrigés	Ariel DUFETEL	Vuibert - CNED
+2429	9782729830694	2006	Probabilités et statistiques pour le CAPES et l'agrégation interne	Jérôme ESCOFFIER	Ellipses
+2435	9782130458357	1993	Cours de mathématiques spéciales : tome 1	Bernard GOSTIAUX	PUF
+2436	9782130458364	1993	Cours de mathématiques spéciales : tome 2	Bernard GOSTIAUX	PUF
+2437	9782130458494	1993	Cours de mathématiques spéciales : tome 3	Bernard GOSTIAUX	PUF
+2450	9782729811488	2002	Géométrie pour le CAPES et l'agrégation	Yves LADEGAILLERIE	Ellipses
+2451	9782729821982	2004	Géométrie : Exercices corrigés pour le CAPES de mathématiques avec résumés de cours et 600 figures	Yves LADEGAILLERIE	Ellipses
+2452	9782225806681	1985	Cours de mathématiques supérieures et spéciales : tome 1	Hervé LEHNING	Masson
+2453	9782225808760	1986	Cours de mathématiques supérieures et spéciales : tome 2	Hervé LEHNING; Daniel JAKUBOWICZ	Masson
+2454	9782225806797	1985	Cours de mathématiques supérieures et spéciales : tome 3	Hervé LEHNING	Masson
+2455	9782225808784	1986	Cours de mathématiques supérieures et spéciales : tome 4	Hervé LEHNING	Masson
+2456	9782225812262	1988	Cours de mathématiques supérieures et spéciales : tome 5	Hervé LEHNING	Masson
+2465	9782729843366	1994	Methodix : Analyse	Xavier MERLIN	Ellipses
+2475	9782225441875	1976	Cours d'algèbre : Maîtrise de mathématiques	Julien QUERRÉ	Masson
+2487	9782225843846	1994	Algorithmique numérique et Ada	Jean-Étienne ROMBALDI	Masson
+2488	9782225852213	1996	Problèmes corrigés d'analyse numérique	Jean-Étienne ROMBALDI	Masson
+2492	9782711771868	2005	Interpolation et approximation : Cours et exercices résolus	Jean-Étienne ROMBALDI	Vuibert
+2505	9782225827334	1995	Mathématiques générales pour l'agrégation	Patrice TAUVEL	Masson
+2506	9782225831140	1997	Géométrie pour l'agrégation interne	Patrice TAUVEL	Masson
+2511	9782711788385	1996	Présentation algébrique de la géométrie classique	Lucas VIENNE	Vuibert
+2513	9782340030176	2019	L'essentiel du programme de l'agrégation de mathématiques : Algèbre et analyse	Xavier CHARVET	Ellipses
+2515	9782225848841	1995	Éléments d'analyse pour l'agrégation	Claude ZUILY; Hervé QUEFFÉLEC	Masson
+2518	9782729887643	1987	Les courbes dans le plan et dans l'espace	Jacques PICHON	Ellipses
+2533	9782711786213	1998	Cours et exercices d’informatique	Luc ALBERT; Paul GASTIN; Bruno PETAZZONI; Antoine PETIT; Nicolas PUECH; Pascal WEIL	Vuibert
+2564	9782225826320	1992	Calculabilité et décidabilité	Jean-Michel AUTEBERT	Masson
+2565	9782225840012	1994	Théorie des langages et des automates	Jean-Michel AUTEBERT	Masson
+2631	9782100054534	2003	Logique mathématique : Fonctions récursives, théorème de Gödel, théorie des ensembles, théorie des modèles	René CORI; Daniel LASCAR	Dunod
+2636	9782840741145	1995	Approche fonctionnelle de la programmation	Guy COUSINEAU; Michel MAUNY	Ediscience
+2642	9782100056439	2001	Algorithmique et optimisation	Alain DARTE; Serge VAUDENAY	Dunod
+2648	9782100044467	2000	Mathématiques de l'informatique	Patrick DEHORNOY	Dunod
+2666	9782711752669	2000	Les Mathématiques, plaisir et nécessité. Un parcours guidé dans l’univers des mathématiques	Albert DUCROCQ; André WARUSFEL	Vuibert
+2719	2729894322	1994	Les maths en tête, mathématiques pour M' : Algèbre	Xavier GOURDON	Ellipses
+2766	9782225821042	1990	Logique, réduction, résolution	René LALEMENT	Masson
+2794	9782711789610	None	Géométrie du plan. Cours complet avec 600 exercices résolus	Georges LION	Vuibert
+2805	9782729801489	None	Problèmes corrigés des ENSI	Sylvie MARCÉ; Évelyne DEVAL-GUILLY	Ellipses
+2815	9782729814182	None	Algèbre concrète, cours et exercices	Maurice MIGNOTTE	Ellipses
+2870	9782225847561	1995	Exercices de mathématiques pour l'agrégation, Algèbre 3	Jean-François RUAUD; André WARUSFEL	Masson
+2889	9782729895679	1995	Analyse 3	Claude SERVIEN	Ellipses
+2890	9782729896591	1996	Analyse 4	Claude SERVIEN	Ellipses
+2901	9782856290453	1996	Exercices corrigés de théorie analytique et probabiliste des nombres T 2	Gérald TENENBAUM; Jie WU	S. M. F.
+2934	9782100513789	2007	Agrégation de mathématiques : questions délicates en algèbre et géométrie	Annette PAUGAM	Dunod
+2995	9782729839031	2008	Analyse de Fourier dans les espaces fonctionnels, niveau M1	Mohammed EL AMRANI	Ellipses
+3031	9782729858520	1998	Thèmes d’analyse pour l’agrégation : Calcul différentiel	Stéphane GONNORD; Nicolas TOSEL	Ellipses
+3035	9782100510429	2007	Mesures, intégration, convolution et transformée de Fourier des fonctions	El Haj LAAMRI	Dunod
+3038	9782100044474	1999	Analyse fonctionnelle : Exercices corrigés	Gilles LACOMBE; Pascal MASSAT	Dunod
+3167	9782225850172	None	Introduction au calcul scientifique	Brigitte LUCQUIN; Olivier PIRONNEAU	None
+3182	9782710803515	1978	Théories et méthodes de la statistique	Gilbert SAPORTA	Technip
+3187	9780534030650	1984	Brownian Motion and Martingales in Analysis	Rick DURRETT	Wadsworth
+3203	9782729814809	2003	Algèbre et théorie des nombres	Sabah AL FAKIR	Ellipses

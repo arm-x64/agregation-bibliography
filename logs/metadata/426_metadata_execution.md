@@ -1,0 +1,2 @@
+- 2027-01-02 12:22:03 UTC — scripts/bash/restore_426_metadata_test.sh ../pg331-review/root/usr/lib/postgresql/17/bin /tmp/pg426-metadata-review-final exit0. Base 5cb04a1fac8d6c67c8381576166e1b54d7c5ce27.
+- PostgreSQL17.12 isolated, 6 edition labels, zero years or ISBN changes, 21+23 exact protected fingerprints, six expected refusals, preview, apply, undo, replay, unchanged graph. No remote writes.

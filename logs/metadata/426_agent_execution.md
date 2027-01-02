@@ -1,0 +1,3 @@
+- 2027-01-02 12:22:03 UTC — screen_426_french.py produced 430 candidate fields. Original Lamboley p536 FGN07a explicitly 2007, original Le Barbenchon audit072 exact FGN14/FGN12/FGN13a; direct publisher and institutional evidence documented. Independent parent two exact ISBN candidates Garet/Kurtzmann and Gourdon confirmed.
+- Final six-field freeze canonical 89b19848d19d9ecc3d545e394d58f64811a1653c8e415860e287fcb1abc12c1b; CSV9b212d6f96d6109a170a3366ebe8030757e49e16e46609a7b8d13406ef868972; queueec28c6fdaecc183c7b82dcdec680f959e2d859990fe2f62206e3030d47c28908. Builder and queue verification exit0.
+- Standalone PostgreSQL17.12 validation exit0, see 426_metadata_execution.md and 426_metadata_test.txt.
