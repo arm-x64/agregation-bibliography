@@ -1,0 +1,8 @@
+- 2027-01-02 05:40:30 UTC — python scripts/review/screen_393_years.py ../catalogue392-root.json exit0.
+- 2027-01-02 05:43:00 UTC — python scripts/review/build_metadata_393.py ../catalogue392-root.json; python scripts/review/build_393_sql_tests.py; exit0. All 28 known ISBN year AE previously queried; fresh public publisher/institution checks only.
+- 2027-01-02 05:43:00 UTC — `bash scripts/bash/restore_393_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg393-metadata-review-final` started, base 64977e79b37078f9bc7581eff5fe3564e9cfe220.
+- 2027-01-02 05:43:05 UTC — validation exit 1. Reports retained in isolated scratch.
+- Initial COPY rejected target 503 with conserved NULL subject; new generator permits NULL subject and canonical hash uses COALESCE, exact identity EXCEPT comparison remains null-safe. Rebuilt 393 SQL/test only.
+- 2027-01-02 05:44:19 UTC — `bash scripts/bash/restore_393_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg393-metadata-review-final-v2` started, base 64977e79b37078f9bc7581eff5fe3564e9cfe220.
+- Success: 25 publication years and 2 edition labels, zero ISBN changes; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 6 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-02 05:44:42 UTC — validation exit 0. Reports retained in isolated scratch.

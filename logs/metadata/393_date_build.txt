@@ -1,0 +1,1 @@
+25 8474855f8e032f2ab6ca5a3515c1fae070d66708c1978c847acf89a418fc5502 Counter({'publication_year': 25, 'edition_label': 2}) Counter({'A_REVOIR': 2938, 'AJOUT_386': 115, 'HOLD_DATE': 57, 'HOLD_EDITION': 45, 'AJOUT_388': 38, 'AJOUT_393': 27, 'AJOUT_390': 18, 'AJOUT_387': 15, 'AJOUT_391': 13, 'AJOUT_392': 12, 'AJOUT_389': 10})

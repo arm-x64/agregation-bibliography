@@ -1,0 +1,498 @@
+PRIOR | 455 | Exercices corrigés de Mathématiques
+387_sudoc_authority.txt
+455 | 9782729802004 | None | Ellipses | Exercices corrigés de Mathématiques
+PPN ['000370495']
+https://www.sudoc.fr/000370495.xml
+010 a=2-7298-0200-2 b=br. d=70 FRF
+073 a=9782729802004
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices corrigés de mathématiques h=1A i=Analyse h=IA i=Topologie f=M. Andler,... J. D. Bloch,... B. Mailliard,...
+214 a=Paris c=Édition Marketing d=DL 1978
+305 a=Autre tirage : 1985
+700 3=026686015 a=Andler b=Martin f=1951-.... c=mathématicien 4=070
+701 3=093030940 a=Bloch b=Jean-Daniel f=1951-2012 c=professeur de mathématiques 4=070
+701 3=093031106 a=Mailliard b=Bénédict f=19..-.... 4=070
+PRIOR | 456 | Exercices corrigés de Mathématiques
+387_sudoc_authority.txt
+456 | 9782729802097 | None | Ellipses | Exercices corrigés de Mathématiques
+PPN ['005496918']
+https://www.sudoc.fr/005496918.xml
+010 a=2-7298-0209-6 b=br. d=30 FRF
+073 a=9782729802097
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices corrigés de mathématiques h=1B i=analyse h=IB i=fonctions numériques f=M. Andler,... J. D. Bloch,... B. Mailliard,...
+214 a=Paris c=Ed. Marketing d=DL 1978
+305 a=Autre tirage : 1987
+700 3=026686015 a=Andler b=Martin f=1951-.... c=mathématicien 4=070
+701 3=093030940 a=Bloch b=Jean-Daniel f=1951-2012 c=professeur de mathématiques 4=070
+701 3=093031106 a=Mailliard b=Bénédict f=19..-.... 4=070
+PRIOR | 457 | Exercices corrigés de Mathématiques
+387_sudoc_authority.txt
+457 | 9782729886165 | None | Ellipses | Exercices corrigés de Mathématiques
+PPN ['005497043']
+https://www.sudoc.fr/005497043.xml
+010 a=2-7298-8616-8 b=br.
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices corrigés de mathématiques h=2 i=Analyse h=II i=Suites et séries numériques e=concours grandes écoles, polytechnique, mines, ponts, centrale, Sup'elec, Deug mathématiques f=M. Andler,... J. D. Bloch,... B. Mailliard,...
+205 a=[Nouvelle édition]
+214 a=Paris c=Ed. Marketing d=DL 1986
+700 3=026686015 a=Andler b=Martin f=1951-.... c=mathématicien 4=070
+701 3=093030940 a=Bloch b=Jean-Daniel f=1951-2012 c=professeur de mathématiques 4=070
+701 3=093031106 a=Mailliard b=Bénédict f=19..-.... 4=070
+PRIOR | 459 | Exercices corrigés de Mathématiques
+387_sudoc_authority.txt
+459 | 9782729802042 | None | Ellipses | Exercices corrigés de Mathématiques
+PPN ['000370533', '245238077']
+https://www.sudoc.fr/000370533.xml
+010 a=2-7298-0204-5 b=br. d=65 FRF
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices corrigés de mathématiques h=5 i=Algèbre h=I i=Algèbre générale, polynômes f=M. Andler,... J. D. Bloch,... B. Mailliard,...
+214 a=Paris c=Éd. Marketing d=DL 1976
+305 a=Autre tirage : 1982
+700 3=026686015 a=Andler b=Martin f=1951-.... c=mathématicien 4=070
+701 3=093030940 a=Bloch b=Jean-Daniel f=1951-2012 c=professeur de mathématiques 4=070
+701 3=093031106 a=Mailliard b=Bénédict f=19..-.... 4=070
+https://www.sudoc.fr/245238077.xml
+010 a=2-7298-0204-5 b=1982
+200 a=Exercices corrigés de mathématiques e=concours grandes écoles, polytechnique, mines, ponts, centrale, Sup'elec, Deug mathématiques f=M. Andler, J.D. Bloch, B. Mailliard h=5 i=Algèbre I e=algèbre générale, polynômes
+205 a=[Nouv. tirage]
+210 a=Paris c=Ed. Marketing d=1982
+700 3=026686015 a=Andler b=Martin f=1951-.... 4=070
+701 3=093030940 a=Bloch b=Jean-Daniel f=1951?-2012 4=070
+701 a=Mailliard b=Bénédict 4=070
+PRIOR | 460 | Exercices corrigés de Mathématiques
+387_sudoc_authority.txt
+460 | 9782729802059 | None | Ellipses | Exercices corrigés de Mathématiques
+PPN ['00549737X']
+https://www.sudoc.fr/00549737X.xml
+010 b=br.
+010 a=2-7298-0205-3 b=br.
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices corrigés de mathématiques h=6 i=Algèbre h=II i=Algèbre linéaire h=1ère partie f=M. Andler..., J. D. Bloch..., B. Mailliard,...
+214 a=Paris c=Éd. Marketing d=DL 1977
+305 a=Autre tirage : 1983
+700 3=026686015 a=Andler b=Martin f=1951-.... c=mathématicien 4=070
+701 3=093030940 a=Bloch b=Jean-Daniel f=1951-2012 c=professeur de mathématiques 4=070
+701 3=093031106 a=Mailliard b=Bénédict f=19..-.... 4=070
+PRIOR | 461 | Exercices corrigés de Mathématiques
+387_sudoc_authority.txt
+461 | 9782729802066 | None | Ellipses | Exercices corrigés de Mathématiques
+PPN ['000370541']
+https://www.sudoc.fr/000370541.xml
+010 a=2-7298-0206-1 b=br. d=80,00 FRF
+073 a=9782729802066
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices corrigés de mathématiques h=7 i=Algèbre h=III i=Algèbre linéaire h=2ème partie f=M. Andler,... J. D. Bloch,... B. Mailliard,...
+214 a=Paris c=Éd. Marketing d=DL 1977
+305 a=Autre tirage : 1982
+700 3=026686015 a=Andler b=Martin f=1951-.... c=mathématicien 4=070
+701 3=093030940 a=Bloch b=Jean-Daniel f=1951-2012 c=professeur de mathématiques 4=070
+701 3=093031106 a=Mailliard b=Bénédict f=19..-.... 4=070
+PRIOR | 480 | Lectures on partial differential equations
+387_sudoc_authority.txt
+480 | 9783540404484 | None | Springer | Lectures on partial differential equations
+PPN ['075901439']
+https://www.sudoc.fr/075901439.xml
+010 a=978-3-540-40448-4 b=br.
+010 a=3-540-40448-1 b=br. d=54.67 EUR
+073 a=9783540404484
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Lectures on partial differential equations f=Vladimir I. Arnold g=translated by Roger Cooke
+214 a=Berlin a=Heidelberg a=Paris [etc.] c=Springer
+214 d=C 2004
+452 0=238091686 t=Lectures on Partial Differential Equations f=Vladimir I. Arnold d=20XX c=Cham n=Springer International Publishing y=978-3-662-05441-3
+700 3=026691434 a=Arnold b=Vladimir Igorevich f=1937-2010 c=mathématicien 4=070
+701 3=031538738 a=Cooke b=Roger f=1942-.... 4=730
+387_springer_authority.txt
+480 | 9783540404484 | None | Springer | Lectures on partial differential equations
+https://link.springer.com/book/9783540404484
+N : 0172-5939 Series E-ISSN : 2191-6675 Edition number : 1 Number of pages : X, 162 Additional information : Jointly published with PHASIS. Original Russian edition by PHASIS, Moscow, Russia Topics :
+ Springer-Verlag Berlin Heidelberg 2004 Softcover ISBN : 978-3-540-40448-4 Published: 29 October 2003 eBook ISBN : 978-3-662-05441-3 Published: 29 June 2013 Series ISSN : 0172-5939 Series E-ISSN : 219
+-540-40448-4 Published: 29 October 2003 eBook ISBN : 978-3-662-05441-3 Published: 29 June 2013 Series ISSN : 0172-5939 Series E-ISSN : 2191-6675 Edition number : 1 Number of pages : X, 162 Additional
+ eBook packages : Springer Book Archive Copyright information : Springer-Verlag Berlin Heidelberg 2004 Softcover ISBN : 978-3-540-40448-4 Published: 29 October 2003 eBook ISBN : 978-3-662-05441-3 Publ
+2004 Softcover ISBN : 978-3-540-40448-4 Published: 29 October 2003 eBook ISBN : 978-3-662-05441-3 Published: 29 June 2013 Series ISSN : 0172-5939 Series E-ISSN : 2191-6675 Edition number : 1 Number of
+ber 2003 eBook ISBN : 978-3-662-05441-3 Published: 29 June 2013 Series ISSN : 0172-5939 Series E-ISSN : 2191-6675 Edition number : 1 Number of pages : X, 162 Additional information : Jointly published
+PRIOR | 490 | Algèbre
+387_sudoc_authority.txt
+490 | 9782841340002 | None | Diderot, éditeur Arts | Algèbre
+PPN ['00385938X']
+ERROR HTTP Error 503: Service Unavailable
+PRIOR | 503 | Géométrie
+388_sudoc_authority.txt
+503 | 9782712407063 | Géométrie | Marcel BERGER | Cédic/Nathan |
+PPN ['000261408', '000261424']
+https://www.sudoc.fr/000261408.xml
+010 a=2-7124-0701-6 b=vol. 1
+010 a=2-7124-0702-4 b=vol. 2
+010 a=2-7124-0703-2 b=vol. 3
+010 a=2-7124-0704-0 b=vol. 4
+010 a=2-7124-0705-9 b=vol. 5
+010 a=2-7124-0706-7 b=index
+010 a=2-7124-0700-8 b=édition complète
+073 a=9782712407001
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie f=Marcel Berger
+210 a=Paris c=CEDIC c=F. Nathan d=1977-1979
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+https://www.sudoc.fr/000261424.xml
+010 a=2-7124-0700-8 b=éd. complète
+010 a=2-7124-0706-7 b=Br. d=12 F
+073 a=9782712407063
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie i=Index général f=Marcel Berger
+214 a=Paris c=CEDIC c=F. Nathan d=cop. 1977
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+PRIOR | 508 | Géométrie
+388_sudoc_authority.txt
+508 | 9782712407056 | Géométrie | Marcel BERGER | Cédic/Nathan |
+PPN ['000261408', '000276588', '076390292']
+https://www.sudoc.fr/000261408.xml
+010 a=2-7124-0701-6 b=vol. 1
+010 a=2-7124-0702-4 b=vol. 2
+010 a=2-7124-0703-2 b=vol. 3
+010 a=2-7124-0704-0 b=vol. 4
+010 a=2-7124-0705-9 b=vol. 5
+010 a=2-7124-0706-7 b=index
+010 a=2-7124-0700-8 b=édition complète
+073 a=9782712407001
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie f=Marcel Berger
+210 a=Paris c=CEDIC c=F. Nathan d=1977-1979
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+https://www.sudoc.fr/000276588.xml
+010 a=2-7124-0700-8 b=éd. complète
+010 a=2-7124-0705-9 b=vol. 5 b=br. d=84 FRF
+073 a=9782712407056
+200 a=Géométrie h=5 i=La sphère pour elle-même, géométrie hyperbolique, l'espace des sphères f=Marcel Berger
+205 a=2e édition, revue et corrigée
+210 a=Paris c=CEDIC c=F. Nathan d=DL 1979, cop. 1977 e=Paris g=impr. Jouve
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+https://www.sudoc.fr/076390292.xml
+010 a=2-7124-0700-8 b=éd. complète
+010 a=2-7124-0705-9 b=vol. 5 b=br.
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie h=5 i=La sphère pour elle-même, géométrie hyperbolique, l'espace des sphères f=Marcel Berger
+214 a=Paris c=CEDIC c=F. Nathan d=DL 1979
+700 3=026720426 a=Berger b=Marcel f=1927-2016 c=mathématicien 4=070
+PRIOR | 545 | Carnet de voyage en Analystan
+387_sudoc_authority.txt
+545 | 9782493230119 | None | Calvage & Mounet | Carnet de voyage en Analystan
+PPN ['276071999']
+https://www.sudoc.fr/276071999.xml
+010 a=978-2-4932-3011-9 b=br. d=38 EUR
+073 a=9782493230119
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Carnet de voyage en Analystan e=agrégation, capes, master f=Philippe Caldero g=avec la collaboration de Quentin Chamussy
+214 a=Paris c=Calvage & Mounet d=DL 2023
+700 3=109204999 a=Caldero b=Philippe f=19..-.... 4=070
+701 3=272296627 a=Chamussy b=Quentin f=19..-.... c=professeur de mathématiques 4=070
+PRIOR | 574 | Leçons de mathématiques d’aujourd’hui
+388_sudoc_authority.txt
+574 | 9782842251147 | Leçons de mathématiques d’aujourd’hui | Éric CHARPENTIER; Frédéric BAYART | Cassini |
+PPN ['149677901']
+https://www.sudoc.fr/149677901.xml
+010 a=978-2-8422-5114-7 b=broché d=15 EUR
+073 a=9782842251147
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Leçons de mathématiques d'aujourd'hui h=Volume 4 f=Michèle Audin, Alain Guichardet, Philippe Biane... [et al.] g=présentées par Frédéric Bayart et Éric Charpentier g=[École doctorale de mathématiques et informatique de Bordeaux]
+214 a=Paris c=Cassini d=DL 2010
+305 a=Recueil d'exposés issus des "Leçons de mathématiques d'aujourd'hui" organisées par l'École doctorale de mathématiques et informatique de Bordeaux, 1993-2005
+700 3=031771955 a=Audin b=Michèle f=1954-2025 4=070
+701 3=026907631 a=Guichardet b=Alain f=1930-.... 4=070
+701 3=076569454 a=Biane b=Philippe f=1962-.... c=mathématicien 4=070
+701 3=070378304 a=Bayart b=Frédéric f=1975-.... 4=651
+701 3=073379123 a=Charpentier b=Éric f=1963-.... c=mathématicien 4=651
+PRIOR | 729 | Une initiation aux probabilités (Trad. R. Mansuy)
+387_sudoc_authority.txt
+729 | 9782711771691 | None | Vuibert Springer | Une initiation aux probabilités (Trad. R. Mansuy)
+PPN ['08454032X']
+https://www.sudoc.fr/08454032X.xml
+010 a=978-2-7117-7169-1 b=broché
+010 a=2-7117-7169-5 b=broché d=30 EUR
+073 a=2978711771695
+073 a=2711771695
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Une initiation aux probabilités f=Richard Isaac g=traduction de Roger Mansuy
+214 a=Paris c=Vuibert c=Springer d=DL 2005
+305 a=Autre tirage : 2006
+700 3=033954747 a=Isaac b=Richard f=19..-.... 4=070
+701 3=084542187 a=Mansuy b=Roger f=1977-.... c=mathématicien 4=730
+PRIOR | 765 | Géométrie. Classe de Mathématiques
+387_sudoc_authority.txt
+765 | 9782876470774 | None | Jacques Gabay | Géométrie. Classe de Mathématiques
+PPN ['008661138']
+https://www.sudoc.fr/008661138.xml
+010 a=2-87647-077-2 b=br. d=324 FRF
+073 a=9782876470774
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Géométrie e=classe de mathématiques f=C. Lebossé,... & C. Hémery,...
+205 a=[Reproduction en fac-similé]
+214 a=Sceaux c=Jacques Gabay d=DL 1990
+305 a=Autre tirage : DL 1997
+700 3=070010595 a=Lebossé b=Camille f=1905-1995 c=auteur de manuel scolaire 4=070
+701 3=029114136 a=Hémery b=Corentin 4=070
+PRIOR | 774 | Exercices corrigés de mathématiques posés aux oraux X-ENS
+388_sudoc_authority.txt
+774 | 9782729801533 | Exercices corrigés de mathématiques posés aux oraux X-ENS | Éric LEICHTNAM; Xavier SCHAUER | Ellipses |
+ERROR HTTP Error 404: Not Found
+PRIOR | 819 | Cours de mathématiques
+387_sudoc_authority.txt
+819 | 9782100029747 | None | Dunod | Cours de mathématiques
+PPN ['003859002', '005392020']
+https://www.sudoc.fr/003859002.xml
+010 a=2-10-002975-4 b=vol. 2
+010 a=2-10-002974-6 b=vol. 1
+010 b=Br. d=170 F
+073 a=9782100029747
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre e=[cours et exercices corrigés] f=Jean-Marie Monier,...
+214 a=Paris c=Dunod d=DL 1996
+700 3=028738810 a=Monier b=Jean-Marie f=19..-.... 4=070
+https://www.sudoc.fr/005392020.xml
+010 a=2-10-002974-6 b=br.
+073 a=9782100029747
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre h=1 e=cours et 600 exercices corrigés e=1re année MPSI. PCSI. PTSI f=Jean-Marie Monier,...
+214 a=Paris c=Dunod d=DL 1996
+305 a=Autres tirages : 1997, 1998
+700 3=028738810 a=Monier b=Jean-Marie f=19..-.... 4=070
+PRIOR | 845 | Problems and Theorems in Analysis
+387_sudoc_authority.txt
+845 | 9783540636403 | None | Springer Verlag | Problems and Theorems in Analysis
+PPN ['009948007']
+https://www.sudoc.fr/009948007.xml
+010 a=3-540-63640-4 b=broché d=228 FRF
+073 a=9783540636403
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Problems and theorems in analysis h=I i=Series, Integral calculus, Theory of functions f=George Pólya, Gabor Szegö g=[translation by D. Aeppli]
+214 a=Berlin a=Paris [etc.] c=Springer
+214 d=C 1998
+305 a=Publié à l'origine dans la collection "Grundlehren der mathematischen Wissenschaften", vol. 193
+700 3=02957644X a=Pólya b=George f=1887-1985 4=070
+701 3=05940907X a=Szegö b=Gabor f=1895-1985 4=070
+701 3=032700105 a=Aeppli b=Dorothee 4=730
+387_springer_authority.txt
+845 | 9783540636403 | None | Springer Verlag | Problems and Theorems in Analysis
+https://link.springer.com/book/9783540636403
+N : 1431-0821 Series E-ISSN : 2512-5257 Edition number : 1 Number of pages : XIX, 393 Additional information : Originally published as Volume 193 in the series: Grundlehren der mathematischen Wissensc
+ Springer-Verlag Berlin Heidelberg 1998 Softcover ISBN : 978-3-540-63640-3 Published: 11 December 1997 eBook ISBN : 978-3-642-61983-0 Published: 06 December 2012 Series ISSN : 1431-0821 Series E-ISSN
+540-63640-3 Published: 11 December 1997 eBook ISBN : 978-3-642-61983-0 Published: 06 December 2012 Series ISSN : 1431-0821 Series E-ISSN : 2512-5257 Edition number : 1 Number of pages : XIX, 393 Addit
+ eBook packages : Springer Book Archive Copyright information : Springer-Verlag Berlin Heidelberg 1998 Softcover ISBN : 978-3-540-63640-3 Published: 11 December 1997 eBook ISBN : 978-3-642-61983-0 Pub
+1998 Softcover ISBN : 978-3-540-63640-3 Published: 11 December 1997 eBook ISBN : 978-3-642-61983-0 Published: 06 December 2012 Series ISSN : 1431-0821 Series E-ISSN : 2512-5257 Edition number : 1 Numb
+ber 1997 eBook ISBN : 978-3-642-61983-0 Published: 06 December 2012 Series ISSN : 1431-0821 Series E-ISSN : 2512-5257 Edition number : 1 Number of pages : XIX, 393 Additional information : Originally
+PRIOR | 846 | Problems and Theorems in Analysis
+387_sudoc_authority.txt
+846 | 9783540636861 | None | Springer Verlag | Problems and Theorems in Analysis
+PPN ['059409231']
+https://www.sudoc.fr/059409231.xml
+010 a=3-540-63686-2 b=broché d=228 FRF
+073 a=9783540636861
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Problems and theorems in analysis h=II i=Theory of functions. Zeros. Polynomials. Determinants. Number theory. Geometry f=George Pólya, Gabor Szegö g=[translation by C.E. Billigheimer]
+214 a=Berlin a=Paris [etc.] c=Springer
+214 d=C 1998
+700 3=02957644X a=Pólya b=George f=1887-1985 4=070
+701 3=05940907X a=Szegö b=Gabor f=1895-1985 4=070
+701 3=059409177 a=Billigheimer b=Claude Elias 4=730
+387_springer_authority.txt
+846 | 9783540636861 | None | Springer Verlag | Problems and Theorems in Analysis
+https://link.springer.com/book/9783540636861
+N : 1431-0821 Series E-ISSN : 2512-5257 Edition number : 1 Number of pages : XII, 392 Additional information : Originally published as volume 216 in the series: Grundlehren der mathematischen Wissensc
+ Springer-Verlag Berlin Heidelberg 1998 Softcover ISBN : 978-3-540-63686-1 Published: 11 December 1997 eBook ISBN : 978-3-642-61905-2 Published: 06 December 2012 Series ISSN : 1431-0821 Series E-ISSN
+540-63686-1 Published: 11 December 1997 eBook ISBN : 978-3-642-61905-2 Published: 06 December 2012 Series ISSN : 1431-0821 Series E-ISSN : 2512-5257 Edition number : 1 Number of pages : XII, 392 Addit
+ eBook packages : Springer Book Archive Copyright information : Springer-Verlag Berlin Heidelberg 1998 Softcover ISBN : 978-3-540-63686-1 Published: 11 December 1997 eBook ISBN : 978-3-642-61905-2 Pub
+1998 Softcover ISBN : 978-3-540-63686-1 Published: 11 December 1997 eBook ISBN : 978-3-642-61905-2 Published: 06 December 2012 Series ISSN : 1431-0821 Series E-ISSN : 2512-5257 Edition number : 1 Numb
+ber 1997 eBook ISBN : 978-3-642-61905-2 Published: 06 December 2012 Series ISSN : 1431-0821 Series E-ISSN : 2512-5257 Edition number : 1 Number of pages : XII, 392 Additional information : Originally
+PRIOR | 864 | Exercices avec solutions
+388_sudoc_authority.txt
+864 | 9782225800986 | Exercices avec solutions | Edmond RAMIS; Claude DESCHAMPS; Jacques ODOUX | Masson |
+PPN ['001052616', '061214442', '070764204']
+https://www.sudoc.fr/001052616.xml
+010 a=2-225-80578-4 b=vol. 2
+010 a=2-225-80098-7 b=vol. 1
+073 a=9782225800986
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse e=exercices avec solutions f=par E. Ramis,... C. Deschamps,... J. Odoux,...
+210 a=Paris a=New York a=Barcelone c=Masson d=1984, 1985
+305 a=Autres tirages : 1991, 1993
+700 3=02861903X a=Ramis b=Edmond f=1918-1996 4=070
+701 3=026826623 a=Deschamps b=Claude f=1941-2022 4=070
+701 3=028619005 a=Odoux b=Jacques 4=070
+ERROR HTTP Error 503: Service Unavailable
+PRIOR | 874 | Théorie asymptotique des processus aléatoires faiblement dépendants
+387_sudoc_authority.txt
+874 | 9783540659792 | None | Springer | Théorie asymptotique des processus aléatoires faiblement dépendants
+PPN ['048436313']
+https://www.sudoc.fr/048436313.xml
+010 a=3-540-65979-X b=br. d=220 FRF : 34,95 EUR
+073 a=9783540659792
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Théorie asymptotique des processus aléatoires faiblement dépendants f=Emmanuel Rio
+214 a=Berlin c=Springer
+214 d=C 2000
+700 3=051642492 a=Rio b=Emmanuel f=19..-.... c=mathématicien 4=070
+387_springer_authority.txt
+874 | 9783540659792 | None | Springer | Théorie asymptotique des processus aléatoires faiblement dépendants
+https://link.springer.com/book/9783540659792
+N : 1154-483X Series E-ISSN : 2198-3275 Edition number : 1 Number of pages : XII, 170 Keywords absolutely regular sequences central limit theorem coupling covariance inequalities strongly mixing seque
+ Springer-Verlag Berlin Heidelberg 2000 Softcover ISBN : 978-3-540-65979-2 Published: 23 November 1999 Series ISSN : 1154-483X Series E-ISSN : 2198-3275 Edition number : 1 Number of pages : XII, 170 K
+Publisher : Springer Berlin, Heidelberg Copyright information : Springer-Verlag Berlin Heidelberg 2000 Softcover ISBN : 978-3-540-65979-2 Published: 23 November 1999 Series ISSN : 1154-483X Series E-I
+2000 Softcover ISBN : 978-3-540-65979-2 Published: 23 November 1999 Series ISSN : 1154-483X Series E-ISSN : 2198-3275 Edition number : 1 Number of pages : XII, 170 Keywords absolutely regular sequence
+PRIOR | 888 | Mathématiques et technologie
+387_sudoc_authority.txt
+888 | 9780387692128 | None | Springer (Sumat) | Mathématiques et technologie
+PPN ['131004956']
+https://www.sudoc.fr/131004956.xml
+010 a=978-0-387-69212-8 b=rel.
+073 a=9780387692128
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Mathématiques et technologie f=Christiane Rousseau, Yvan Saint-Aubin g=avec la participation d'Hélène Antaya et d'Isabelle Ascah-Coallier
+214 a=New York c=Springer
+214 d=C 2008
+452 0=136302238 t=Mathématiques et technologie f=by Christiane Rousseau, Yvan Saint-Aubin d=20XX c=New York, NY n=Springer New York s=Springer Undergraduate Texts in Mathematics and Technology y=978-0-387-69213-5
+700 3=057042365 a=Rousseau b=Christiane f=19..-.... c=mathématicienne 4=070
+701 3=08559086X a=Saint-Aubin b=Yvan 4=070
+387_springer_authority.txt
+888 | 9780387692128 | None | Springer (Sumat) | Mathématiques et technologie
+https://link.springer.com/book/9780387692128
+N : 1867-5506 Series E-ISSN : 1867-5514 Edition number : 1 Number of pages : XVIII, 594 Number of illustrations : 214 b/w illustrations Topics : Mathematical Modeling and Industrial Mathematics , Appl
+rmation : Springer-Verlag New York 2009 Hardcover ISBN : 978-0-387-69212-8 Published: 19 September 2008 eBook ISBN : 978-0-387-69213-5 Published: 20 June 2009 Series ISSN : 1867-5506 Series E-ISSN : 1
+87-69212-8 Published: 19 September 2008 eBook ISBN : 978-0-387-69213-5 Published: 20 June 2009 Series ISSN : 1867-5506 Series E-ISSN : 1867-5514 Edition number : 1 Number of pages : XVIII, 594 Number
+stics , Mathematics and Statistics (R0) Copyright information : Springer-Verlag New York 2009 Hardcover ISBN : 978-0-387-69212-8 Published: 19 September 2008 eBook ISBN : 978-0-387-69213-5 Published:
+2009 Hardcover ISBN : 978-0-387-69212-8 Published: 19 September 2008 eBook ISBN : 978-0-387-69213-5 Published: 20 June 2009 Series ISSN : 1867-5506 Series E-ISSN : 1867-5514 Edition number : 1 Number
+ber 2008 eBook ISBN : 978-0-387-69213-5 Published: 20 June 2009 Series ISSN : 1867-5506 Series E-ISSN : 1867-5514 Edition number : 1 Number of pages : XVIII, 594 Number of illustrations : 214 b/w illu
+PRIOR | 895 | Introduction à la Géométrie hyperbolique et aux surfaces de Riemann
+388_sudoc_authority.txt
+895 | 9782842250850 | Introduction à la Géométrie hyperbolique et aux surfaces de Riemann | Ricardo SA EARP; Éric TOUBIANA | Cassini | 2e édition
+PPN ['138511543']
+https://www.sudoc.fr/138511543.xml
+010 a=978-2-8422-5085-0 b=br. d=30 EUR
+073 a=9782842250850
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Introduction à la géométrie hyperbolique et aux surfaces de Riemann f=Ricardo Sá Earp, Éric Toubiana
+205 a=[2e édition augmentée]
+214 a=Paris c=Cassini d=DL 2009
+700 3=035135557 a=Earp b=Ricardo Sá f=1952-.... 4=070
+701 3=034212280 a=Toubiana b=Eric f=1957-.... c=mathématicien 4=070
+PRIOR | 908 | Analyse
+387_sudoc_authority.txt
+908 | 9782705661625 | None | Hermann | Analyse
+PPN ['002563789', '284594342']
+https://www.sudoc.fr/002563789.xml
+010 z=2-7056-6162-5 b=br.
+010 a=2-7056-6162-X b=rectifié
+010 a=978-2-7056-6162-5 b=br.
+073 a=9782705661625
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse h=II i=Calcul différentiel et équations différentielles f=Laurent Schwartz g=avec la collaboration de K. Zizi
+205 a=[Nouvelle édition refondue et mise à jour]
+214 a=Paris c=Hermann d=DL 1992
+305 a=1ère édition parue chez Hermann en 1967, refondue et mise à jour par l'auteur en 1992 avec l'assistance de K. Zizi
+305 a=Autre tirage : 1997
+700 3=027128970 a=Schwartz b=Laurent f=1915-2002 c=mathématicien 4=070
+https://www.sudoc.fr/284594342.xml
+010 a=978-2-7056-6162-5
+183 6=z01 a=ceb 2=RDAfrCarrier
+200 a=Analyse II e=Calcul différentiel et équations différentielles f=Laurent Schwartz
+214 a=Paris b=6, rue de la Sorbonne 75005 c=Hermann
+214 a=Paris c=Cairn d=2024
+452 0=002563789 t=Analyse h=II i=Calcul différentiel et équations différentielles f=Laurent Schwartz e=[Nouvelle édition refondue et mise à jour] d=1992 c=Paris n=Hermann p=1 volume (436 pages) s=Collection Enseignement des sciences
+701 3=027128970 a=Schwartz b=Laurent f=1915-2002 c=mathématicien 4=070
+PRIOR | 952 | Geometry and Symmetry
+387_sudoc_authority.txt
+952 | 9780486657790 | None | Dover | Geometry and Symmetry
+PPN ['058060561']
+https://www.sudoc.fr/058060561.xml
+010 a=978-0-486-65779-0 b=br.
+010 a=0-486-65779-5 b=rel.
+073 a=9780486657790
+073 a=9780486438351
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Geometry and symmetry f=Paul B. Yale
+214 a=New York c=Dover d=1988
+305 a=Autre tirage : 2004
+700 3=085845752 a=Yale b=Paul B. f=19..-.... 4=070
+PRIOR | 1062 | Classical topics in complex function theory
+387_sudoc_authority.txt
+1062 | 9780387982212 | None | Springer | Classical topics in complex function theory
+PPN ['004476158', '237612585']
+https://www.sudoc.fr/004476158.xml
+010 a=978-1-4419-3114-6 b=br.
+010 a=0-387-98221-3 b=rel.
+073 a=9780387982212 b=rel.
+073 a=9781441931146 b=br.
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Classical topics in complex function theory f=Reinhold Remmert g=translated by Leslie Kay
+214 a=New York c=Springer
+214 d=C 1998
+700 3=031762557 a=Remmert b=Reinhold f=1930-2016 4=070
+701 3=034222073 a=Kay b=Leslie f=19..-.... 4=730
+https://www.sudoc.fr/237612585.xml
+010 a=978-0-3879-8221-2 b=rel.
+010 a=0-3879-8221-3 b=rel.
+073 a=9780387982212 b=rel.
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Classical topics in complex function theory f=Reinhold Remmert g=translated by Leslie Kay
+205 a=Corrected publication 2019
+214 a=New York a=Paris a=Berlin a=Barcelona a=Budapest [etc.] c=Springer-Verlag
+214 d=C 2019
+452 0=23804789X t=Classical topics in complex function theory f=Reinhold Remmert e=Corrected publication 2019 d=20XX c=Cham n=Springer International Publishing s=Graduate texts in mathematics y=978-1-4757-2956-6
+700 3=031762557 a=Remmert b=Reinhold f=1930-2016 4=070
+701 3=034222073 a=Kay b=Leslie f=19..-.... 4=730
+387_springer_authority.txt
+1062 | 9780387982212 | None | Springer | Classical topics in complex function theory
+https://link.springer.com/book/9780387982212
+N : 0072-5285 Series E-ISSN : 2197-5612 Edition number : 1 Number of pages : XIX, 352 Number of illustrations : 39 b/w illustrations Topics : Analysis Keywords analytic function convergence gamma func
+387-98221-2 Published: 14 November 1997 Softcover ISBN : 978-1-4419-3114-6 Published: 01 December 2010 eBook ISBN : 978-1-4757-2956-6 Published: 14 March 2013 Series ISSN : 0072-5285 Series E-ISSN : 2
+er Science+Business Media New York 1998 Hardcover ISBN : 978-0-387-98221-2 Published: 14 November 1997 Softcover ISBN : 978-1-4419-3114-6 Published: 01 December 2010 eBook ISBN : 978-1-4757-2956-6 Pub
+4419-3114-6 Published: 01 December 2010 eBook ISBN : 978-1-4757-2956-6 Published: 14 March 2013 Series ISSN : 0072-5285 Series E-ISSN : 2197-5612 Edition number : 1 Number of pages : XIX, 352 Number o
+ eBook packages : Springer Book Archive Copyright information : Springer Science+Business Media New York 1998 Hardcover ISBN : 978-0-387-98221-2 Published: 14 November 1997 Softcover ISBN : 978-1-4419
+1998 Hardcover ISBN : 978-0-387-98221-2 Published: 14 November 1997 Softcover ISBN : 978-1-4419-3114-6 Published: 01 December 2010 eBook ISBN : 978-1-4757-2956-6 Published: 14 March 2013 Series ISSN :
+1997 Softcover ISBN : 978-1-4419-3114-6 Published: 01 December 2010 eBook ISBN : 978-1-4757-2956-6 Published: 14 March 2013 Series ISSN : 0072-5285 Series E-ISSN : 2197-5612 Edition number : 1 Number
+ber 2010 eBook ISBN : 978-1-4757-2956-6 Published: 14 March 2013 Series ISSN : 0072-5285 Series E-ISSN : 2197-5612 Edition number : 1 Number of pages : XIX, 352 Number of illustrations : 39 b/w illust
+PRIOR | 1063 | Exercices de calcul différentiel
+387_sudoc_authority.txt
+1063 | 9782705658625 | None | Hermann | Exercices de calcul différentiel
+PPN ['000373338']
+https://www.sudoc.fr/000373338.xml
+010 a=2-7056-5862-9 b=br. d=72 FRF z=2-7056-5862-5
+073 a=9782705658625
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices de calcul différentiel f=François Rideau
+214 a=Paris c=Hermann
+214 d=C 1979
+305 a=Autres tirages : 1982, 1989, 1990
+700 3=052735516 a=Rideau b=François 4=070
+PRIOR | 2324 | Topologie
+388_sudoc_authority.txt
+2324 | 9782701121284 | Topologie | Claude ALBERT | Belin |
+PPN ['004364775']
+https://www.sudoc.fr/004364775.xml
+010 a=2-7011-2128-0 b=Belin b=broché d=130 FRF
+010 a=2-907293-43-5 b=Éd. Espaces 34 b=broché
+073 a=9782701121284
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Topologie f=Claude Albert,...
+214 a=Paris c=Belin a=Montpellier c=Éd. Espaces 34
+214 d=C 1997
+700 3=028296974 a=Albert b=Claude f=1944-.... 4=070
+PRIOR | 2339 | Suites et séries
+388_sudoc_authority.txt
+2339 | 213037347X | Suites et séries | Jean COMBES | PUF |
+PPN ['000520314', '005115280']
+https://www.sudoc.fr/000520314.xml
+010 a=2-13-037347-X b=br. d=85 FRF
+073 a=9782130373476
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Suites et séries f=Jean Combes, ...
+214 a=Paris c=Presses universitaires de France d=DL 1982
+700 3=029201470 a=Combes b=Jean f=1923-2012 4=070
+https://www.sudoc.fr/005115280.xml
+010 a=2-13-037347-X b=br.
+073 a=9782130373476
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Suites et séries f=Jean Combes,...
+205 a=2e édition
+214 a=Paris c=Presses universitaires de France d=1995
+700 3=029201470 a=Combes b=Jean f=1923-2012 4=070
+cohort 28 Counter({True: 28})
