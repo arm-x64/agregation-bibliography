@@ -1,0 +1,25 @@
+agregation-enriched-2320-400.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/401_metadata.inc:46: ERROR:  401 metadata: identity or provenance mismatch
+psql:sql/data/401_metadata.inc:46: ERROR:  401 metadata: identity or provenance mismatch
+psql:sql/data/401_metadata.inc:86: ERROR:  401 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/401_metadata.inc:86: ERROR:  401 metadata: unexpected old values, entire batch cancelled
+292|||Nouvelle édition
+405||2019|
+549|||Nouvelle édition
+877|9782711753208|2003|2e éd. remaniée
+1169|||1re édition
+1565|9782100058877|2002|Traduction de la 1re éd. anglaise
+2332|||1re édition
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/401_metadata.inc:86: ERROR:  401 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/401_metadata.inc:86: ERROR:  401 metadata: unexpected old values, entire batch cancelled
+401 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped

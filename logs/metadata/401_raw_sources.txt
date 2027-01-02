@@ -1,0 +1,12 @@
+292 agreg-maths.fr__livres.csv 292 {'title': 'Nouvelles histoires hédonistes de groupes et géométries', 'author': 'P. Caldero, J. Germoni', 'publisher': '', 'year': ''}
+405 agreg-maths.fr__livres.csv 405 {'title': 'Calcul différentiel - une approche progressive et pratique enrichie de 215 exercices corrigés', 'author': 'El Amrani', 'publisher': '', 'year': ''}
+549 agreg.org__data__uploads__rapports__rapport_2026.csv 84 {}
+979 agreg-maths.fr__livres.csv 198 {'title': 'Les démonstrations et les algorithmes', 'author': 'Gilles Dowek', 'publisher': '', 'year': ''}
+979 agreg.org__data__uploads__rapports__rapport_2026-online.csv 18 {}
+1169 agregmaths.free.fr__doc__divers__malle-lyon.csv 32 {'title': 'Probabilité. Exercices corrigés L3-M1', 'author': 'Carrieu', 'publisher': '', 'year': '', 'edition': ''}
+1283 agregmaths.free.fr__doc__divers__malle-lyon.csv 146 {'title': 'Agrég. de maths. Épreuve orale. 68 thèmes pour se préparer efficacement', 'author': 'Nourdin', 'publisher': '', 'year': '', 'edition': ''}
+1365 agregmaths.free.fr__page=livres.csv 36 {'title': 'Probabilité (cours et exercices corrigés)', 'author': 'Hervé Carrieu', 'publisher': '', 'year': '', 'edition': ''}
+2332 sites.google.com__site__lauragaymath__agregation__bibliographie.csv 78 {'title': 'Probabilités : exercices corrigés', 'author': 'Carrieu', 'publisher': '', 'year': '', 'edition': ''}
+877 agreg.org__data__uploads__rapports__rapport_2026.csv 368 {}
+877 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv 32 {'title': 'Contes et décomptes de la statistique - Une initiation par l’exemple', 'author': 'ROBERT C.', 'publisher': 'Vuibert'}
+1565 benjamin.dadoun.free.fr__couplages.csv 30 {'title': 'Compilateurs', 'author': 'GRUNE, Dick et al.', 'publisher': ''}

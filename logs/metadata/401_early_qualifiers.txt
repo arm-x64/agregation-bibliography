@@ -1,0 +1,126 @@
+387_sudoc_authority.txt 570 570 | 9782100545148 | 2010 | Dunod | Analyse fonctionnelle et théorie des opérateurs
+https://www.sudoc.fr/144584921.xml
+010 a=978-2-1005-4514-8 b=br. d=29 EUR
+200 a=Analyse fonctionnelle et théorie des opérateurs e=exercices corrigés f=Josette Charles,... Mostafa Mbekhta,... Hervé Queffélec,...
+214 a=Paris c=Dunod d=DL 2010
+https://www.sudoc.fr/161433332.xml
+010 a=2-100-54514-0
+010 a=978-2-10-055453-9
+200 a=Analyse fonctionnelle et théorie des opérateurs e=exercices corrigés f=Josette Charles,... Mostafa Mbekhta,... Hervé Queffélec,...
+210 a=Paris c=Dunod d=cop. 2010
+305 a=Numérisation de l'édition de Dunod
+---
+387_sudoc_authority.txt 671 671 | 9782842250188 | 2001 | Cassini | Matrices, géométrie, algèbre linéaire
+https://www.sudoc.fr/058467599.xml
+010 a=2-84225-018-4 b=rel. d=341 FRF
+200 a=Matrices, géométrie, algèbre linéaire f=Pierre Gabriel g=traduit de l'allemand par Gabrielle et Jean-Marie Arnaudiès, Jean-Denis Eiden
+214 a=Paris c=Cassini d=DL 2001
+---
+387_sudoc_authority.txt 789 789 | 9782842251246 | 2010 | Cassini | Problèmes d’analyse réelle
+https://www.sudoc.fr/150888198.xml
+010 a=978-2-84225-124-6 b=br. d=38 EUR
+200 a=Problèmes d'analyse réelle f=Boris M. Makarov, Maria G. Goluzina, Andreï A. Lodkin... [et autres] g=traduit du russe par Éric Kouris
+214 a=Paris c=Cassini d=DL 2010
+---
+387_sudoc_authority.txt 849 849 | 9782842250676 | 2007 | Cassini | Problèmes et théorèmes d’algèbre linéaires
+https://www.sudoc.fr/122088964.xml
+010 a=978-2-84225-067-6 b=br. d=28 EUR
+200 a=Problèmes et théorèmes d'algèbre linéaire f=Victor Prasolov g=traduit de l'anglais par Éric Kouris
+214 a=Paris c=Cassini d=DL 2007
+---
+387_sudoc_authority.txt 892 892 | 9782225484001 | 1980 | Masson | Analyse réelle et complexe
+https://www.sudoc.fr/000080667.xml
+010 a=2-225-38214-X b=rel. d=120 FRF
+010 a=2-225-48400-7 b=br.
+200 a=Analyse réelle et complexe f=par Walter Rudin,... g=traduit de l'américain par N. Dhombres et F. Hoffman
+214 a=Paris c=Masson d=DL 1975
+305 a=Autres tirages : 1977, 1978, 1980 (3e tirage), 1987 (4e tirage), 1991, 1992 (6e tirage), 1995 (7e tirage), 1996 (9e tirage)
+---
+388_sudoc_authority.txt 318 318 | 9781492940685 | Dualité en algèbre linéaire | Dany-Jack MERCIER |  |
+https://www.sudoc.fr/182859657.xml
+010 a=978-14929-4068-5 b=br. d=6,75 EUR
+200 a=Dualité en algèbre linéaire f=Dany-Jack Mercier
+214 a=[Charleston] c=CreateSpace Independent Publishing Platform
+214 d=C cop. 2013
+305 a=CSIPP : Plateforme d'édition à compte d'auteur
+---
+388_sudoc_authority.txt 984 984 | 9781784062316 | Mathématiques pour la modélisation et le calcul scientifique | Thierry GOUDON | ISTE |
+https://www.sudoc.fr/20390124X.xml
+010 a=978-1-78406-231-6 b=PDF
+200 a=Mathématiques pour la modélisation et le calcul scientifique f=Thierry Goudon
+214 a=London c=Dawsonera d=2017
+305 a=Numérisation de l'édition de London, ISTE Editions, 2017
+https://www.sudoc.fr/251154084.xml
+010 a=978-1-78406-231-6 b=édition électronique
+200 a=Mathématiques pour la modélisation et le calcul scientifique f=Thierry Goudon
+214 a=Londres c=ISTE Editions d=2017
+---
+388_sudoc_authority.txt 1377 1377 | 9782842250898 | L'algèbre linéaire en problèmes | Paul HALMOS |  |
+https://www.sudoc.fr/155324403.xml
+010 a=978-2-84225-089-8 b=br. d=15 EUR
+200 a=L'algèbre linéaire en problèmes f=Paul Halmos g=[traduit de l'anglais par Catherine Bellaïche]
+214 a=[Paris] c=Cassini d=DL 2011
+---
+388_sudoc_authority.txt 1720 1720 | 9782759801800 | Géométrie L3-M1 | Michèle AUDIN | EDP Sciences |
+https://www.sudoc.fr/120472724.xml
+010 a=978-1-4294-1330-5 b=édition électronique
+010 a=978-27-5980-180-0
+200 a=Géométrie f=Michèle Audin
+214 a=Les Ulis c=EDP Sciences d=2006
+305 a=Numérisation de l’édition de Les Ulis : EDP sciences, 2006
+https://www.sudoc.fr/284611344.xml
+010 a=978-2-75980-180-0
+200 a=Géométrie f=Michèle Audin
+214 a=Les Ulis b=17, Avenue du Hoggar Parc d'Activité de Courtabœuf BP 112 F-91944 c=EDP Sciences
+214 a=Paris c=Cairn d=2022
+---
+389_sudoc_authority.txt 228 228 | 9782200210632 | Introduction à l'informatique théorique: calculabilité & complexité | Arto SALOMAA | Armand Colin | 1989
+https://www.sudoc.fr/001509055.xml
+010 a=2-200-21063-9 b=br. d=320 F
+200 a=Introduction à l'informatique théorique e=Calculabilité et complexité f=Arto Salomaa,... g=trad. de l'anglais par Aline Deruyver...
+214 a=Paris c=Armand Colin d=DL 1989
+---
+389_sudoc_authority.txt 369 369 | 9782842252922 | Algèbre, vol. 2. Groupes | Aviva SZPIRGLAS | Cassini | 2021
+https://www.sudoc.fr/258607904.xml
+010 a=978-2-8422-5292-2 b=rel. d=25 EUR
+200 a=Algèbre h=Tome 2 i=Groupes f=sous la direction d'Aviva Szpirglas
+214 a=Paris c=Cassini d=DL 2021
+305 a=Réédition revue et corrigée, en 4 tomes de "L3, Algèbre", publié en 2009 par les éditions Pearson Education
+---
+389_sudoc_authority.txt 635 635 | 9782842250515 | Solutions d’expert | Arthur ENGEL | Cassini | 2007
+https://www.sudoc.fr/117194379.xml
+010 a=978-2-84225-051-5 b=vol. 1 b=br. d=25 EUR
+010 a=978-2-84225-056-0 b=édition complète
+200 a=Solutions d'expert h=Volume 1 f=Arthur Engel g=traduit de l'anglais par Jean-Christophe Novelli
+214 a=Paris c=Cassini c=Pôle d=DL 2007
+---
+389_sudoc_authority.txt 636 636 | 9782842250553 | Solutions d’expert | Arthur ENGEL | Cassini | 2010
+https://www.sudoc.fr/146681118.xml
+010 a=978-2-84225-055-3 b=vol. 2 b=br. d=25 EUR z=978-84225-055-3
+010 a=978-2-84225-056-0 b=édition complète
+200 a=Solutions d'expert h=Volume 2 f=Arthur Engel g=traduit de l'anglais par Jean-Christophe Novelli
+214 a=Paris c=Cassini c=Pôle d=DL 2010
+---
+389_sudoc_authority.txt 681 681 | 9782842250232 | Histoires de mathématiciens et de physiciens | Simon GINDIKIN | Cassini | 2000
+https://www.sudoc.fr/051190249.xml
+010 a=2-84225-023-0 b=br. d=10 EUR
+200 a=Histoires de mathématiciens et de physiciens f=Simon Gindikin g=traduit du russe par Jean-Michel Kantor
+214 a=Paris c=Cassini d=DL 2000
+305 a=La 1re éd. française est parue chez Diderot éditeur, Arts et Sciences sous le titre "Horloges, pendules et mécanique céleste"
+---
+389_sudoc_authority.txt 713 713 | 9782254850709 | Exercices de probabilités | Pierre HAMMAD; Armand TARANCO | Cujas | 1985
+https://www.sudoc.fr/000816078.xml
+010 a=2-254-85070-9 b=br. d=72 FRF z=2-254-85070-2
+200 a=Les mécanismes de l'économie h=1 e=Initiation f=Jacques Lecaillon,...
+205 a=3e édition
+210 a=Paris c=Cujas d=1984 e=41-Vendôme g=Impr. PUF
+https://www.sudoc.fr/000845272.xml
+010 a=2-254-85070-9 d=140 FF
+200 a=Exercices de probabilités e=à l'usage des étudiants des premiers cycles universitaires et des élèves des grandes écoles f=Pierre Hammad,... Armand Taranco,...
+214 a=Paris c=Cujas d=1985
+https://www.sudoc.fr/000990744.xml
+010 a=2-254-85070-9 b=br.
+010 z=2-254-84070-6
+200 a=Cours de probabilités e=à l'usage des étudiants de premiers cycles universitaires et de leurs préparations aux grandes écoles f=Pierre Hammad
+214 a=Paris c=Cujas d=1984
+---

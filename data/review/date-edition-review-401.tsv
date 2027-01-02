@@ -1,0 +1,5 @@
+book_id	status	evidence	reason
+126	HOLD	https://www.ummto.dz/fgei/opac-fgei/index.php?id=12543&lvl=notice_display ; https://bibfac.univ-biskra.dz/bibfacst/opac_css/index.php?id=269&lvl=publisher_see	Papini/Wolfmann 1995/96 institutional conflict, no explicit ordinal from authority; no date or ISBN copied.
+1365	HOLD	https://laboutique.edpsciences.fr/produit/89/9782759801060/probabilite	Original says cours et exercices rather than exercises only; title identity potentially different, cannot import first edition or year.
+1283	HOLD	https://www.mollat.com/livres/1415312/ivan-nourdin-agregation-de-mathematiques-epreuve-orale-68-themes-pour-se-preparer-efficacement	68 themes title multiple pre-2010 editions, Lyon source no ordinal.
+979	HOLD	https://portail.polytechnique.edu/editions/catalogue/sciences-ingenieures/informatique/les-demonstrations-et-les-algorithmes ; https://lsv.ens-paris-saclay.fr/~dowek/Books/Lc/ ; https://pmb.univ-batna2.dz/opac_css/index.php?id=1711&lvl=notice_display	Dowek print publisher 2010 and other institutional older date; merged generic and online jury, online author excerpt not exact edition. No publication or ordinal chosen.

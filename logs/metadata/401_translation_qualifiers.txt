@@ -1,0 +1,47 @@
+390_sudoc_authority.txt 877 877 | 9782711753208 | Contes et décomptes de la statistique- Une initiation par l’exemple | Claudine ROBERT | Vuibert | 2003
+https://www.sudoc.fr/071274928.xml
+010 a=978-2-7117-5320-8 b=br.
+010 a=2-7117-5320-4 b=br. d=20 EUR
+200 a=Contes et décomptes de la statistique e=une initiation par l'exemple f=Claudine Robert g=illustrations d'Yves Guézou
+214 a=Paris c=Vuibert d=DL 2003
+305 a=Nouvelle édition remaniée de l'ouvrage précédemment paru sous le titre : "L'empereur et la girafe"
+305 a=Autre tirage : 2007
+---
+391_sudoc_authority.txt 1381 1381 | 9782842252540 | Algèbre et géométrie linéaires | Alexeï KOSTRIKIN; Youri MANIN | Cassini | 2021
+https://www.sudoc.fr/254299725.xml
+010 a=978-2-84225-254-0 b=br. d=28 EUR
+200 a=Algèbre et géométrie linéaires f=A. I. Kostrikin, Y. I. Manin g=traduit du russe par Marc-Henri Dehon
+214 a=Paris c=Cassini d=DL 2021
+---
+391_sudoc_authority.txt 1455 1455 | 9782100535941 | Éléments d’analyse fonctionnelle | Francis HIRSCH; Gilles LACOMBE | Dunod | 2009
+https://www.sudoc.fr/137150083.xml
+010 a=978-2-1005-3594-1 b=br.
+200 a=Eléments d'analyse fonctionnelle e=cours et exercices avec réponses f=Francis Hirsch,... Gilles Lacombe,...
+214 a=Paris c=Dunod
+214 d=C 2009
+305 a=Autres tirages : 2011, 2014, 2015, 2017
+305 a=Nouvelle présentation de l'édition 1999 avec nouvel ISBN
+---
+391_sudoc_authority.txt 1565 1565 | 9782100058877 | Compilateurs | Dick GRUNE; Henri E. BAL; Ceriel J. H. JACOBS; Koen G. LANGENDOEN |  | 2002
+https://www.sudoc.fr/067407951.xml
+010 a=2-10-005887-8 b=br. d=58 EUR
+010 a=978-2-10-005887-7 b=br.
+200 a=Compilateurs e=cours et exercices corrigés f=Dick Grune,... Henri E. Bal,... Ceriel J.H. Jacobs,... [et al.] g=traduit de l'anglais par Carine Fédèle et Olivier Lecarme
+214 a=Paris c=Dunod d=DL 2002
+---
+391_sudoc_authority.txt 1617 1617 | 9782100045716 | Éléments d’analyse fonctionnelle | Francis HIRSCH; Gilles LACOMBE | Dunod | 1999
+https://www.sudoc.fr/054274834.xml
+010 a=2-10-004571-7 b=br. d=35 EUR
+200 a=Eléments d'analyse fonctionnelle e=cours et exercices avec réponses f=Francis Hirsch,... Gilles Lacombe,...
+205 a=Nouvelle présentation
+214 a=Paris c=Dunod d=DL 1999
+305 a=Autres tirages : 2000, 2003, 2006
+---
+392_sudoc_authority.txt 2425 2425 | 9782100047239 | Calcul différentiel pour la licence : Cours, exercices et problèmes résolus | Paul DONATO | Dunod | 2000
+https://www.sudoc.fr/048337889.xml
+010 a=2-10-004723-X b=br. d=120 FRF
+200 a=Calcul différentiel pour la licence e=cours, exercices et problèmes résolus f=Paul Donato,...
+205 a=Nouveau tirage corrigé
+214 a=Paris c=Dunod d=DL 2000
+305 a=Autre tirage : 2002
+---
