@@ -1,0 +1,9 @@
+753 agreg.org__data__uploads__rapports__rapport_2026.csv 265 {}
+830 agreg.org__data__uploads__rapports__rapport_2026.csv 323 {}
+2672 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv 34 {'title': 'Exercices et problèmes : Analyse. Volume 1', 'author': 'EPISTEMON L. (OVAERT J.L. & VERLEY J.L.)', 'publisher': 'Cédic/Nathan'}
+2673 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--D.csv 35 {'title': 'Exercices et problèmes : Algèbre', 'author': 'EPISTEMON L. (OVAERT J.L. & VERLEY J.L.)', 'publisher': 'Cédic/Nathan'}
+2767 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 43 {'title': 'Algèbre linéaire, tome 1', 'author': 'LANG S.', 'publisher': 'InterEditions'}
+2768 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 44 {'title': 'Algèbre linéaire, tome 2', 'author': 'LANG S.', 'publisher': 'InterEditions'}
+2837 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv 4 {'title': 'Irrational numbers', 'author': 'NIVEN I.', 'publisher': 'The Mathematical Association of America'}
+2858 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv 25 {'title': 'Exercices avec solutions : Algèbre', 'author': 'RAMIS E., DESCHAMPS C. & ODOUX J.', 'publisher': 'Masson'}
+2909 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv 76 {'title': 'La Machine de Turing', 'author': 'TURING A., GIRARD J. Y.', 'publisher': 'Seuil'}

@@ -1,0 +1,100 @@
+789 9782842251246
+PPN ['150888198']
+https://www.sudoc.fr/150888198.xml
+010 a=978-2-84225-124-6 b=br. d=38 EUR
+101 a=fre c=rus 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Problèmes d'analyse réelle f=Boris M. Makarov, Maria G. Goluzina, Andreï A. Lodkin... [et autres] g=traduit du russe par Éric Kouris
+214 a=Paris c=Cassini d=DL 2010
+304 a=Traduit de : "Izbrannye zadachi po veshchestvennomu analizu"
+454 t=Izbrannye zadachi po veshchestvennomu analizu
+700 3=159302358 a=Makarov b=Boris M. f=1932-2020 c=mathématicien 4=070
+701 3=159302579 a=Goluzina b=Maria G. f=19..-.... 4=070
+701 3=159302773 a=Lodkin b=Andreï A. f=1945-.... 4=070
+701 3=122091752 a=Kouris b=Éric f=1967-.... 4=730
+---
+1381 9782842252540
+PPN ['254299725']
+https://www.sudoc.fr/254299725.xml
+010 a=978-2-84225-254-0 b=br. d=28 EUR
+101 a=fre c=rus 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre et géométrie linéaires f=A. I. Kostrikin, Y. I. Manin g=traduit du russe par Marc-Henri Dehon
+214 a=Paris c=Cassini d=DL 2021
+454 t=Lineinaya algebra i geometriya
+700 3=05688432X a=Kostrikin b=Aleksei Ivanovich f=1929-2000 4=070
+701 3=058586407 a=Manin b=Ûrij Ivanovič f=1937-2023 4=070
+701 3=254619118 a=Dehon b=Marc-Henri 4=730
+---
+2983 9782842250904
+PPN ['15553369X']
+https://www.sudoc.fr/15553369X.xml
+010 a=978-2-84225-090-4 b=br. d=15 EUR
+101 a=fre c=ger e=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Processus aléatoires pour les débutants f=Arthur Engel
+214 a=[Paris] c=Cassini d=DL 2011
+304 a=Traduction révisée de : "Wahrscheinlichkeitsrechnung und Statistik", Bd 2
+454 t=Wahrscheinlichkeitsrechnung und Statistik h=2
+700 3=07145618X a=Engel b=Arthur f=1928-2022 4=070
+---
+2909 9782020135719
+PPN ['003582671']
+https://www.sudoc.fr/003582671.xml
+010 a=2-02-013571-X b=br. d=145 FRF
+101 a=fre c=eng 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=La machine de Turing f=Alan Turing, Jean-Yves Girard g=traductions de l'anglais par Julien Basch et Patrice Blanchard
+214 a=Paris c=Éditions du Seuil d=DL 1995
+214 a=Lonrai c=Normandie roto impression
+700 3=030691621 a=Turing b=Alan Mathison f=1912-1954 4=070
+701 3=026892669 a=Girard b=Jean-Yves f=1947-.... c=mathématicien-logicien 4=070
+701 3=057247048 a=Basch b=Julien 4=730
+701 3=02673138X a=Blanchard b=Patrice 4=730
+---
+950 9782842250669
+PPN ['073314846']
+https://www.sudoc.fr/073314846.xml
+010 a=2-84225-066-4 b=br. d=20 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse fonctionnelle élémentaire f=Michel Willem
+214 a=Paris c=Cassini d=DL 2003
+700 3=03254278X a=Willem b=Michel f=1953-.... 4=070
+---
+951 9782842251208
+PPN ['124524133']
+https://www.sudoc.fr/124524133.xml
+010 a=978-2-8422-5120-8 b=rel.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Principes d'analyse fonctionnelle f=Michel Willem
+214 a=[Paris] c=Cassini
+214 d=C 2007
+305 a=Autre tirage : 2008
+700 3=03254278X a=Willem b=Michel f=1953-.... 4=070
+---
+1617 9782100045716
+PPN ['054274834']
+https://www.sudoc.fr/054274834.xml
+010 a=2-10-004571-7 b=br. d=35 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Eléments d'analyse fonctionnelle e=cours et exercices avec réponses f=Francis Hirsch,... Gilles Lacombe,...
+205 a=Nouvelle présentation
+214 a=Paris c=Dunod d=DL 1999
+305 a=Autres tirages : 2000, 2003, 2006
+700 3=031661920 a=Hirsch b=Francis f=19..-.... c=mathématicien 4=070
+701 3=035053070 a=Lacombe b=Gilles f=19..-.... 4=070
+---
+696 9781784052317
+PPN ['20046812X']
+https://www.sudoc.fr/20046812X.xml
+010 a=978-1-78405-231-7 b=br.
+101 a=fre e=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Mathématiques pour la modélisation et le calcul scientifique f=Thierry Goudon
+214 a=London c=ISTE Editions
+214 d=C 2017
+700 3=092074383 a=Goudon b=Thierry f=1969-.... 4=070
+---

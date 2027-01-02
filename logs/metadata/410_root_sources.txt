@@ -1,0 +1,10 @@
+696 agreg.org__data__uploads__rapports__rapport_2026.csv 214 {}
+789 agreg.org__data__uploads__rapports__rapport_2026.csv 292 {}
+950 agreg.org__data__uploads__rapports__rapport_2026.csv 438 {}
+950 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv 91 {'title': 'Analyse fonctionnelle élémentaire', 'author': 'WILLEM M.', 'publisher': 'Cassini'}
+951 agreg.org__data__uploads__rapports__rapport_2026.csv 439 {}
+1381 animathor.fr__blog__bibliographie-mathematique-l3-magistere.csv 8 {'title': 'Algèbre et géométrie linéaires', 'author': 'Alexei Kostrikin; Youri Manin', 'publisher': '', 'year': '', 'edition': ''}
+1617 coindesmaths.fr__files__agreg__livre.csv 31 {'title': 'Éléments d’analyse fonctionnelle', 'author': 'F. Hirsch; G. Lacombe', 'publisher': 'Dunod', 'year': '1999', 'edition': ''}
+1617 webusers.imj-prg.fr__jimmy.lamboley__fichiers__Poly-Agreg.csv 42 {'title': 'Éléments d’analyse fonctionnelle', 'author': 'F. Hirsch; G. Lacombe', 'publisher': 'Dunod', 'year': '1999', 'edition': ''}
+2909 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--N.csv 76 {'title': 'La Machine de Turing', 'author': 'TURING A., GIRARD J. Y.', 'publisher': 'Seuil'}
+2983 web.archive.org__web__20221024215927__https__minerve.bretagne.ens-cachan.fr__images__Biblioagreg.csv 54 {'title': 'Processus aléatoires pour les débutants', 'author': 'Engel', 'publisher': '', 'year': '', 'edition': ''}
