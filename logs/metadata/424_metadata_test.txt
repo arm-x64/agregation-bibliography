@@ -1,0 +1,25 @@
+Command: scripts/bash/restore_424_metadata_test.sh ../pg331-review/root/usr/lib/postgresql/17/bin /tmp/pg424-metadata-review-final
+Sat Jan  2 12:02:21 UTC 2027
+agregation-enriched-2320-423.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/424_metadata.inc:46: ERROR:  424 metadata: identity or provenance mismatch
+psql:sql/data/424_metadata.inc:46: ERROR:  424 metadata: identity or provenance mismatch
+psql:sql/data/424_metadata.inc:86: ERROR:  424 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/424_metadata.inc:86: ERROR:  424 metadata: unexpected old values, entire batch cancelled
+1594||1987|2e tirage (1987)
+1600||1988|3e tirage avec mise à jour de la bibliographie
+2418||1997|2e éd. revue et corrigée
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/424_metadata.inc:86: ERROR:  424 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/424_metadata.inc:86: ERROR:  424 metadata: unexpected old values, entire batch cancelled
+424 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped
+exit 0
+Sat Jan  2 12:02:40 UTC 2027

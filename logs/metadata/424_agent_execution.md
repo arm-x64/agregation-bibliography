@@ -1,0 +1,3 @@
+- 2027-01-02 12:02:46 UTC — screen_424_french.py produced 460 remaining candidate fields, original CSV 1594/1600/2418 confirmed explicit 1987/1988/1997 source years. Targeted institutional and author evidence documented. Independent parent 31 exact ISBN cohort found no additional 205.
+- Final 3-field freeze canonical dd19e910fca77b8bd8986a34dbd02b0a71f8f188145ab0297fcecdb97dd7f569; CSV5121693be76eb6d2a7253511b51d36b2d493adf60fdd0e77fbd127e588cc1191; queue633496458f9cf2804e3a1e3f95efabd029d0950420bb9329801c51f4d936d495. Builder and queue verification exit0.
+- Standalone PostgreSQL17.12 validation exit0, see 424_metadata_execution.md and 424_metadata_test.txt.

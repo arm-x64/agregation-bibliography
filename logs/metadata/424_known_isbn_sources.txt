@@ -1,0 +1,387 @@
+486 9782729874889
+PPN ['165096683']
+https://www.sudoc.fr/165096683.xml
+010 a=978-2-7298-7488-9 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Arithmétique et cryptologie f=Gilles Bailly-Maitre
+214 a=Paris c=Ellipses d=DL 2012
+700 3=165097442 a=Bailly-Maitre b=Gilles f=1970-.... c=maitre de conférences en mathématiques 4=070
+---
+763 9782729887292
+PPN ['000992356', '006104347']
+https://www.sudoc.fr/000992356.xml
+010 a=2-7298-8729-6 b=br.
+010 a=2-7298-0164-2
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices corrigés de probabilités f=Christian Lebœuf,... Jean Guégand,... Jean-Louis Roque,... [et autres]
+214 a=Paris c=Marketing d=1984
+700 3=026975963 a=Leboeuf b=Christian 4=070
+701 3=02690585X a=Guégand b=Jean f=1953-.... 4=070
+701 3=027108228 a=Roque b=Jean-Louis f=19..-.... c=professeur de mathématiques 4=070
+https://www.sudoc.fr/006104347.xml
+010 a=2-7298-8729-6 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices corrigés de probabilités f=Christian Leboeuf,... Jean Guegand,... Jean-Louis Roque,... [et al.]
+214 a=Paris c=Ellipses
+214 d=C 1987
+305 a=Autre tirage : 1991
+700 3=026975963 a=Leboeuf b=Christian 4=070
+701 3=02690585X a=Guégand b=Jean f=1953-.... 4=070
+701 3=027108228 a=Roque b=Jean-Louis f=19..-.... c=professeur de mathématiques 4=070
+---
+772 9782729888336
+PPN ['008304041']
+https://www.sudoc.fr/008304041.xml
+010 a=2-7298-8833-0 b=br
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices corrigés de mathématiques (options M', P') posés à l'oral des concours de Polytechnique et des Ecoles Normales Supérieures h=Tome 1 i=Algèbre h=I f=solutions proposées par Eric Leichtnam,... Xavier Schauer,...
+214 a=Paris c=Marketing-Ellipses
+214 d=C 1988
+305 a=Autre tirage : 1992
+700 3=028606590 a=Leichtnam b=Éric f=1960-.... c=mathématicien 4=070
+701 3=028606604 a=Schauer b=Xavier 4=070
+---
+773 9782729888343
+PPN ['008839816']
+https://www.sudoc.fr/008839816.xml
+010 a=2-7298-8834-9 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices corrigés de mathématiques (options M', P') posés à l'oral des concours de Polytechnique et des Ecoles Normales Supérieures h=Tome 2 i=Algèbre h=II i=géométrie f=solutions proposées par Eric Leichtnam,... Xavier Schauer,...
+214 a=Paris c=Marketing-Ellipses d=DL 1988
+305 a=Autre tirage : 1992
+700 3=028606590 a=Leichtnam b=Éric f=1960-.... c=mathématicien 4=070
+701 3=028606604 a=Schauer b=Xavier 4=070
+---
+774 9782729801533
+ERROR HTTP Error 404: Not Found
+---
+775 9782729888350
+PPN ['008839832']
+https://www.sudoc.fr/008839832.xml
+010 a=2-7298-8835-7 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices corrigés de mathématiques (options M', P') posés à l'oral des concours de Polytechnique et des Ecoles Normales Supérieures h=Tome 4 i=Analyse h=II f=solutions proposées par Eric Leichtnam,... Xavier Schauer,...
+214 a=Paris c=Ellipses c=Marketing d=DL 1988
+300 a=Exercices posés aux oraux en 1978, 1979, 1980, 1981
+305 a=Autre tirage : 1991
+700 3=028606590 a=Leichtnam b=Éric f=1960-.... c=mathématicien 4=070
+701 3=028606604 a=Schauer b=Xavier 4=070
+---
+780 9782340077720
+PPN ['269899065']
+https://www.sudoc.fr/269899065.xml
+010 a=978-2-3400-7772-0 b=br.
+010 z=9782340-077720 b=br.
+101 a=fre e=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Les rudiments du calcul stochastique e=cours et exercices corrigés f=Sabin Lessard
+214 a=Paris c=Ellipses d=DL 2023
+700 3=03159087X a=Lessard b=Sabin f=1951-.... 4=070
+---
+800 9782729819255
+PPN ['077775104']
+https://www.sudoc.fr/077775104.xml
+010 a=2-7298-1925-8 b=br. d=14,50 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse fonctionnelle e=exercices et problèmes corrigés e=niveau M1 f=Bertrand Maury,...
+214 a=Paris c=Ellipses
+214 d=C 2004
+700 3=077775414 a=Maury b=Bertrand f=1968-.... c=mathématicien 4=070
+---
+805 9782729887162
+PPN ['001357409']
+https://www.sudoc.fr/001357409.xml
+010 a=2-7298-8716-4 b=br. d=90 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Probabilités e=dix leçons d'introduction f=Michel Métivier, ...
+214 a=Paris c=Ellipses a=Palaiseau c=École polytechnique
+214 d=C 1987
+700 3=031656668 a=Métivier b=Michel f=1931-1988 c=mathématicien 4=070
+---
+808 9782729852184
+PPN ['140470670']
+https://www.sudoc.fr/140470670.xml
+010 a=978-2-7298-5218-4 b=broché d=29,50 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre avec applications à l'algorithmique et à la cryptographie f=Pierre Meunier,...
+214 a=Paris c=Ellipses d=DL 2010
+700 3=033627371 a=Meunier b=Pierre f=1944-.... 4=070
+---
+814 9782729891688
+PPN ['002927489']
+https://www.sudoc.fr/002927489.xml
+010 a=2-7298-9168-4 b=br. d=90 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Topologie et séries e=analyse e=exercices corrigés de mathématiques spéciales f=Jacques Moisan,... André Vernotte,...
+214 a=Paris c=Ellipses
+214 d=C 1991
+700 3=029680050 a=Moisan b=Jacques f=19..-.... c=mathématicien 4=070
+701 3=032658419 a=Vernotte b=André f=19..-.... 4=070
+---
+815 9782729892937
+PPN ['002869888']
+https://www.sudoc.fr/002869888.xml
+010 a=2-7298-9293-1 b=br. d=110 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse e=suites et séries de fonctions e=exercices corrigés de mathématiques spéciales f=Jacques Moisan,... André Vernotte,... Nicolas Tosel,...
+214 a=Paris c=Ellipses d=DL 1992
+700 3=029680050 a=Moisan b=Jacques f=19..-.... c=mathématicien 4=070
+701 3=032658419 a=Vernotte b=André f=19..-.... 4=070
+701 3=030476216 a=Tosel b=Nicolas f=1967-.... 4=070
+---
+839 9782729855529
+PPN ['003839923']
+https://www.sudoc.fr/003839923.xml
+010 a=978-2-7298-5552-9 b=broché
+010 a=2-7298-5552-1 b=broché d=110 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours d'algèbre f=Daniel Perrin,...
+214 a=Paris c=Ellipses d=DL 1995
+305 a=Issu du polycopié de l'Ecole Normale Supérieure de Jeunes Filles pour la préparation de l'agrégation de mathémathiques 1976-1981
+305 a=Autres tirages : 2004, 2008, 2011, 2016
+700 3=027066657 a=Perrin b=Daniel f=1946-.... c=mathématicien 4=070
+702 1=35 a=Perrin b=Daniel f=1946-.... ; mathématicien
+---
+890 9782340046207
+PPN ['254039545']
+https://www.sudoc.fr/254039545.xml
+010 a=978-2-340-04620-7 b=br. z=9782340-46207
+101 a=fre e=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Systèmes dynamiques et méthodes de continuation e=applications en biologie et dynamique des populations f=Jean Roux
+214 a=Paris c=Ellipses d=DL 2021
+700 3=158243005 a=Roux b=Jean f=1935-.... 4=070
+---
+902 9782729898519
+PPN ['004450566']
+https://www.sudoc.fr/004450566.xml
+010 a=2-7298-9851-4 b=br. d=95 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Analyse h=1 i=Suites numériques, fonctions d'une variable réelle, développements limités e=cours et exercices corrigés f=Marie-Claude Sarmant,... Thérèse Merlier,... Philippe Pilibossian,... [et autres]
+214 a=Paris c=Ellipses d=DL 1998
+700 3=029738369 a=Sarmant-Durix b=Marie-Claude f=1941-.... 4=070
+701 3=030493056 a=Merlier b=Thérèse 4=070
+701 3=027073645 a=Pilibossian b=Philippe f=19..-.... 4=070
+---
+903 9782729810252
+PPN ['060891181']
+https://www.sudoc.fr/060891181.xml
+010 a=2-7298-1025-0 b=br. d=21,50 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours de calcul formel e=corps finis, systèmes polynomiaux e=applications f=Philippe Saux Picart,... Eric Rannou,...
+214 a=Paris c=Ellipses d=2002
+700 3=050476556 a=Saux Picart b=Philippe f=19..-.... 4=070
+701 3=050668706 a=Rannou b=Éric f=1966-.... c=mathématicien 4=070
+---
+955 9782340024212
+PPN ['22712457X']
+https://www.sudoc.fr/22712457X.xml
+010 a=978-2-3400-2421-2 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Intégration, espaces de Hilbert et analyse de Fourier e=cours et exercices corrigés f=Alain Yger
+214 a=Paris c=Ellipses d=DL 2018
+700 3=056546556 a=Yger b=Alain f=1952-.... c=mathématicien 4=070
+---
+1005 2340030188
+PPN ['236282263']
+https://www.sudoc.fr/236282263.xml
+010 a=978-2-3400-3018-3 b=broché
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Leçons pour l'agrégation de mathématiques e=préparation à l'oral f=Maximilien Dreveton, Joachim Lhabouz
+214 a=Paris c=Ellipses
+214 d=C 2019
+700 3=236282573 a=Dreveton b=Maximilien f=1992-.... c=mathématicien 4=070
+701 3=236282603 a=Lhabouz b=Joachim f=19..-.... c=enseignant en mathématiques 4=070
+---
+1016 2729883053
+PPN ['17615020X']
+https://www.sudoc.fr/17615020X.xml
+010 a=978-2-7298-83058 b=br. d=39 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Cours d'analyse fonctionnelle e=avec 200 exercices corrigés f=Daniel Li
+214 a=Paris c=Ellipses d=DL 2013
+700 3=085496634 a=Li b=Daniel f=1954-.... c=mathématicien 4=070
+---
+1018 2729818677
+PPN ['077063031']
+https://www.sudoc.fr/077063031.xml
+010 a=978-2-7298-1867-8 b=br.
+010 a=2-7298-1867-7 b=br. d=29,50 EUR
+101 a=fre d=fre e=fre f=fre g=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=L'algèbre discrète de la transformée de Fourier e=niveau M1 f=Gabrile [i.e. Gabriel] Peyré,...
+214 a=Paris c=Ellipses d=DL 2004
+304 a=La mention de responsabilité sur la page de couverture est Gabriel Peyré
+700 3=077078128 a=Peyré b=Gabriel f=1979-.... 4=070
+---
+1025 2340025753
+PPN ['230282768']
+https://www.sudoc.fr/230282768.xml
+010 a=978-2-3400-2575-2 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Anneaux, corps, résultants e=algèbre pour L3, M1, agrégation f=Félix Ulmer
+214 a=Paris c=Ellipses
+214 d=C 2018
+214 a=37-Monts c=Serograph livres
+700 3=058663592 a=Ulmer b=Felix f=19..-.... 4=070
+---
+1036 9782729845087
+PPN ['003634477']
+https://www.sudoc.fr/003634477.xml
+010 a=2-7298-4508-9 b=br. d=11, 50 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre h=1 i=Ensembles fondamentaux, arithmétique, polynômes e=cours et exercices corrigés f=Gilles Christol,... Philippe Pilibossian,... Sleiman Yammine,...
+214 a=Paris c=Ellipses d=DL 1995
+305 a=Autre tirage : 1996
+700 3=033013160 a=Christol b=Gilles f=1943-.... c=mathématicien 4=070
+701 3=027073645 a=Pilibossian b=Philippe f=19..-.... 4=070
+701 3=034946497 a=Yammine b=Sleiman f=19..-.... 4=070
+---
+1037 9782729896898
+PPN ['003926508']
+https://www.sudoc.fr/003926508.xml
+010 a=2-7298-9689-9 b=br. d=95 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Algèbre h=2 i=Espaces vectoriels, matrices, systèmes linéaires e=cours et exercices corrigés f=Gilles Christol,... Philippe Pilibossian,... Sleiman Yammine,...
+214 a=Paris c=Ellipses d=DL 1996
+700 3=033013160 a=Christol b=Gilles f=1943-.... c=mathématicien 4=070
+701 3=027073645 a=Pilibossian b=Philippe f=19..-.... 4=070
+701 3=034946497 a=Yammine b=Sleiman f=19..-.... 4=070
+---
+1045 9782729859312
+PPN ['047615222']
+https://www.sudoc.fr/047615222.xml
+010 a=2-7298-5931-4 b=br. d=150 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Modélisation à l'oral de l'agrégation e=calcul scientifique f=Laurent Dumas,...
+214 a=Paris c=Ellipses
+214 d=C 1999
+700 3=050757989 a=Dumas b=Laurent f=1969-.... c=mathématicien 4=070
+---
+1048 9782340028432
+PPN ['232669198']
+https://www.sudoc.fr/232669198.xml
+010 a=978-2-340-02843-2 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Groupes et géométrie pour l'agrégation f=Jean-Marc Garnier
+214 a=Paris c=Ellipses d=DL 2018
+700 3=232913579 a=Garnier b=Jean-Marc f=1952-.... 4=070
+---
+1050 9782729886424
+PPN ['00129685X', '011712848']
+https://www.sudoc.fr/00129685X.xml
+010 a=2-7298-8642-7 b=br. d=65 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Exercices corrigés de mathématiques (options M, P) posés à l'oral des concours ENSI h=Tome 1 i=Analyse f=solutions proposées par Laurent Habsieger,... Valérie Martel,...
+214 a=Paris c=Ellipses d=DL 1986
+300 a=Sujets des oraux du concours ENSI 1981-82-83-84
+700 3=029262615 a=Habsieger b=Laurent f=1963-.... c=mathématicien 4=070
+701 3=02926264X a=Martel-Golse b=Valérie 4=070
+https://www.sudoc.fr/011712848.xml
+010 a=2-7298-8642-7 b=1992
+101 a=fre 2=639-2
+200 a=Exercices corrigés de mathématiques (options M, P) posés à l'oral des concours ENSI h=1 i=Analyse e=[années 1981-1984] f=solutions proposées par Laurent Habsieger, Valérie Martel
+210 a=Paris c=Ellipses d=1992
+702 3=029262615 a=Habsieger b=Laurent f=1963-.... 4=070
+702 3=02926264X a=Martel-Golse b=Valérie 4=070
+---
+1065 9782340022041
+PPN ['22408643X']
+https://www.sudoc.fr/22408643X.xml
+010 a=978-2-340-02204-1 b=br.
+101 a=fre d=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Newton implique Kepler e=méthodes géométriques élémentaires pour l'enseignement supérieur en mathématiques f=Benoît Rittaud
+214 a=Paris c=Ellipses
+214 d=C 2017
+700 3=059451157 a=Rittaud b=Benoît f=1974-.... c=mathématicien 4=070
+---
+1151 9782729886387
+PPN ['001246542', '005606608', '061694819']
+https://www.sudoc.fr/001246542.xml
+010 a=2-7298-8637-0 d=160 FRF : 130 FRF : 210 FRF
+010 a=2-7298-8638-9 b=vol. 2 b=br. d=130 FRF
+010 a=2-7298-8824-1 b=vol. 3 b=br. d=210 F
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Problèmes de mathématiques appliquées f=François Bayen,... Christian Margaria,...
+210 a=Paris c=Ed. Marketing d=1986-1988 e=86-Ligugé g=Impr. Aubin
+700 3=029210682 a=Bayen b=François f=1944-.... 4=070
+701 3=029210755 a=Margaria b=Christian f=1955-.... 4=070
+https://www.sudoc.fr/005606608.xml
+010 a=2-7298-8638-9 b=br.
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Problèmes de mathématiques appliquées h=Tome 2 i=Espaces de Hilbert et opérateurs f=François Bayen, Christian Margaria
+214 a=Paris c=Ellipses d=DL1986
+700 3=029210682 a=Bayen b=François f=1944-.... 4=070
+701 3=029210755 a=Margaria b=Christian f=1955-.... 4=070
+https://www.sudoc.fr/061694819.xml
+010 a=2-7298-8637-0 b=vol. 1
+010 a=2-7298-8638-9 b=vol. 2
+010 a=2-7298-8824-1 b=vol. 3
+101 a=fre 2=639-2
+200 a=Problèmes de mathématiques appliquées f=François Bayen,... Christian Margaria,.. e=Fonctions d'une variable complexe
+210 a=Paris c=Ed. Marketing d=1986-1988 e=86-Ligugé g=Impr. Aubin
+300 a=Index
+700 3=029210682 a=Bayen b=François f=1944-.... 4=070
+701 3=029210755 a=Margaria b=Christian f=1955-.... 4=070
+---
+1165 9782729841294
+PPN ['002674955']
+https://www.sudoc.fr/002674955.xml
+010 a=2-7298-4129-6 b=br. d=90 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Le calcul intégral en licence de mathématiques f=Henri Buchwalter,...
+214 a=Paris c=Ellipses
+214 d=C 1991
+305 a=Autre tirage : 1996
+700 3=030362407 a=Buchwalter b=Henri f=19..-.... c=mathématicien 4=070
+---
+1213 9782729867652
+PPN ['004307097']
+https://www.sudoc.fr/004307097.xml
+010 a=2-7298-6765-1 b=br. d=130 FRF
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Dictionnaire d'exercices d'analyse e=calcul intégral f=Jean-Pierre Ferrier, Pierre Raboin
+214 a=Paris c=Ellipses d=DL 1997
+700 3=026863081 a=Ferrier b=Jean-Pierre f=1940-2023 c=mathématicien 4=070
+701 3=057585660 a=Raboin b=Pierre f=19..-.... 4=070
+---
+1214 9782729800543
+PPN ['048585513']
+https://www.sudoc.fr/048585513.xml
+010 a=978-2-7298-0054-3 b=br.
+010 a=2-7298-0054-9 b=broché d=25,92 EUR
+101 a=fre 2=639-2
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Topologie et calcul différentiel e=dictionnaire d'exercices d'analyse f=Jean-Pierre Ferrier, Pierre Raboin
+214 a=Paris c=Ellipses d=DL 2000
+700 3=026863081 a=Ferrier b=Jean-Pierre f=1940-2023 c=mathématicien 4=070
+701 3=057585660 a=Raboin b=Pierre f=19..-.... 4=070
+---

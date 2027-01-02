@@ -1,0 +1,1 @@
+{'isbn': 0, 'publication_year': 0, 'edition_label': 3} 796 1264 622
