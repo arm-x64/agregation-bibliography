@@ -1,0 +1,6 @@
+- Isolated clone from verified 394 final be4206d6bdc961422b9b6df1be5f2e978759d7ad; `python scripts/review/screen_395_noisbn_years.py` succeeded, screening active no-ISBN year fields, excluding prior lexical cohort and ordinal-qualified fields.
+- `python scripts/review/prepare_395_builders.py` succeeded (prior templates; exact explicit 545/574 HOLD_DATE resolution only).
+- Final 395 generator and SQL builder run succeeded: 17 dates including exact 545/574 HOLD resolutions, other fields unchanged.
+- 2027-01-02 06:22:50 UTC — `bash scripts/bash/restore_395_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg395-metadata-review-final` started, base be4206d6bdc961422b9b6df1be5f2e978759d7ad.
+- Success: 17 publication years and 0 edition labels, zero ISBN changes; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 6 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-02 06:23:13 UTC — validation exit 0. Reports retained in isolated scratch.
