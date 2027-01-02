@@ -1,0 +1,19 @@
+agregation-enriched-2320-383.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/384_metadata.inc:47: ERROR:  384 metadata: identity or provenance mismatch
+psql:sql/data/384_metadata.inc:47: ERROR:  384 metadata: identity or provenance mismatch
+psql:sql/data/384_metadata.inc:63: ERROR:  384 metadata: ISBN collision
+psql:sql/data/384_metadata.inc:87: ERROR:  384 metadata: unexpected old values, entire batch cancelled
+1162|9783540314219||
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/384_metadata.inc:87: ERROR:  384 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/384_metadata.inc:87: ERROR:  384 metadata: unexpected old values, entire batch cancelled
+384 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped

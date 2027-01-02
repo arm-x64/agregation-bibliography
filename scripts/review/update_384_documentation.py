@@ -1,0 +1,10 @@
+from pathlib import Path
+p=Path('README.md');s=p.read_text()
+s=s.replace('agregation-enriched-2320-383','agregation-enriched-2320-384').replace('dump (step 383)','dump (step 384)').replace('Step 383 [adds 1 verified ISBN](docs/383_metadata.md)','Step 384 [adds 1 verified ISBN](docs/384_metadata.md)').replace('agregation_enriched_383','agregation_enriched_384').replace('scripts/tests/383_metadata.sql','scripts/tests/384_metadata.sql').replace('rebuild step 383 from step 382','rebuild step 384 from step 383').replace('#rebuild-step-383-from-step-382','#rebuild-step-384-from-step-383').replace('To return to 382','To return to 383').replace('sql/data/383_metadata_undo.sql','sql/data/384_metadata_undo.sql').replace('[382 fingerprints](dump/agregation-enriched-2320-382.fingerprints.txt)','[383 fingerprints](dump/agregation-enriched-2320-383.fingerprints.txt)').replace('steps 339–383','steps 339–384').replace('[383](docs/383_metadata.md) adds 1 ISBN, for **794 recorded ISBNs','[383](docs/383_metadata.md) adds 1 ISBN; [384](docs/384_metadata.md) adds 1 ISBN, for **795 recorded ISBNs').replace('[Reviewed 383 CSV](data/review/editions-383.csv)','[Reviewed 384 CSV](data/review/editions-384.csv)').replace('[Publication test log](logs/metadata/383_execution.md)','[Publication test log](logs/metadata/384_execution.md)').replace('[ISBN review queue](data/review/isbn-queue-383.csv)','[ISBN review queue](data/review/isbn-queue-384.csv) · [Wrapped citation audit](docs/384_wrapped_citations_audit.md)')
+p.write_text(s)
+p=Path('docs/catalogue_guide.md');s=p.read_text();q='| [Current catalogue](../dump/agregation-enriched-2320-383.dump) · [SHA-256](../dump/agregation-enriched-2320-383.dump.sha256) | 2,320 | [Step 383 ISBNs](383_metadata.md): 1 verified ISBN only;'
+assert q in s
+s=s.replace(q,q.replace('Current catalogue','Step 383')+' graph unchanged. |\n'+q.replace('383','384')).replace('for step 383. Expect','for step 384. Expect')
+a=s.index('## Rebuild step 383 from step 382');b=s.index('\n## ',a+5)
+prior=s[a:b];new=prior.replace('383','384').replace('382','383').replace('55501','55502')
+s=s[:a]+new+'\n'+s[a:];p.write_text(s)

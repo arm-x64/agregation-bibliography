@@ -1,0 +1,12 @@
+9783540314219 PPN ['136889530']
+https://www.sudoc.fr/136889530.xml
+010 a=978-3-540-31421-9 b=br. d=32 EUR
+073 a=9783540314219
+183 6=z01 a=nga 2=RDAfrCarrier
+200 a=Initiation aux probabilités et aux chaînes de Markov f=Pierre Brémaud
+205 a=2e édition entièrement révisée
+214 a=Berlin a=Heidelberg c=Springer
+214 d=C 2009
+305 a=1ère édition parue en 1984 sous le titre : "Introduction aux probabilités. Modélisation des phénomènes aléatoires"
+452 0=139949968 t=Initiation aux probabilités o=et aux chaînes de Markov f=Pierre Brémaud e=2e édition entièrement révisée d=20XX c=Berlin, Heidelberg n=Springer Berlin Heidelberg y=978-3-540-68402-2
+700 3=03164421X a=Brémaud b=Pierre f=19..-.... c=mathématicien 4=070
