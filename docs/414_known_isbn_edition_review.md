@@ -1,0 +1,15 @@
+# Checkpoint 414: publisher-level ISBN edition review
+
+Independent checks against the 413 catalogue and earlier review queue; no changes to any populated field or ISBN.
+
+- 1817 Wack, Conchon et al., *Informatique pour tous*, Eyrolles 2013: [publisher technical record](https://www.editions-eyrolles.com/livre/informatique-pour-tous-en-classes-preparatoires-aux-grandes-ecoles) gives the first edition, exact seven authors, printed ISBN 9782212137002 and 22 August 2013. [Author institute bibliography](https://toccata.gitlabpages.inria.fr/toccata/publications/filliatre_bib.html) corroborates title and ISBN-10 2212137001, same manifestation. Add only edition label.
+- 2493 Rombaldi, *Mathématiques pour l'agrégation : Algèbre et géométrie*, De Boeck 2017, ISBN 9782807314375: [publisher discontinued-title list](https://www.deboecksuperieur.com/system/files/ressources/fichier/1295/dbs-arcom-2022-2.pdf#page=2), row 111, identifies edition 1, 4 September 2017. Exact original bibliography title and date; add only edition label.
+- 2218 Appel, 2013 H&K ISBN 9782351412985: [retailer](https://www.chasse-aux-livres.fr/prix/2351412982/probabilites-pour-les-non-probabilistes-walter-appel-9782351412985) displays edition 3 but [publisher](https://www.h-k.fr/univ.maths.003pnp-ed2) explicitly identifies the third edition with different ISBN 9782351414101 in 2023. No ordinal assigned to 2013 without direct first-edition evidence.
+- 1944 *131 développements*, 2020 ISBN 9782100795567: [IREM](https://mathinfo.unistra.fr/irem/bibliotheque/nouvelles-acquisitions/acquisitions-anterieures) confirms exact paper title, year and ISBN, while the [distributor](https://e.lavoisier.fr/produit/79185/9782100795567/200-developpements-pour-les-oraux-agregation-externe-mathematiques) currently conflates the later *200 développements* ebook. No ordinal transferred.
+- 1676/2422 De Boeck Rodot/Costantini: retailer first-edition claims not corroborated by original publisher or institutional explicit edition; titles state year of studies rather than ordinal. 2422 later distinct 2016 edition 2 appears in publisher discontinued catalogue; not infer first.
+- 696/985 ISTE and 1075/1077 Princeton: title/ISBN matches were available but edition statements not established; numerical volumes are not edition ordinals.
+- 262,1510,1941,1942 Cépaduès publisher records provide titles/years/ISBNs without edition ordinals; no additions.
+- 2899 Tenenbaum IEC 1990: later separate second edition evidence is not an explicit first edition statement for this archive; no ordinal inference.
+- 1697,1685,737,1215 Dunod: publisher exact ISBN+ordinal searches returned no result; no unsupported edition labels.
+
+Independent root checks for translations in the agent lot: scholarly author bibliography of Zygmund, original Cassini Makarov reviewed by [Publimath](https://publimath.fr/m2u12001/) with original Russian language and print ISBN, and Knuth's [author bibliography](https://www-cs-faculty.stanford.edu/~knuth/gkp.html) distinguishes English and French translations. All years and ISBNs remain untouched. Exact source rows preserved in logs/metadata/414_root_sources.txt.

@@ -1,0 +1,33 @@
+agregation-enriched-2320-413.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/414_metadata.inc:46: ERROR:  414 metadata: identity or provenance mismatch
+psql:sql/data/414_metadata.inc:46: ERROR:  414 metadata: identity or provenance mismatch
+psql:sql/data/414_metadata.inc:86: ERROR:  414 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/414_metadata.inc:86: ERROR:  414 metadata: unexpected old values, entire batch cancelled
+234|||Traduction de l’édition anglaise de 1957
+478||1980|Traduction française du russe
+479|||Traduction française du russe
+787|||Traduction française de l’anglais
+899||1970|Traduction de la 2e édition anglaise augmentée (1965)
+1138|||Traduction française de l’anglais
+1292||2007|Traduction de l’édition anglaise de 1994
+1378|||Traduction de la 2e édition anglaise
+1383|||Traduction française de l’anglais
+1396||2010|Traduction française du russe
+1817|9782212137002|2013|1re édition
+2493|9782807314375|2017|1re édition
+2559|||Traduction de l’édition anglaise de 1957
+2796|||Traduction française de l’anglais
+2797|||Traduction française de l’anglais
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/414_metadata.inc:86: ERROR:  414 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/414_metadata.inc:86: ERROR:  414 metadata: unexpected old values, entire batch cancelled
+414 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped

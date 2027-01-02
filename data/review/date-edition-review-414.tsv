@@ -1,0 +1,4 @@
+book_id	decision	evidence	reason
+479;787;2796;2797;1378;1383;234;2559;1138	YEAR_HOLD	See exact edition evidence in date-edition-decisions-414.csv	Multiple documented dates or bindings and generic citation do not resolve exact date or ISBN. Only invariant translation qualifier assigned.
+2218	HOLD	Publisher current third ISBN9782351414101 distinct from existing 9782351412985	Root review: retailer ordinal inconsistent and different edition. No ordinal inference.
+1944	HOLD	Lavoisier eBook different exact title 200 developments	Root review: existing paper 131 developments, no exact edition label linkage.

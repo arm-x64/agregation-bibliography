@@ -1,0 +1,3 @@
+- 2027-01-02 10:03:27 UTC — `bash scripts/bash/restore_414_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg414-metadata-review-final` started, base acc515c8318c53e36ff587c4d05df13fbf10c34e.
+- Success: 0 publication years and 15 edition labels, zero ISBN changes; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 6 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-02 10:03:46 UTC — validation exit 0. Reports retained in isolated scratch.
