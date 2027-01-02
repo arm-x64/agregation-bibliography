@@ -1,0 +1,25 @@
+agregation-enriched-2320-432.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/433_metadata.inc:46: ERROR:  433 metadata: identity or provenance mismatch
+psql:sql/data/433_metadata.inc:46: ERROR:  433 metadata: identity or provenance mismatch
+psql:sql/data/433_metadata.inc:86: ERROR:  433 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/433_metadata.inc:86: ERROR:  433 metadata: unexpected old values, entire batch cancelled
+873|||Version française du texte original
+1170|||Version française du texte original
+1473||2017|1re édition
+1996||2025|Édition originale (2025)
+1999||2025|Édition originale (2025)
+2661|||Traduction française de l’anglais
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/433_metadata.inc:86: ERROR:  433 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/433_metadata.inc:86: ERROR:  433 metadata: unexpected old values, entire batch cancelled
+433 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped
+exit 0
