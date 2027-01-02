@@ -1,0 +1,21 @@
+54 agreg-maths.fr__livres.csv 54 {'title': 'Manuel de mathématiques VOL3 Analyse et géométrie différentiel', 'author': 'Debeaumarché', 'publisher': '', 'year': ''}
+343 agreg-maths.fr__livres.csv 343 {'title': 'Manuel de Mathématiques volume 4', 'author': 'Debeaumarché', 'publisher': '', 'year': ''}
+374 agreg-maths.fr__livres.csv 374 {'title': 'Cours de mathématiques spéciales. Tome 2 : topologie, analyse réelle', 'author': 'Gostiaux', 'publisher': '', 'year': ''}
+956 agreg.org__data__uploads__rapports__rapport_2026.csv 444 {}
+1814 benjamin.dadoun.free.fr__couplages.csv 17 {'title': 'Mathématiques de l’informatique : cours et exercices corrigés', 'author': 'DEHORNOY, Patrick', 'publisher': ''}
+1814 github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv 87 {'title': 'Mathématiques de l’informatique : cours et exercices corrigés', 'author': 'Dehornoy', 'publisher': '', 'year': '', 'edition': ''}
+1842 github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv 115 {'title': 'Calculabilité et décidabilité : une introduction', 'author': 'Autebert', 'publisher': '', 'year': '', 'edition': ''}
+1842 github.com__Naereen__Bibliographie-agregation-maths-option-info__blob__main__references.csv 120 {'title': 'Calculabilité et décidabilité : une introduction', 'author': 'Autebert', 'publisher': '', 'year': '', 'edition': ''}
+2051 megamathsblog.blogspot.com__2018__05__ils-ont-reussi-lagregation-interne-2018.csv 11 {'title': "Agrégation interne de mathématiques : tome 3 : Exercices d'oral corrigés et commentés", 'author': 'Pierre Meunier', 'publisher': 'PUF', 'year': '', 'edition': ''}
+2051 www.agregorio.net__biblio.php.csv 13 {'title': "Agrégation interne de mathématiques : tome 3 : Exercices d'oral corrigés et commentés", 'author': 'Pierre Meunier', 'publisher': 'PUF', 'year': '', 'edition': ''}
+2310 sites.google.com__site__lauragaymath__agregation__bibliographie.csv 56 {'title': 'Volume 3', 'author': 'Debeaumarché', 'publisher': '', 'year': '', 'edition': ''}
+2311 sites.google.com__site__lauragaymath__agregation__bibliographie.csv 57 {'title': 'Volume 4', 'author': 'Debeaumarché', 'publisher': '', 'year': '', 'edition': ''}
+2362 sites.google.com__site__lauragaymath__agregation__bibliographie.csv 108 {'title': 'Interpolation et approximation polynomiale', 'author': 'Rombaldi', 'publisher': '', 'year': '', 'edition': ''}
+2776 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 52 {'title': 'Mathématiques supérieures et spéciales : 1 : Topologie', 'author': 'LEHNING H.', 'publisher': 'Masson'}
+2777 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 53 {'title': 'Mathématiques supérieures et spéciales : 3 : Intégration et sommation', 'author': 'LEHNING H.', 'publisher': 'Masson'}
+2779 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 55 {'title': 'Mathématiques supérieures et spéciales : 5 : Analyse fonctionnelle', 'author': 'LEHNING H.', 'publisher': 'Masson'}
+2800 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 76 {'title': 'Les groupes finis & leurs représentations complexes', 'author': 'MALLIAVIN M. P.', 'publisher': 'Masson'}
+2810 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 86 {'title': "Algèbre et géométrie pour le CAPES et l'Agrégation", 'author': 'MAZET P.', 'publisher': 'Ellipses'}
+2814 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 90 {'title': 'Agrégation interne de Mathématiques. Exercices d’oral corrigés et commentés : Tome 2', 'author': 'MEUNIER', 'publisher': 'PUF'}
+2819 web.archive.org__web__20100814235126__http__agreg-maths.univ-rennes1.fr__bibli.htm--H.csv 95 {'title': 'Eléments de géométrie, actions de groupes', 'author': 'MNEIMNÉ R.', 'publisher': 'Cassini'}
+2988 web.archive.org__web__20221024215927__https__minerve.bretagne.ens-cachan.fr__images__Biblioagreg.csv 59 {'title': "Probabilités et statistiques pour l'épreuve de modélisation", 'author': 'Chabanol et Ruch', 'publisher': '', 'year': '', 'edition': ''}

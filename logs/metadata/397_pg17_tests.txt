@@ -1,0 +1,36 @@
+agregation-enriched-2320-396.dump: OK
+postgres (PostgreSQL) 17.12 (Debian 17.12-0+deb13u1)
+waiting for server to start.... done
+server started
+psql:sql/data/397_metadata.inc:46: ERROR:  397 metadata: identity or provenance mismatch
+psql:sql/data/397_metadata.inc:46: ERROR:  397 metadata: identity or provenance mismatch
+psql:sql/data/397_metadata.inc:86: ERROR:  397 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/397_metadata.inc:86: ERROR:  397 metadata: unexpected old values, entire batch cancelled
+54||2005|
+343||2006|
+374||1993|
+956||1988|
+1814||2000|
+1842||1992|
+2051||1998|
+2310||2005|
+2311||2006|
+2362||2005|
+2776||1985|
+2777||1985|
+2779||1988|
+2800||1981|
+2810||1996|
+2814||1998|
+2819||1997|
+2988||2016|
+267|6
+2320|107|50|2241|3092|0
+Mathematics|AVAILABLE|563
+Mathematics|COUNT_UNKNOWN|1
+Mathematics|MUST_BUY|1756
+psql:sql/data/397_metadata.inc:86: ERROR:  397 metadata: unexpected old values, entire batch cancelled
+psql:sql/data/397_metadata.inc:86: ERROR:  397 metadata: unexpected old values, entire batch cancelled
+397 metadata: all standalone validations passed
+waiting for server to shut down.... done
+server stopped

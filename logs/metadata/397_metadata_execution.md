@@ -1,0 +1,3 @@
+- 2027-01-02 07:03:10 UTC — `bash scripts/bash/restore_397_metadata_test.sh /workspace/scratch/f5694eebb020/pg331-review/root/usr/lib/postgresql/17/bin /workspace/scratch/f5694eebb020/pg397-metadata-review-final` started, base 1b1debd7bb175d2454db84a8a7d9f86910a00f6d.
+- Success: 18 publication years and 0 edition labels, zero ISBN changes; 21 protected fingerprints, all unmodified catalogue fields, unchanged graph, 6 expected refusals, preview, undo, replay, all 23 fingerprints matched on reverse. No export or deployment; combined checkpoint owner handles those.
+- 2027-01-02 07:03:30 UTC — validation exit 0. Reports retained in isolated scratch.
